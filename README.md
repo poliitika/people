@@ -1,6 +1,6 @@
 # Candidate identity index
 
-Local design with synthetic tests only. No country data or releases. See the [Estonian privacy assessment](docs/ESTONIA.md) and [contribution rules](docs/CONTRIBUTING.md) before considering any real records.
+Local design with synthetic tests only. No country data or releases. See the [Estonian legal assessment](docs/ESTONIA.md), [impact assessment and minimum fields](docs/IMPACT.md) and [contribution rules](docs/CONTRIBUTING.md). `data/` is ignored as a precaution, not a secure location.
 
 A future `data/<country_code>.json` maps each global UUIDv4 in `people` to its nonempty `candidacy_ids` for that country. The country describes the election, not citizenship. One person may appear in multiple country files under the same UUID. Each candidacy must point back to that person. The candidacy holds the election-time `ballot_name`, `election_id`, district, list and evidence. The index does not duplicate them. UUIDs remain linkable personal data.
 

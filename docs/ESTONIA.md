@@ -1,6 +1,6 @@
 # Estonia: electoral candidacies and privacy
 
-Preliminary assessment, 2026-12-21. Scope: a private publisher, Estonian parliamentary elections, 1992–2023. This is not a clearance to process real records or a completed impact assessment. No country snapshot is approved. Reassess for other countries, other elections, officeholders and membership history.
+Preliminary assessment, 2026-12-21. Scope: a private publisher, Estonian parliamentary elections, 1992–2023. The [design-stage impact assessment](IMPACT.md) sets out the minimum fields, risks, controls and outstanding controller decisions. Neither document authorises processing real records. No country snapshot is approved. Reassess for other countries, other elections, officeholders and membership history.
 
 ## What the sources establish
 

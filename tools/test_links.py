@@ -40,6 +40,24 @@ class PeopleTest(unittest.TestCase):
                             (self.pid, {'candidacy_ids': []}), (self.pid, {'candidacy_ids': self.ids * 2})]:
             self.assertFalse(schema.is_valid(dict(self.index, people={key: record})))
 
+    def test_split_namesakes_and_remove_last_link(self):
+        # Two identical ballot names are not evidence that these are the same person.
+        first, second = self.ids
+        other = str(uuid4())
+        self.snapshot['candidacies'][second]['person_id'] = other
+        with self.assertRaises(ValueError):
+            check_links(self.index, self.snapshot)
+        self.index['people'][self.pid]['candidacy_ids'] = [first]
+        self.index['people'][other] = {'candidacy_ids': [second]}
+        check_links(self.index, self.snapshot)
+
+        del self.snapshot['candidacies'][second]
+        with self.assertRaises(ValueError):
+            check_links(self.index, self.snapshot)
+        del self.index['people'][other]
+        check_links(self.index, self.snapshot)
+        self.assertEqual(self.snapshot['candidacies'][first]['person_id'], self.pid)
+
     def test_unverified_links(self):
         for ids in [[], self.ids[:1], self.ids * 2, ['ee:candidacy:' + str(uuid4())]]:
             with self.assertRaises(ValueError):
