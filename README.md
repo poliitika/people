@@ -1,8 +1,8 @@
 # Candidate identity index
 
-[Estonia: 968 indexed candidates (JSON)](data/ee.json) · [9,434 named candidacies (JSON)](https://github.com/poliitika/candidacies/blob/main/data/ee.json) · [Coverage](docs/COVERAGE.md) · [2023 checks](docs/RK2023.md).
+[Estonia: 1,029 indexed candidates (JSON)](data/ee.json) · [9,434 named candidacies (JSON)](https://github.com/poliitika/candidacies/blob/main/data/ee.json) · [Coverage](docs/COVERAGE.md) · [2023 checks](docs/RK2023.md).
 
-The index covers the 2023 Riigikogu election. Use `people[person_id].name` for display. It uses the latest verified ballot in this country snapshot, formatted for reading. It is not necessarily the person's current legal name. The 1992–2019 results are published without person links. Do not equate repeated ballot names with a single identity. Source: State Electoral Office of Estonia, [2023 final results](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml). UUIDs and links were added by this project.
+The index covers all 968 candidates in the [2023 Riigikogu election](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml) and 276 earlier candidacies. Use `people[person_id].name` for display. It uses the latest verified ballot in this country snapshot, formatted for reading. It is not necessarily the person's current legal name. Do not equate repeated ballot names with a single identity. For people with multiple candidacies, `link_sources` maps each candidacy ID to [independent parliamentary evidence](docs/COVERAGE.md#cross-election-evidence). UUIDs and links were added by this project.
 
 See the [Estonian legal assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [contribution rules](docs/CONTRIBUTING.md).
 
@@ -18,7 +18,7 @@ Optional `other_names` entries contain `type`, `name` and an evidence URL `sourc
 
 ## Name history
 
-`candidacy_ids` is ordered by election date, newest first. Optional `name_history` maps earlier candidacy IDs to spellings that differ from the latest exact ballot name (`ballot_name` or, if absent, `name`). This preserves a return to a previous spelling without inventing legal change dates. The linked candidacy supplies the source and its election supplies the date. With only one verified election per person, there is no history to report yet.
+`candidacy_ids` is ordered by election date, newest first. Optional `name_history` maps earlier candidacy IDs to spellings that differ from the latest exact ballot name (`ballot_name` or, if absent, `name`). This preserves a return to a previous spelling without inventing legal change dates. The linked candidacy supplies the source and its election supplies the date. The current histories reflect differences in capitalization. Historical records without sourced name components keep the full name only.
 
 ```js
 function ballotName(id, row, people) {

@@ -1,6 +1,6 @@
 # Estonia: impact assessment for candidate records
 
-**Publication update, 2026-12-21:** The project owner directed publication of the [named election results and 2023 index](COVERAGE.md). The design recommendation below was not followed. Public Git history and downstream copies can persist after corrections. The original risk assessment and open actions remain documented below; they do not describe the current distribution controls.
+**Publication update, 2026-12-21:** The project owner directed publication of the [named election results and 2023 index](COVERAGE.md). The owner subsequently requested cross-election links. The [coverage report](COVERAGE.md#cross-election-evidence) documents the published subset and the additional linkage and misidentification risks. The design recommendation below was not followed. Public Git history and downstream copies can persist after corrections. The original risk assessment and open actions remain documented below; they do not describe the current distribution controls.
 
 **Original design review, 2026-12-21. Decision: keep development synthetic.** No approval to collect, link or release real records. The controller must complete the open actions below before changing that decision. See the [legal assessment](ESTONIA.md) for the applicable provisions, sources and limitations.
 
