@@ -24,7 +24,10 @@ class PeopleTest(unittest.TestCase):
         self.pid = str(uuid4())
         self.ids = [f'ee:candidacy:{uuid4()}' for _ in range(2)]
         metadata = {'country_code': 'ee', 'retrieved_on': '2026-12-21', 'sources': [SOURCE]}
-        self.index = dict(metadata, people={self.pid: {'name': 'Example', 'candidacy_ids': self.ids}})
+        evidence = 'https://example.org/repeat-results'
+        self.index = dict(metadata, people={self.pid: {'name': 'Example', 'candidacy_ids': self.ids,
+                                                     'link_sources': dict.fromkeys(self.ids, evidence)}})
+        self.index['sources'] = [SOURCE, evidence]
         self.snapshot = dict(metadata, candidacies={
             key: {'person_id': self.pid, 'source': SOURCE,
                   'election_id': f'ee:election:parliament:{year}', 'district_code': '1', 'independent': True}
@@ -89,6 +92,21 @@ class PeopleTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'newest first'):
             check_links(self.index, self.snapshot, elections)
 
+    def test_cross_election_evidence(self):
+        person = self.index['people'][self.pid]
+        schema = validator(ROOT / 'people.schema.json')
+        evidence = person.pop('link_sources')
+        self.assertFalse(schema.is_valid(self.index))
+        for refs in [{}, {self.ids[0]: SOURCE}, dict(evidence, invalid=SOURCE),
+                     dict.fromkeys(self.ids, 'https://example.org/unlisted'), dict.fromkeys(self.ids, SOURCE)]:
+            person['link_sources'] = refs
+            with self.assertRaisesRegex(ValueError, 'evidence'):
+                check_links(self.index, self.snapshot)
+        person['link_sources'] = evidence
+        self.snapshot['candidacies'][self.ids[1]]['election_id'] = 'ee:election:parliament:2023'
+        with self.assertRaisesRegex(ValueError, 'same election'):
+            check_links(self.index, self.snapshot)
+
     def test_split_namesakes_and_remove_last_link(self):
         # Two identical ballot names are not evidence that these are the same person.
         first, second = self.ids
@@ -97,6 +115,7 @@ class PeopleTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_links(self.index, self.snapshot)
         self.index['people'][self.pid]['candidacy_ids'] = [first]
+        del self.index['people'][self.pid]['link_sources']
         self.index['people'][other] = {'name': 'Example', 'candidacy_ids': [second]}
         check_links(self.index, self.snapshot)
 
@@ -115,6 +134,7 @@ class PeopleTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_links(self.index, self.snapshot)
         self.index['people'][self.pid]['candidacy_ids'] = [second]
+        del self.index['people'][self.pid]['link_sources']
         check_links(self.index, self.snapshot)
 
     def test_unverified_links(self):

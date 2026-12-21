@@ -21,7 +21,17 @@
         "type": "object",
         "additionalProperties": false,
         "required": ["name", "candidacy_ids"],
+        "if": {"properties": {"candidacy_ids": {"minItems": 2}}},
+        "then": {"required": ["link_sources"]},
+        "else": {"properties": {"link_sources": false}},
         "properties": {
+          "link_sources": {
+            "type": "object",
+            "description": "Independent cross-election evidence for every linked candidacy, including the latest one. Read the sources together.",
+            "minProperties": 2,
+            "propertyNames": {"$ref": "#/$defs/candidacyId"},
+            "additionalProperties": {"$ref": "#/$defs/source"}
+          },
           "name": {"$ref": "#/$defs/name", "description": "Full display name in the appropriate order, based on the latest ballot."},
           "ballot_name": {"$ref": "#/$defs/name", "description": "Exact latest ballot spelling when different from name."},
           "given_name": {"$ref": "#/$defs/name"},
@@ -65,7 +75,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["name", "ballot_name", "given_name", "middle_name", "family_name", "other_names", "name_history", "candidacy_ids"]},
+                "field": {"enum": ["name", "ballot_name", "given_name", "middle_name", "family_name", "other_names", "name_history", "candidacy_ids", "link_sources"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

@@ -15,6 +15,10 @@ def check_links(index, snapshot, elections=None):
     for person_id, person in index['people'].items():
         if not person['candidacy_ids']:
             raise ValueError('Person without a candidacy')
+        ids = person['candidacy_ids']
+        evidence = person.get('link_sources', {})
+        if set(evidence) != (set(ids) if len(ids) > 1 else set()) or not set(evidence.values()) <= sources:
+            raise ValueError('Missing or inconsistent cross-election evidence')
         history = person.get('name_history', {})
         if any(entry['source'] not in sources for entry in person.get('other_names', [])):
             raise ValueError('Missing name evidence in people index')
@@ -22,11 +26,17 @@ def check_links(index, snapshot, elections=None):
         if not history.keys() <= set(person['candidacy_ids'][1:]) or ballot in history.values():
             raise ValueError('Name history must describe a different spelling on an earlier candidacy')
         previous = None
-        for key in person['candidacy_ids']:
+        election_ids = set()
+        for key in ids:
             if key in seen or not key.startswith(country + ':candidacy:') or key not in rows:
                 raise ValueError('Duplicate or unknown candidacy')
             if rows[key].get('person_id') != person_id:
                 raise ValueError('Candidacy links to a different person')
+            if rows[key]['election_id'] in election_ids:
+                raise ValueError('Multiple candidacies in the same election')
+            election_ids.add(rows[key]['election_id'])
+            if evidence.get(key) == rows[key]['source']:
+                raise ValueError('Expected independent cross-election evidence')
             if rows[key]['source'] not in sources:
                 raise ValueError('Missing candidacy evidence in people index')
             if elections is not None:
