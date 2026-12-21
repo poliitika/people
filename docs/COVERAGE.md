@@ -30,6 +30,19 @@ A third pass linked 25 earlier results in nine groups. A second PDF reader check
 
 The review excluded ambiguous names, inconsistent histories, and groups with a later same-name ballot but no corroborating parliamentary result for it. It did not use birth details, contact information or national IDs. Links are limited to candidates documented in these tables; missing links do not establish that somebody ran only once. The sample overrepresents people who served. Combining results increases the consequences of misidentification: do not infer current affiliation or membership, and suspend disputed links for private review.
 
+## How partial are the links?
+
+For successive election pairs, intersect the sets of linked `person_id` values in the two elections, excluding missing IDs. Compare these with the research totals in [Eesti Vabariigi teaduspreemiad 2008, table 1, PDF p. 141](https://www.akadeemia.ee/wp-content/uploads/2020/05/tp_2008.pdf#page=141):
+
+| Elections | Linked in this snapshot | Published repeat candidates |
+| --- | ---: | ---: |
+| 1992 → 1995 | 27 | 274 |
+| 1995 → 1999 | 23 | 419 |
+| 1999 → 2003 | 25 | 403 |
+| 2003 → 2007 | 32 | 371 |
+
+These are pair counts, not distinct people across all years. The study does not identify which ballots belong to the same person. Its aggregate totals are a coverage comparison, not evidence for individual links or an exact count of missing records.
+
 ## Archive discrepancies
 
 Of the 9,435 candidacies in the national summaries, 9,434 are accounted for. The [statistical volume](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf) and the detailed returns differ in two elections:
