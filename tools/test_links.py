@@ -58,6 +58,16 @@ class PeopleTest(unittest.TestCase):
         check_links(self.index, self.snapshot)
         self.assertEqual(self.snapshot['candidacies'][first]['person_id'], self.pid)
 
+    def test_unlinked_result_is_not_a_person(self):
+        first, second = self.ids
+        row = self.snapshot['candidacies'][first]
+        del row['person_id']
+        row['ballot_number'] = '101'
+        with self.assertRaises(ValueError):
+            check_links(self.index, self.snapshot)
+        self.index['people'][self.pid]['candidacy_ids'] = [second]
+        check_links(self.index, self.snapshot)
+
     def test_unverified_links(self):
         for ids in [[], self.ids[:1], self.ids * 2, ['ee:candidacy:' + str(uuid4())]]:
             with self.assertRaises(ValueError):

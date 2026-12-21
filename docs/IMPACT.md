@@ -1,6 +1,8 @@
 # Estonia: impact assessment for candidate records
 
-**Design review, 2026-12-21. Decision: keep development synthetic.** No approval to collect, link or release real records. The controller must complete the open actions below before changing that decision. See the [legal assessment](ESTONIA.md) for the applicable provisions, sources and limitations.
+**Publication update, 2026-12-21:** The project owner directed publication of the [named election results and 2023 index](COVERAGE.md). The design recommendation below was not followed. Public Git history and downstream copies can persist after corrections. The original risk assessment and open actions remain documented below; they do not describe the current distribution controls.
+
+**Original design review, 2026-12-21. Decision: keep development synthetic.** No approval to collect, link or release real records. The controller must complete the open actions below before changing that decision. See the [legal assessment](ESTONIA.md) for the applicable provisions, sources and limitations.
 
 **Subsequent implementation note, 2026-12-21:** The project subsequently performed a [one-election local import](RK2023.md) and stored earlier election results separately without person links. See the [actual inventory](COVERAGE.md). This document records the pre-import assessment; its references to no processing or retention are historical. The local records include ballot numbers and vote counts as well as names, districts, list or independent status and evidence. No controller sign-off is documented here. Resolve the open actions, including retention, before further processing.
 

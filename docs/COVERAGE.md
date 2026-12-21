@@ -1,6 +1,6 @@
 # Estonia: Riigikogu candidacies
 
-Local verification, 2026-12-21. The counts below are **candidacies, not distinct people**. Only the [2023 index](RK2023.md) has persistent person IDs (968). Earlier elections remain separate, without identity links or assigned UUIDs. No personal records are distributed here.
+Local verification, 2026-12-21. The counts below are **candidacies, not distinct people**. Only the [2023 index](RK2023.md) has persistent person IDs (968). The [named results](https://github.com/poliitika/candidacies/blob/main/data/ee.json) have separate, persistent candidacy UUIDs. Earlier elections are included without links to the [person index](../data/ee.json).
 
 | Official final results | Candidacies | Independent | Valid votes | Districts |
 | --- | ---: | ---: | ---: | ---: |
@@ -15,7 +15,7 @@ Local verification, 2026-12-21. The counts below are **candidacies, not distinct
 | [2023](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml) | 968 | 10 | 610,299 | 12 |
 | Total | 9,434 | 147 | 4,849,012 | 106 |
 
-Of the 9,435 candidacies in the national summaries, 9,434 are accounted for: 8,466 pending and 968 indexed. The [statistical volume](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf) and the detailed returns differ in two elections:
+Of the 9,435 candidacies in the national summaries, 9,434 are accounted for: 8,466 without a person link and 968 indexed. The [statistical volume](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf) and the detailed returns differ in two elections:
 
 - **1992:** the 25 independents listed on p. 38 all match results. One additional district 12 row is absent from that table and is excluded pending clarification. Zero votes alone are not a reason to exclude a candidacy.
 - **1999:** the district results give 166 for Eesti Maarahva Erakond, against 167 on p. 50. The 1,884 observed results agree with [parliamentary table 1.1](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9). No extra record was inferred.

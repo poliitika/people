@@ -1,6 +1,6 @@
 # Estonia: electoral candidacies and privacy
 
-Project position, 2026-12-21. Scope: a private publisher, Estonian parliamentary elections, 1992–2023. The project owner requested local collection of earlier official election results as well as the 2023 results. This is a scope decision, not a finding of GDPR compliance. The [design-stage impact assessment](IMPACT.md) records the outstanding controller decisions.
+Project position, 2026-12-21. Scope: a private publisher, Estonian parliamentary elections, 1992–2023. The project owner directed publication of [election-time results and the 2023 identity index](COVERAGE.md) on GitHub so readers can independently verify and reuse official results across incompatible election archives. No cross-election identity links are published. Git history, forks and downloads may retain older versions after corrections. This publication decision differs from the initial assessment below and does not establish GDPR compliance. The [design-stage impact assessment](IMPACT.md) records the outstanding controller decisions.
 
 ## Working rule for election verification
 

@@ -18,14 +18,14 @@ def check_links(index, snapshot):
         for key in person['candidacy_ids']:
             if key in seen or not key.startswith(country + ':candidacy:') or key not in rows:
                 raise ValueError('Duplicate or unknown candidacy')
-            if rows[key]['person_id'] != person_id:
+            if rows[key].get('person_id') != person_id:
                 raise ValueError('Candidacy links to a different person')
             if rows[key]['source'] not in sources:
                 raise ValueError('Missing candidacy evidence in people index')
             seen.add(key)
         if any(flag['source'] not in sources for flag in person.get('flags', [])):
             raise ValueError('Missing flag evidence in people index')
-    if seen != rows.keys():
+    if seen != {key for key, row in rows.items() if 'person_id' in row}:
         raise ValueError('Unindexed candidacy')
 
 
