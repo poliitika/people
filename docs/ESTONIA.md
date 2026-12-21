@@ -1,6 +1,12 @@
 # Estonia: electoral candidacies and privacy
 
-Preliminary assessment, 2026-12-21. Scope: a private publisher, Estonian parliamentary elections, 1992–2023. The [design-stage impact assessment](IMPACT.md) sets out the minimum fields, risks, controls and outstanding controller decisions. Neither document authorises processing real records. No country snapshot is approved. Reassess for other countries, other elections, officeholders and membership history.
+Project position, 2026-12-21. Scope: a private publisher, Estonian parliamentary elections, 1992–2023. The project owner requested local collection of earlier official election results as well as the 2023 results. This is a scope decision, not a finding of GDPR compliance. The [design-stage impact assessment](IMPACT.md) records the outstanding controller decisions.
+
+## Working rule for election verification
+
+A person deliberately standing in a public election can reasonably expect public scrutiny of that candidacy and its result. The project relies on this consideration in its **legitimate-interest assessment under Article 6(1)(f)**, not on implied consent or a statutory public task. Limit processing to facts necessary to verify the election-time record: ballot name and number, election, district, electoral list or independent status, vote total and official results source. A ballot number identifies an occurrence within one election only. No ordinary members, national IDs, candidate biographies, personal contact details, inferred political beliefs or membership claims.
+
+Where list association reveals political opinions, **Article 9(2)(e)** is the condition to examine for the fact the candidate deliberately made public by standing on that particular public list. An official website alone does not establish that condition. Public scrutiny of a candidacy does not automatically justify indefinite storage, linking elections, or publishing a downloadable directory. Those are separate decisions. Keep unresolved links out of the person index. Do not equate name matching with proof of identity. Reassess other countries, elections and purposes separately.
 
 ## What the sources establish
 
