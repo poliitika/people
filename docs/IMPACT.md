@@ -2,6 +2,8 @@
 
 **Design review, 2026-12-21. Decision: keep development synthetic.** No approval to collect, link or release real records. The controller must complete the open actions below before changing that decision. See the [legal assessment](ESTONIA.md) for the applicable provisions, sources and limitations.
 
+**Subsequent implementation note, 2026-12-21:** A [one-election local import](RK2023.md) was performed despite the design recommendation above. This document records the pre-import assessment; its references to no processing or retention are not a current inventory. The private pair includes ballot numbers and vote counts as well as names and scoped links. No controller sign-off is documented here. Resolve the open actions, including retention, before further processing.
+
 ## Purpose, scope and alternatives
 
 The proposed users are readers verifying election results, analysts and journalists. The proposed population is people who actually stood in Estonia's nine parliamentary elections from 1992 to 2023, including unsuccessful and independent candidates. The 9,435 candidacies include repeat appearances. Do not fetch a roster to estimate unique people. Treat the potential political associations, long duration and proposed cross-election matching as high risk regardless of the precise count.
