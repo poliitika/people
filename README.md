@@ -1,8 +1,8 @@
 # Candidate identity index
 
-[Estonia: 1,029 indexed candidates (JSON)](data/ee.json) · [9,434 named candidacies (JSON)](https://github.com/poliitika/candidacies/blob/main/data/ee.json) · [Coverage](docs/COVERAGE.md) · [2023 checks](docs/RK2023.md).
+[Estonia: 1,055 indexed candidates (JSON)](data/ee.json) · [9,434 named candidacies (JSON)](https://github.com/poliitika/candidacies/blob/main/data/ee.json) · [Coverage](docs/COVERAGE.md) · [2023 checks](docs/RK2023.md).
 
-The index covers all 968 candidates in the [2023 Riigikogu election](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml) and 276 earlier candidacies. Use `people[person_id].name` for display. It uses the latest verified ballot in this country snapshot, formatted for reading. It is not necessarily the person's current legal name. Do not equate repeated ballot names with a single identity. For people with multiple candidacies, `link_sources` maps each candidacy ID to [independent parliamentary evidence](docs/COVERAGE.md#cross-election-evidence). UUIDs and links were added by this project.
+The index covers all 968 candidates in the [2023 Riigikogu election](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml) and 398 earlier candidacies. Use `people[person_id].name` for display. It uses the latest verified ballot in this country snapshot, formatted for reading. It is not necessarily the person's current legal name. Do not equate repeated ballot names with a single identity. For people with multiple candidacies, `link_sources` maps each candidacy ID to [independent parliamentary evidence](docs/COVERAGE.md#cross-election-evidence). UUIDs and links were added by this project.
 
 See the [Estonian legal assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [contribution rules](docs/CONTRIBUTING.md).
 
