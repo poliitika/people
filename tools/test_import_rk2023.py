@@ -48,6 +48,20 @@ class ImportTest(unittest.TestCase):
                 import_pair(REPORT.replace(b'Example', b'Changed'), ELECTIONS, self.output)
         self.assertEqual(before, {p: p.read_bytes() for p in self.output.iterdir()})
 
+    def test_legacy_pair_is_verified_in_memory_only(self):
+        result = import_pair(REPORT, ELECTIONS, self.output)
+        p, c = self.output / 'people.json', self.output / 'candidacies.json'
+        index, snapshot = json.loads(p.read_bytes()), json.loads(c.read_bytes())
+        for row in snapshot['candidacies'].values():
+            self.assertNotIn('ballot_name', row)
+            row['ballot_name'] = index['people'][row['person_id']].pop('name')
+            self.assertEqual(row['ballot_name'], 'Test Example')
+        p.write_text(json.dumps(index))
+        c.write_text(json.dumps(snapshot))
+        before = p.read_bytes(), c.read_bytes()
+        self.assertEqual(import_pair(REPORT, ELECTIONS, self.output), result)
+        self.assertEqual(before, (p.read_bytes(), c.read_bytes()))
+
     def test_incomplete_or_wrong_results_leave_no_files(self):
         for old, new in [(b'102', b'101'), (b'RK_2023', b'RK_2019'), (b'true', b'false'),
                          (b'Example', b'Example1'), (b'<votes>7', b'<votes>6'),

@@ -6,4841 +6,5809 @@
   "retrieved_on": "2026-12-21",
   "people": {
     "9632124e-036c-4a24-8ab4-828b59424227": {
+      "name": "ILMAR RAAG",
       "candidacy_ids": [
         "ee:candidacy:038a5e43-3674-43e3-a727-e4f3dfb15a8e"
       ]
     },
     "86158c47-3125-42d4-8db1-c36b9b1c6220": {
+      "name": "HENRIK AAVIK",
       "candidacy_ids": [
         "ee:candidacy:33b586ff-7e74-40e9-94b7-5bab38e8e921"
       ]
     },
     "2b69bd0e-79f1-4c52-82a7-26c02cadcb1c": {
+      "name": "ALAR VOITKA",
       "candidacy_ids": [
         "ee:candidacy:5a5e507c-7f57-43c9-9d28-11d10a2d1d9c"
       ]
     },
     "8432ebea-b7bd-4a84-8133-950f78ce3b49": {
+      "name": "ÜLLE KELL",
       "candidacy_ids": [
         "ee:candidacy:3a0accb5-e6a7-4b20-af89-7068a256dc94"
       ]
     },
     "9a4d2925-4f10-4875-b9f6-81c65e1a1f17": {
+      "name": "ANDRES KUUSE",
       "candidacy_ids": [
         "ee:candidacy:ebe758a8-2710-46ec-9a5c-f601aa24e04c"
       ]
     },
     "15b82ffa-3f69-4c40-8eef-73aaffa3b00d": {
+      "name": "PRIIT PÕDRA",
       "candidacy_ids": [
         "ee:candidacy:e1ffa52a-41e8-4286-a307-87ab90a5e17f"
       ]
     },
     "cf337d57-ef6d-469d-b4fb-190942fca7e7": {
+      "name": "MICHAEL GREGORIUS BACH",
       "candidacy_ids": [
         "ee:candidacy:9eb22228-9efd-4930-8632-ef4c79e48833"
       ]
     },
     "df17a6c1-0407-4413-a83f-4b28c54aaabc": {
+      "name": "TOOMAS BIRK",
       "candidacy_ids": [
         "ee:candidacy:cfd365fd-dbd7-4b4c-9b6b-bb4b2421e5f3"
       ]
     },
     "b57e86c3-72fe-4603-a64f-01c830a49e8e": {
+      "name": "TIIT-REIN VIITSO",
       "candidacy_ids": [
         "ee:candidacy:afb6d165-70ef-454d-b816-8f7f9aa3e214"
       ]
     },
     "023731a7-7125-4483-a66a-fb01a1829245": {
+      "name": "KAISA-LISETE KUMARI",
       "candidacy_ids": [
         "ee:candidacy:6b95ca51-9663-4e72-9b5d-0ed24b1fa79c"
       ]
     },
     "bb480d27-224d-4bd8-8796-be5b014aac9f": {
+      "name": "TIIT NABER",
       "candidacy_ids": [
         "ee:candidacy:2b0cc36c-4487-49ab-af94-e863aa7b05e8"
       ]
     },
     "eb51ab0f-48d2-4830-96da-113fffe5f7a1": {
+      "name": "HEIKO KIISK",
       "candidacy_ids": [
         "ee:candidacy:3fa0944d-09fa-43d6-9d84-37b46ef9c6e7"
       ]
     },
     "e9f79f58-b78a-400d-9a76-0c3022a3238e": {
+      "name": "MART KUUSK",
       "candidacy_ids": [
         "ee:candidacy:c7d73141-9d22-4e3d-a732-b00973c4becb"
       ]
     },
     "d54b4cbf-b926-43b5-b6b4-77044658d6a8": {
+      "name": "REIN MURULA",
       "candidacy_ids": [
         "ee:candidacy:fea4ccf5-741d-42e4-9658-6bd9134ac811"
       ]
     },
     "6beea793-6c79-4b6c-949b-76bc802eb6f3": {
+      "name": "TÕNIS-MARTIN KONS",
       "candidacy_ids": [
         "ee:candidacy:fd4f1b88-ad99-4608-871d-07f812c8a2be"
       ]
     },
     "91aeca04-6109-453b-8b5e-8fbcda66153d": {
+      "name": "TARMO LINNAMÄGI",
       "candidacy_ids": [
         "ee:candidacy:2046163f-1260-444b-bac2-474cc89f0d38"
       ]
     },
     "8a635ed7-da23-4201-bb75-fe75d7c136ab": {
+      "name": "MAI LOOG",
       "candidacy_ids": [
         "ee:candidacy:ae141459-d6f9-4629-b861-3ca8155bae8f"
       ]
     },
     "163ae13e-f9cb-45cd-8610-f0b4fc1e1016": {
+      "name": "MAIT RAAVA",
       "candidacy_ids": [
         "ee:candidacy:8f58d9a4-09c4-42ea-89cd-7327f1f2c554"
       ]
     },
     "593566fd-6e50-4b16-a0ac-3a81278129ff": {
+      "name": "KRISTA VAPPER",
       "candidacy_ids": [
         "ee:candidacy:04fd9616-48ff-4d90-a762-ba6dbcabab24"
       ]
     },
     "8ec2df61-a8ed-4fb6-ac90-654091c80719": {
+      "name": "TAUNO ÕUNAPUU",
       "candidacy_ids": [
         "ee:candidacy:c4e7588a-5ed7-4089-a54e-661af7d56bc1"
       ]
     },
     "90625bb5-e078-44eb-b1e9-7401f6ab6cda": {
+      "name": "KÄTLIN KULDMAA",
       "candidacy_ids": [
         "ee:candidacy:581328fd-a8f1-4c8c-ad60-9c43b62cd0bf"
       ]
     },
     "a83d4a2c-8367-4cb0-92f4-24dd7d451e6f": {
+      "name": "RAINER LOMP",
       "candidacy_ids": [
         "ee:candidacy:f80bdd0d-0355-46ef-b81d-f2e610bf5ba5"
       ]
     },
     "45857185-9969-49cd-99e6-22aedbfcc3d7": {
+      "name": "HINDREK MÄNNIK",
       "candidacy_ids": [
         "ee:candidacy:8f0e9f54-34a1-4320-99df-028f388ad3f8"
       ]
     },
     "38318688-b431-4f4d-801a-f77b1778e7c0": {
+      "name": "SANDRA SANDER",
       "candidacy_ids": [
         "ee:candidacy:480266b8-01dc-4877-960d-78b422ae1715"
       ]
     },
     "e7bf4554-a916-4877-bb49-24855458179e": {
+      "name": "KASPAR PÕDER",
       "candidacy_ids": [
         "ee:candidacy:42c6fa28-5e28-4697-8763-7a31bbc2cce8"
       ]
     },
     "908a7afd-0089-472c-a53e-dd9a93d5b2b8": {
+      "name": "JEVGENI GARMAŠ",
       "candidacy_ids": [
         "ee:candidacy:80d1bf4c-4b90-40d1-8b6b-dc183f07c13a"
       ]
     },
     "a50bc01b-9c19-4e3d-9b26-8f006c563868": {
+      "name": "KATI KÄPP",
       "candidacy_ids": [
         "ee:candidacy:18ddebfb-5522-4a2f-902a-aabe461a8109"
       ]
     },
     "0e483c69-5437-4827-b2b7-859ec7f7f8a8": {
+      "name": "SIIM VALMAR KIISLER",
       "candidacy_ids": [
         "ee:candidacy:de2141ad-5055-4e4b-9177-dab762952779"
       ]
     },
     "ce85e650-7c1f-47eb-aa75-ea1f54366f6c": {
+      "name": "INDREK LUBERG",
       "candidacy_ids": [
         "ee:candidacy:6dd0445b-48d4-4a2e-b3d7-8de678db5ea7"
       ]
     },
     "ec157f09-2868-4253-be75-6ba46b696195": {
+      "name": "ÜLLE MITT",
       "candidacy_ids": [
         "ee:candidacy:11ed5c47-9f2b-4340-8e10-fcd8eb3ff7a8"
       ]
     },
     "1f33185f-0a3b-4bed-ba20-68c2ca82c661": {
+      "name": "JORMA PUUSAAG",
       "candidacy_ids": [
         "ee:candidacy:946fb9a4-8736-45dc-a8bf-a7d82b4638f6"
       ]
     },
     "ca55e9c1-e866-41fa-9742-8c4d0f6119f8": {
+      "name": "IMRE MIGUEL KAJU",
       "candidacy_ids": [
         "ee:candidacy:94b39eb9-9ee0-4add-bead-6fff0a7f8d82"
       ]
     },
     "ac1413a5-a9c3-44f2-97ea-fee2be3a9c3b": {
+      "name": "MARGIT LEERIMAA",
       "candidacy_ids": [
         "ee:candidacy:8907db44-edc3-4d93-adf8-6128ce064a32"
       ]
     },
     "d6b08eb7-2130-484c-bba8-4fc29bae1e38": {
+      "name": "RAUL ENNUS",
       "candidacy_ids": [
         "ee:candidacy:ffefdf82-f26b-41b7-a4d4-a1f482b22183"
       ]
     },
     "a2e0248f-3cfb-43a1-bc45-589d4ca3d492": {
+      "name": "TÕNU PIHELGAS",
       "candidacy_ids": [
         "ee:candidacy:c6743f4a-0b4e-462e-8739-8c639a5e819f"
       ]
     },
     "267f1297-b599-4365-8c05-de97d90cec39": {
+      "name": "OIVI NÕMMERGA",
       "candidacy_ids": [
         "ee:candidacy:9a0d2149-c6e9-446b-a805-6c84304f7d48"
       ]
     },
     "43398689-9e99-4259-8e87-68a6e0e24c65": {
+      "name": "RUDOLF KASPER NARUSKI",
       "candidacy_ids": [
         "ee:candidacy:6d0ce435-052d-432d-883f-d2fec55ea99b"
       ]
     },
     "cc3809a3-1baa-4d9b-8029-0da159a330ab": {
+      "name": "LAVLY PERLING",
       "candidacy_ids": [
         "ee:candidacy:06cdd257-cf7f-4fb0-82fb-b8d55b568c21"
       ]
     },
     "1aee9091-3079-44f4-b37f-5c1921dd5502": {
+      "name": "ANDRES LAISK",
       "candidacy_ids": [
         "ee:candidacy:2c59c9c0-1581-431d-b8c8-d405773a9935"
       ]
     },
     "8f6c4c4a-602f-4bce-8b0d-e64301d06d24": {
+      "name": "ANDRES KAARMANN",
       "candidacy_ids": [
         "ee:candidacy:9864e866-6841-4343-af10-0a0d2e6cdc72"
       ]
     },
     "202e148b-2fba-47bf-8adc-1004b5801fc9": {
+      "name": "AIMUR LIIVA",
       "candidacy_ids": [
         "ee:candidacy:a3be8265-7388-48fb-9378-3d07a04b2fb8"
       ]
     },
     "31c6beb0-f27a-4f05-9b0b-af24def03824": {
+      "name": "KADRI TILLEMANN",
       "candidacy_ids": [
         "ee:candidacy:9e6a3e21-42f0-4859-afec-a02926700a53"
       ]
     },
     "a1cde07f-bf94-4624-aa0c-8906eaa97c0f": {
+      "name": "ANDO EELMAA",
       "candidacy_ids": [
         "ee:candidacy:13649a42-f71a-420c-8407-14a8ef2e1fb2"
       ]
     },
     "6b24e5e7-30f8-4b0c-8ab8-3366d1251509": {
+      "name": "EERO ALAMAA",
       "candidacy_ids": [
         "ee:candidacy:69706de4-969e-4b8a-806e-8fc99f5ab42c"
       ]
     },
     "75c1c771-9f6c-4485-9074-ac4d4018bc0d": {
+      "name": "ALAR MUTLI",
       "candidacy_ids": [
         "ee:candidacy:5b3718c6-1934-4a7c-8746-4ad6ea4e5a4b"
       ]
     },
     "98ccb074-f22c-4f2d-94c4-1739a13a82d4": {
+      "name": "ANDRUS KAARELSON",
       "candidacy_ids": [
         "ee:candidacy:8802eee5-c921-410a-8218-87a06ec5de34"
       ]
     },
     "0027f8f6-7194-4d1b-b3e0-6af3482cd0da": {
+      "name": "VIRKO RAAGMETS",
       "candidacy_ids": [
         "ee:candidacy:04b8276e-fe68-478b-884d-abe3d22c050a"
       ]
     },
     "3630ebb8-c700-49d9-b8be-af3b957afe35": {
+      "name": "ANNE ENSLING",
       "candidacy_ids": [
         "ee:candidacy:d58a366a-6218-4b4a-ad5e-8dbc46627652"
       ]
     },
     "c33d97a9-5d74-4127-a449-bbc623225d74": {
+      "name": "IVETA TOMERA",
       "candidacy_ids": [
         "ee:candidacy:229dcfce-9295-4fc0-a953-f5f088ba3e0a"
       ]
     },
     "c8629a2a-47c2-4ea7-8e11-63256777c3db": {
+      "name": "SIGNE LAAR",
       "candidacy_ids": [
         "ee:candidacy:c3447300-e8c2-46cd-825d-d58581d5c55f"
       ]
     },
     "66162462-461c-4bb1-a1a9-27150facd9a6": {
+      "name": "AGU LAIUS",
       "candidacy_ids": [
         "ee:candidacy:056de980-79f6-43a2-876e-15b4f18e3617"
       ]
     },
     "8ed31649-7572-4167-8368-d8dba307d4fe": {
+      "name": "ARVO VESKIMETS",
       "candidacy_ids": [
         "ee:candidacy:e178159c-8ab3-4559-b291-c5a01a62e7f9"
       ]
     },
     "e54789c6-180b-4dc0-ad0b-a02cd0972440": {
+      "name": "VILLE VALLASTE",
       "candidacy_ids": [
         "ee:candidacy:72a880d1-b8d8-40fb-84a2-16ba1734db3a"
       ]
     },
     "e9c85bb9-c63e-4521-9111-67f6dd0a73b2": {
+      "name": "ADRIANA JORDAN",
       "candidacy_ids": [
         "ee:candidacy:a00494d0-719c-4606-bd0f-bab71f924a15"
       ]
     },
     "c3b08c7f-9439-4960-9d71-85e6a5a49dbc": {
+      "name": "ANN RÄÄMET",
       "candidacy_ids": [
         "ee:candidacy:9e271b2d-82d3-45e2-b160-330114faae9c"
       ]
     },
     "fe09919c-b91d-4167-9573-f001f5b33adb": {
+      "name": "KRISTJAN VANASELJA",
       "candidacy_ids": [
         "ee:candidacy:c8e8f639-c59f-4fcb-92ab-f54ef1767a2f"
       ]
     },
     "34a96cee-9655-4b20-9185-e8ff24438f90": {
+      "name": "INGA KUPP-SILBERG",
       "candidacy_ids": [
         "ee:candidacy:01c88d84-f494-44b7-bf66-13f4bc1ac8f4"
       ]
     },
     "ffd9e760-13d5-4b06-aaa6-121aacb752e4": {
+      "name": "TOOMAS KASEMAA",
       "candidacy_ids": [
         "ee:candidacy:8e8d19eb-e8c3-4d8e-8abb-f74396a50d69"
       ]
     },
     "2fb682de-d5d8-4f1b-b546-7180d77a2ae8": {
+      "name": "TIIU NIGUL",
       "candidacy_ids": [
         "ee:candidacy:1fc72c3b-f8c1-410f-bc30-580004a498c4"
       ]
     },
     "bb018569-4ac8-4448-b29d-db1405af1c26": {
+      "name": "TÕNU LIIVO",
       "candidacy_ids": [
         "ee:candidacy:ddfc47a3-55ea-4558-8bab-51808d19cf4b"
       ]
     },
     "e0e05ce5-fda7-4e7b-b4be-17648e42655e": {
+      "name": "KERLI ELBRECHT",
       "candidacy_ids": [
         "ee:candidacy:8fd5d60d-9ca0-46b3-a797-14cfece88314"
       ]
     },
     "32f9f5b7-091d-4877-86ce-9870a42c70ea": {
+      "name": "MIHKEL PALK",
       "candidacy_ids": [
         "ee:candidacy:9309c2eb-b67a-4162-acf2-1b9b4f3bf094"
       ]
     },
     "3dd25ed7-a914-4664-a22f-857d94e50773": {
+      "name": "JAAN MIHKEL UUSTALU",
       "candidacy_ids": [
         "ee:candidacy:592edfdc-94e0-4853-a81e-03d31ebf47df"
       ]
     },
     "1fe047db-1f9b-4e80-95a9-d357e8c2c659": {
+      "name": "TIINA UUENI",
       "candidacy_ids": [
         "ee:candidacy:d37d9c17-5b23-422f-bb3b-2191ff5d560d"
       ]
     },
     "f78c9a82-43af-4202-ad78-391af9dd74ac": {
+      "name": "JANEK PUUSEPP",
       "candidacy_ids": [
         "ee:candidacy:b59a9710-2dcd-4b9d-9f6b-ecd86c726ba9"
       ]
     },
     "6b787d5f-0c05-42d2-b81c-c6c621d0caa2": {
+      "name": "BIRGIT REMIKÜLL",
       "candidacy_ids": [
         "ee:candidacy:f0804a51-12ca-43b4-8124-ca126dff252e"
       ]
     },
     "6c747117-70a7-433a-8335-bd7733814711": {
+      "name": "MERLI KAUNISSAAR",
       "candidacy_ids": [
         "ee:candidacy:65a3b3b7-4252-4639-8b53-3bbc6e442bde"
       ]
     },
     "d5958ebf-b035-4916-982f-44396a996703": {
+      "name": "ÜLAR LEMBKE",
       "candidacy_ids": [
         "ee:candidacy:356663eb-ba23-4767-8423-fc7bccef67d9"
       ]
     },
     "71943240-7050-48f2-962d-720146d9824e": {
+      "name": "MARJU PUURAND",
       "candidacy_ids": [
         "ee:candidacy:babdf11e-cb36-43c8-89bf-eb7d32382681"
       ]
     },
     "a4ad16f0-db57-4758-9ef9-91fc9aa9b99b": {
+      "name": "AIRI LIIVA",
       "candidacy_ids": [
         "ee:candidacy:fa81f0cd-6b27-41fe-ad8f-93047dc7f39e"
       ]
     },
     "83205a09-97ac-4c7a-ab37-b903fe6ea173": {
+      "name": "IVO LOIDE",
       "candidacy_ids": [
         "ee:candidacy:765f62fc-657b-4236-9e5b-eb02797f941d"
       ]
     },
     "994d61b1-68b9-4c96-927d-711c76e39444": {
+      "name": "MARIE EDALA",
       "candidacy_ids": [
         "ee:candidacy:697ea083-0455-438b-967e-b1e8483f3388"
       ]
     },
     "3b15e7ae-98a6-48b1-bdc0-5fa93c38cde2": {
+      "name": "RAIT MATTIAS SALVAN",
       "candidacy_ids": [
         "ee:candidacy:4a177e77-7ada-449c-98f1-7210060da5bd"
       ]
     },
     "89c716fc-8c2e-4a4f-a66c-045b7c0bfe5b": {
+      "name": "ROMAN ASTAHHOV",
       "candidacy_ids": [
         "ee:candidacy:91b01891-03a4-4a5e-88fe-3cfb0f8cfe16"
       ]
     },
     "74088222-4b95-420c-9acb-775ca336d5a3": {
+      "name": "AIVAR HELSTEIN",
       "candidacy_ids": [
         "ee:candidacy:b0dff4c9-2288-4d2a-bea7-1ff69758a94c"
       ]
     },
     "f31f294d-948d-4a03-823f-016ad6662e00": {
+      "name": "IVAN DMITRIJEV",
       "candidacy_ids": [
         "ee:candidacy:33f58b6c-b97b-42b4-81d3-40cb6a7bb567"
       ]
     },
     "977e8fe5-4e0e-44a1-820f-ab7a1b1c0e59": {
+      "name": "ANELI ŠMIGELSKITE",
       "candidacy_ids": [
         "ee:candidacy:0a7b89ed-f5f5-4831-84cd-fa7d88070c4a"
       ]
     },
     "1897df1a-3742-4139-9731-76b23018548d": {
+      "name": "KARIT TUUSULA MÖLDER",
       "candidacy_ids": [
         "ee:candidacy:cc722092-6415-4745-9447-1bcc302449ba"
       ]
     },
     "fe6921e2-c6a0-41a3-9114-81fa225ac15e": {
+      "name": "PRIIT PÕLLUMÄE",
       "candidacy_ids": [
         "ee:candidacy:d846368d-b4e8-4f27-a991-8d8e1139e0d1"
       ]
     },
     "9cb07ca2-edfd-4583-80d2-3b2f7f8597d0": {
+      "name": "AILI AVI",
       "candidacy_ids": [
         "ee:candidacy:2039cdb1-f5ca-4d16-88ff-705436441115"
       ]
     },
     "4795810e-1f84-4675-bbaa-39f803cb7bc0": {
+      "name": "KATI KUUSK",
       "candidacy_ids": [
         "ee:candidacy:7cc1a9a3-0135-474d-898e-9e11cb12d88c"
       ]
     },
     "27334e9b-1f40-4579-b3b6-03c8ae01a8ee": {
+      "name": "ERMO TÄKS",
       "candidacy_ids": [
         "ee:candidacy:479c724e-c76d-404c-ba9a-ce49cc181a85"
       ]
     },
     "7bd9c7c6-9e08-47ac-bd38-0ed7e61c6789": {
+      "name": "VILJAR PENNERT",
       "candidacy_ids": [
         "ee:candidacy:1ed82a9b-7052-424c-a57a-a9984471d20f"
       ]
     },
     "9ce2da38-43a1-4622-a307-da9216029def": {
+      "name": "MIHKEL KALDA",
       "candidacy_ids": [
         "ee:candidacy:c9a7b418-1227-4e7e-8df3-20b26741f14b"
       ]
     },
     "341390d3-6299-4df6-957b-7cd7a1c255d7": {
+      "name": "TARVI TUVI",
       "candidacy_ids": [
         "ee:candidacy:213365bb-2afa-4db9-a8b3-0ceeea0ace47"
       ]
     },
     "3fd18650-8e1c-404e-ba84-c032dcf300d1": {
+      "name": "KAUR JOONAS USAI",
       "candidacy_ids": [
         "ee:candidacy:dc0ac5f8-cb1b-4d8a-a7a8-a076bdac943d"
       ]
     },
     "c1174261-e35a-47d0-8b13-1b72795a3128": {
+      "name": "URMAS KIRSCH",
       "candidacy_ids": [
         "ee:candidacy:eed9fb8b-4d08-4a3a-837e-574447bf832c"
       ]
     },
     "85129dd5-09cf-49b2-8dea-59c9f52b5d9a": {
+      "name": "ALLAN MUUK",
       "candidacy_ids": [
         "ee:candidacy:19ee9928-30b8-4ed4-95b3-f15355c8a918"
       ]
     },
     "2990d6f8-7824-47f3-8ad2-6771a3803732": {
+      "name": "KAREL KUNINGAS",
       "candidacy_ids": [
         "ee:candidacy:7efab4fc-df61-40b7-9c72-0436c3b8c511"
       ]
     },
     "453ac442-c807-46d4-a651-1e5c92161287": {
+      "name": "KAIRE VAHEJÕE",
       "candidacy_ids": [
         "ee:candidacy:6a7f7e96-833c-4a4f-8360-058e94f23626"
       ]
     },
     "631330a5-c63e-4cdd-ad54-05a80eca590e": {
+      "name": "KADRI SOMMER",
       "candidacy_ids": [
         "ee:candidacy:d23b571c-3951-4ebb-83ac-f050a97c07c8"
       ]
     },
     "56d912ec-9a0f-4f50-b893-d3d53e58e43c": {
+      "name": "TÕNU AIGRO",
       "candidacy_ids": [
         "ee:candidacy:4b3e72f6-9cff-41b8-b77a-4c6d1c3df38f"
       ]
     },
     "356f2845-94a3-4178-b525-e495cb1296e6": {
+      "name": "GUIDO POOK",
       "candidacy_ids": [
         "ee:candidacy:419ccf1a-fdba-4d56-858f-efc136f963d9"
       ]
     },
     "9e1c24fc-9760-4a24-b1f8-80d709afaab7": {
+      "name": "IMRE VILT",
       "candidacy_ids": [
         "ee:candidacy:ab910a36-a863-4f41-a724-35335c55763e"
       ]
     },
     "63c8dbfb-f50c-4bef-805a-7ec97c26b1ad": {
+      "name": "AGO KAASIK",
       "candidacy_ids": [
         "ee:candidacy:9120a03a-5458-47a1-98f4-e52bd1505c3d"
       ]
     },
     "cc74a8ef-81fa-4d49-82d8-aecc673ce242": {
+      "name": "MARTIN KLEINERT",
       "candidacy_ids": [
         "ee:candidacy:9857ab02-b21d-4cbb-9ac8-c73448e684b3"
       ]
     },
     "a5197288-cef4-40c3-a241-0c0df5d317c7": {
+      "name": "ELMO SOMELAR",
       "candidacy_ids": [
         "ee:candidacy:18ab16b1-353f-4c50-bfdd-9814a77d14fa"
       ]
     },
     "1b594b7b-0c89-462f-bb9e-a0a5eb3781bc": {
+      "name": "KADRI KULLMAN",
       "candidacy_ids": [
         "ee:candidacy:a39de5dd-bc29-4010-a6a9-67ce1232bba0"
       ]
     },
     "e8c29b4d-0f82-4764-bc7b-285ca863632a": {
+      "name": "ARNE MERILAI",
       "candidacy_ids": [
         "ee:candidacy:30d97b24-43dc-4059-959a-9bc241be395f"
       ]
     },
     "a93a0567-04fd-4038-8b61-1861321f85e1": {
+      "name": "AADI TEGOVA",
       "candidacy_ids": [
         "ee:candidacy:e0dd4c6c-d343-4877-bbd0-df7a142ba61c"
       ]
     },
     "e917540b-7a3d-4370-9c18-f6b7a874bdcc": {
+      "name": "HEDI TEIDEARU",
       "candidacy_ids": [
         "ee:candidacy:d1805292-1c8b-4b6f-af10-a27078bf975c"
       ]
     },
     "cc8665d6-5b03-4eca-916a-021542f4e0af": {
+      "name": "INDREK ADLER",
       "candidacy_ids": [
         "ee:candidacy:6298079c-6b64-482a-9b91-83d12063a209"
       ]
     },
     "65e88923-6e9a-437e-85d5-ab505dd5f317": {
+      "name": "JAAGUP AINSALU",
       "candidacy_ids": [
         "ee:candidacy:a3ebcd29-fbbf-4d3f-a5fc-272396476c85"
       ]
     },
     "39275754-600f-4cb5-8290-9adaf000709c": {
+      "name": "ÜLO HEINSOO",
       "candidacy_ids": [
         "ee:candidacy:6b0198b4-581a-42fd-93b5-0dc534350e81"
       ]
     },
     "36747b69-1399-4b57-b16d-754e20f9b5c4": {
+      "name": "CARMEN MARIANNE TEÄR",
       "candidacy_ids": [
         "ee:candidacy:51eebe03-fc98-4443-8f25-1996306b249e"
       ]
     },
     "6763f7a6-f3ac-4a9e-9088-20e439aeefca": {
+      "name": "TANEL UIBO",
       "candidacy_ids": [
         "ee:candidacy:5887e644-b041-4875-b934-eec449d77fa9"
       ]
     },
     "e2911694-16be-4823-9691-f977f552bb7a": {
+      "name": "PÕIM KAMA",
       "candidacy_ids": [
         "ee:candidacy:611cc131-dd35-48a3-a9f6-82e5066ae5e2"
       ]
     },
     "a2f46694-bdde-4b49-b5f0-f30d268a88dd": {
+      "name": "ESMAR NARUSKI",
       "candidacy_ids": [
         "ee:candidacy:cabcaf32-8d29-4a80-b62c-381c77503285"
       ]
     },
     "e6cb5128-2833-4427-86cb-7f64fae3a091": {
+      "name": "VÄINO TÕEMETS",
       "candidacy_ids": [
         "ee:candidacy:5accf7b6-ef1f-4df4-b692-caa0bc57747c"
       ]
     },
     "529845b1-3e18-4b1f-ac71-467dcfc4d985": {
+      "name": "LIINA TSIMMER",
       "candidacy_ids": [
         "ee:candidacy:cb795ad7-ce56-4823-8685-ec32bad1431b"
       ]
     },
     "e85c7f65-0b57-4c71-8cf0-26f7d51bb4b2": {
+      "name": "MARGUS KARRO",
       "candidacy_ids": [
         "ee:candidacy:5aafaa71-7824-4cd6-9cbf-2075236568b7"
       ]
     },
     "059d641d-3b7c-42d0-8d55-15ffa1187022": {
+      "name": "REIN MOOTSE",
       "candidacy_ids": [
         "ee:candidacy:3d5f894a-de76-4c71-9035-9747a2a993c5"
       ]
     },
     "f39a2edb-65e1-495e-af5b-65b729c7c787": {
+      "name": "MART KEERUTAJA",
       "candidacy_ids": [
         "ee:candidacy:fb41155a-e424-449d-ab47-4d4fc837d07b"
       ]
     },
     "caf919a4-a9be-4468-a98a-949a14e8fbb9": {
+      "name": "UKU KUDU",
       "candidacy_ids": [
         "ee:candidacy:3fe7f3c4-0070-4407-ae33-3b821750de5b"
       ]
     },
     "9e9b6e63-75a1-40ad-ac71-5ecdcf382e4f": {
+      "name": "SULEV KALDARU",
       "candidacy_ids": [
         "ee:candidacy:ce4a4ded-698c-4c5e-8f49-06a6a9765605"
       ]
     },
     "7d96b7ad-2b01-43c0-a8bc-af78d42a9c63": {
+      "name": "MIKK UMBLEJA",
       "candidacy_ids": [
         "ee:candidacy:dd29e9a1-d61b-4b6f-8aa6-975aae13998c"
       ]
     },
     "aa5b9108-daa1-42e8-8889-af95d3a06f67": {
+      "name": "KAAREL KOSE",
       "candidacy_ids": [
         "ee:candidacy:da710212-1f11-401e-8a2a-c191e0396334"
       ]
     },
     "6c740f94-781d-4a9f-9485-576be3c3acac": {
+      "name": "MARELLE ERLENHEIM",
       "candidacy_ids": [
         "ee:candidacy:63d2a56b-8e49-4f53-b3eb-638baef1d733"
       ]
     },
     "53211a58-6b5e-4c78-b1e2-25e12c4cc5e8": {
+      "name": "ANDRES TÖLP",
       "candidacy_ids": [
         "ee:candidacy:2df34962-a81e-4257-ad04-133c4f7c907e"
       ]
     },
     "61ee629e-c11f-4354-9ea0-c4ace180dccf": {
+      "name": "KRISTIINA LAIUS",
       "candidacy_ids": [
         "ee:candidacy:2ee9216d-f0d3-4421-91b8-9baa3648dbdf"
       ]
     },
     "ec0f6055-59c4-413d-9d44-678bb6449db4": {
+      "name": "PEETER HERMIK",
       "candidacy_ids": [
         "ee:candidacy:7e7d6424-7c27-4ce1-9c76-f6bcb36a2eaf"
       ]
     },
     "4caa4d7b-d3bf-425b-bae7-0d1c45c2489e": {
+      "name": "KATRIN EKŠTEIN",
       "candidacy_ids": [
         "ee:candidacy:9948e3e1-dcd4-482b-a910-386a389fd14d"
       ]
     },
     "093298fd-0216-4028-8cc8-87e436bfa906": {
+      "name": "ALEKSANDER SAAK",
       "candidacy_ids": [
         "ee:candidacy:ea966c8a-7f48-40c0-9973-83068029a855"
       ]
     },
     "04d8278f-371b-48ad-96c7-709078e1708d": {
+      "name": "GRETA PUKK",
       "candidacy_ids": [
         "ee:candidacy:43db658f-4db5-45cb-9065-b82b1219714a"
       ]
     },
     "be402919-0749-4374-93d7-496737a86a06": {
+      "name": "PAAVO ULMANIS",
       "candidacy_ids": [
         "ee:candidacy:1cde7abd-0f17-47a6-967b-db46abd4cca7"
       ]
     },
     "ade27214-e1a6-4707-b38d-3144b2977353": {
+      "name": "LIINA FREIVALD",
       "candidacy_ids": [
         "ee:candidacy:293939fd-41eb-4f48-97cd-95ed99a8be56"
       ]
     },
     "9626fb97-eaca-469e-851a-9c5ecac3dc14": {
+      "name": "RASMUS LAHTVEE",
       "candidacy_ids": [
         "ee:candidacy:3a47405a-822e-43d7-91ea-0d1ac58682e0"
       ]
     },
     "4f700b50-b7c1-419f-99f2-c54b790797d3": {
+      "name": "ALINA LERNER-VILU",
       "candidacy_ids": [
         "ee:candidacy:75fb3a80-658c-4143-826f-fd7e88e1bd74"
       ]
     },
     "8fa3b4a3-ff23-43b6-b276-6d4f0ff32d23": {
+      "name": "HANNES LIITMÄE",
       "candidacy_ids": [
         "ee:candidacy:76d43076-0c5c-4e5a-9bc3-fa85d5fb6e4c"
       ]
     },
     "fa625a24-9847-4b81-8851-277a92af64c4": {
+      "name": "FIDEELIA-SIGNE ROOTS",
       "candidacy_ids": [
         "ee:candidacy:3951ebe0-f884-409a-91a6-ff7cca17b63c"
       ]
     },
     "58214e81-2010-4ed1-9ee4-789948cba26e": {
+      "name": "AUL PEDAJAS",
       "candidacy_ids": [
         "ee:candidacy:5b5b46bd-4845-4580-bbce-1bc2a8a844e1"
       ]
     },
     "6e747f6d-1e50-482c-a722-ebcac2b8f4d8": {
+      "name": "MARTTI RANDMA",
       "candidacy_ids": [
         "ee:candidacy:ee307e87-2722-4075-8328-c6b5b7a86f06"
       ]
     },
     "2e014d4f-6c01-4c82-bd0b-2e48bf691f68": {
+      "name": "EVELYN SEPP",
       "candidacy_ids": [
         "ee:candidacy:6cafcaee-698a-4539-8eb2-69ba00d2fc81"
       ]
     },
     "ef2bbb62-38a5-472e-8ff0-75ad1f244b15": {
+      "name": "JOHANNA-MARIA TÕUGU",
       "candidacy_ids": [
         "ee:candidacy:fb9a542a-0978-4c92-9db7-42de04c2a620"
       ]
     },
     "9f098392-b0a6-43e4-b195-00e29d07cb9d": {
+      "name": "TIMUR SAGITOV",
       "candidacy_ids": [
         "ee:candidacy:db2fea10-d002-49ad-a5cf-221694f4fc69"
       ]
     },
     "d1664dc2-1823-4028-9cb8-f75adfba60c4": {
+      "name": "EERO TÖLPT",
       "candidacy_ids": [
         "ee:candidacy:43e1ffc1-3238-449d-b5e8-963dcae42b29"
       ]
     },
     "74066912-65b2-4c7e-ad75-2f68d8873edc": {
+      "name": "PEETER RAIELO",
       "candidacy_ids": [
         "ee:candidacy:4fb1e9e6-a43f-447c-bf0f-e2eefafe90d5"
       ]
     },
     "9d314376-fd21-47b5-a7fd-e0116c04f49d": {
+      "name": "RENE KUULMANN",
       "candidacy_ids": [
         "ee:candidacy:623dad6b-2fae-4d25-90f0-c7dbd6ee8a57"
       ]
     },
     "74d0c2d6-8011-4e30-a7a7-9e89bc840bc1": {
+      "name": "HELINA TILK",
       "candidacy_ids": [
         "ee:candidacy:1c9aee1d-ffca-48f0-8aa3-ff08bdc6e95e"
       ]
     },
     "1137432b-a212-4cb8-9680-e358f76a43c2": {
+      "name": "KATRIN JÕGISAAR",
       "candidacy_ids": [
         "ee:candidacy:1a41ad42-7757-44fd-947b-ba99088572db"
       ]
     },
     "c8790525-bc90-4389-bc04-3c32bd220728": {
+      "name": "JANEK JÕGISAAR",
       "candidacy_ids": [
         "ee:candidacy:41e894d4-6cac-4d18-bcd0-5ec6bd5443b9"
       ]
     },
     "a82528e1-32cf-46a1-b0a3-ff8986c30340": {
+      "name": "EGLE OLESK",
       "candidacy_ids": [
         "ee:candidacy:55c903bd-25d2-4911-9686-f4cdb79619c0"
       ]
     },
     "42143869-3f1e-4531-ac71-b050db4a906e": {
+      "name": "NIKOLAI DEGTJARENKO",
       "candidacy_ids": [
         "ee:candidacy:f3b12b0d-2fc6-49e6-b1a0-85acd21e57a5"
       ]
     },
     "2c3c89db-ddd4-452c-9361-651a9fe0031d": {
+      "name": "OLIVER LIIDEMANN",
       "candidacy_ids": [
         "ee:candidacy:b9547a0c-b17b-4b7d-ad13-71fc7bc449a9"
       ]
     },
     "e91f0e48-9f8d-44af-b2f9-4fbf126400dd": {
+      "name": "KAREN KANGRO BURNS",
       "candidacy_ids": [
         "ee:candidacy:543e8aa8-2db1-404a-8a60-a6e833cde3b3"
       ]
     },
     "ee125c86-6164-404e-beb8-358764a17e56": {
+      "name": "ERKKI MARKUS",
       "candidacy_ids": [
         "ee:candidacy:0cf6af02-16a5-43ea-8192-ff39c0942af6"
       ]
     },
     "fb8d85a1-4e05-4396-80da-e17de9de9b13": {
+      "name": "SUSANNA SAAR",
       "candidacy_ids": [
         "ee:candidacy:c7a2812d-7c32-41e8-8fc0-8494029d256d"
       ]
     },
     "3797981f-5ef5-45cb-aaea-6f1ab1a8a7fb": {
+      "name": "SIIRI ALBERG",
       "candidacy_ids": [
         "ee:candidacy:0e6db278-28e2-4335-b019-596c5fd87668"
       ]
     },
     "ad81d5ec-785b-43b9-84c3-e52b72c60b75": {
+      "name": "HAROLD OJA",
       "candidacy_ids": [
         "ee:candidacy:cdf5840a-d6eb-4255-8f18-0265603e5756"
       ]
     },
     "dae9cb07-db35-4f6d-ac31-3dc9f7dbcfcd": {
+      "name": "KALLE VIRKUS",
       "candidacy_ids": [
         "ee:candidacy:9a7b25b9-51cd-4492-a063-1f4d37fb9ffd"
       ]
     },
     "60115190-1fa6-40e0-8e20-85468e010d69": {
+      "name": "STEVE TRUUMETS",
       "candidacy_ids": [
         "ee:candidacy:be433a81-edff-41b9-b0f8-722cbadb4d29"
       ]
     },
     "796dac1a-e574-48be-b6b4-787f5d14342f": {
+      "name": "LOORE HÄRMAT",
       "candidacy_ids": [
         "ee:candidacy:038c9c1e-09ac-4a62-acf4-9402169f2154"
       ]
     },
     "655c4363-2dba-4cbb-ae74-45983e130861": {
+      "name": "ALEKSEI LOTMAN",
       "candidacy_ids": [
         "ee:candidacy:1a8a2678-5925-438d-88c8-f635219037c5"
       ]
     },
     "2363c12e-3005-4f29-bcdb-7d3a1ec0931d": {
+      "name": "JAANUS NURMOJA",
       "candidacy_ids": [
         "ee:candidacy:68256472-0f32-494c-a8b9-ebce8eef266c"
       ]
     },
     "b1569242-3b54-4f3d-83a0-2628a6b60f61": {
+      "name": "TUULA RAIDNA",
       "candidacy_ids": [
         "ee:candidacy:a7d3cca4-e9a1-448c-a250-679b610b9f06"
       ]
     },
     "9f18b7e6-b822-43a9-a0d9-8450231e4632": {
+      "name": "ANNA KALININA",
       "candidacy_ids": [
         "ee:candidacy:1257b782-983d-4591-95e4-e774254432a8"
       ]
     },
     "d56b2d62-65b3-41ef-814b-15f989bf19b0": {
+      "name": "RAUNO ALLIKSAAR",
       "candidacy_ids": [
         "ee:candidacy:396ded39-ecba-49d6-85a1-205cf270fda3"
       ]
     },
     "f9f8b801-b593-44ba-a5af-3bda651fdbdf": {
+      "name": "ALEKSANDR TRUNOV",
       "candidacy_ids": [
         "ee:candidacy:81bfdec2-7001-46df-896e-af83a363ebe9"
       ]
     },
     "2c5badb4-b372-4db9-8c81-5c24b07dca5e": {
+      "name": "PIRET RÄNI",
       "candidacy_ids": [
         "ee:candidacy:34427bd0-909b-4627-b1ef-5c020e1f46ef"
       ]
     },
     "259ef119-f86e-48e5-809e-98e8ff2deaa1": {
+      "name": "OLIVER ROHESALU",
       "candidacy_ids": [
         "ee:candidacy:e6218db9-e1c3-469d-8631-48eb0e28e504"
       ]
     },
     "73479c3c-dd16-4cb9-b397-05b6b21de3e8": {
+      "name": "ELSA JOANNA JUKOLA",
       "candidacy_ids": [
         "ee:candidacy:78fe11c5-6b46-49d7-8b64-8975bda463a9"
       ]
     },
     "0f4d299b-3ab8-43d0-a401-7c957f1b9ccf": {
+      "name": "HANS LEONHARD KÕRGESAAR",
       "candidacy_ids": [
         "ee:candidacy:4d82c3d5-a96d-4d47-a94d-4bb3460b5cd1"
       ]
     },
     "f96c5da2-f2ee-4d0a-99f9-4bb7259e050a": {
+      "name": "AVE METS",
       "candidacy_ids": [
         "ee:candidacy:6c7a0c09-939b-4fcd-885c-8dd87ea7ecc6"
       ]
     },
     "f8068b17-da39-4c8e-85f1-8016681542cb": {
+      "name": "ARVO KUIV",
       "candidacy_ids": [
         "ee:candidacy:525a0c9a-3f3c-4a85-af55-07eb78fd6e7c"
       ]
     },
     "2e40a6ac-16b2-436f-9f48-cf8f41b00b59": {
+      "name": "ALO KAASIK",
       "candidacy_ids": [
         "ee:candidacy:8df7b7ce-a272-4ff1-89fd-f03756dcc17e"
       ]
     },
     "ab9bf2f6-1793-4bff-99f4-f0df6ef6cc35": {
+      "name": "ANTI EINPAUL",
       "candidacy_ids": [
         "ee:candidacy:5d71a2bd-fdba-4c9b-a53e-123d1c1888a1"
       ]
     },
     "2537126d-2103-4c0d-8512-923891ba2902": {
+      "name": "MATTIAS PILV",
       "candidacy_ids": [
         "ee:candidacy:7578608b-86c9-40fb-8251-1f3b2ed349c5"
       ]
     },
     "8ad756f0-af9b-43c7-8359-72fa8260fe20": {
+      "name": "MARKO KAASIK",
       "candidacy_ids": [
         "ee:candidacy:4085d50d-93ab-420a-b687-13a3326d6e13"
       ]
     },
     "af6a93ae-382e-4d6f-a62a-30e1b3ff3ac1": {
+      "name": "LAILA KAASIK",
       "candidacy_ids": [
         "ee:candidacy:341667a0-cee1-45e1-8010-5a871cda8fca"
       ]
     },
     "3070aab1-cb3c-47f6-b18d-e5c23c21852d": {
+      "name": "KÄRT KALVET",
       "candidacy_ids": [
         "ee:candidacy:c68e7064-62d9-4d36-b5d8-a779bca8e9ab"
       ]
     },
     "4668b822-3105-4466-86c0-c14f08f04fda": {
+      "name": "MARTI SOOSAAR",
       "candidacy_ids": [
         "ee:candidacy:07400a78-d9ae-41a9-b3be-68835d6da32d"
       ]
     },
     "4cb7d60f-3c6e-4278-9f0c-e4f8b2abe1da": {
+      "name": "RAUL KÜBARSEPP",
       "candidacy_ids": [
         "ee:candidacy:d327c3b2-b057-4044-8c9b-c368cf5851a5"
       ]
     },
     "1c1dca1a-3a1d-4bfc-ad5e-09474036c451": {
+      "name": "ELIISA PASS",
       "candidacy_ids": [
         "ee:candidacy:622ebb68-7e48-439e-8bbb-fa6432d52315"
       ]
     },
     "c2810703-2d9e-4388-a98e-f1b2e7980746": {
+      "name": "ALAR AAB",
       "candidacy_ids": [
         "ee:candidacy:d0cb50f7-77ed-4f57-8069-a43dccb5d557"
       ]
     },
     "2872eada-e7d5-4fc5-8a84-ebab898db0d6": {
+      "name": "KASPAR KURVE",
       "candidacy_ids": [
         "ee:candidacy:f293fd0f-9f41-4ff1-821b-a0e0be447139"
       ]
     },
     "ee86d486-001d-4ffd-a28f-2ec43949edb2": {
+      "name": "KAIA SOLNIK",
       "candidacy_ids": [
         "ee:candidacy:fece0d91-f0a0-41ee-a3cc-dd652e4e4e6b"
       ]
     },
     "e8a2624c-d860-47f1-8aec-3a9750e4e2c7": {
+      "name": "MARGUS KONNULA",
       "candidacy_ids": [
         "ee:candidacy:0e30e725-8417-4cca-b7b6-d637b533465f"
       ]
     },
     "4edb1aa4-a326-4fc7-8fca-ef20e5e183bc": {
+      "name": "URMAS HEINASTE",
       "candidacy_ids": [
         "ee:candidacy:d9ae5000-ddc3-49e9-ac79-a1b011e3068d"
       ]
     },
     "52f68398-6e89-4b06-84db-666161cdeccc": {
+      "name": "KAIA KONSAP",
       "candidacy_ids": [
         "ee:candidacy:6b34c464-326a-433a-bc6a-bf48f42c7707"
       ]
     },
     "18af7011-07ce-4301-bbfd-a9e350e6774b": {
+      "name": "KULLAR LUBI",
       "candidacy_ids": [
         "ee:candidacy:b3303608-3504-4bef-9ec4-b25d69075c51"
       ]
     },
     "78801201-95ee-4881-a30b-def89f9e9afc": {
+      "name": "HANNA-MARIA RANDMA",
       "candidacy_ids": [
         "ee:candidacy:1fa0bfef-ccda-4312-a1db-f061472ae074"
       ]
     },
     "4bc3f306-d5a7-43de-a43b-c3f1d26e5e93": {
+      "name": "LIINA REIMANN",
       "candidacy_ids": [
         "ee:candidacy:bf582c15-6f0e-4aa6-9f65-979231f47b93"
       ]
     },
     "e4aa9501-a2c8-44fe-95eb-583b451e4c1f": {
+      "name": "SVEN ARULAID",
       "candidacy_ids": [
         "ee:candidacy:7f55a8e5-80eb-4a12-8c36-9454bb8c64d8"
       ]
     },
     "18972049-2331-4626-b986-24d530925c8c": {
+      "name": "RIINA SOLMAN",
       "candidacy_ids": [
         "ee:candidacy:51032d6f-3817-4428-a8a1-bd68968b8353"
       ]
     },
     "1ec47431-79d8-4192-a07e-6b41e771aada": {
+      "name": "KRISTJAN JÄRVAN",
       "candidacy_ids": [
         "ee:candidacy:2a3cff10-44e2-46e3-a228-69351a16ab9c"
       ]
     },
     "607fb38f-98ad-4352-a975-bbe97922fe71": {
+      "name": "HELEN HÄÄL",
       "candidacy_ids": [
         "ee:candidacy:ce262219-9915-4545-8e68-e5deeebc1223"
       ]
     },
     "c1f3162f-e2d6-461c-ae87-d1ac89d0d238": {
+      "name": "PRIIDU PÄRNA",
       "candidacy_ids": [
         "ee:candidacy:8bcf452b-8437-4f53-91ce-4936efdbfc56"
       ]
     },
     "8ed707d0-702b-4024-99b3-92f44abf5218": {
+      "name": "KARL SANDER KASE",
       "candidacy_ids": [
         "ee:candidacy:9b341a00-7f8e-423d-9864-9c55f356befb"
       ]
     },
     "3bc24552-8220-4f19-b5cd-5a449b8d7b46": {
+      "name": "TIIT MEREN",
       "candidacy_ids": [
         "ee:candidacy:dd0722da-7344-4b55-8c79-29c5b0108b61"
       ]
     },
     "68ad404c-5814-4ff4-87c6-51f65ebeb9f8": {
+      "name": "HANNES TOOMSALU",
       "candidacy_ids": [
         "ee:candidacy:4c3d2f29-08a4-490c-a575-4dfdc5f45adc"
       ]
     },
     "d457c537-568d-4d55-893f-33c200ac4dbb": {
+      "name": "INGRID MÜHLING",
       "candidacy_ids": [
         "ee:candidacy:76b6fc96-2bca-43f8-ba4b-3d51bf6ac1cc"
       ]
     },
     "85e4ce7e-5c91-4280-aafd-06f3d640a9b5": {
+      "name": "RAIN VEETÕUSME",
       "candidacy_ids": [
         "ee:candidacy:9258635a-76d8-4f2e-99fa-7ad5d4b834bc"
       ]
     },
     "4ec3fba5-7031-48cd-a27d-b1e5447416f6": {
+      "name": "VOOTELE HANSEN",
       "candidacy_ids": [
         "ee:candidacy:ceee03a7-f08c-4e52-9898-ac348533179b"
       ]
     },
     "47eda4d3-777f-4839-9750-b5fa30d6b900": {
+      "name": "PEETER VÕSU",
       "candidacy_ids": [
         "ee:candidacy:4eccbb03-c20d-4272-8db1-8ecd2dd6618a"
       ]
     },
     "9529f24e-e627-4255-9063-b1caf5fa9422": {
+      "name": "AVO ÜPRUS",
       "candidacy_ids": [
         "ee:candidacy:e4d57c47-527e-452d-bec3-1699ef0f8d55"
       ]
     },
     "9085c8fe-7941-405e-aa3f-828dae71296d": {
+      "name": "RIHO TERRAS",
       "candidacy_ids": [
         "ee:candidacy:c6503839-41b8-472d-b1df-cf8a5044f088"
       ]
     },
     "16225e1c-91be-4d4b-81eb-422c72550130": {
+      "name": "TARMO KRUUSIMÄE",
       "candidacy_ids": [
         "ee:candidacy:08a5cca4-c4f2-44de-8532-00645c315139"
       ]
     },
     "a99ecaf0-40c8-4bde-a454-46fb9f4d7064": {
+      "name": "MARKO KALJUVEER",
       "candidacy_ids": [
         "ee:candidacy:8b80184e-1642-4c79-9943-0c9f7e7aa6bd"
       ]
     },
     "688b2c11-9105-4609-ac1f-25bd92da5986": {
+      "name": "PILLE LILL",
       "candidacy_ids": [
         "ee:candidacy:1633cace-85c9-420e-92e3-bbf5d623177d"
       ]
     },
     "426d2897-c974-426a-b0cb-4e727c675eb4": {
+      "name": "JAAN SVEN MÄNNIK",
       "candidacy_ids": [
         "ee:candidacy:66a239cf-3b98-401a-ab46-46c3a19e78b7"
       ]
     },
     "98cd38bd-7cad-4590-aa2b-d565e445b702": {
+      "name": "LAGLE PAREK",
       "candidacy_ids": [
         "ee:candidacy:12e46860-adc8-4826-af09-852262112afc"
       ]
     },
     "4745f522-042b-4ea1-a0c4-82a9bb388a55": {
+      "name": "LEA NILSON",
       "candidacy_ids": [
         "ee:candidacy:8d839860-16d3-412e-8fc0-1964fd60a23a"
       ]
     },
     "f5ef594c-374b-468f-9d49-972caf83d3de": {
+      "name": "MADIS PÄTS",
       "candidacy_ids": [
         "ee:candidacy:67e486f0-d12a-4414-ab2b-16fe1b641b74"
       ]
     },
     "4fda3053-696a-4ddf-9d8d-99d96e782d8f": {
+      "name": "KALEV VAPPER",
       "candidacy_ids": [
         "ee:candidacy:59ccde33-0003-408b-9efc-1da4855b7fd9"
       ]
     },
     "fe0b35b5-5102-476e-a809-54dd7790ed03": {
+      "name": "PEEP LASSMANN",
       "candidacy_ids": [
         "ee:candidacy:5e75fc64-f2e7-4a26-9213-537d5accdb8a"
       ]
     },
     "305e0ea2-920d-4f88-808c-b531501c4f24": {
+      "name": "TIIT MATSULEVITŠ",
       "candidacy_ids": [
         "ee:candidacy:40ad1062-d6ca-4319-9aa9-3a489f5184e1"
       ]
     },
     "cc3a810d-feaf-49a3-a815-5103647c52ba": {
+      "name": "FELIKS UNDUSK",
       "candidacy_ids": [
         "ee:candidacy:b9a82e1a-7044-4bc1-8865-56d42b9b0363"
       ]
     },
     "532d02b6-a154-4e4c-872e-fd054fefbd8f": {
+      "name": "JÜRI TREI",
       "candidacy_ids": [
         "ee:candidacy:9736c93d-e483-4ce3-aa71-3eecafddffe2"
       ]
     },
     "f40b20d8-1ca2-45a6-8c4c-5b44ba79b132": {
+      "name": "TÕNIS PALTS",
       "candidacy_ids": [
         "ee:candidacy:2221cfe4-19b6-433c-8871-a54eedffa8ba"
       ]
     },
     "bb0b04a6-76e4-457e-a778-03c1eda569fd": {
+      "name": "HELDUR-VALDEK SEEDER",
       "candidacy_ids": [
         "ee:candidacy:a1dcd89b-4467-49b0-b309-18a81f50dd04"
       ]
     },
     "590304d7-5bf3-4618-bd77-0961b99dcea6": {
+      "name": "RAIVO TAMM",
       "candidacy_ids": [
         "ee:candidacy:395efd18-f110-4274-9765-7106a4e4b57b"
       ]
     },
     "0b943983-a091-4dc3-a85f-194857c06405": {
+      "name": "LEA DANILSON-JÄRG",
       "candidacy_ids": [
         "ee:candidacy:20c53fc4-3f67-4489-bf46-24aecac1f56d"
       ]
     },
     "04fe28e1-a35d-425a-8db5-67979045cb4c": {
+      "name": "KALLE MUULI",
       "candidacy_ids": [
         "ee:candidacy:39269b2e-8ea5-4e0c-bad0-2ed3731a8f92"
       ]
     },
     "ed1b4f51-3d1c-48d0-a16c-7d920f236257": {
+      "name": "MERIKE VÄRIK",
       "candidacy_ids": [
         "ee:candidacy:7eb90eb8-abf4-4b57-ab2e-4d377edf16b6"
       ]
     },
     "07a143fe-e6d8-4597-93af-b20401970e7a": {
+      "name": "MIKK TARGO",
       "candidacy_ids": [
         "ee:candidacy:abc093ba-5f3b-4517-a675-a9ad92315b45"
       ]
     },
     "cfd7d474-e0c7-47b1-aa57-40ee820bf3c5": {
+      "name": "KADI ALATALU",
       "candidacy_ids": [
         "ee:candidacy:51aa0970-3526-41d8-9122-1776523bb579"
       ]
     },
     "c32a349c-1c05-4329-bb09-0acea7d7eadf": {
+      "name": "GERRY KONNOV",
       "candidacy_ids": [
         "ee:candidacy:b316a7ad-6197-49ae-b09a-a89c41b44138"
       ]
     },
     "c7fe0f7c-9468-4e19-87c5-1d38c70433de": {
+      "name": "KRISTIAN TASKA",
       "candidacy_ids": [
         "ee:candidacy:a98443d6-a6e9-434a-91df-143dde7c0dba"
       ]
     },
     "a2f8b730-e78d-403d-9300-ea5c17d7c799": {
+      "name": "TRIVIMI VELLISTE",
       "candidacy_ids": [
         "ee:candidacy:15b86cb6-88f9-4cbf-80bc-5c6a5dec1f96"
       ]
     },
     "138e8cb9-1efb-4f9a-8501-5487813d9752": {
+      "name": "MART RANNUT",
       "candidacy_ids": [
         "ee:candidacy:b37b0117-75af-4a69-be47-9eba52acaa56"
       ]
     },
     "91734b62-14ac-432a-9dd1-a3b783ae07ad": {
+      "name": "URMAS REINSALU",
       "candidacy_ids": [
         "ee:candidacy:9b9bf080-0853-4b16-affe-72db643953c5"
       ]
     },
     "0ff5e322-027c-4b8d-a917-7cea4c81b42d": {
+      "name": "RAIVO AEG",
       "candidacy_ids": [
         "ee:candidacy:6e80ecbe-a0c8-4d35-9355-9c4abbd0d59b"
       ]
     },
     "eba90169-c690-4a9d-9517-94f1ccc40e37": {
+      "name": "LAURI VAHTRE",
       "candidacy_ids": [
         "ee:candidacy:854f79fa-d7fa-41dd-8d53-baea8ac63d68"
       ]
     },
     "446f127a-8048-49d7-9815-173368186192": {
+      "name": "HEIKI HEPNER",
       "candidacy_ids": [
         "ee:candidacy:b80c1278-3fee-42b7-bc52-0f5e36e5d946"
       ]
     },
     "f479dbaf-318d-4044-95ed-5f3e10181e11": {
+      "name": "TANEL OTS",
       "candidacy_ids": [
         "ee:candidacy:7cb1476c-f557-403d-91e7-d648edfbf638"
       ]
     },
     "8abc5db5-0a7b-456f-8364-c9a0a5e68300": {
+      "name": "TARMO KÕUTS",
       "candidacy_ids": [
         "ee:candidacy:1ddd05c5-35ae-494e-98f1-a93e6071f3cb"
       ]
     },
     "1e35e1d5-25a9-42bc-b18f-3a67e67f0ef9": {
+      "name": "ARTUR TIGANIK",
       "candidacy_ids": [
         "ee:candidacy:2e0c3e92-2288-4676-9ae7-13089005a472"
       ]
     },
     "b66dfc10-427f-41e4-9c94-8748fe352f6d": {
+      "name": "GERLI LEHE",
       "candidacy_ids": [
         "ee:candidacy:5521a85e-2c67-4826-b1fb-2fd501248a06"
       ]
     },
     "1f9517f8-f7bb-45f9-b17b-eeb3eeb674cb": {
+      "name": "MARI-ANN KELAM",
       "candidacy_ids": [
         "ee:candidacy:15c0006e-5c6e-4f71-add9-7687b3783275"
       ]
     },
     "c0acfffa-b172-4c58-9acf-2def6a16475f": {
+      "name": "JAN TREI",
       "candidacy_ids": [
         "ee:candidacy:d253f9ef-e34c-4d96-b07e-9aa6b7e97d6c"
       ]
     },
     "b137455b-3f75-42f6-9d21-8d6c228f4061": {
+      "name": "ERIK SANDLA",
       "candidacy_ids": [
         "ee:candidacy:3a76b9cf-a272-45a5-83e7-3a01b96790cc"
       ]
     },
     "4e4e9cb0-c4ee-496e-a1b1-d0771e67acf3": {
+      "name": "MERIKE KÄVER",
       "candidacy_ids": [
         "ee:candidacy:39369f6c-0e09-45c2-835d-d447550ae949"
       ]
     },
     "eeddd24c-64e2-4e1c-880a-77dc3a2a8dfb": {
+      "name": "PRIIT PÕLDMÄE",
       "candidacy_ids": [
         "ee:candidacy:79b23d14-e25f-4934-aff9-73ba55150fa6"
       ]
     },
     "c12cfd66-26c6-4691-8072-9bbeef030bc4": {
+      "name": "MARJU AOLAID",
       "candidacy_ids": [
         "ee:candidacy:17b6d5dd-48c6-47ae-8183-d92e175e599b"
       ]
     },
     "bd8c3b6e-2658-405e-a073-35075938a6d0": {
+      "name": "VALDIS TOOMAST",
       "candidacy_ids": [
         "ee:candidacy:b4ace5d1-4714-4a4a-bcd6-976d2da10e43"
       ]
     },
     "c9fb6982-c85a-41aa-b37e-e9a47f7ed10f": {
+      "name": "VILLU KARU",
       "candidacy_ids": [
         "ee:candidacy:61345c65-8f1c-43a6-91ff-83c4c055d2c1"
       ]
     },
     "f1b7eef5-e023-486f-b1c6-3af63b456830": {
+      "name": "ANNE EENPALU",
       "candidacy_ids": [
         "ee:candidacy:ab3da595-123a-451e-9624-f4604008ee2f"
       ]
     },
     "e36c6662-b813-46b4-9307-efbc90171aa7": {
+      "name": "IMRE RAMMUL",
       "candidacy_ids": [
         "ee:candidacy:be0d3dbe-3f60-40ee-8bb8-5c79e818d342"
       ]
     },
     "5bc34dfa-618b-4f51-8edf-cf7402bbd2f8": {
+      "name": "MART MAASTIK",
       "candidacy_ids": [
         "ee:candidacy:e10e3adb-320c-499c-81a3-aff9807c33e2"
       ]
     },
     "d761a568-d457-446c-9a6f-195523931301": {
+      "name": "MIKK LÕHMUS",
       "candidacy_ids": [
         "ee:candidacy:e4e90c63-91ac-42f2-8c37-ec3e06050c33"
       ]
     },
     "fc38265a-11ca-4e12-ad2d-5a3078f1a873": {
+      "name": "ANDRUS ILUMETS",
       "candidacy_ids": [
         "ee:candidacy:814eb1d8-40a8-47c4-ad78-24d8c3a4ecc2"
       ]
     },
     "0822a7c9-89bb-4986-b668-cdd21ec6085e": {
+      "name": "ANTI TOPLAAN",
       "candidacy_ids": [
         "ee:candidacy:2f63e6d1-0ed6-49cb-85c3-ccc501a72e83"
       ]
     },
     "29b30c10-9b64-486e-95a9-418db67a98e5": {
+      "name": "KERSTI TRUVERK",
       "candidacy_ids": [
         "ee:candidacy:fad9c9c1-af6b-4860-9d7b-9a4c4dcf42e4"
       ]
     },
     "63c57282-2c6b-4747-a247-b4951acc74d2": {
+      "name": "KALMER POOPUU",
       "candidacy_ids": [
         "ee:candidacy:2f4e01d9-0f12-43e7-adc2-446b876ad752"
       ]
     },
     "2fba6ea2-4386-4aaf-aa26-acf6066d9f95": {
+      "name": "TÕNU MUNK",
       "candidacy_ids": [
         "ee:candidacy:3f95ed36-526f-4608-9168-d5d8beed65d2"
       ]
     },
     "65e5d187-e9fc-41cd-85c5-d83758957dfa": {
+      "name": "KAIDO KAASIK",
       "candidacy_ids": [
         "ee:candidacy:cb2f03f5-36c4-43f6-94ce-0d2e1623a384"
       ]
     },
     "d90f9b1e-561b-4129-ba4b-cae3faa12405": {
+      "name": "ÜLLAR SAAREMÄE",
       "candidacy_ids": [
         "ee:candidacy:2a5d6078-968c-4bae-ba7d-dd57b6171b5f"
       ]
     },
     "2eddbb4a-f90f-4a54-8823-eeed17646c6e": {
+      "name": "SIGRID NUUTRE",
       "candidacy_ids": [
         "ee:candidacy:3a7e866b-0830-49fe-93c5-5350b6c60cbc"
       ]
     },
     "6b37bb68-a4c8-46b4-a3d9-36a8e484d0ce": {
+      "name": "MARKO POMERANTS",
       "candidacy_ids": [
         "ee:candidacy:d245d8bb-f01d-44ea-aa15-0cfbb1fb0b21"
       ]
     },
     "a548262c-8cb4-4766-bcdd-cc23a46e5708": {
+      "name": "KERT KARUS",
       "candidacy_ids": [
         "ee:candidacy:8123c8e0-91f8-4b73-bd15-6207818236df"
       ]
     },
     "8bfdd84f-e78c-4645-943e-50f72bbb9c98": {
+      "name": "EINAR VALLBAUM",
       "candidacy_ids": [
         "ee:candidacy:d456956d-26d6-44ba-bf3c-463a8031bcfa"
       ]
     },
     "f4cd55e4-4846-4b37-bc6c-c5f10bfbad42": {
+      "name": "TÕNIS PRULER",
       "candidacy_ids": [
         "ee:candidacy:448b095e-b0e5-4ca9-9fbb-c2d38cd76fe2"
       ]
     },
     "d6a4ce0b-1cd2-404f-a373-a508baa3ec19": {
+      "name": "ALARI KIRT",
       "candidacy_ids": [
         "ee:candidacy:0e77edcf-f342-4443-9dea-8422d58e4bda"
       ]
     },
     "e6a19b47-e934-47f6-ad67-26dbeeb332fe": {
+      "name": "HENDRIK AGUR",
       "candidacy_ids": [
         "ee:candidacy:11bec850-bcb7-4374-8f03-a2cffda298cf"
       ]
     },
     "334ab159-fce0-4784-b5d4-e33f6903eec9": {
+      "name": "MARJA-LIISA VEISER",
       "candidacy_ids": [
         "ee:candidacy:6fdb2370-f0a5-40c8-b450-3d723517e9ab"
       ]
     },
     "ea5ba648-9eee-40f7-b2d8-dc3aaa6566e3": {
+      "name": "SIIM UMEROV",
       "candidacy_ids": [
         "ee:candidacy:6fd974a8-4c71-4c88-bff9-f6ebca6ac9a3"
       ]
     },
     "01e3c821-88e3-4c8b-a9b1-37993b6e4503": {
+      "name": "AIVO TAMM",
       "candidacy_ids": [
         "ee:candidacy:03f31951-c49b-4986-980a-a8227019243d"
       ]
     },
     "cbda735e-727f-4375-a7b1-dac35ce977b0": {
+      "name": "ARTUR PÕLD",
       "candidacy_ids": [
         "ee:candidacy:9eeb81ff-debe-4cdd-997f-1f0023a5a872"
       ]
     },
     "ac5f3194-3a07-4791-92ed-3f85d99163a2": {
+      "name": "PIRET LINNAS",
       "candidacy_ids": [
         "ee:candidacy:d9528a3f-3393-46c4-a223-deda13396bf1"
       ]
     },
     "8622ff70-e902-4e0a-b019-884d6494e447": {
+      "name": "PEETER KALDUR",
       "candidacy_ids": [
         "ee:candidacy:ee583a0d-85bc-4f19-aafe-eb809fa54c0a"
       ]
     },
     "659fa282-0220-4925-a2ce-2ebdf0dae642": {
+      "name": "TIMO JUURSALU",
       "candidacy_ids": [
         "ee:candidacy:9f5b3a4e-6a0e-4dad-9dea-dcd436e56b3b"
       ]
     },
     "b0bbb9e9-bace-4545-affe-c25eea5c640e": {
+      "name": "HELIR-VALDOR SEEDER",
       "candidacy_ids": [
         "ee:candidacy:3b5d91e4-bf03-46ab-80c7-5a2dd58f94f4"
       ]
     },
     "733c3228-a7be-42ce-997d-d83236d49b83": {
+      "name": "RÜNDO MÜLTS",
       "candidacy_ids": [
         "ee:candidacy:0d03169c-0ae6-4de1-946c-b4fe05c4bc6b"
       ]
     },
     "9d9122cc-2104-4410-b4a2-4d7951b18371": {
+      "name": "ALAR KARU",
       "candidacy_ids": [
         "ee:candidacy:c55845b9-f9ba-4757-b04c-d6f19071fe58"
       ]
     },
     "8edf0844-fa49-4fdf-bf97-b7aebe7c2518": {
+      "name": "MIHHAIL FEŠTŠIN",
       "candidacy_ids": [
         "ee:candidacy:656f9935-d1c9-4d55-b4a9-57101c4d3df8"
       ]
     },
     "490e4d49-7ecf-4b7a-80f5-dae53033ed60": {
+      "name": "IRMA VÄRE",
       "candidacy_ids": [
         "ee:candidacy:39f1f8e7-93dd-4d00-abdf-f7dd77014f33"
       ]
     },
     "0ad86eb2-c64b-4862-afe1-000fd77d826d": {
+      "name": "SULO SÄRKINEN",
       "candidacy_ids": [
         "ee:candidacy:2ce4a4a5-985c-4e07-859a-2f051787eb01"
       ]
     },
     "35280d2a-fb6a-41f0-9804-09c52e91e18c": {
+      "name": "ENE MAATEN",
       "candidacy_ids": [
         "ee:candidacy:fc4be9c5-1747-4edf-a450-31a8a71071c0"
       ]
     },
     "777d9e52-b29c-4c3b-8d0d-efa916038e38": {
+      "name": "HELI KOIT",
       "candidacy_ids": [
         "ee:candidacy:22f9db28-7cc9-4f15-855d-0d3c63ce7a55"
       ]
     },
     "97260332-52a6-4832-ba9d-7e215bf6c60b": {
+      "name": "LEMBIT KRUUSE",
       "candidacy_ids": [
         "ee:candidacy:d23fa39a-14d4-4216-bbc0-f14b00bb57a5"
       ]
     },
     "49524251-9e48-4dc2-a05f-55f808a4fec5": {
+      "name": "AIVAR KOKK",
       "candidacy_ids": [
         "ee:candidacy:4bc481aa-bdc9-41b0-a42b-ec19181783b3"
       ]
     },
     "a4b3c1bd-2cb9-469f-8a32-b946b8e5feae": {
+      "name": "JUHANI JAEGER",
       "candidacy_ids": [
         "ee:candidacy:3a2e2d1c-7c8c-4214-bcd6-5d17c55938ec"
       ]
     },
     "c9c15bea-33b0-474e-abbd-eb13d4d83afa": {
+      "name": "REET ALEV",
       "candidacy_ids": [
         "ee:candidacy:ae0b15eb-6db7-43ab-a922-5147da91c9d8"
       ]
     },
     "e1373a71-768b-40a0-bff6-2d6179201269": {
+      "name": "ARGO ANNUK",
       "candidacy_ids": [
         "ee:candidacy:2d186a7d-e910-4879-aa58-d095abc39b29"
       ]
     },
     "4cc1c35d-b31f-43c9-a98c-2585c8c026c8": {
+      "name": "AARE ANDERSON",
       "candidacy_ids": [
         "ee:candidacy:90f49ff4-4def-4fb9-ad60-f9fce25853b6"
       ]
     },
     "b18905c8-a94f-4a5b-a1e7-caa16819943e": {
+      "name": "IRINA ORLOVA",
       "candidacy_ids": [
         "ee:candidacy:9fcab7ac-4a46-4237-99db-ed10f169b63d"
       ]
     },
     "094f7477-6e7c-47a4-ae58-6ae29a468c4a": {
+      "name": "IVAR TEDREMA",
       "candidacy_ids": [
         "ee:candidacy:c4e1f6df-78b2-49a3-8da6-be0366f66fd7"
       ]
     },
     "6edabde5-39d1-4235-bfe0-551a93d4357f": {
+      "name": "RAIN SANGERNEBO",
       "candidacy_ids": [
         "ee:candidacy:fb7a57ea-cbf7-480f-892b-70b004320519"
       ]
     },
     "d1450c5c-b6d8-46a8-a033-e7537dffe290": {
+      "name": "MAREK PIHLAK",
       "candidacy_ids": [
         "ee:candidacy:2db5be02-b0b4-40e8-a453-a187d3aebe98"
       ]
     },
     "3a3d69eb-1bfd-4f9c-9178-0e87812eba16": {
+      "name": "TÕNIS LUKAS",
       "candidacy_ids": [
         "ee:candidacy:3504364d-865c-4338-bddf-8e0dc0875766"
       ]
     },
     "173c8c86-c130-45d4-a35d-88b96e98d948": {
+      "name": "MIHHAIL LOTMAN",
       "candidacy_ids": [
         "ee:candidacy:755fe2ef-85fe-4ec0-a75f-e702b485e2d6"
       ]
     },
     "d79354ac-8723-4314-a7c0-45828e657ed8": {
+      "name": "KASPAR KOKK",
       "candidacy_ids": [
         "ee:candidacy:cfd15bda-c4b4-41fc-aa74-ff58f200fa04"
       ]
     },
     "5e15ec0d-0dcc-4884-adb6-ae893ab89e34": {
+      "name": "PRIIT HUMAL",
       "candidacy_ids": [
         "ee:candidacy:41dd4bec-c143-4984-bb42-d4a6f1ddd7fe"
       ]
     },
     "48ae19f3-b0cc-4884-98cf-3f86df675ff6": {
+      "name": "MERLE JÄÄGER",
       "candidacy_ids": [
         "ee:candidacy:dcbb094b-7d6b-4c9d-8dfe-ea2e1e616989"
       ]
     },
     "94abc3ad-8dd6-4974-bd9f-79946636b3a7": {
+      "name": "LEMBIT KALEV",
       "candidacy_ids": [
         "ee:candidacy:c8802546-c8e7-44e2-b903-dd36666d1d66"
       ]
     },
     "17bc4e43-002b-41be-97a2-b8810c732911": {
+      "name": "MARIT SEPMA",
       "candidacy_ids": [
         "ee:candidacy:fd84ce71-2be0-4c61-8221-8cbd761ccf61"
       ]
     },
     "a628e5e7-31b8-4065-99a4-2266b409819f": {
+      "name": "ALLAN UNT",
       "candidacy_ids": [
         "ee:candidacy:f9fda5c4-c5bf-4fa3-b043-bdfdf74d3575"
       ]
     },
     "4e3407c4-c375-444e-b8bb-7c6adea4e81e": {
+      "name": "FRIEDRICH KAASIK",
       "candidacy_ids": [
         "ee:candidacy:94d5b6dd-06e0-4c00-99dc-b8ac601309b5"
       ]
     },
     "db2962f7-3ce0-4db5-9607-aa06f3beadda": {
+      "name": "JAANUS KRIISK",
       "candidacy_ids": [
         "ee:candidacy:76924d05-3908-495b-bfb9-355bf0200934"
       ]
     },
     "dafeb018-6b03-43e2-b7c0-8dca05a2453e": {
+      "name": "PRIIT SIBUL",
       "candidacy_ids": [
         "ee:candidacy:4f217cd8-a907-48d0-9cb0-dfac524e86f2"
       ]
     },
     "a6824348-7975-4f58-b6d7-9ff0bf7d1591": {
+      "name": "TUNNE-VÄLDO KELAM",
       "candidacy_ids": [
         "ee:candidacy:1e1af306-b378-4d14-bcb3-6aafff903710"
       ]
     },
     "cc7a33f5-fbfd-4b82-afe3-87fa4660354e": {
+      "name": "MONIKA ROGENBAUM",
       "candidacy_ids": [
         "ee:candidacy:40516db1-728d-4da6-8501-6ca8a2c4ee6b"
       ]
     },
     "3dd833a0-65fd-4298-a56d-51f815d00ea0": {
+      "name": "TARMO PIIRMANN",
       "candidacy_ids": [
         "ee:candidacy:4b77f6ef-008d-451a-8a3b-bdd004bedfc8"
       ]
     },
     "2bb02398-f4b9-4ced-baad-7f73941b6289": {
+      "name": "MEELIS MÕTTUS",
       "candidacy_ids": [
         "ee:candidacy:098ad6cc-5a61-48fb-9f8f-66410520a070"
       ]
     },
     "5a9ef69a-bf32-4c6e-b7d8-f7ab85185fe8": {
+      "name": "ULLA PREEDEN",
       "candidacy_ids": [
         "ee:candidacy:efef07e8-c97f-4ae2-b047-a45ee779601d"
       ]
     },
     "2779bc90-cf01-40d4-8875-f91e5b565e8c": {
+      "name": "ARNE TILK",
       "candidacy_ids": [
         "ee:candidacy:9631ed8f-614f-43dc-a4a0-3a20f0ba597e"
       ]
     },
     "cd4b7935-75fc-4ac4-994f-df2edaee5cd8": {
+      "name": "KALLE VISTER",
       "candidacy_ids": [
         "ee:candidacy:58e43271-f2fa-4941-bb11-d98818a0e2a4"
       ]
     },
     "b0a8c963-17c7-443a-aee1-9e45c10fb3f8": {
+      "name": "ANTI NÕLVIK",
       "candidacy_ids": [
         "ee:candidacy:b2a21654-fe9c-48ab-a4b9-299a5c0e9d06"
       ]
     },
     "99617abb-bb8a-45ba-8289-a41eb1868531": {
+      "name": "AVO KIRSBAUM",
       "candidacy_ids": [
         "ee:candidacy:fbad3c8e-7a5b-426b-afd1-c60f0d27b345"
       ]
     },
     "d38713d4-8879-40df-af1c-0131387c5e2e": {
+      "name": "ANDRES METSOJA",
       "candidacy_ids": [
         "ee:candidacy:c4d51b99-1dbc-4b56-95ea-eea7317203e1"
       ]
     },
     "78d6cd77-9fd4-4132-b67d-ba39e852518e": {
+      "name": "ELA TOMSON",
       "candidacy_ids": [
         "ee:candidacy:e70d1c09-8e20-40c1-bd58-f67e9a526c30"
       ]
     },
     "6ee97d4f-9ac2-474c-87ca-ad2001843d1f": {
+      "name": "LAURI LUUR",
       "candidacy_ids": [
         "ee:candidacy:76326b6d-90cb-4bc3-8749-589c858952c4"
       ]
     },
     "49a9ac20-9681-4bc9-83da-77672b676eb0": {
+      "name": "ENE TÄHT",
       "candidacy_ids": [
         "ee:candidacy:fed8c474-7bf8-452c-aa73-65953ebf90ac"
       ]
     },
     "c5eb7e9e-4a88-4ba3-b2b5-e8989c4fb195": {
+      "name": "SIIM SUURSILD",
       "candidacy_ids": [
         "ee:candidacy:5fa31f67-8816-4fcd-bddf-5a025cf88406"
       ]
     },
     "76b1e0fe-be72-436d-999e-438608395a32": {
+      "name": "URMAS AAVA",
       "candidacy_ids": [
         "ee:candidacy:a80f6041-817e-4d74-a867-875bee0ba481"
       ]
     },
     "3b0a7ffb-943a-470a-8492-4b2453d7df93": {
+      "name": "JOHAN KÄRP",
       "candidacy_ids": [
         "ee:candidacy:5d91030b-bb18-44a8-a445-73934dd703b0"
       ]
     },
     "82ef7dd9-d366-4eec-8d75-1640f6783abe": {
+      "name": "PRIIT ANNUS",
       "candidacy_ids": [
         "ee:candidacy:af7e4326-d5ce-4cc0-8c60-fdaba086eca1"
       ]
     },
     "5c4ea09b-0fef-4366-a43f-900bbc298cfa": {
+      "name": "MATI SUTT",
       "candidacy_ids": [
         "ee:candidacy:24e6a616-5093-43b9-8250-9506fa27c0f3"
       ]
     },
     "6901a7fe-3f31-4500-81e8-155248386067": {
+      "name": "RAIMOND KALJULAID",
       "candidacy_ids": [
         "ee:candidacy:7fa79323-2f35-4728-b778-0c0151f8bed6"
       ]
     },
     "345789b7-36e8-49f9-bfbc-72ad5263fead": {
+      "name": "JAAK JUSKE",
       "candidacy_ids": [
         "ee:candidacy:6912a794-6aa2-4cbc-ab0f-0c342d33f5c9"
       ]
     },
     "ac4c0be9-55ee-44b2-a4dd-d9078bcae842": {
+      "name": "NATALIE METS",
       "candidacy_ids": [
         "ee:candidacy:655d7a5d-7ada-427d-9412-f7463beb0694"
       ]
     },
     "3b6d1642-271e-4fdc-9423-cca3ebc7274f": {
+      "name": "KADRI KÕUSAAR",
       "candidacy_ids": [
         "ee:candidacy:b426b48f-f3f4-4193-bd87-11af3a264a1a"
       ]
     },
     "a6271c73-068d-4c8d-a38d-526ae2edb23f": {
+      "name": "JOOSEP VIMM",
       "candidacy_ids": [
         "ee:candidacy:4697fe4f-44f4-46e5-8046-a8600b0c74d2"
       ]
     },
     "f1049527-d568-4f9b-abf6-6d257af4f297": {
+      "name": "MARIS SILD",
       "candidacy_ids": [
         "ee:candidacy:8d0085d0-6cee-472e-84ec-81f87ef66126"
       ]
     },
     "86abc888-1ae1-4f9a-b8ba-0db7d706e755": {
+      "name": "ANDRUS VAARIK",
       "candidacy_ids": [
         "ee:candidacy:b4d0896f-cf2f-4d21-a656-71b0ed860303"
       ]
     },
     "247c91cf-ac29-451b-a4bc-17066e692b97": {
+      "name": "KARIN PAULUS",
       "candidacy_ids": [
         "ee:candidacy:4049395e-046d-49e6-a74a-6ffe89881ce4"
       ]
     },
     "c5511b8d-d49b-4544-8ac9-b7bdb5daade8": {
+      "name": "ALEKSANDR POPOV",
       "candidacy_ids": [
         "ee:candidacy:a0d39449-8537-4316-a7aa-d01842f80ac7"
       ]
     },
     "2b961e95-4fc4-4507-b61a-75a565b95ef1": {
+      "name": "KIRKE KARJA",
       "candidacy_ids": [
         "ee:candidacy:71eea1f9-0dc4-491a-b421-b3e376395e71"
       ]
     },
     "4ee1cb17-f466-4469-8a75-ec8546979539": {
+      "name": "SILVER MEIKAR",
       "candidacy_ids": [
         "ee:candidacy:1e3bae58-86d5-4f80-803f-fb911df9d3ce"
       ]
     },
     "0a2c78c8-71fd-4952-a832-c3ff59bfd1de": {
+      "name": "AIRI-ALINA ALLASTE",
       "candidacy_ids": [
         "ee:candidacy:5b2ee310-1ea3-4e05-9061-f4705e39d634"
       ]
     },
     "5299c24d-5998-42b8-9fee-43059dc2e939": {
+      "name": "JEVGENI OSSINOVSKI",
       "candidacy_ids": [
         "ee:candidacy:968aab2c-4aef-4025-9bf8-74f1f62fbb4c"
       ]
     },
     "4bcb0421-1b87-47ca-8efb-76657040e763": {
+      "name": "MADLE LIPPUS",
       "candidacy_ids": [
         "ee:candidacy:2c4f6622-ba3a-473a-8dd6-31d16dbd4c2f"
       ]
     },
     "cc8ee54f-f039-45eb-bd62-638da4603fe1": {
+      "name": "KAAREL OJA",
       "candidacy_ids": [
         "ee:candidacy:1b6239a9-0dbc-4ddf-b5a2-86404642fcc8"
       ]
     },
     "cfc31651-fe80-40ae-906a-c6e7e2f49367": {
+      "name": "MARIS HELLRAND",
       "candidacy_ids": [
         "ee:candidacy:65b5f42c-3efa-43f8-8f24-951d58760332"
       ]
     },
     "2e0b7c22-ddbb-4088-b74e-746a6fb7632c": {
+      "name": "KIRILL KLAUS",
       "candidacy_ids": [
         "ee:candidacy:7e1223ab-e561-49e2-88e6-5fa474ac5259"
       ]
     },
     "3a6dfe24-0e6c-4536-9d9e-910cd06989a3": {
+      "name": "MARGIT HIIET",
       "candidacy_ids": [
         "ee:candidacy:8d7801ce-6eca-44d1-946d-8825eb0e8f50"
       ]
     },
     "553d11bb-be47-4fea-8067-8e4192b13984": {
+      "name": "ARTJOM DMITRIJEV",
       "candidacy_ids": [
         "ee:candidacy:ccfc7166-a010-4dcc-b416-c7f627358b25"
       ]
     },
     "cc366c77-fa84-497c-b636-3418e2e0d102": {
+      "name": "ANETTE MÄLETJÄRV",
       "candidacy_ids": [
         "ee:candidacy:b73e697d-46a0-4379-a6b0-f3b4a7f86a94"
       ]
     },
     "cebcf950-b482-4251-9bf4-a6ab97e008a7": {
+      "name": "ANNE VETIK",
       "candidacy_ids": [
         "ee:candidacy:307234b1-a051-41b1-9362-e7cce318a94f"
       ]
     },
     "eb45438c-fc2e-42cf-af38-1ee639775342": {
+      "name": "KRISTO SIIG",
       "candidacy_ids": [
         "ee:candidacy:c3ae3e55-fdcc-42c9-9c43-375575e6a8cb"
       ]
     },
     "7d6b1d22-de1e-4536-8c1f-f9be1083b5df": {
+      "name": "VICTORIA EROFEEVA",
       "candidacy_ids": [
         "ee:candidacy:4fa76c95-81a3-452b-a363-e4335578b143"
       ]
     },
     "77b0281f-a3c2-48a8-95b7-24033653e432": {
+      "name": "SIIM TUISK",
       "candidacy_ids": [
         "ee:candidacy:f38ec637-2d49-47fb-94ef-6b7ea6dac98d"
       ]
     },
     "28b8b6f2-ccb5-4662-8bc2-0bcccc082227": {
+      "name": "JELENA PETRILÄINEN",
       "candidacy_ids": [
         "ee:candidacy:add97b57-5c88-42b9-9a5b-5175bc01461d"
       ]
     },
     "17000b3b-380d-4fae-8626-c96317f5b690": {
+      "name": "ALEKSANDER VALDMANN",
       "candidacy_ids": [
         "ee:candidacy:e01d5324-a803-441f-b5bb-83f944a0a51a"
       ]
     },
     "b64ba4fe-1b63-4121-b1dd-f478384a14fc": {
+      "name": "TÕNU OJA",
       "candidacy_ids": [
         "ee:candidacy:ad8e2158-1234-49bd-9015-c8630b4b0f4e"
       ]
     },
     "3a340da7-5f6d-4078-8f5a-ce57dac51ff7": {
+      "name": "RIINA SIKKUT",
       "candidacy_ids": [
         "ee:candidacy:ee55eae1-aa49-45aa-91c9-307fb7846f9a"
       ]
     },
     "0e89311b-3b72-448e-b987-6a0ee32f5b37": {
+      "name": "SVEN MIKSER",
       "candidacy_ids": [
         "ee:candidacy:1a6ca1a6-c133-4f84-8daf-81c120350b70"
       ]
     },
     "d347b7c7-bb72-47cb-9587-39f44e9b71f7": {
+      "name": "KÜLLI URB",
       "candidacy_ids": [
         "ee:candidacy:7de39c4e-4fe1-495e-a532-ffa90993ec33"
       ]
     },
     "8edd9ef4-ef39-4175-910d-59f02b0268e8": {
+      "name": "LAURI PAEVEER",
       "candidacy_ids": [
         "ee:candidacy:2d97f90f-ac22-4d14-a812-077bfe0cc03c"
       ]
     },
     "1e8d4eb0-bce5-474a-b685-5a1f1d95f130": {
+      "name": "MERLI REIDOLF",
       "candidacy_ids": [
         "ee:candidacy:c68e6e1b-6bde-4dda-a3db-7bd097e9ddfd"
       ]
     },
     "6641a688-2bdf-4dda-a56d-d2895004fc24": {
+      "name": "KARMO KURI",
       "candidacy_ids": [
         "ee:candidacy:a8477a46-c271-4fcb-9088-a5a6fef93957"
       ]
     },
     "41e8e402-04e8-4588-aa33-69c5bec02e14": {
+      "name": "MARI SPEEK",
       "candidacy_ids": [
         "ee:candidacy:a5f9faa7-d2dc-4e59-b701-4e790a721434"
       ]
     },
     "44e2ea62-7e02-478b-acf6-a61db2ed3632": {
+      "name": "VAHUR KOORITS",
       "candidacy_ids": [
         "ee:candidacy:1c6ab7a6-de1c-47cd-9235-a192936406d0"
       ]
     },
     "6bf61f98-f252-4064-b4bf-97a279216f61": {
+      "name": "ANTO LIIVAT",
       "candidacy_ids": [
         "ee:candidacy:9c608c8b-4473-481c-895e-231ccc9653ab"
       ]
     },
     "d62295e1-afae-4b9e-96fe-9d8c94005253": {
+      "name": "MART MERI",
       "candidacy_ids": [
         "ee:candidacy:579fb824-b603-4710-86d7-a37a865bd610"
       ]
     },
     "84d809bf-a368-4745-b9c9-e9d37e394a4f": {
+      "name": "MARINA KALJURAND",
       "candidacy_ids": [
         "ee:candidacy:f75ec57d-0dd9-4618-8e35-5021195d5bb8"
       ]
     },
     "47228a7d-7347-4a54-9b68-0457059bb2c4": {
+      "name": "TIIT MARAN",
       "candidacy_ids": [
         "ee:candidacy:20583e8f-b770-4f76-a8b6-691f763add34"
       ]
     },
     "a06c9b4e-c1d0-4d40-a6c7-dcb193dbb91b": {
+      "name": "JÜRI ROSS",
       "candidacy_ids": [
         "ee:candidacy:b13ffe58-d0bb-46ba-9c11-2b43fbb6d00f"
       ]
     },
     "7cac5814-c686-4a15-8696-b273b5ef1271": {
+      "name": "PILLE PETERSOO",
       "candidacy_ids": [
         "ee:candidacy:5fa6c182-5577-4baf-a393-e86699a1201d"
       ]
     },
     "4628da9e-b595-48f2-8375-9aa03fc84c82": {
+      "name": "TRIIN TOOMESAAR",
       "candidacy_ids": [
         "ee:candidacy:b13cd6b5-ce1b-4d73-b42e-600273a6482b"
       ]
     },
     "25e3494c-ed27-4cbe-aa15-84257ed409bd": {
+      "name": "AIVAR JAESKI",
       "candidacy_ids": [
         "ee:candidacy:14c4a0b1-7390-4732-b7f7-6e3011519e79"
       ]
     },
     "0a5c6129-9726-42a5-966c-15739f450dcd": {
+      "name": "HENRI KASELO",
       "candidacy_ids": [
         "ee:candidacy:09920667-83dd-4d70-8a89-6e8be8931d86"
       ]
     },
     "11b25dd5-280c-469e-8368-5b20eca8b23a": {
+      "name": "ANNELI PÄRLIN",
       "candidacy_ids": [
         "ee:candidacy:3021b7ee-9122-48d1-bcde-4c1248d9b032"
       ]
     },
     "d8f6ee88-77f5-4a90-b8b6-ac4d3cfdac6e": {
+      "name": "EVE KISLOV",
       "candidacy_ids": [
         "ee:candidacy:18e3d899-6691-4f63-bfc7-2b0f8814e3bc"
       ]
     },
     "cd93ae84-8391-4474-9ece-0d21fa3c7379": {
+      "name": "HARDI VOLMER",
       "candidacy_ids": [
         "ee:candidacy:11e2ea74-5a94-445c-954d-1443e180a85a"
       ]
     },
     "31e34cc1-c46b-4ede-8911-61beb9ccae4b": {
+      "name": "RAIGO MÜNTER",
       "candidacy_ids": [
         "ee:candidacy:92a485e4-cea4-40ed-bfb1-c4667a897981"
       ]
     },
     "9fbd7ed2-13e1-481c-9f4e-5b79b3199b8a": {
+      "name": "OTT VALDMA",
       "candidacy_ids": [
         "ee:candidacy:040b81de-a04f-4f20-ad76-4d0b08092ca0"
       ]
     },
     "24575323-8f55-47af-bc7e-b3b41f86b616": {
+      "name": "VLADISLAV VELIŽANIN",
       "candidacy_ids": [
         "ee:candidacy:bd9fcd0e-0e79-448a-8ebf-4b983257ec89"
       ]
     },
     "8b7292bd-526d-42d5-9bec-56800ecb553b": {
+      "name": "EGLE PULLERITS-HEINSAR",
       "candidacy_ids": [
         "ee:candidacy:35562a24-f7b1-46d4-88fe-1b644b717cb0"
       ]
     },
     "ef608e03-f9bd-46c7-bd25-1caa458c889e": {
+      "name": "HESTIA RINDLA",
       "candidacy_ids": [
         "ee:candidacy:c606b3e9-5f5c-4494-bdbc-c3132706504b"
       ]
     },
     "52e4ee3e-dfc3-4f28-97e8-fa17d659626a": {
+      "name": "JARI PÄRGMA",
       "candidacy_ids": [
         "ee:candidacy:5498df06-f318-4364-9c08-e8dacad944c0"
       ]
     },
     "1cbfcd62-73a8-42f5-9a28-713625ab345c": {
+      "name": "MARGIT VÄIKMERI",
       "candidacy_ids": [
         "ee:candidacy:29e9ec2f-88c5-41fd-8adc-0a25d8fb98f1"
       ]
     },
     "82be739f-f403-4faf-9830-554e2d77b82f": {
+      "name": "TANEL TALVE",
       "candidacy_ids": [
         "ee:candidacy:bad5a503-3c11-4840-bcfd-7416bb6c3a22"
       ]
     },
     "f33796b5-5188-46b3-8f4f-6364c50f0c51": {
+      "name": "MADIS KALLAS",
       "candidacy_ids": [
         "ee:candidacy:64d04c87-02ef-49d5-9779-adc70e8dff57"
       ]
     },
     "eba358e2-e89e-4c13-b5d9-31b06d3e9d90": {
+      "name": "REILI RAND",
       "candidacy_ids": [
         "ee:candidacy:47ecc05a-34a8-4851-a22f-c0cf1a0b4459"
       ]
     },
     "78fba81d-1850-4e3a-9abd-5fd05b91f2e7": {
+      "name": "NEEME SUUR",
       "candidacy_ids": [
         "ee:candidacy:466ee586-f02f-45f8-9f0a-907963f5bc36"
       ]
     },
     "a0b4a1ec-3bca-46ff-b7d6-532903721abd": {
+      "name": "EIKI NESTOR",
       "candidacy_ids": [
         "ee:candidacy:a5d14d80-5cef-4e1b-83ed-9043a9f8b352"
       ]
     },
     "eb252510-f3a5-49a4-abf7-80506f526001": {
+      "name": "MARIS JÕGEVA",
       "candidacy_ids": [
         "ee:candidacy:2b803bdc-aa92-4948-8602-935f09dbee94"
       ]
     },
     "513ed6bb-a63a-4980-bcb6-4487fbccdda2": {
+      "name": "ANGELA SIINOR",
       "candidacy_ids": [
         "ee:candidacy:a0bf70b6-2bfa-4adc-ae00-1ab5f9c7570a"
       ]
     },
     "6a4fec06-9275-41ae-8d14-b8159cb8d7b5": {
+      "name": "MARGE KANNA",
       "candidacy_ids": [
         "ee:candidacy:18c77d04-0ddb-408b-bf1c-88c16d000b62"
       ]
     },
     "be926959-a960-43fa-b0f0-17fa82c7a7f7": {
+      "name": "HEIKI HANSO",
       "candidacy_ids": [
         "ee:candidacy:acb54e7f-53ba-4933-affd-a8fd911d7846"
       ]
     },
     "0bcbc81b-fd71-4fdf-b523-9a06f518d4de": {
+      "name": "MAIDO NÕLVAK",
       "candidacy_ids": [
         "ee:candidacy:a33de9ec-8ae8-475c-8a28-e0e37ebed0da"
       ]
     },
     "7ae7de26-491b-442a-b0d5-2d238f6f7bdb": {
+      "name": "KAIRIT PIHLAK",
       "candidacy_ids": [
         "ee:candidacy:e59ded9f-bdf3-42f6-bd2d-f8ef836a57be"
       ]
     },
     "a1a0e18f-3309-4e1a-827b-90d252e780bb": {
+      "name": "LAILA TALUNIK",
       "candidacy_ids": [
         "ee:candidacy:9e6bc58f-7e83-4002-a2da-8a4cc48c151d"
       ]
     },
     "1c3ef1da-212f-435b-9607-217c1b8ea532": {
+      "name": "EERIK LUMISTE",
       "candidacy_ids": [
         "ee:candidacy:28dfdc8c-7a2f-4221-8e25-14796522d42f"
       ]
     },
     "dba46661-8dbd-4295-b96b-92c8d7489b61": {
+      "name": "RAIDO PARVE",
       "candidacy_ids": [
         "ee:candidacy:291c9c6f-5164-4137-a0b1-7d99f36a70be"
       ]
     },
     "2413b516-0120-4cde-9662-75ff69724d21": {
+      "name": "MADIS JOOSEP TOOMEL",
       "candidacy_ids": [
         "ee:candidacy:886fda3b-b498-4e24-b0e6-e8af4e309adc"
       ]
     },
     "0c899f91-0f95-40f9-822b-a2f089a043eb": {
+      "name": "VELVO VÄLI",
       "candidacy_ids": [
         "ee:candidacy:5ef4921e-99fa-41ea-b68c-9ed1935d8da9"
       ]
     },
     "780f99a2-34b3-4f85-8b87-1f8e22d4f76b": {
+      "name": "PIRET HARTMAN",
       "candidacy_ids": [
         "ee:candidacy:f2ca1b59-db9d-40d5-ba08-acb4a18e0779"
       ]
     },
     "1b75e0eb-925e-468e-9640-0593e54096dd": {
+      "name": "EDUARD ODINETS",
       "candidacy_ids": [
         "ee:candidacy:40e71864-a13a-463c-95ff-8dd41e1b4c61"
       ]
     },
     "7ec736fc-4da8-4799-a09a-3e0da8d73751": {
+      "name": "ANTS KUTTI",
       "candidacy_ids": [
         "ee:candidacy:b6d92780-f560-4999-a708-bf9e09974ac2"
       ]
     },
     "83719b54-bc96-4665-ac1e-8a38d89a5db7": {
+      "name": "ETTI KAGAROV",
       "candidacy_ids": [
         "ee:candidacy:b22ac4c2-3bc5-4f99-8bd2-49680030faaa"
       ]
     },
     "43072147-21d3-4432-8140-e6ae93aea0ef": {
+      "name": "OLEG KUZNETSOV",
       "candidacy_ids": [
         "ee:candidacy:6e04f667-2c69-4dd3-a6a7-17aa42d13107"
       ]
     },
     "db63b9c6-e94c-409c-b15b-ac03bd03f2a6": {
+      "name": "ANNE UTTENDORF",
       "candidacy_ids": [
         "ee:candidacy:2da5bb6f-f299-4973-8a69-b9e8027d6c22"
       ]
     },
     "4301dadc-c3ca-47c5-b3f8-2da3fdd100de": {
+      "name": "AILI ILVES",
       "candidacy_ids": [
         "ee:candidacy:f4b13a91-36bc-4ca3-96a4-0a212232b92b"
       ]
     },
     "05940fb7-d6d4-4944-b377-3abb8ab5ab31": {
+      "name": "MARK GERASSIMENKO",
       "candidacy_ids": [
         "ee:candidacy:bcf9be9d-5703-464b-aca4-afd6ae1b9b29"
       ]
     },
     "0eb82560-e481-4716-8328-c42b676f41da": {
+      "name": "LAURI LÄÄNEMETS",
       "candidacy_ids": [
         "ee:candidacy:a530e3fb-5edb-4680-9937-357852d43025"
       ]
     },
     "7cc12572-1f48-417e-baaf-0351a38ffcee": {
+      "name": "HELMEN KÜTT",
       "candidacy_ids": [
         "ee:candidacy:8cf36108-eb54-4d7a-8f89-eaba84751d5a"
       ]
     },
     "d85cd491-b2d6-49b6-8933-6b5057b9b43f": {
+      "name": "EIMAR VELDRE",
       "candidacy_ids": [
         "ee:candidacy:97fe6e0a-407b-4eb9-aa3b-64ffb599fbf0"
       ]
     },
     "18154b4b-dcb9-4632-b393-0fb4a6f9ab67": {
+      "name": "KRIS SÜLD",
       "candidacy_ids": [
         "ee:candidacy:cdb0ed38-f1db-4d2f-80d4-2f668bbd4085"
       ]
     },
     "2d43c272-558c-4f2c-88d9-349135a4d0a3": {
+      "name": "TENE METSMA",
       "candidacy_ids": [
         "ee:candidacy:060754e9-536e-4f1c-945d-d6efa51dd100"
       ]
     },
     "07e023b6-5fa6-44c2-a5a6-12a0a3afd9d3": {
+      "name": "MART SALUMÄE",
       "candidacy_ids": [
         "ee:candidacy:cc15f772-dbab-43a6-b8c0-c21d6162bc65"
       ]
     },
     "e948f6d2-0741-45f3-adbc-2388d468b7f0": {
+      "name": "BIRGIT SITSKA",
       "candidacy_ids": [
         "ee:candidacy:5e7bdf60-73fa-496e-8141-aef1ec0bd199"
       ]
     },
     "ef4d3ad8-c4e8-4533-abe0-60fbadef2f6b": {
+      "name": "KATI NÕLVAK",
       "candidacy_ids": [
         "ee:candidacy:4d9b2cd9-fd36-442a-9c8c-349759bea980"
       ]
     },
     "c548c523-6ada-4be6-b5ba-869cba021530": {
+      "name": "TONIO TAMRA",
       "candidacy_ids": [
         "ee:candidacy:2a617ad8-fbb0-4e3a-8576-e3853e5e173e"
       ]
     },
     "33a056a7-d7d6-4c4d-869e-71d20435e271": {
+      "name": "KAJAR LEMBER",
       "candidacy_ids": [
         "ee:candidacy:fce4243e-3f3d-47da-9642-876a7a8f2c6c"
       ]
     },
     "a6832da9-f640-4118-8b6b-23ab7055a71d": {
+      "name": "PRIIT LOMP",
       "candidacy_ids": [
         "ee:candidacy:cc9aee5f-bfff-4668-adca-841a9c228e49"
       ]
     },
     "230efe58-2d53-40bb-91de-05c6644a2b62": {
+      "name": "ASSO NETTAN",
       "candidacy_ids": [
         "ee:candidacy:ddfb683b-6ad2-4577-8c5c-669f7392026b"
       ]
     },
     "e7e3748b-3220-4980-9525-93e2766a8fba": {
+      "name": "MARIKA SAAR",
       "candidacy_ids": [
         "ee:candidacy:1e07a8b4-6efb-42bd-a1a1-1b2f2f6f5bca"
       ]
     },
     "5e079d2b-9c7f-4a9c-a489-6dc59a9e5c63": {
+      "name": "LIIS ROSIN",
       "candidacy_ids": [
         "ee:candidacy:dc2eb28a-363e-43e9-b05f-c87f943ff05d"
       ]
     },
     "4787b34c-7170-4978-a03a-179f5f927ae5": {
+      "name": "MAIRE PÜSS",
       "candidacy_ids": [
         "ee:candidacy:1dac2c57-6d0c-4de7-b540-bd7615eaccc6"
       ]
     },
     "f497e67e-3108-4ff8-b6a2-b9a4e3e156d2": {
+      "name": "HANNES SOOSAAR",
       "candidacy_ids": [
         "ee:candidacy:43e9e2ee-c1b4-4a2c-99ba-407b6070aca4"
       ]
     },
     "eed2c5f2-32c1-4bc1-9926-f5db33a8aea7": {
+      "name": "MAANO KOEMETS",
       "candidacy_ids": [
         "ee:candidacy:5dff51bf-1c3e-446c-8cf9-8fabc1c98b62"
       ]
     },
     "ae802d7d-386a-4bde-88c9-be50656ba7a7": {
+      "name": "JARNO LAUR",
       "candidacy_ids": [
         "ee:candidacy:35116932-1806-4d05-bb67-2e86ced9d6fe"
       ]
     },
     "5f53395c-1f8e-4c17-a728-91345fffc425": {
+      "name": "KRISTA ARU",
       "candidacy_ids": [
         "ee:candidacy:e0f9ea1b-39e1-4724-a8dd-706aab2fa68b"
       ]
     },
     "455e270b-60c6-4ac1-b647-774c25a9adc5": {
+      "name": "HELJO PIKHOF",
       "candidacy_ids": [
         "ee:candidacy:dab8c228-0d64-45fd-81f7-10a8791bbe31"
       ]
     },
     "039c7d53-ecc4-4715-9833-db7e381984c4": {
+      "name": "TOOMAS JÜRGENSTEIN",
       "candidacy_ids": [
         "ee:candidacy:fd440929-2828-4af5-bd1c-98bb979b9d3e"
       ]
     },
     "75e78f79-a1bb-494f-8f87-11efd2777182": {
+      "name": "KADRI LEETMAA",
       "candidacy_ids": [
         "ee:candidacy:8d490b81-132c-47e9-9c23-7b9b38a3cf37"
       ]
     },
     "2c4bf712-9a07-4c61-b2df-b6a17c460e83": {
+      "name": "LEMMIT KAPLINSKI",
       "candidacy_ids": [
         "ee:candidacy:57a6fe92-2db7-4d28-bdcb-ab049ca47364"
       ]
     },
     "c1d453ed-c7ef-43fa-93d4-36a0b0b27d11": {
+      "name": "JOANNA HOFFMANN",
       "candidacy_ids": [
         "ee:candidacy:b3247f49-5b79-4513-acca-f884f531dda1"
       ]
     },
     "2d4b54ba-2399-4ffb-9a26-97044e4b8d05": {
+      "name": "KARL PÜTSEPP",
       "candidacy_ids": [
         "ee:candidacy:2ed2e2f3-678e-43df-b956-ae07fe2dcc0d"
       ]
     },
     "cf55efd2-0ba4-4608-b94f-c853e0428dd2": {
+      "name": "ANTS JOHANSON",
       "candidacy_ids": [
         "ee:candidacy:bf60abff-e429-4cae-bc55-caa5d9d8fe46"
       ]
     },
     "06389a0a-2dee-493f-bc42-40dc6be9bd5c": {
+      "name": "MART HIOB",
       "candidacy_ids": [
         "ee:candidacy:c5d52309-81f1-4506-91c3-6b56424fe84f"
       ]
     },
     "53ba81fc-5cf2-41c1-b3a4-c2713bfbf157": {
+      "name": "EVELIIS PADAR",
       "candidacy_ids": [
         "ee:candidacy:06459120-c310-491f-a750-ac4dcba29fb6"
       ]
     },
     "c5de09c5-add3-4252-a309-97c5ec274195": {
+      "name": "IVARI PADAR",
       "candidacy_ids": [
         "ee:candidacy:088392d3-8540-4cfe-874e-5cc535daa0e9"
       ]
     },
     "1d763440-5fa0-4056-9e61-c33291ff67eb": {
+      "name": "ANTI ALLAS",
       "candidacy_ids": [
         "ee:candidacy:b98f109f-45aa-4a33-9796-f1c029a78124"
       ]
     },
     "4bb0c4d3-684f-4937-8a0e-281bfe0875fc": {
+      "name": "SIRJE TOBRELUTS",
       "candidacy_ids": [
         "ee:candidacy:0c2a35f9-d43e-4a20-831e-16f8cb74ef9a"
       ]
     },
     "a28037ec-9fd4-47ab-bd88-be75add41c98": {
+      "name": "KARL KIRT",
       "candidacy_ids": [
         "ee:candidacy:fc653757-5d0e-4857-8fc3-61dba0b8283c"
       ]
     },
     "74730c2d-2542-4be6-ba40-0d6413a1d9e1": {
+      "name": "KATRE KIKKAS",
       "candidacy_ids": [
         "ee:candidacy:291c6535-0421-4803-99d9-761f695fcd12"
       ]
     },
     "b4aac7af-5926-412d-a331-4be412c61dd9": {
+      "name": "RAUL KUDRE",
       "candidacy_ids": [
         "ee:candidacy:3e1f91e1-c974-4576-9e2a-d771f912e356"
       ]
     },
     "42df2cf6-ab92-40f0-a714-e3e232aac45e": {
+      "name": "MARIS NEENO",
       "candidacy_ids": [
         "ee:candidacy:620f136f-26e9-4305-a413-7ddc5b079d51"
       ]
     },
     "9a60e85a-5fc5-44d5-8e05-d963c1f58148": {
+      "name": "TOOMAS SARAPUU",
       "candidacy_ids": [
         "ee:candidacy:72f6e7b6-a2da-4615-974b-e9c64e86ffcd"
       ]
     },
     "74b99b71-b04d-4e3d-b475-792497a39812": {
+      "name": "JANA MOROZOV",
       "candidacy_ids": [
         "ee:candidacy:bfeb0031-b7d4-416b-b3b9-f6a81055bd1b"
       ]
     },
     "fb1c5bb5-61e6-4d5c-a18c-185bf6eb451c": {
+      "name": "INARA LUIGAS",
       "candidacy_ids": [
         "ee:candidacy:adbeb5ef-1858-47b2-ac84-f388a7374be8"
       ]
     },
     "9b69aa7e-8ad0-4577-8393-0d6497ff0301": {
+      "name": "PEEP PETERSON",
       "candidacy_ids": [
         "ee:candidacy:81c90008-c8ca-4da6-8688-4647847ce9a2"
       ]
     },
     "ceab6073-9f69-4ca0-a7fb-a2edfbee50fb": {
+      "name": "GERDA KULLI-KORDEMETS",
       "candidacy_ids": [
         "ee:candidacy:778fe883-4954-48ff-85c5-08650e930d9c"
       ]
     },
     "2b07dd98-47e2-4e93-bc6d-5a6fae5b58a3": {
+      "name": "SILVER TAMBUR",
       "candidacy_ids": [
         "ee:candidacy:8e7bf641-db1b-4dfd-af8b-01de20da70c5"
       ]
     },
     "c9871b93-276e-41c6-9b96-da50bb9fa98e": {
+      "name": "MADIS VESKIMÄGI",
       "candidacy_ids": [
         "ee:candidacy:1a564b21-d459-46c3-a785-bb10d3ea4a3c"
       ]
     },
     "f4adaefd-2e2c-4f9f-b1fc-fab9e23b2b3c": {
+      "name": "KRISTJAN KAUNISSAARE",
       "candidacy_ids": [
         "ee:candidacy:8b668abe-6298-4484-8b74-5b31f94b6036"
       ]
     },
     "eb8232a7-079d-4cc5-96bd-d914938bda06": {
+      "name": "EHA RISTIMETS",
       "candidacy_ids": [
         "ee:candidacy:fb2468f2-06af-46e1-9336-c18a6de9d02c"
       ]
     },
     "a6403633-aa71-4beb-a164-a789905cffc2": {
+      "name": "REIN KONTUS",
       "candidacy_ids": [
         "ee:candidacy:9e302e17-d053-452f-8161-d16c5a0f52c6"
       ]
     },
     "3e59e1c9-9748-4d59-b564-dbfe7920d8f3": {
+      "name": "MARK SOOSAAR",
       "candidacy_ids": [
         "ee:candidacy:0dc8b722-cd68-4208-b81f-6dea75811de2"
       ]
     },
     "66a359df-bb8e-4534-9854-2040f60b17e1": {
+      "name": "JANA RISTIMETS",
       "candidacy_ids": [
         "ee:candidacy:3aae16bd-772e-4d6d-8b1d-395693cf8f24"
       ]
     },
     "47a8f1f8-755b-49a3-9392-b4e615223d7a": {
+      "name": "URMAS REITELMANN",
       "candidacy_ids": [
         "ee:candidacy:d35b1f80-8ff9-46b7-8a44-9074f848cb67"
       ]
     },
     "5fe1894e-47f1-45e9-83df-634f4b9ae0d5": {
+      "name": "VARRO VOOGLAID",
       "candidacy_ids": [
         "ee:candidacy:9e50f986-c284-403f-8568-fdc577dde6ed"
       ]
     },
     "c0cf1499-9f1a-439c-8d73-2a8b62d05b85": {
+      "name": "URMAS ESPENBERG",
       "candidacy_ids": [
         "ee:candidacy:94f375e5-48a4-4426-9cb9-5984c4beaf46"
       ]
     },
     "c0238981-4b1f-4302-8f71-2a5818ecd90e": {
+      "name": "TOIVO TASA",
       "candidacy_ids": [
         "ee:candidacy:fa497045-7e15-4a96-96c9-7ca10614bd8b"
       ]
     },
     "d969166a-a12d-4fb4-aaa5-adbfc2895c9c": {
+      "name": "ANTS MILLER",
       "candidacy_ids": [
         "ee:candidacy:17062696-de5f-45c1-8d1f-19ef4cbffd10"
       ]
     },
     "979025cb-673c-498a-8163-1277d65a1c57": {
+      "name": "ELVIS BRAUER",
       "candidacy_ids": [
         "ee:candidacy:0a0337e8-9804-44a7-9fa4-cc04db9c782d"
       ]
     },
     "c9aa13c4-ca32-40cd-8bdc-e15bf8089e16": {
+      "name": "TIIU POHL",
       "candidacy_ids": [
         "ee:candidacy:e017d920-7c4f-4d88-bb1d-86abf6c4597f"
       ]
     },
     "4e1585fe-6cda-479d-95cd-4a300fe813df": {
+      "name": "KULDAR KESKÜLA",
       "candidacy_ids": [
         "ee:candidacy:23b387d4-a435-4356-865e-271b8eb3b1ec"
       ]
     },
     "1a5978d1-ab41-400c-af07-d8e90fc88a83": {
+      "name": "ANDRES RAID",
       "candidacy_ids": [
         "ee:candidacy:cd96bd12-445b-481d-b9dd-0932f83a5ec2"
       ]
     },
     "43f10e70-469e-42e7-b621-e8c912e5adad": {
+      "name": "ARGO LUUDE",
       "candidacy_ids": [
         "ee:candidacy:5612b3fa-b809-4b3e-b25e-a929c6ce0927"
       ]
     },
     "1646c19b-d321-4d30-b777-26fa3535bf6f": {
+      "name": "RIHO RAUSMA",
       "candidacy_ids": [
         "ee:candidacy:96ef6cab-69f6-44fb-bb1a-22bc64cfeb61"
       ]
     },
     "f5b4dd8c-cda0-4cf5-b4ae-16dd72fb2502": {
+      "name": "AARE RÜÜTEL",
       "candidacy_ids": [
         "ee:candidacy:757c1b54-9cc0-49e2-9609-941cb8f603b4"
       ]
     },
     "5e3261bd-19e3-4353-a251-923c4dc6e51a": {
+      "name": "LEO KUNNAS",
       "candidacy_ids": [
         "ee:candidacy:5adfeeff-846e-41fc-bae0-c49a462c5346"
       ]
     },
     "0103b8dc-a80d-4872-9bfb-66cee53a9bb4": {
+      "name": "EEVA HELME",
       "candidacy_ids": [
         "ee:candidacy:f5f2e02c-b773-460d-8de3-01fd58a5901e"
       ]
     },
     "ccba9163-188a-41d4-b0a6-cdfd3c5793be": {
+      "name": "MAIT TALU",
       "candidacy_ids": [
         "ee:candidacy:805e7fa8-d5a1-4028-b487-651438f2179c"
       ]
     },
     "63f40417-56a7-490f-8e94-aa4d06296b28": {
+      "name": "IVAN MAKAROV",
       "candidacy_ids": [
         "ee:candidacy:1dd35ef9-c77c-41f8-a72c-e0eb9e959c5e"
       ]
     },
     "00a343da-7a04-427e-8390-84edf11860b6": {
+      "name": "AAT PURJE",
       "candidacy_ids": [
         "ee:candidacy:c7b8ab48-4b7b-43c2-9136-5416f7327118"
       ]
     },
     "28fd9ad9-4240-4d33-8364-2bf7beff4a64": {
+      "name": "HARRI KINGO",
       "candidacy_ids": [
         "ee:candidacy:291ea941-60b4-4fa6-8d73-da92f5a99caa"
       ]
     },
     "c680c0a5-b3c8-404d-b8c8-1bab2b8ce411": {
+      "name": "ENO LEIES",
       "candidacy_ids": [
         "ee:candidacy:46e43a43-2a6d-4ba3-8635-1fe9db5a85b1"
       ]
     },
     "03029bcf-417b-4e79-ae66-ad7a9d4d00c3": {
+      "name": "RAUL ÖPIK",
       "candidacy_ids": [
         "ee:candidacy:c677c620-6774-4399-a783-5d126cd3d5ce"
       ]
     },
     "98b6ec65-3418-4132-9471-11a125f62480": {
+      "name": "PRIIT WILLBACH",
       "candidacy_ids": [
         "ee:candidacy:94245a4a-152e-45f2-ab32-49c46562e3af"
       ]
     },
     "cdff90d9-66d1-4d55-96f2-638c6d76a594": {
+      "name": "RIHO NÜÜD",
       "candidacy_ids": [
         "ee:candidacy:b78bb74c-ffc8-471b-bda3-6e72286aad02"
       ]
     },
     "f961f498-e53c-49be-8f09-d6192c7e6293": {
+      "name": "KARL OLAF RÄÄK",
       "candidacy_ids": [
         "ee:candidacy:4c43872f-3937-4a99-b10d-ab323d391a59"
       ]
     },
     "b9799345-18a9-4027-97ab-81ec9f2eb8ac": {
+      "name": "PIRET KOLLO",
       "candidacy_ids": [
         "ee:candidacy:6c74f94f-98cd-465f-85e0-e953f47016be"
       ]
     },
     "e46334ff-a792-433b-9d1d-7a01e3c6625e": {
+      "name": "INDREK MELDER",
       "candidacy_ids": [
         "ee:candidacy:6b57be31-84f6-4425-9641-2e1f9d1252ac"
       ]
     },
     "32dad8c8-c845-43ed-9616-0a61ae3227e0": {
+      "name": "TIIA ARENBERG",
       "candidacy_ids": [
         "ee:candidacy:1563015f-cc35-4d5e-b77c-1c01220c2b29"
       ]
     },
     "69a62af9-9518-49f0-9a75-b8ed8848def8": {
+      "name": "VALDO TÕNISSOO",
       "candidacy_ids": [
         "ee:candidacy:466a5508-1d63-4f5a-b2fd-49ff1dc11669"
       ]
     },
     "93e5d898-109a-47a1-bd6a-ac8d91d84ccf": {
+      "name": "MARTIN HELME",
       "candidacy_ids": [
         "ee:candidacy:475ae3d0-4807-4ded-8aa2-6f9a4af938ab"
       ]
     },
     "5a03f706-0392-4ff4-bcc5-087e9b5c6af4": {
+      "name": "MARKUS JÄRVI",
       "candidacy_ids": [
         "ee:candidacy:b08324fe-a772-4937-b93c-addfb0d16c52"
       ]
     },
     "48bb0374-895f-41bd-9f24-0b61dc51a1cb": {
+      "name": "KADRI VILBA",
       "candidacy_ids": [
         "ee:candidacy:8cc6f2c5-496c-4034-8737-f22f6e9316ec"
       ]
     },
     "83316d55-6ea2-4b6f-a068-e20125e2db9b": {
+      "name": "MART KALLAS",
       "candidacy_ids": [
         "ee:candidacy:443ce56c-76bb-4ad9-b6fc-a9cd73a97532"
       ]
     },
     "0669b502-1ee7-4a64-bfe9-cf942235bd8f": {
+      "name": "RAIVO PÕHJAKIVI",
       "candidacy_ids": [
         "ee:candidacy:032f6cfa-3ec2-44e5-9da9-0a3d34a296f7"
       ]
     },
     "eb48f866-585a-4d53-b519-282eef394890": {
+      "name": "MEEME LUKS",
       "candidacy_ids": [
         "ee:candidacy:e4071bb7-4180-443a-b8d8-307159a916ac"
       ]
     },
     "9629e711-276e-4632-b30c-272ffc6b499c": {
+      "name": "EVE PÄRNASTE",
       "candidacy_ids": [
         "ee:candidacy:76a5ccf3-18f3-4270-a214-81f42299e0d7"
       ]
     },
     "374dfa02-cdc1-4ef4-bed8-ae6e373d8a71": {
+      "name": "MIKE CALAMUS",
       "candidacy_ids": [
         "ee:candidacy:414f8b69-1b95-4ad0-a353-ec31c189e507"
       ]
     },
     "e9437372-b9ce-409c-8749-bdeb997b0431": {
+      "name": "TAAVI PÄRTEL",
       "candidacy_ids": [
         "ee:candidacy:e5d94c2e-b7f8-4f07-b54c-a100cdb04229"
       ]
     },
     "e3a412d5-fc1e-43d8-860e-ea8b129700a0": {
+      "name": "JAKO KULL",
       "candidacy_ids": [
         "ee:candidacy:1e9e0792-0085-4384-a86b-ec640468eef5"
       ]
     },
     "4a518d3b-6770-4fe7-a29b-ef5a4b176443": {
+      "name": "HENN PÕLLUAAS",
       "candidacy_ids": [
         "ee:candidacy:f1d12da5-0e97-4a42-99c2-038b20a75692"
       ]
     },
     "be20fd1b-737b-4f29-9409-94002603ca5b": {
+      "name": "SIIM POHLAK",
       "candidacy_ids": [
         "ee:candidacy:82c14195-0cf8-444a-aea5-180f1907c429"
       ]
     },
     "73077455-5df8-4669-ad67-08c9a625e6ba": {
+      "name": "RENE KOKK",
       "candidacy_ids": [
         "ee:candidacy:d8fca44c-e9ab-405f-9ee6-81990a66128b"
       ]
     },
     "7d866666-6f25-4858-9529-3ed15785ac7a": {
+      "name": "KAI RIMMEL",
       "candidacy_ids": [
         "ee:candidacy:9339b9d5-460a-4e47-a24f-31f6f797bbd7"
       ]
     },
     "a92285a0-1c39-48e3-a0c5-9e6de6100b40": {
+      "name": "RUDOLF JEESER",
       "candidacy_ids": [
         "ee:candidacy:bf3ba9f3-1c9d-4e6a-82e3-f443cf97beda"
       ]
     },
     "cb2228b0-a113-4c03-98fb-753db66e19cb": {
+      "name": "PAUL PUUSTUSMAA",
       "candidacy_ids": [
         "ee:candidacy:285657c2-2080-498e-8f4e-6f18eac966eb"
       ]
     },
     "62a8f1c1-e746-4b81-bfef-6a2f93d0e658": {
+      "name": "HASSO UUETOA",
       "candidacy_ids": [
         "ee:candidacy:6e43de9e-c962-4158-82f1-f985cff6a1d3"
       ]
     },
     "2b0c6d13-a6bd-45f0-a47d-7c4115143662": {
+      "name": "RAUL SIEM",
       "candidacy_ids": [
         "ee:candidacy:1942a55a-f186-4928-8a21-d452511ac458"
       ]
     },
     "1caf74c0-32e3-4253-aea5-d318511835d6": {
+      "name": "KRISTEL MENNING",
       "candidacy_ids": [
         "ee:candidacy:ecb10fd8-d510-41bf-91fc-7c8e0c0734cc"
       ]
     },
     "06926605-1853-498b-8857-c469a6378cf7": {
+      "name": "JAANUS HÄRMS",
       "candidacy_ids": [
         "ee:candidacy:238da365-d722-408d-8e97-710539157ad4"
       ]
     },
     "ffc732d7-af76-45fa-9c1a-47b300854c6f": {
+      "name": "MERLIIN GRAUBERG-RIISENBERG",
       "candidacy_ids": [
         "ee:candidacy:ca351480-6830-4996-b033-f86405e6450c"
       ]
     },
     "aacbf80e-8d23-46b7-b0b7-f8f9af92c5ae": {
+      "name": "MATTI SILLA",
       "candidacy_ids": [
         "ee:candidacy:b4838697-6c05-42d6-8833-fafafaf8118d"
       ]
     },
     "eb89d093-7e78-4d21-9b35-f5f1bd8dc9ba": {
+      "name": "MAIT JÄRVIK",
       "candidacy_ids": [
         "ee:candidacy:b2253e61-78de-4ed4-bf9b-21a91177171f"
       ]
     },
     "0961afb5-05c8-4e9d-94c8-3b71d7d60d61": {
+      "name": "RANNO POOL",
       "candidacy_ids": [
         "ee:candidacy:06cf35d6-711d-470d-ab31-3fdb62ad5e88"
       ]
     },
     "2adb1b67-7698-4ab4-876a-a1533f2cc28e": {
+      "name": "LEO KUNMAN",
       "candidacy_ids": [
         "ee:candidacy:bba48d10-8509-40c3-ba64-4f1b81d020dc"
       ]
     },
     "b34e7b3b-4ec5-4a82-965d-6d0ca2531688": {
+      "name": "HEINO MÄRKS",
       "candidacy_ids": [
         "ee:candidacy:e1fb1f11-353b-4772-9692-472aafbb31c0"
       ]
     },
     "a5a9b6bd-dfb9-45df-b692-0536cebe6601": {
+      "name": "KAUPO MÄNNISTE",
       "candidacy_ids": [
         "ee:candidacy:cbdfd8a6-d7f8-48ab-b6cf-0841129a4f1d"
       ]
     },
     "2bef8001-ec00-4708-94bb-057f8c07ea85": {
+      "name": "PEETER KRALL",
       "candidacy_ids": [
         "ee:candidacy:73cfb12b-bc84-4511-af25-588a379ff64b"
       ]
     },
     "cf5b9299-927b-437a-a570-6fd49595c04f": {
+      "name": "HELLE-MOONIKA HELME",
       "candidacy_ids": [
         "ee:candidacy:403f2896-b0b7-4710-ab25-87d5ad78c546"
       ]
     },
     "4501362c-60c9-4e8c-9168-3746fcbb2838": {
+      "name": "DANIEL MEREÄÄR",
       "candidacy_ids": [
         "ee:candidacy:e66de2b8-68da-4dc6-b4cb-27ea6d622be8"
       ]
     },
     "79a17ae1-56d0-4c1e-94a9-c08e94388f58": {
+      "name": "KRISTJAN MOORA",
       "candidacy_ids": [
         "ee:candidacy:b9ee364d-a248-4578-bf38-c7cdb068dadc"
       ]
     },
     "59af1d46-18c8-4cd4-b254-94aa5ed83338": {
+      "name": "HARDI REHKALT",
       "candidacy_ids": [
         "ee:candidacy:49c2a987-3859-4f10-a352-c34738f0182d"
       ]
     },
     "49778efd-8425-4567-92e1-20027918282f": {
+      "name": "PALLE KÕLAR",
       "candidacy_ids": [
         "ee:candidacy:304e0e97-75d8-4398-8898-f92f56b30a92"
       ]
     },
     "708d849d-af1a-42a4-894c-89197b46dd02": {
+      "name": "MARTIN JUDANOV",
       "candidacy_ids": [
         "ee:candidacy:5c288783-8090-4531-a1bd-df516a8ad68e"
       ]
     },
     "f07360d0-cb38-4b84-8430-4d67b4442114": {
+      "name": "ROLAND MERE",
       "candidacy_ids": [
         "ee:candidacy:9124dfd4-5582-4cd9-ae74-7ed0ada0a691"
       ]
     },
     "7926015c-2c01-465c-a50f-33954f2b80bc": {
+      "name": "JAEN TEÄR",
       "candidacy_ids": [
         "ee:candidacy:5554c07c-801c-4e64-b49c-85fcb97fd49f"
       ]
     },
     "45cb2f0b-d728-4295-a77b-6e61739a7706": {
+      "name": "ANTI POOLAMETS",
       "candidacy_ids": [
         "ee:candidacy:796ce265-82a8-4b34-a3e7-fd5edea695a5"
       ]
     },
     "b935949e-c81c-4d36-b7e4-eca10724a4d8": {
+      "name": "MARTI KUUSIK",
       "candidacy_ids": [
         "ee:candidacy:a60a1a46-9ee5-4cda-8c77-91eb214daae4"
       ]
     },
     "7d325e15-04a0-4167-a4a5-772353de24c9": {
+      "name": "AARNE MÄE",
       "candidacy_ids": [
         "ee:candidacy:478bcf69-5d68-4c04-a2a1-0f7f933c5efc"
       ]
     },
     "0165ffe9-d3c9-44d1-8a41-92a5b032a0e9": {
+      "name": "EVELIN POOLAMETS",
       "candidacy_ids": [
         "ee:candidacy:833de5ff-c2ce-4d5e-a244-37ec5419995f"
       ]
     },
     "81b7195b-f3db-4c06-b5c5-3783be065450": {
+      "name": "VALDO HELMELAID",
       "candidacy_ids": [
         "ee:candidacy:52c0e8e0-064b-437a-85b5-a2044d335d9c"
       ]
     },
     "9da927cf-e13e-40ed-9795-600706efea88": {
+      "name": "ANDERO PÕLLU",
       "candidacy_ids": [
         "ee:candidacy:711f200a-b362-4033-97a5-00b10b58a3b4"
       ]
     },
     "42e5d8d8-009f-4bbb-844d-7e9c2c01691c": {
+      "name": "LEO BERGSTRÖM",
       "candidacy_ids": [
         "ee:candidacy:d711217e-87e7-4aac-aeb2-e2fb21b6b4b7"
       ]
     },
     "5fe21383-700e-4802-952e-1890b4c09256": {
+      "name": "ARVO ALLER",
       "candidacy_ids": [
         "ee:candidacy:72429d76-b674-4b84-b9f8-8deb7c6282ee"
       ]
     },
     "99ade9d6-e59c-45bb-b111-f89d82d2758a": {
+      "name": "RIHO BREIVEL",
       "candidacy_ids": [
         "ee:candidacy:0781edea-5000-43d9-a017-f16c36bddfc4"
       ]
     },
     "ec262a8f-5397-4b33-beb9-77f0745bfa9f": {
+      "name": "ANDRUS TOSS",
       "candidacy_ids": [
         "ee:candidacy:a04a45bc-bf33-4b98-93d8-e6f033678df2"
       ]
     },
     "e159676d-ae19-4518-811b-0f28dc04ef24": {
+      "name": "ANTS LIIMETS",
       "candidacy_ids": [
         "ee:candidacy:c4813e7a-7d6d-4769-9013-1bce061b8258"
       ]
     },
     "112ae0c6-d297-45f0-ab27-1787d970b7de": {
+      "name": "ALEKSANDR ANDREJEV",
       "candidacy_ids": [
         "ee:candidacy:45e1729f-52c8-4f2f-b76c-03f0b4abf93a"
       ]
     },
     "1d43da3c-da41-403f-8078-9a6aa6b8cd87": {
+      "name": "RAINER ASUKÜLA",
       "candidacy_ids": [
         "ee:candidacy:475e67e7-63a1-49a8-bbf9-3c13e88a501f"
       ]
     },
     "cce42b69-bcab-4cc0-854e-c86b9e030141": {
+      "name": "PRIIT KAMA",
       "candidacy_ids": [
         "ee:candidacy:e6b89dd6-b263-4ea5-a657-14677ee2af13"
       ]
     },
     "d4383d92-5187-4ce7-929f-1b5e3fddf54e": {
+      "name": "LEANA KRUUSE",
       "candidacy_ids": [
         "ee:candidacy:6a7c04ac-2b76-4599-91ad-4546da97c214"
       ]
     },
     "32e12f33-7cab-459d-8106-3b298fa5fbff": {
+      "name": "JAAK MADISON",
       "candidacy_ids": [
         "ee:candidacy:bdfea15b-6630-403d-87e7-d79d601d115b"
       ]
     },
     "f67ba8ed-93ba-40b7-ae87-1c7ffb28ad7d": {
+      "name": "KALLE GRÜNTHAL",
       "candidacy_ids": [
         "ee:candidacy:33c97ada-8f5b-4a4e-a1fc-8c4e33d5a561"
       ]
     },
     "0340b79a-78fd-4e79-afd5-32e6ab5544d6": {
+      "name": "ELAR NIGLAS",
       "candidacy_ids": [
         "ee:candidacy:3f82d7ff-2565-4d92-b427-a02c50de0617"
       ]
     },
     "e3fa8659-a84e-419e-85ed-87e73247d620": {
+      "name": "REIN SUURKASK",
       "candidacy_ids": [
         "ee:candidacy:01b4329a-b93b-414b-bb11-f6ce44be0f6b"
       ]
     },
     "2b7b5bf5-c205-4f18-a764-47e24f67cc24": {
+      "name": "VALMAR HAAVA",
       "candidacy_ids": [
         "ee:candidacy:ddb8b535-554c-47b1-9bc4-7df2393fee8c"
       ]
     },
     "043d11d4-b76c-42eb-868d-8a1092abf84f": {
+      "name": "TARMO HINTS",
       "candidacy_ids": [
         "ee:candidacy:922563c3-c2a6-4466-8def-7faa2944676d"
       ]
     },
     "91452f11-1983-4982-a163-50e99f1644fd": {
+      "name": "PRIIT PÕDER",
       "candidacy_ids": [
         "ee:candidacy:76ffc178-0dc6-4eb0-82dc-37dc035ca4cc"
       ]
     },
     "765cc7ef-6e7c-4298-aa6e-8d95b3ae009c": {
+      "name": "MART JÄRVIK",
       "candidacy_ids": [
         "ee:candidacy:72e470e5-86e8-4380-9f71-779eca85ce32"
       ]
     },
     "97d7cb8a-0391-4375-958f-334e9157701c": {
+      "name": "ANNIKA VEIDENBERG",
       "candidacy_ids": [
         "ee:candidacy:46a8d087-7d48-4c32-a057-ba700630ed8e"
       ]
     },
     "5891f66e-5b57-4f8d-a1b3-34bfe1c7045d": {
+      "name": "KERT KINGO",
       "candidacy_ids": [
         "ee:candidacy:51ce3af5-b196-46c9-bfc3-fd71a8ca0a74"
       ]
     },
     "a9779f11-2428-4fad-bc31-5bc9f3b7b746": {
+      "name": "PEETER ERNITS",
       "candidacy_ids": [
         "ee:candidacy:81c106e6-66ec-4c75-949f-1eab4abdc3c4"
       ]
     },
     "aab32d00-7e1d-4fa6-a64b-473e9062aa7c": {
+      "name": "MARKO SAKSING",
       "candidacy_ids": [
         "ee:candidacy:ca1630c4-07fb-45c4-bbea-e93575a8722f"
       ]
     },
     "9f2851f5-1419-4a62-9a8c-4ecd3653075c": {
+      "name": "LAURI KONI",
       "candidacy_ids": [
         "ee:candidacy:0fd8f3d7-e4d1-41fb-a699-753d6e319ea2"
       ]
     },
     "b09da6b2-44ba-40d5-97d2-5651fb8c0ce3": {
+      "name": "AIVAR ÕUN",
       "candidacy_ids": [
         "ee:candidacy:cea051ba-94ec-4996-a0da-1683b35dbbbf"
       ]
     },
     "bfb265ed-7974-4f2d-b5f1-9d99fb1ddc8c": {
+      "name": "ÜLLE ROSIN",
       "candidacy_ids": [
         "ee:candidacy:23928acc-7916-4774-abfa-16ccab244e3a"
       ]
     },
     "66fa3079-e49f-4221-95c1-220d97c0c2b4": {
+      "name": "ANDRES OSTRA",
       "candidacy_ids": [
         "ee:candidacy:9518e6f6-f3fd-4923-8182-71fcbc85235f"
       ]
     },
     "49d3e9c3-ad00-4483-b345-1e4fb70ee124": {
+      "name": "TÕNU KALJA",
       "candidacy_ids": [
         "ee:candidacy:7f217f5a-9969-4394-a486-65b3b6dbc2b3"
       ]
     },
     "72f86109-2b39-4b2b-bcc1-8c2e38bb1bbd": {
+      "name": "ARLO SÄÄLIK",
       "candidacy_ids": [
         "ee:candidacy:d24e3768-b0fb-4b8b-91ed-a9956818eee2"
       ]
     },
     "d3c586a8-26d7-4f39-816f-28999d859b43": {
+      "name": "JAAK VALGE",
       "candidacy_ids": [
         "ee:candidacy:f1554e04-aa70-41b1-8c77-a5d60b820ed9"
       ]
     },
     "9e7a3971-2d50-42d7-832e-77fcdba1d0f6": {
+      "name": "LOONE OTS",
       "candidacy_ids": [
         "ee:candidacy:62137d41-f9c9-45d8-a161-fe0950e7f024"
       ]
     },
     "b6151cbb-4aa1-4c62-8dd7-6a93f858cd8e": {
+      "name": "SILVER KUUSIK",
       "candidacy_ids": [
         "ee:candidacy:b702c9e6-c7bf-4dc6-b6e1-c5e1a64a6891"
       ]
     },
     "6650b90f-f94b-4040-beb1-aa91704aed11": {
+      "name": "MALLE PÄRN",
       "candidacy_ids": [
         "ee:candidacy:be832eb8-ae2e-4a97-9715-4d3af9ec62f6"
       ]
     },
     "69b2b37b-60ac-4220-a3e1-3be9d38264db": {
+      "name": "INDREK KALDA",
       "candidacy_ids": [
         "ee:candidacy:87fe0116-3c07-4c8b-bd1b-9ce3b854504a"
       ]
     },
     "fd4dbf48-c564-471b-8335-af69e06ac5e0": {
+      "name": "MERLE KIVEST",
       "candidacy_ids": [
         "ee:candidacy:d6915168-7f5a-466a-b398-fd6d7cdbc239"
       ]
     },
     "b376e359-850b-4c2d-ada8-dc3c1f76f1ea": {
+      "name": "GERT GORŠANOV",
       "candidacy_ids": [
         "ee:candidacy:6b504462-4081-456d-bd5e-8ff6e9b49f26"
       ]
     },
     "a9c09425-3c4f-49b9-8bbe-ade31be4cd35": {
+      "name": "IMRE VÄHI",
       "candidacy_ids": [
         "ee:candidacy:ea231dca-d06c-4249-a2b9-92381c695a14"
       ]
     },
     "ef381f91-3286-45ce-a3ca-31a1ff29f09c": {
+      "name": "RAUL KIVI",
       "candidacy_ids": [
         "ee:candidacy:03d39c6e-fd86-43ed-9620-4356c135a012"
       ]
     },
     "f27d3171-fe70-4b8a-bcca-bc8ae27fea76": {
+      "name": "AIVAR SÖÖT",
       "candidacy_ids": [
         "ee:candidacy:84da690a-2315-47e0-91fb-67d3b73b1d00"
       ]
     },
     "90decf09-408d-4e03-a8a1-0e54a5bf8f9a": {
+      "name": "RAIN EPLER",
       "candidacy_ids": [
         "ee:candidacy:ad84c8be-cd3d-4538-b1a5-82a7eb1dad31"
       ]
     },
     "cfbbdbde-dd21-4c54-9725-398c5da67884": {
+      "name": "ANTS FROSCH",
       "candidacy_ids": [
         "ee:candidacy:e433633c-6717-419f-8c02-089c5bc23140"
       ]
     },
     "fe8b14a1-072f-4bf2-a7a4-6aeb1f5613e8": {
+      "name": "MERRY AART",
       "candidacy_ids": [
         "ee:candidacy:84df82e5-f9af-41ad-ac01-85458af59659"
       ]
     },
     "5a3022a7-06f0-4662-9ecf-dc59174545ae": {
+      "name": "HELEN REBANE",
       "candidacy_ids": [
         "ee:candidacy:dd70dab4-4208-4303-b1dd-7480fff7a17d"
       ]
     },
     "328b4a61-e5f9-4374-ac3c-7113de097730": {
+      "name": "TIIT KALA",
       "candidacy_ids": [
         "ee:candidacy:b14025a4-ab83-4272-98e0-cc1636e89151"
       ]
     },
     "071a65ce-003a-4e52-9ce8-2f32b79a4df2": {
+      "name": "LILIA MÜLLER",
       "candidacy_ids": [
         "ee:candidacy:0eff33aa-452f-437a-9d38-4a67795606c9"
       ]
     },
     "8287a1b2-201a-427e-a994-870ff38c9d22": {
+      "name": "KALMAR LUISK",
       "candidacy_ids": [
         "ee:candidacy:fc977451-6135-4598-a0a8-6825d0c79d0b"
       ]
     },
     "1bca44d2-d62c-4a37-9552-94c1feeeb253": {
+      "name": "MATI KUKLANE",
       "candidacy_ids": [
         "ee:candidacy:a09c85d7-16ba-4fdd-b74c-a3f865443cb3"
       ]
     },
     "589eeb2a-25c1-4032-9e41-0ad6f5474577": {
+      "name": "UNO KASKPEIT",
       "candidacy_ids": [
         "ee:candidacy:0ec30b1e-4957-4554-82af-283b4e0b1046"
       ]
     },
     "11f769a4-5f71-4eb8-947b-48382cf18fb1": {
+      "name": "JÜRI KAVER",
       "candidacy_ids": [
         "ee:candidacy:c92302a0-4bae-49da-b212-7550d2d04470"
       ]
     },
     "ac8bddb0-342e-4742-8e0b-ce863eed38e0": {
+      "name": "MART HELME",
       "candidacy_ids": [
         "ee:candidacy:df6955f8-f5b6-4baa-8e4c-85a1cacedd21"
       ]
     },
     "7edbd063-93b5-46ea-870e-67179fbb8acd": {
+      "name": "HELLE KULLERKUPP",
       "candidacy_ids": [
         "ee:candidacy:86961d93-da43-461f-85e5-65e3b26a3203"
       ]
     },
     "6f3f3b90-901a-4001-a740-c633658b5e74": {
+      "name": "ALAR LANEMAN",
       "candidacy_ids": [
         "ee:candidacy:6d683433-7b8f-4958-aa80-e63d9902f6b4"
       ]
     },
     "6024be23-70ae-4c3d-9002-a7b0fb929521": {
+      "name": "SVEN SILDNIK",
       "candidacy_ids": [
         "ee:candidacy:48ceccfa-c311-47a7-9595-f0899b61e147"
       ]
     },
     "c8498986-623d-4c8e-a550-0569296f6602": {
+      "name": "ARVI KAROTAM",
       "candidacy_ids": [
         "ee:candidacy:9c8ae521-e7bc-4354-af05-183b4808ec23"
       ]
     },
     "51aadb8b-f751-4d72-b664-72ef1f61e09c": {
+      "name": "AGNES PULK",
       "candidacy_ids": [
         "ee:candidacy:94924a4a-a695-4456-8789-23f013c079ce"
       ]
     },
     "2598efaf-ec16-41e9-b068-44bec40096ee": {
+      "name": "HELDUR PAULSON",
       "candidacy_ids": [
         "ee:candidacy:f8a5b356-07b5-4b55-8294-e28094f00c2f"
       ]
     },
     "1bbeaccb-fd37-4842-8529-c137b5394d37": {
+      "name": "SIIMO LOPSIK",
       "candidacy_ids": [
         "ee:candidacy:132ddb38-c312-4211-9a9f-a0bffaa3e765"
       ]
     },
     "d508253f-b472-48d9-9f11-165e6f15244d": {
+      "name": "KEN VAHER",
       "candidacy_ids": [
         "ee:candidacy:47d232ee-6a60-4600-b1a2-f5ee1bb65c0b"
       ]
     },
     "3577459d-7873-4b3a-9d01-8514158938c7": {
+      "name": "JOHANNA-MARIA LEHTME",
       "candidacy_ids": [
         "ee:candidacy:3f78d139-6e9e-4309-aaad-98400719f666"
       ]
     },
     "0b2219d9-bcd8-4afe-ada0-bc2f79d47645": {
+      "name": "HENDRIK JOHANNES TERRAS",
       "candidacy_ids": [
         "ee:candidacy:3277245c-8777-4f79-bb7c-5aad14f09ee6"
       ]
     },
     "4c22b6ad-f15c-4e45-ab81-77a59fa97aca": {
+      "name": "ZÜLEYXA IZMAILOVA",
       "candidacy_ids": [
         "ee:candidacy:6b1f3f62-11c4-44b0-8856-246e05d888f8"
       ]
     },
     "cbfd976c-cf87-405d-b5af-5821214f97dd": {
+      "name": "DIANA INGERAINEN",
       "candidacy_ids": [
         "ee:candidacy:9662369e-b89a-4075-aec9-11973d2ccb2e"
       ]
     },
     "fded7a7c-73b8-49f2-ad6d-6c9817ccd3f8": {
+      "name": "PIRKO KONSA",
       "candidacy_ids": [
         "ee:candidacy:6de499ab-278c-4937-937f-dd8f7189669f"
       ]
     },
     "4d2f6336-15fc-402d-a6ed-54fc54e509d6": {
+      "name": "TRIIN SAAG",
       "candidacy_ids": [
         "ee:candidacy:f53608d9-f850-440c-85c4-f3a30475ffac"
       ]
     },
     "fd8c1eaa-b0f3-42c2-9360-966293b8a57e": {
+      "name": "VILLU LOONDE",
       "candidacy_ids": [
         "ee:candidacy:6ed2c50e-6fe5-446b-b8d3-b3ca3e1a5432"
       ]
     },
     "54fd7699-65a3-41a9-8c5d-9dafd737a555": {
+      "name": "TARMO PRIKK",
       "candidacy_ids": [
         "ee:candidacy:af73ac64-429e-40fb-9b49-bcb953b38c83"
       ]
     },
     "cade37a0-0ad3-49b9-b2d4-c5c2395ece01": {
+      "name": "JOEL JESSE",
       "candidacy_ids": [
         "ee:candidacy:51c63b59-5ca8-499d-b4aa-03483a1b465e"
       ]
     },
     "68ba4434-34ea-49d9-a312-2486a3c2c32d": {
+      "name": "PEETER-EERIK OTS",
       "candidacy_ids": [
         "ee:candidacy:a6574b10-6b15-47ea-86cd-5f80a97f5526"
       ]
     },
     "d19ca54b-6aea-443f-b253-cec54efc72fb": {
+      "name": "AIMAR VENTSEL",
       "candidacy_ids": [
         "ee:candidacy:b4aac3f5-d19c-4752-96fc-ca807cdbed6e"
       ]
     },
     "7ba7e348-29ed-40ef-b687-311aaaabb648": {
+      "name": "INDREK LILLEMÄGI",
       "candidacy_ids": [
         "ee:candidacy:7fee82b6-e0a4-463c-8de3-b056a5c8d203"
       ]
     },
     "02371423-dc05-4395-b10a-9ee9eac72a40": {
+      "name": "MAREK REINAAS",
       "candidacy_ids": [
         "ee:candidacy:92ff348e-fe17-455e-b43b-9cc6e07559d4"
       ]
     },
     "b45fb41d-a2ed-4a25-b0fb-75b8241c4c59": {
+      "name": "LIISA-LY PAKOSTA",
       "candidacy_ids": [
         "ee:candidacy:0ee5c338-1773-4bb6-9dcf-8b25b7ffb42c"
       ]
     },
     "dec2f39d-39a4-43c6-acd6-42e2ed51764e": {
+      "name": "IGNAR FJUK",
       "candidacy_ids": [
         "ee:candidacy:78f5e720-9a8a-4af1-8efa-1639a5a1763c"
       ]
     },
     "059e48c9-0886-45fa-b76d-2b19c7b0bf57": {
+      "name": "NIKOLAI BENTSLER",
       "candidacy_ids": [
         "ee:candidacy:8fc3daee-efbf-4fbf-95b4-1f044f36643c"
       ]
     },
     "226d25ce-38e3-4d61-bd58-8971cf0a5ec8": {
+      "name": "MARGOT ROOSE",
       "candidacy_ids": [
         "ee:candidacy:5dadaeb5-7679-48be-9967-4d57f8036c31"
       ]
     },
     "371d2872-5f14-47b2-a902-d99f0e2249b0": {
+      "name": "RON LUVIŠTŠUK",
       "candidacy_ids": [
         "ee:candidacy:e7cfa498-ca95-4eaf-aeed-2c1a5f1455c1"
       ]
     },
     "c6cfbf27-c10a-4fe8-822d-282985d2e0d1": {
+      "name": "KAROLINA EBBA ANNA ULLMAN",
       "candidacy_ids": [
         "ee:candidacy:624c44e4-8f5b-43b7-8cea-d4991afae6a4"
       ]
     },
     "020db4da-6e06-4885-84cf-9cec894a86fe": {
+      "name": "SANDER MARIPUU",
       "candidacy_ids": [
         "ee:candidacy:aead73ef-7a25-4dfd-a633-6836ac5c75ea"
       ]
     },
     "2f29c4b3-af72-4590-9dde-b3e1a58024c7": {
+      "name": "SVETLANA SKREBNEVA",
       "candidacy_ids": [
         "ee:candidacy:8fb2bd5f-1a14-4c7e-a848-ef1c5652e068"
       ]
     },
     "06980139-97e3-40f1-ae11-c139db24f762": {
+      "name": "EINAR VELLEND",
       "candidacy_ids": [
         "ee:candidacy:e29c7591-56ae-439c-92ac-3431d77a8454"
       ]
     },
     "08512e7e-c3db-44fd-b56c-aedbd5454b6f": {
+      "name": "KSENIA KRAVTŠENKO",
       "candidacy_ids": [
         "ee:candidacy:43e28ba0-f88a-4ecf-96d9-dcc6b2f0f14c"
       ]
     },
     "44c12cbe-c71b-4b5e-a021-6606733b3d6b": {
+      "name": "ALO-ALLAR ALTMETS",
       "candidacy_ids": [
         "ee:candidacy:61aa4d34-6eea-4c1c-a8d6-2c0fd8da655b"
       ]
     },
     "ce238466-1165-4209-9cf9-8ca0be54eef8": {
+      "name": "MARIANNA KAAT",
       "candidacy_ids": [
         "ee:candidacy:3882b290-6431-43b9-b14b-a41fa0105764"
       ]
     },
     "79914c3d-db99-4aa8-adc2-77281d6c0fb7": {
+      "name": "DIANA ANDRIOT",
       "candidacy_ids": [
         "ee:candidacy:f216f1ae-57a1-4d39-9560-db53256caa45"
       ]
     },
     "820ddb15-2e3c-4ec6-be73-78664a8e4e6f": {
+      "name": "IVO KAPPET",
       "candidacy_ids": [
         "ee:candidacy:689126a0-0a33-4b35-8eeb-d12bfda50290"
       ]
     },
     "c834653c-b3bd-4a1f-8561-55f1d751a447": {
+      "name": "MARGUS TSAHKNA",
       "candidacy_ids": [
         "ee:candidacy:0bd1bb30-0534-43cb-964d-b90a0c27f0a9"
       ]
     },
     "6b64975c-58dd-4c18-acc1-456de86d0a51": {
+      "name": "KRIS LEINATAMM",
       "candidacy_ids": [
         "ee:candidacy:d2b13256-25ce-4ce0-9155-ac21a8c13e69"
       ]
     },
     "c24bb3dd-2aa1-4271-bc0b-83aed151ddfc": {
+      "name": "JUKU-KALLE RAID",
       "candidacy_ids": [
         "ee:candidacy:12de0e43-ab45-41d5-9f80-536ac82ac823"
       ]
     },
     "f2a7dfc7-683c-4554-9e03-8dca556de1eb": {
+      "name": "KADRI JÄÄTMA",
       "candidacy_ids": [
         "ee:candidacy:4e85e30c-3a65-4574-be4c-f10a2dab0fb9"
       ]
     },
     "7803d8fd-1ff7-48ed-bc20-54305b1fb828": {
+      "name": "TANEL SOKK",
       "candidacy_ids": [
         "ee:candidacy:bd6c3695-64dc-4d04-bbe1-f30e0cf3b2be"
       ]
     },
     "80160368-b633-4c2d-8bf6-23958e8539cd": {
+      "name": "ALEKSEI JAŠIN",
       "candidacy_ids": [
         "ee:candidacy:aa638555-b676-4cd5-b4ef-061bd51506a7"
       ]
     },
     "551110c6-7753-4ac2-8654-02e4d4d1e9bd": {
+      "name": "KASPAR KASEPÕLD",
       "candidacy_ids": [
         "ee:candidacy:c778340c-e52c-4762-aa37-9eb1243aeb24"
       ]
     },
     "873f586f-802a-42a1-9d8a-b77a42a042a2": {
+      "name": "KERTI KOLLOM SEIDELBERG",
       "candidacy_ids": [
         "ee:candidacy:01e7636c-97ff-4972-aa53-9a8d889637cc"
       ]
     },
     "7fd2aabf-f038-42fa-869b-65bff62aadb3": {
+      "name": "MAREK KARM",
       "candidacy_ids": [
         "ee:candidacy:dffe837f-7cb8-435f-8be8-7e8e37d480ae"
       ]
     },
     "a90e86f7-32bd-49a7-a320-76b59f67f063": {
+      "name": "JOONAS LAKS",
       "candidacy_ids": [
         "ee:candidacy:becb907f-53b2-4a9d-94e4-8e5494c09ba2"
       ]
     },
     "efcc221d-94ba-4b3f-a1ea-43aaafcff184": {
+      "name": "LAURI HUSSAR",
       "candidacy_ids": [
         "ee:candidacy:a0057bce-d949-4599-9d42-313900c27222"
       ]
     },
     "52eff2e5-b170-48a4-8041-1088826f4d10": {
+      "name": "TOOMAS UIBO",
       "candidacy_ids": [
         "ee:candidacy:6b8f1637-8245-42d8-a7e3-33fca1077713"
       ]
     },
     "3dcb5503-e795-42ef-8efa-9aad53e08fe1": {
+      "name": "KÜLLI TAMMUR",
       "candidacy_ids": [
         "ee:candidacy:ab7a2159-b0b1-46d8-b8e9-cf7cf68872eb"
       ]
     },
     "2363824f-5009-48fe-af9e-ac465dea3d8a": {
+      "name": "RAUL-STIG RÄSTA",
       "candidacy_ids": [
         "ee:candidacy:c84d553b-9696-4b1d-9d18-e26b931deb9f"
       ]
     },
     "166c025b-78b1-4f2f-84f8-d67891b2118e": {
+      "name": "SIIRI SISASK",
       "candidacy_ids": [
         "ee:candidacy:2028c3f4-1c96-4c2f-bf08-b70d24a1f0f7"
       ]
     },
     "87492242-95ec-4492-96fd-e27e44aeab5c": {
+      "name": "ATSO MATSALU",
       "candidacy_ids": [
         "ee:candidacy:e36dec37-6ca0-41b4-8a6f-b077c50aeff3"
       ]
     },
     "574f7d25-1a76-428e-8e4e-52042c2e7468": {
+      "name": "EVELIN AUSMEES",
       "candidacy_ids": [
         "ee:candidacy:69a72bf6-117b-40dc-ba5e-1a8f8420cc79"
       ]
     },
     "6627b8b5-559a-47a3-a549-d5999006b12d": {
+      "name": "URMAS KRISTAL",
       "candidacy_ids": [
         "ee:candidacy:5075c402-935f-4970-a2ce-bb544ad472a1"
       ]
     },
     "d2085ed6-5fcc-4d79-9b15-89e2be65dc08": {
+      "name": "MERLIN LINDE",
       "candidacy_ids": [
         "ee:candidacy:bb4448d0-769a-411a-a4f9-0b5248006326"
       ]
     },
     "d4b6dfc7-d7ce-47f7-b3b7-7bfea4646ba4": {
+      "name": "TORMI TABOR",
       "candidacy_ids": [
         "ee:candidacy:0d4ed823-b2ce-45d7-b39f-0d7b18816a8d"
       ]
     },
     "dea5e002-c983-432e-ad49-e847995a4436": {
+      "name": "INES ARNA",
       "candidacy_ids": [
         "ee:candidacy:f5b0d7ef-fb30-4aef-a62f-98176a7058f7"
       ]
     },
     "2fca0907-03a5-4c5f-b508-5b3755f0c0e6": {
+      "name": "JAAN TEPP",
       "candidacy_ids": [
         "ee:candidacy:7de1dee0-1955-40b3-921d-6b83b4bc1546"
       ]
     },
     "35e65228-700a-4bfa-9b92-a2e8cfd09bbc": {
+      "name": "KAIRE VEINTHAL",
       "candidacy_ids": [
         "ee:candidacy:5c5a1101-dd1c-405a-9091-ac198805b3ec"
       ]
     },
     "9159075a-0508-475f-9cca-464a2f2178b7": {
+      "name": "MIHKEL TIKERPALU",
       "candidacy_ids": [
         "ee:candidacy:13d36e50-5df2-4100-8712-8e7428eee88b"
       ]
     },
     "ff732fc9-1e20-4f4f-a660-9d2c5fdfb6ce": {
+      "name": "KRISTO MÄGI",
       "candidacy_ids": [
         "ee:candidacy:d3581137-5e9c-4be9-b3f2-06a307617410"
       ]
     },
     "916ef6a2-8743-4799-8d6a-b67b4989f300": {
+      "name": "TIMO NIKITIN",
       "candidacy_ids": [
         "ee:candidacy:68c6763a-1ff5-4d46-8b29-3d94cddf740b"
       ]
     },
     "2684231e-5861-4021-b93c-920a92208447": {
+      "name": "JÜRI LEHTMETS",
       "candidacy_ids": [
         "ee:candidacy:0da2a33b-339d-4edf-86e5-6228481c2725"
       ]
     },
     "d670c1e2-0ff6-4cfe-aee7-2af56c76a9a8": {
+      "name": "JOAKIM JOHAN HELENIUS",
       "candidacy_ids": [
         "ee:candidacy:718bed1e-3654-4df3-ad7f-b12999050be6"
       ]
     },
     "d66959d2-90b0-4810-af34-0d49a6a3d6e1": {
+      "name": "GRIGORE-KALEV STOICESCU",
       "candidacy_ids": [
         "ee:candidacy:883c8a18-25be-4184-8eab-02f2116efe34"
       ]
     },
     "fc939133-167b-4185-a1cc-1c479d71688c": {
+      "name": "KOIT KELDER",
       "candidacy_ids": [
         "ee:candidacy:87c29aea-6741-404f-acca-e0da6f9aeefb"
       ]
     },
     "89a7b3c6-7764-4ccb-8867-52a759558004": {
+      "name": "KAI TARMULA",
       "candidacy_ids": [
         "ee:candidacy:eda2a2ba-72bf-46b7-93b6-fc823f4b8287"
       ]
     },
     "e381089e-7f3f-486a-8189-e9be7f2a5b1c": {
+      "name": "KEITH SIILATS",
       "candidacy_ids": [
         "ee:candidacy:8daa5057-dd09-46d9-8411-dc4039d0b9ff"
       ]
     },
     "7155815f-ec07-4489-a487-bc64824fdf32": {
+      "name": "TÕNU OTS",
       "candidacy_ids": [
         "ee:candidacy:e9def15f-5983-4725-806b-8987a8238689"
       ]
     },
     "825fefef-1b38-4f74-b7c1-6ef138cbb5d9": {
+      "name": "JAANIKA ROOSMAN",
       "candidacy_ids": [
         "ee:candidacy:e3465b01-5f37-448a-ac6f-21d99b2fc461"
       ]
     },
     "f0b22143-32df-4a73-8aef-0a1d2d7cc8e9": {
+      "name": "MARKO MATVEI",
       "candidacy_ids": [
         "ee:candidacy:d3bf82e3-7fa2-486f-85e7-2c10e971e7db"
       ]
     },
     "032238b7-8c79-4082-9166-9669012cbae0": {
+      "name": "PAAP USPENSKI",
       "candidacy_ids": [
         "ee:candidacy:225b483b-a2e3-4ff8-b740-51f3670dea03"
       ]
     },
     "3aa922f6-5bba-4fd7-9ec2-a34884196d9b": {
+      "name": "TARMO TAMM",
       "candidacy_ids": [
         "ee:candidacy:875c6ba8-7a26-4052-bc3e-ec24dfd02718"
       ]
     },
     "3a74e7f8-e1ab-4055-80b6-dd293129b6da": {
+      "name": "TIIA SIHVER",
       "candidacy_ids": [
         "ee:candidacy:bb45d239-c4ef-4961-9c50-7ffca8480e07"
       ]
     },
     "7e158d09-6555-4e0b-9bc2-023924a1db3f": {
+      "name": "RAINER MILTOP",
       "candidacy_ids": [
         "ee:candidacy:c24b3821-c03a-4522-a820-7bfd2bdb5f69"
       ]
     },
     "dd41695a-7055-4469-934c-f7cee3592b24": {
+      "name": "HELENE LUMI",
       "candidacy_ids": [
         "ee:candidacy:80be7be2-ae97-4a26-aad5-f03c0d26d858"
       ]
     },
     "6734ce9e-5604-4bb1-b29f-4f65ee24da2d": {
+      "name": "AARE RAAM",
       "candidacy_ids": [
         "ee:candidacy:306834f1-7e9e-42a9-94b1-36f51e9ea248"
       ]
     },
     "10768a64-6e4f-4452-ab38-0b500b1214b3": {
+      "name": "REIGO LEHTLA",
       "candidacy_ids": [
         "ee:candidacy:e51e71ff-c6ea-4442-85f9-d97628a02c21"
       ]
     },
     "d2af0f18-17a1-41e9-b43f-8d035b4742c8": {
+      "name": "KRÕÕT NÕMMELA-MEHIDE",
       "candidacy_ids": [
         "ee:candidacy:b98f8c43-171f-491e-ac0b-fc01d45b722f"
       ]
     },
     "b5ee6036-4074-4e55-8fc3-cd5ead200c46": {
+      "name": "MAKSIM ILJIN",
       "candidacy_ids": [
         "ee:candidacy:5a9b2ded-482f-44b2-9120-42af792a8930"
       ]
     },
     "b761316f-2ff4-4903-8a65-7d4a82d6d9d3": {
+      "name": "DENIS LARCHENKO",
       "candidacy_ids": [
         "ee:candidacy:f19eac54-dcb3-4dfb-b404-c6ea7b901909"
       ]
     },
     "aded2c38-708a-4cf8-898c-c98524bcb097": {
+      "name": "SERGEI ANDREJEV",
       "candidacy_ids": [
         "ee:candidacy:5c65e97c-e608-4c12-b11a-442add7cca70"
       ]
     },
     "4d31adf7-8402-4bab-bab2-b14c2c33170a": {
+      "name": "MAREK KULLAMÄGI",
       "candidacy_ids": [
         "ee:candidacy:483b1db2-8715-48e7-bf5e-58ff47c0af9a"
       ]
     },
     "31717be5-ad33-49d5-afbb-4bce372f0158": {
+      "name": "OLGA PIHLAK",
       "candidacy_ids": [
         "ee:candidacy:0c23261b-676d-440f-98ee-65c77d872598"
       ]
     },
     "304258e5-64af-4686-ac16-f8b3846ce03b": {
+      "name": "MARKO SANDRE",
       "candidacy_ids": [
         "ee:candidacy:5f09c458-5665-421e-ac0e-6a94b188be24"
       ]
     },
     "e822e0d4-b6a2-4473-9ca9-7143143c2bfc": {
+      "name": "KSENIA MOSKVINA",
       "candidacy_ids": [
         "ee:candidacy:55839477-4864-4a05-9a5c-d8e1b81f146f"
       ]
     },
     "e4bcc7aa-3206-4893-b7b5-5470c69caf46": {
+      "name": "JAANEK PAHKA",
       "candidacy_ids": [
         "ee:candidacy:25a87e44-b895-4e40-b868-076bdeed7dc7"
       ]
     },
     "c02c8365-82e6-4c7d-83b0-270268089357": {
+      "name": "ANDO KIVIBERG",
       "candidacy_ids": [
         "ee:candidacy:68e03d80-9262-40b3-be88-4b0b7d737a07"
       ]
     },
     "d4cc2aa5-b0e0-49e3-a638-f5f25666ecc7": {
+      "name": "KADRI PAAS",
       "candidacy_ids": [
         "ee:candidacy:0dcaef76-750c-45d3-8559-18941c3fed58"
       ]
     },
     "112ade42-59b2-4a92-8505-cb4b67a3730d": {
+      "name": "KASPAR TAIMSOO",
       "candidacy_ids": [
         "ee:candidacy:d843caa6-6a8a-47a2-9198-c3605d8940b5"
       ]
     },
     "b2e0a546-b2e3-41af-ba46-528c88437439": {
+      "name": "JANIKA GEDVIL",
       "candidacy_ids": [
         "ee:candidacy:74f3148c-f793-43e1-a422-0c5310454cbf"
       ]
     },
     "04428439-6955-47df-9160-d1cc64fcda04": {
+      "name": "KARL ERIK HEINSOO",
       "candidacy_ids": [
         "ee:candidacy:ef875817-047c-4011-a0a0-5616be42cf55"
       ]
     },
     "bf34e0e1-3486-42af-bd6e-6ef48d2c338c": {
+      "name": "MARJU MÄGER",
       "candidacy_ids": [
         "ee:candidacy:7726caf7-7b0c-4794-b2da-9774b034705b"
       ]
     },
     "dc164f71-c04b-4491-91ed-cb1154db8227": {
+      "name": "OLAVI ISRAEL",
       "candidacy_ids": [
         "ee:candidacy:a72e92df-3e28-432e-bcd8-af08dc2a72f2"
       ]
     },
     "e4c572f8-5742-423c-8b66-1378bb7d417a": {
+      "name": "ANGELIKA NARIS",
       "candidacy_ids": [
         "ee:candidacy:633d5b12-6aad-40f1-9001-ec2c91502ed3"
       ]
     },
     "236d5e4e-4b87-4d89-b6b1-62270bc7c53d": {
+      "name": "ANZORI BARKALAJA",
       "candidacy_ids": [
         "ee:candidacy:b4ee193f-4a1b-4887-96ba-95ca124e43bf"
       ]
     },
     "b1867652-e32c-4305-8626-d1e9b0a63f8d": {
+      "name": "IRJA LUTSAR",
       "candidacy_ids": [
         "ee:candidacy:1a672389-de58-4f55-8c88-1c6cb58f5943"
       ]
     },
     "f46f10e9-ccef-4c9a-ae1f-4d034204447b": {
+      "name": "MÄRT MEESAK",
       "candidacy_ids": [
         "ee:candidacy:5d89c8d1-1187-4acd-b1e4-6c4202b991db"
       ]
     },
     "a2f72f74-4120-420e-9610-e216b0cf4840": {
+      "name": "ELO LUTSEPP",
       "candidacy_ids": [
         "ee:candidacy:f72be653-85ba-4275-a1dd-284f1dc4dfa6"
       ]
     },
     "9c948524-e7d4-499a-8e61-1322f876ed3b": {
+      "name": "JAAK LAINESTE",
       "candidacy_ids": [
         "ee:candidacy:7ef4929f-4058-40c1-bd4a-f080ffa3f079"
       ]
     },
     "8531ca3d-a067-493b-be4e-16e7645c0954": {
+      "name": "KERSTI KIVIRÜÜT",
       "candidacy_ids": [
         "ee:candidacy:49c7e3f7-b813-4e54-b0fc-e52fd42b1b18"
       ]
     },
     "bd65112a-8722-4b7b-b403-a4bb6732bc1e": {
+      "name": "AARE LILL",
       "candidacy_ids": [
         "ee:candidacy:dc8ebf0a-d9a0-4f1a-834a-8b45843846aa"
       ]
     },
     "81aa4d81-682e-4987-8f5c-c24b1b3e2506": {
+      "name": "VIKTORIA LEPP",
       "candidacy_ids": [
         "ee:candidacy:d6330a35-0203-4340-b9e0-46b3155efd08"
       ]
     },
     "b6552ea3-7797-49c8-bfb4-5768fa568bcc": {
+      "name": "MARTIN VILEN",
       "candidacy_ids": [
         "ee:candidacy:4adfb0dd-7503-4ab9-b345-19ab7638723c"
       ]
     },
     "956fece0-9377-4bf9-a7fe-702362b1abaa": {
+      "name": "KUIDO NÕMM",
       "candidacy_ids": [
         "ee:candidacy:c640497a-7da7-4077-ba33-6ee1e20b938b"
       ]
     },
     "d9ea2091-2554-4d4f-b74f-429add01a12e": {
+      "name": "KRISTINA KALLAS",
       "candidacy_ids": [
         "ee:candidacy:d0f04a8b-debb-4014-9046-72052c2757d7"
       ]
     },
     "2418149b-d0b6-48e8-afe4-9d8900a4e8d5": {
+      "name": "TANEL TEIN",
       "candidacy_ids": [
         "ee:candidacy:a85aa7ae-542e-4e66-a9c6-1027d5423339"
       ]
     },
     "b017b816-3e4c-40a9-947c-28d678d02b67": {
+      "name": "GEA KANGILASKI",
       "candidacy_ids": [
         "ee:candidacy:a9ad3298-c695-4a29-8192-9616c832b72d"
       ]
     },
     "71503c65-58ad-4498-b36c-93f5a69754b2": {
+      "name": "ANNELI KANNUS",
       "candidacy_ids": [
         "ee:candidacy:7939ccfa-a42b-4977-8553-cc01268c0ed6"
       ]
     },
     "8d03fbaa-13d0-4805-833c-3639a9c202a6": {
+      "name": "PÄRTEL PIIRIMÄE",
       "candidacy_ids": [
         "ee:candidacy:2b41279f-b216-4461-8cce-c178e7d10a09"
       ]
     },
     "d4cb4884-c4c6-45a2-a9c1-c8d857c64021": {
+      "name": "MART KIVASTIK",
       "candidacy_ids": [
         "ee:candidacy:e47a8fc5-4674-4600-8623-43bb2e56f59b"
       ]
     },
     "00f8efca-368a-47be-9462-e19d25c0c98d": {
+      "name": "KRISTIINA TÕNNISSON",
       "candidacy_ids": [
         "ee:candidacy:a72cb5ab-0ab1-4d17-902b-edef8fe436c0"
       ]
     },
     "3dfe8b9b-41b3-45d0-b1a8-2a73e97129d6": {
+      "name": "VAHUR KOLLOM",
       "candidacy_ids": [
         "ee:candidacy:f20b2880-a920-4e9d-a122-170b3857e55f"
       ]
     },
     "d52d6306-0e59-41e8-b9bd-df20d95d1735": {
+      "name": "PILLE TSOPP-PAGAN",
       "candidacy_ids": [
         "ee:candidacy:9656ee4f-d1db-4427-ac4c-eba9c1eba2bf"
       ]
     },
     "fa5ac52d-7d50-40ba-b7fe-38b4fce104b9": {
+      "name": "KARL AARON ADSON",
       "candidacy_ids": [
         "ee:candidacy:fa6d9b5a-0853-438f-a3d6-32ce82205d88"
       ]
     },
     "3aaf3494-f91b-402d-ae66-0d20855ba5b7": {
+      "name": "IGOR TARO",
       "candidacy_ids": [
         "ee:candidacy:52821258-8ddf-4fbc-86c4-432ef3f59995"
       ]
     },
     "7e2fceb3-e667-42a7-9cf6-ef613e374bd8": {
+      "name": "KATRIN MARTINFELD",
       "candidacy_ids": [
         "ee:candidacy:31630d59-51ba-45fc-a922-c5baaeed968e"
       ]
     },
     "d4ef55dd-3a64-46b9-9e8f-e47ce0d98796": {
+      "name": "KAUPO KUTSAR",
       "candidacy_ids": [
         "ee:candidacy:08fd3086-52ae-4e6f-822d-908265ea132c"
       ]
     },
     "b29bd8f5-8625-463c-b688-473bc8eeb9c0": {
+      "name": "KRISTA SILDOJA",
       "candidacy_ids": [
         "ee:candidacy:aef345bf-c529-4ff7-bf13-6b674b5eb0ed"
       ]
     },
     "3adc4e96-cd36-45ef-b87b-5974f413dce0": {
+      "name": "REIN-ERIK JÕE",
       "candidacy_ids": [
         "ee:candidacy:88add2cb-6b14-46ac-bcf3-2a9f293e0ad3"
       ]
     },
     "929a93d3-41f7-4d16-9438-6efa5c236b8b": {
+      "name": "KADRI GIANNAKAINA LAUBE",
       "candidacy_ids": [
         "ee:candidacy:10276d85-542c-40a1-82bb-7ae8240f94e4"
       ]
     },
     "e3fe31d0-8572-4d41-ad5f-7b6d53e4347e": {
+      "name": "TOIVO SAKS",
       "candidacy_ids": [
         "ee:candidacy:33dd0590-e576-4991-8ce0-5e26097f1834"
       ]
     },
     "dbe2f572-5515-46f6-b577-d98d0435bc26": {
+      "name": "AIVE ADLER",
       "candidacy_ids": [
         "ee:candidacy:de626f38-f7ef-4fc4-802e-2f1724c62136"
       ]
     },
     "26944a87-4cf5-4074-9779-7fbb97cbeebb": {
+      "name": "BLANCA PUNT",
       "candidacy_ids": [
         "ee:candidacy:9f67e0eb-e5d7-470b-b63c-1b86ebc9c475"
       ]
     },
     "dc98d2dc-e3d8-4af3-a1db-76cea8ee279d": {
+      "name": "KADRI NAPRITSON-ACUNA",
       "candidacy_ids": [
         "ee:candidacy:b33cc302-8652-4129-a324-7951548e2e0b"
       ]
     },
     "fc05d177-2e53-4703-bd72-3f6e707194f5": {
+      "name": "KADRI TALI",
       "candidacy_ids": [
         "ee:candidacy:78a70038-0499-42b3-8482-180e39ddab00"
       ]
     },
     "baa1409b-ae0f-4ebe-9911-dfdf2ac60d42": {
+      "name": "PEETER TALI",
       "candidacy_ids": [
         "ee:candidacy:1aee5ca0-0998-4619-bc8b-07803464c036"
       ]
     },
     "5228eb9b-85b8-4ec4-bf5d-d3cd7dcdba2a": {
+      "name": "SULEV ALAJÕE",
       "candidacy_ids": [
         "ee:candidacy:47f8e181-a82f-429c-aec3-15764eb8dbb1"
       ]
     },
     "56bb44d6-ef99-4efc-8aff-a1c62cab8816": {
+      "name": "KÄTLIN JOALA",
       "candidacy_ids": [
         "ee:candidacy:77d75973-a60c-4728-8ef7-c9c725bf316a"
       ]
     },
     "a25b0e76-4e6a-48b7-ab31-068460b40a6d": {
+      "name": "ARLI KANTER",
       "candidacy_ids": [
         "ee:candidacy:18d14948-e6fe-49dd-a0ce-9875447388f5"
       ]
     },
     "e84671ae-54d0-4ccb-8271-503cc5b72030": {
+      "name": "REIO RANDMAA",
       "candidacy_ids": [
         "ee:candidacy:8283f68e-60de-4fa5-b5dc-661fb7781e18"
       ]
     },
     "12717301-dacc-4d5f-868e-c0e1dc7f7879": {
+      "name": "URMO KESKÜLA",
       "candidacy_ids": [
         "ee:candidacy:35226716-6c72-4cd3-9cb1-c4df31afd391"
       ]
     },
     "ea03825b-9870-45f4-ad96-035268e7bbb1": {
+      "name": "ELMAR BERGMANN",
       "candidacy_ids": [
         "ee:candidacy:b94bf48d-fb91-4995-8b6c-53ea197a928b"
       ]
     },
     "7c1025a9-c063-4594-8745-1edb2a3b8190": {
+      "name": "RENATA LUKK",
       "candidacy_ids": [
         "ee:candidacy:236bf047-8dcb-4ee7-90af-cd4f2849bec1"
       ]
     },
     "33e6c864-350c-4686-8748-d58fc29b17f3": {
+      "name": "KRISTEN MICHAL",
       "candidacy_ids": [
         "ee:candidacy:30d8df37-5924-43d6-a1aa-9dae9e584f31"
       ]
     },
     "4b142779-e86a-4f32-b729-fe8503a1e82a": {
+      "name": "SIGNE RIISALO",
       "candidacy_ids": [
         "ee:candidacy:3f73e181-d5f0-4033-9385-cd9a5bd5e184"
       ]
     },
     "ea2dc361-07a3-4b01-9053-1f0d948194b2": {
+      "name": "OKSANA TANDIT",
       "candidacy_ids": [
         "ee:candidacy:3c1e8af9-d81f-473f-8585-291deb493db9"
       ]
     },
     "16873468-4936-4782-981f-8ce5a6246475": {
+      "name": "MATI RAIDMA",
       "candidacy_ids": [
         "ee:candidacy:3249c834-c136-4c8f-8f3f-b19f34a71f46"
       ]
     },
     "9e1138ec-665b-4164-848b-8befd6ad10be": {
+      "name": "PÄRTEL-PEETER PERE",
       "candidacy_ids": [
         "ee:candidacy:34a7bb76-823d-4a2b-8685-3d185a2ab38d"
       ]
     },
     "4d3d7fb2-8393-4a4e-976d-3093854216d9": {
+      "name": "HANAH LAHE",
       "candidacy_ids": [
         "ee:candidacy:d8b66747-0c2c-4d69-8125-2063be3eec84"
       ]
     },
     "061ebab9-7c3c-484a-9018-bd3d2d2cbb8b": {
+      "name": "JEVGENI KRIŠTAFOVITŠ",
       "candidacy_ids": [
         "ee:candidacy:cdf56ae2-10fc-477f-a5a1-2688f256fe64"
       ]
     },
     "19b49562-fadd-4b3e-ba04-0bf787000153": {
+      "name": "LIIS KLAAR",
       "candidacy_ids": [
         "ee:candidacy:93295533-092f-49f9-b262-5c3a262a33c7"
       ]
     },
     "6c2f5a5c-c6b4-4459-9143-28be7e6b63c1": {
+      "name": "LEMBIT KOLK",
       "candidacy_ids": [
         "ee:candidacy:27cbc17d-334a-47fc-9098-928130775f7c"
       ]
     },
     "efc1cff6-299d-4def-b10a-fa43a50ec7e2": {
+      "name": "KRISTEL KRANICH",
       "candidacy_ids": [
         "ee:candidacy:39985229-9b95-4ff7-b62a-0173d16cce31"
       ]
     },
     "8f0f706d-a66d-471b-94b7-ac735cb00ce0": {
+      "name": "KATRIN HELENDI",
       "candidacy_ids": [
         "ee:candidacy:27706b8d-0543-494b-9e98-1c8e3f920260"
       ]
     },
     "3c2ad323-3227-4f52-b03f-44c5d68a6fba": {
+      "name": "KRISTO ENN VAGA",
       "candidacy_ids": [
         "ee:candidacy:05d1075c-c4af-495e-8d46-59df8fe32fc2"
       ]
     },
     "5fe16fc7-7531-4a07-8e9b-9bbd377b5907": {
+      "name": "SIIM KALLAS",
       "candidacy_ids": [
         "ee:candidacy:d581a9d1-9a72-450b-85fa-2246d2ccb418"
       ]
     },
     "25e05b43-0769-407d-91f3-921dbf3d9259": {
+      "name": "HEIDY PURGA",
       "candidacy_ids": [
         "ee:candidacy:58532d12-6189-444d-ab3b-66c4cc6196bb"
       ]
     },
     "d437fd7f-99d7-4cf2-9322-6fa56ac35793": {
+      "name": "ANDRES SUTT",
       "candidacy_ids": [
         "ee:candidacy:2077304f-009f-45ca-a983-ce60720af046"
       ]
     },
     "54c4321d-98fb-4366-8c7c-113626c39a3c": {
+      "name": "KARMEN JOLLER",
       "candidacy_ids": [
         "ee:candidacy:f6417c02-f0c1-4de8-9275-6a73ce3c6e28"
       ]
     },
     "9eb3dcbd-8c6c-45ac-b13f-b2cdcba5bae4": {
+      "name": "VALDO RANDPERE",
       "candidacy_ids": [
         "ee:candidacy:1742bc36-fe5b-4615-a972-4bb2a68978e7"
       ]
     },
     "237395c0-ff3e-4e27-9cef-f8202a875ac0": {
+      "name": "ENN LISTRA",
       "candidacy_ids": [
         "ee:candidacy:44b9de13-a334-46bd-b341-22d38155b8c5"
       ]
     },
     "eaead2fe-b8ad-4804-bd52-024101d10bb1": {
+      "name": "ÜLLE RAJASALU",
       "candidacy_ids": [
         "ee:candidacy:6f70c7d2-3480-4371-b9a4-b40ac437da0a"
       ]
     },
     "138ac6ea-0b29-452c-b2ea-c6cce23f11a7": {
+      "name": "TOOMAS KRUUSIMÄGI",
       "candidacy_ids": [
         "ee:candidacy:2e9a0e04-7c97-4afa-8c30-605aac0ac793"
       ]
     },
     "fec269cb-6cce-45af-aa98-071293cb9e5c": {
+      "name": "VILJAR JAAMU",
       "candidacy_ids": [
         "ee:candidacy:5df8c26b-8dec-4008-80e1-91d33bce26ed"
       ]
     },
     "9ab7e22d-372d-427e-84dc-50143dacec0c": {
+      "name": "EVE ALTROV",
       "candidacy_ids": [
         "ee:candidacy:29658f30-6dbc-430f-90c6-d1b9a4a6846a"
       ]
     },
     "d5c3edc0-e21d-44e2-9e59-83a8e15d63f9": {
+      "name": "SANDER ANDLA",
       "candidacy_ids": [
         "ee:candidacy:0a751fb4-e07d-40b0-8590-bf648ba042d1"
       ]
     },
     "6af23c75-6c7e-4546-a53b-b13750542236": {
+      "name": "TIIT VAPPER",
       "candidacy_ids": [
         "ee:candidacy:e045ffb6-2e12-455a-88c2-84650fdaf6b6"
       ]
     },
     "db0956fc-c021-4e9a-a0f1-411898d7a2ae": {
+      "name": "TIIT SOORM",
       "candidacy_ids": [
         "ee:candidacy:6bbf1c9d-cbbc-418b-8e37-3216ac3dfca8"
       ]
     },
     "6af83c0e-4911-4bd5-be97-0250f9445de8": {
+      "name": "MARGIT ELVISTE",
       "candidacy_ids": [
         "ee:candidacy:a14876be-3504-408e-a70a-e16e3d2a0435"
       ]
     },
     "5eac5f76-3ed8-4ca0-911e-27473686ac12": {
+      "name": "IVI EENMAA",
       "candidacy_ids": [
         "ee:candidacy:5bd7af59-a910-4edd-8fac-597318c35df0"
       ]
     },
     "8ac38595-0555-4ade-bac4-0f6370474222": {
+      "name": "URMAS PAET",
       "candidacy_ids": [
         "ee:candidacy:da4c85a7-1512-48b7-a204-ae5f843cce24"
       ]
     },
     "bb67a264-ed89-4887-8107-62619e05820d": {
+      "name": "MARIS LAURI",
       "candidacy_ids": [
         "ee:candidacy:7a180651-0045-4210-bfdb-60a581bdd829"
       ]
     },
     "b524e99c-acdc-4947-85eb-7af33061b4e0": {
+      "name": "IGOR SCHVEDE",
       "candidacy_ids": [
         "ee:candidacy:61df3381-9ee5-4725-9e91-1e0cb9e85b92"
       ]
     },
     "0b19bb2e-647b-474e-aca4-83515eed72be": {
+      "name": "VILJA TOOMAST",
       "candidacy_ids": [
         "ee:candidacy:295325b9-63a7-45c2-974b-2647a56e97b6"
       ]
     },
     "766f1130-90c2-4b3e-89d0-8d4ff8725b43": {
+      "name": "ÕNNE PILLAK",
       "candidacy_ids": [
         "ee:candidacy:427e0037-16a1-4a01-9333-dbb76cfc65ab"
       ]
     },
     "3cebde3b-2da8-4c92-a67a-9b7213291e09": {
+      "name": "EERO MERILIND",
       "candidacy_ids": [
         "ee:candidacy:03e63689-ae4d-4a73-96ab-30b7576f5161"
       ]
     },
     "d457681d-d52b-401b-ab38-e0d7896bdbeb": {
+      "name": "KAIDO KAABERMA",
       "candidacy_ids": [
         "ee:candidacy:1a423704-b981-4ef4-96bf-e697848e79d1"
       ]
     },
     "af1cd083-cfef-4c06-b2ac-84a338083a22": {
+      "name": "DORIS RAUDSEPP",
       "candidacy_ids": [
         "ee:candidacy:74f5c661-1300-49b6-9f44-376c89718147"
       ]
     },
     "ca994ff2-bd59-4bef-8b30-0032f2ffafe7": {
+      "name": "TÕNU MEIJEL",
       "candidacy_ids": [
         "ee:candidacy:52055f0a-fa2d-4ba4-9a57-9c9c99c73330"
       ]
     },
     "fd53565c-d319-4606-9955-36a11d4e4004": {
+      "name": "STEN LAANSOO",
       "candidacy_ids": [
         "ee:candidacy:ccae9176-04d2-4139-8822-ec10188851f8"
       ]
     },
     "5fae4d55-e974-4151-9907-b32217df88a0": {
+      "name": "KAJA KALLAS",
       "candidacy_ids": [
         "ee:candidacy:17e20375-a551-4df1-92ab-248c8649f4a2"
       ]
     },
     "d24f7a88-6107-4bae-9a4f-a63a33ef5228": {
+      "name": "MARKO MIHKELSON",
       "candidacy_ids": [
         "ee:candidacy:e935d6e8-eab9-4581-9db7-a94cf2b2e91f"
       ]
     },
     "bdc895d7-362e-469d-9a04-7b73c07f2455": {
+      "name": "MART VÕRKLAEV",
       "candidacy_ids": [
         "ee:candidacy:7ec71e11-6044-46b4-91b0-97544893e163"
       ]
     },
     "37777d79-5761-4aae-a876-0453b233d6b5": {
+      "name": "AIVAR SÕERD",
       "candidacy_ids": [
         "ee:candidacy:8d2939a4-b198-4816-b937-7c39d1d0acb0"
       ]
     },
     "f9d80d22-f872-412b-9acf-0cb33894b2b4": {
+      "name": "KRISTINA ŠMIGUN-VÄHI",
       "candidacy_ids": [
         "ee:candidacy:acef5986-0d49-496e-9d0f-542084be4f4f"
       ]
     },
     "a48a3f36-09ab-42ea-94cf-a484ace599a2": {
+      "name": "TIMO SUSLOV",
       "candidacy_ids": [
         "ee:candidacy:967e2f77-4885-4da0-8fcd-dc00a94d9cdf"
       ]
     },
     "9171b4b4-a411-4ccb-a9dc-a13641151eb3": {
+      "name": "MARIO KADASTIK",
       "candidacy_ids": [
         "ee:candidacy:73cb71f3-998e-4d46-bb74-78eb2126b1a9"
       ]
     },
     "796fae95-610a-4032-a70b-635a1324dc31": {
+      "name": "MERLE PUSSAK",
       "candidacy_ids": [
         "ee:candidacy:7cb8766f-358c-4520-aba6-ced87f00e4e2"
       ]
     },
     "9bc0c6da-5b67-4222-b2dc-3668f9305a8e": {
+      "name": "ANDRUS UMBOJA",
       "candidacy_ids": [
         "ee:candidacy:d9feaa96-123b-4e07-a8c0-4ff84aac09bc"
       ]
     },
     "1ed17970-33d0-4458-8c0c-17d96da9134c": {
+      "name": "MART EENSALU",
       "candidacy_ids": [
         "ee:candidacy:471c7805-f7f3-4241-9d5d-a11f920d042a"
       ]
     },
     "c96540f0-ca70-4b60-acc3-91a794a222f0": {
+      "name": "MAARJA METSTAK",
       "candidacy_ids": [
         "ee:candidacy:098ad55e-9b74-4dab-9ea0-b5af10868b03"
       ]
     },
     "ba8e5b4a-d03f-4f40-9745-a56c0cbaf49a": {
+      "name": "KALLE TOOMET",
       "candidacy_ids": [
         "ee:candidacy:b807140c-6a6b-4879-85d3-d127af3308c7"
       ]
     },
     "450a4b19-675b-4f50-846f-6fc1123c7495": {
+      "name": "ENA SOODLA",
       "candidacy_ids": [
         "ee:candidacy:ef6162b6-3c4b-4fb1-a27b-3b132e5cdc16"
       ]
     },
     "8b407b63-afa3-4ead-83ab-eb9c81defe8d": {
+      "name": "RIHO JOHANSON",
       "candidacy_ids": [
         "ee:candidacy:82308a3c-733e-4221-807e-cd90e2a88c05"
       ]
     },
     "6082cad2-66df-4365-8cce-57c0d294cf1c": {
+      "name": "DORIS LISETT RUDNEVS",
       "candidacy_ids": [
         "ee:candidacy:5d7a4fc8-5cf3-4560-a58d-06025046a489"
       ]
     },
     "7797a3d1-6531-4016-9fc4-e5bef596b8e7": {
+      "name": "OTT KASURI",
       "candidacy_ids": [
         "ee:candidacy:bbab5f28-b825-42df-bbd0-fef064dc5043"
       ]
     },
     "1bf82387-a597-405b-98c4-1e441b74230f": {
+      "name": "ANNA ÕUEKALLAS",
       "candidacy_ids": [
         "ee:candidacy:2a79dd2d-90c5-4287-8400-782e906d6b59"
       ]
     },
     "e8794e62-0544-49b8-a20e-e206e43ecb5d": {
+      "name": "AIVO RAHU",
       "candidacy_ids": [
         "ee:candidacy:ebbd93df-fa96-493c-b249-08cd944b7b5c"
       ]
     },
     "c818e2d1-caeb-4b5b-bb0f-70f21265ea2a": {
+      "name": "KALLE LAANET",
       "candidacy_ids": [
         "ee:candidacy:3b3cd7dd-c591-4716-9070-de53e7841ffa"
       ]
     },
     "6730b674-9735-4b72-9757-17e2ace473b1": {
+      "name": "URVE TIIDUS",
       "candidacy_ids": [
         "ee:candidacy:6e2473a1-c6ec-4d7a-a229-e86cc127feb5"
       ]
     },
     "10a28cb6-ee59-4ad4-8322-af49126f7750": {
+      "name": "AIVAR VIIDIK",
       "candidacy_ids": [
         "ee:candidacy:45b1fd0d-5a8b-44a2-97d5-5729d263d946"
       ]
     },
     "bd8980fa-901f-4022-a855-7d10cf14aac9": {
+      "name": "JAANUS RATAS",
       "candidacy_ids": [
         "ee:candidacy:802e2100-edf2-4b50-9107-1bf4e4bb8d9d"
       ]
     },
     "29cbd01d-358f-41b3-b45c-2dae9660a906": {
+      "name": "MARLIIS RETTAU",
       "candidacy_ids": [
         "ee:candidacy:2b0900e2-0bc6-4ddf-b208-85d43f0c7e26"
       ]
     },
     "f2eb5cc4-f955-42e2-bb50-21159e238c58": {
+      "name": "ROGER TIBAR",
       "candidacy_ids": [
         "ee:candidacy:c4130c0f-b91f-4f8f-8f80-3b80a3bb0c1d"
       ]
     },
     "64ecf04b-8346-4410-ade5-0aac3fc18367": {
+      "name": "JAANUS MÜÜR",
       "candidacy_ids": [
         "ee:candidacy:78da986b-20be-4922-a59d-a2c1b19491cd"
       ]
     },
     "b0832d7d-4225-4f0d-8e13-c29b489122b5": {
+      "name": "JAANUS TAMKIVI",
       "candidacy_ids": [
         "ee:candidacy:b03247e8-e568-49b5-89d1-41531e1d801e"
       ]
     },
     "72ef7bdb-6a99-4829-b3e0-e65a9a864449": {
+      "name": "HANNO PEVKUR",
       "candidacy_ids": [
         "ee:candidacy:14a55e6a-4e4b-4229-8f6a-ea27e7836702"
       ]
     },
     "25e2d3db-6cf4-4775-ad23-04521b8a81e0": {
+      "name": "KATRIN KUUSEMÄE",
       "candidacy_ids": [
         "ee:candidacy:d669943c-88e5-4b59-ad48-8c9373047f39"
       ]
     },
     "49653d51-d06e-48b5-bbec-7830d51321c2": {
+      "name": "INDREK KESKÜLA",
       "candidacy_ids": [
         "ee:candidacy:aeb341c2-d80b-4bc6-9254-469e4fa0a9d7"
       ]
     },
     "0c3799d9-c295-4fde-a47e-cf804a843464": {
+      "name": "LIIVIKA TOMING",
       "candidacy_ids": [
         "ee:candidacy:354d0f4f-9b2d-4003-b5b6-79500e93b9db"
       ]
     },
     "71d1fb08-5b7c-4730-a048-1233621991d6": {
+      "name": "RIHO TELL",
       "candidacy_ids": [
         "ee:candidacy:228910c4-6801-4869-bd2f-ba80a4122ed4"
       ]
     },
     "067e0003-35f6-4bc0-9759-d73df130f179": {
+      "name": "IVAR LILLEBERG",
       "candidacy_ids": [
         "ee:candidacy:79254588-cd29-4716-970c-ee7716912247"
       ]
     },
     "817e7741-cb22-458a-a9f7-c917327c9b5d": {
+      "name": "AINAR SEPNIK",
       "candidacy_ids": [
         "ee:candidacy:b49d05c2-33e1-480c-af98-2a923b89e8d3"
       ]
     },
     "f0939835-31d6-4eac-9087-4d3e604e2984": {
+      "name": "MEELIS KIILI",
       "candidacy_ids": [
         "ee:candidacy:0ed278fc-0bee-4146-bcf5-9d3052736054"
       ]
     },
     "801c4854-264e-4b91-b096-da4b058b570f": {
+      "name": "MARIS TOOMEL",
       "candidacy_ids": [
         "ee:candidacy:e992d77a-4241-48d3-8c96-fb91c39b2d8a"
       ]
     },
     "92e311f8-86bf-4a14-ab84-de3b0ca98896": {
+      "name": "AIVAR SURVA",
       "candidacy_ids": [
         "ee:candidacy:bc5677c8-8e60-422a-8545-4e0607f2adf2"
       ]
     },
     "777afb6f-d1b8-4b85-8a36-beb0e49a5626": {
+      "name": "ANNEKI TEELAHK",
       "candidacy_ids": [
         "ee:candidacy:2a704bb6-0672-4b69-8e39-bd3858f4c7d8"
       ]
     },
     "01fc88c6-9929-423f-96a1-ae78616b6441": {
+      "name": "ANDREA EICHE",
       "candidacy_ids": [
         "ee:candidacy:22c2ebd7-3324-461f-98da-b20efb04fd37"
       ]
     },
     "82f800cc-55eb-4c5f-bbaf-1acd080032b0": {
+      "name": "TIIT KUUSMIK",
       "candidacy_ids": [
         "ee:candidacy:3604eaf2-347a-4f2d-b58f-d9284d8e88d6"
       ]
     },
     "cb870825-363f-49a9-90d1-8f7046db6435": {
+      "name": "DANIIL STARODUBTSEV",
       "candidacy_ids": [
         "ee:candidacy:72a7150a-65b9-4f3b-9453-94245548d0d9"
       ]
     },
     "78cf39ef-523f-431a-9e48-49976f38416c": {
+      "name": "VADIM ORLOV",
       "candidacy_ids": [
         "ee:candidacy:443e9545-ef4e-45ea-8e08-24908103680e"
       ]
     },
     "2a894780-3f74-4003-b006-3bf753fbf36d": {
+      "name": "JÜRGEN LIGI",
       "candidacy_ids": [
         "ee:candidacy:67e24836-8c9f-4355-8846-fdfd6c02aca0"
       ]
     },
     "183c489f-4a63-470a-a4a4-78f264f6f544": {
+      "name": "PIPI-LIIS SIEMANN",
       "candidacy_ids": [
         "ee:candidacy:066a6de1-2521-4cdb-aa1c-f8193381e993"
       ]
     },
     "6fae0310-67e8-498e-9902-62306fc13578": {
+      "name": "MADIS TIMPSON",
       "candidacy_ids": [
         "ee:candidacy:d337f1df-ad09-4d35-8829-8d56e3d300a4"
       ]
     },
     "05f49f2a-65bb-4404-b108-8aab3eabff96": {
+      "name": "RAIT PIHELGAS",
       "candidacy_ids": [
         "ee:candidacy:d8e6f4fe-8c8a-4668-a286-41c2216de643"
       ]
     },
     "a93b2176-5ce2-4c79-a036-244d798ff4cb": {
+      "name": "TARMO ALT",
       "candidacy_ids": [
         "ee:candidacy:d1b9c6c8-7bbb-4d13-b176-e5477ccdbdb9"
       ]
     },
     "d09ee9d3-c512-455c-85d6-e22fac26b8db": {
+      "name": "TAIMO TUGI",
       "candidacy_ids": [
         "ee:candidacy:4a849086-2ac9-4e7e-b288-c3e303c4425b"
       ]
     },
     "9ade0906-40d7-4174-8c89-350516b5f191": {
+      "name": "PIRET MOORA",
       "candidacy_ids": [
         "ee:candidacy:b9c9a6ed-56d6-4ebf-95b2-56786e62f1bf"
       ]
     },
     "7dfb4097-c983-48ae-8150-6e97470c0f0d": {
+      "name": "MAIT ALLAS",
       "candidacy_ids": [
         "ee:candidacy:1592147f-8734-45e3-bad5-11fea9cff7a8"
       ]
     },
     "91879dcb-a9d3-4083-a7f8-cd61c8f8ef1f": {
+      "name": "SIRLI TALLO",
       "candidacy_ids": [
         "ee:candidacy:d6396435-ff00-415e-9b69-46159dbcf404"
       ]
     },
     "4ccd4204-f31b-4a05-b0a7-94f53b6db009": {
+      "name": "URMAS KRUUSE",
       "candidacy_ids": [
         "ee:candidacy:dcfcd6ef-753f-4202-b3c2-7fd2f2fbee04"
       ]
     },
     "309bb048-c384-4c50-869a-54112f054316": {
+      "name": "LUISA RÕIVAS",
       "candidacy_ids": [
         "ee:candidacy:84761f18-1076-4650-a2ba-daab02f3da24"
       ]
     },
     "5022cc54-1716-4970-a93b-0cec5fc98c14": {
+      "name": "ERKKI KELDO",
       "candidacy_ids": [
         "ee:candidacy:542f2236-baf5-401c-a0a7-fc7a1dd68694"
       ]
     },
     "6de0c4ed-f990-4d00-b2ec-3e66f2b72e26": {
+      "name": "TOOMAS JÄRVEOJA",
       "candidacy_ids": [
         "ee:candidacy:9af29a67-e13c-4fcb-8f07-3fe355e1b317"
       ]
     },
     "5e12b66e-431b-4d03-b108-5900958c0ee2": {
+      "name": "TRIIN NÕMMISTU",
       "candidacy_ids": [
         "ee:candidacy:dd3acea5-0587-4be9-9258-9a09ac52b52f"
       ]
     },
     "c9cdf09e-a77b-4e45-97a0-4b03f4e6c71b": {
+      "name": "VIKTOR SVJATÕŠEV",
       "candidacy_ids": [
         "ee:candidacy:39a90057-0093-4045-9ffb-d65060073c22"
       ]
     },
     "d9598c68-4310-41cf-838c-445a229b31f8": {
+      "name": "MERILI RANNISTE",
       "candidacy_ids": [
         "ee:candidacy:ad74dd6b-e0a3-4248-9e41-e58a2ddad1ea"
       ]
     },
     "7ead0959-2db1-4817-b389-16f0cc5fa42f": {
+      "name": "AIVAR SAARELA",
       "candidacy_ids": [
         "ee:candidacy:9d81fde3-9b70-4736-8ddd-7790299a09bc"
       ]
     },
     "965761fe-9b0d-420e-b72f-6e459f399e86": {
+      "name": "KAISA EDENBERG",
       "candidacy_ids": [
         "ee:candidacy:e35c5c81-ad84-44a9-8090-32b9e979fca0"
       ]
     },
     "5821edb6-d069-46ce-ac7d-21d65f848653": {
+      "name": "URMAS KLAAS",
       "candidacy_ids": [
         "ee:candidacy:eaae5226-6faa-4d23-b8af-b5fda21f417b"
       ]
     },
     "e60025b5-3e7f-42d7-81ca-8244040dda67": {
+      "name": "YOKO ALENDER",
       "candidacy_ids": [
         "ee:candidacy:52ff73ba-3b54-4dad-8e2c-595c09c1b7ca"
       ]
     },
     "0422aef5-ad13-4cd1-97dd-9863cb5621fb": {
+      "name": "ANTS LAANEOTS",
       "candidacy_ids": [
         "ee:candidacy:be3287b5-5958-49c0-9221-e9657b72235d"
       ]
     },
     "8cfe7885-75d0-4974-8f0c-766e5128f5f6": {
+      "name": "MARGIT SUTROP",
       "candidacy_ids": [
         "ee:candidacy:59585c54-39a0-47e2-83af-2225c033b43d"
       ]
     },
     "fc76be44-0625-4b38-8d64-0d60ad0263f0": {
+      "name": "MIHKEL LEES",
       "candidacy_ids": [
         "ee:candidacy:a01e597b-1b4e-4744-8c1e-8788b9ac8e8c"
       ]
     },
     "52bc0a2a-0577-4a6b-896e-3e5a5a991e91": {
+      "name": "SIGNE KIVI",
       "candidacy_ids": [
         "ee:candidacy:695e3696-a4a9-4ee5-9294-a9beb4f00b47"
       ]
     },
     "443a13a2-c7d1-4a7b-968e-f54c4b0d3a1c": {
+      "name": "RAIMOND TAMM",
       "candidacy_ids": [
         "ee:candidacy:95522686-929a-4b0b-8b88-c3c70be8cb72"
       ]
     },
     "f8cacef9-75f3-48b4-9e90-7b37fdf0345a": {
+      "name": "HELE EVERAUS",
       "candidacy_ids": [
         "ee:candidacy:14e8a9e5-4ac7-404c-88d0-00c4aefb1270"
       ]
     },
     "efa7e868-d3ef-4100-aeb5-a0854647948c": {
+      "name": "ARMEN ŠAHBAZJAN",
       "candidacy_ids": [
         "ee:candidacy:1c01b6f5-88f9-4db3-8390-568e301111e9"
       ]
     },
     "dc51e025-2bd9-4662-a26c-d2696f4d8b46": {
+      "name": "RENO LAIDRE",
       "candidacy_ids": [
         "ee:candidacy:5609f9d0-07e9-40de-95a1-7f8517cd6ba5"
       ]
     },
     "d41b2975-f7d3-4473-b13a-e0ab2dfbdd88": {
+      "name": "LIINA KERSNA",
       "candidacy_ids": [
         "ee:candidacy:fb145abf-15fc-4d88-aaa7-1d8c8ff91f84"
       ]
     },
     "d98fba92-432b-4816-8d75-06c194a9e3d5": {
+      "name": "EERIK-NIILES KROSS",
       "candidacy_ids": [
         "ee:candidacy:28f9d15e-5ae4-42bf-ac7a-6ce33ecfcf31"
       ]
     },
     "5266c0d0-d4e6-4325-befa-3ec87917f0f6": {
+      "name": "MAIDO RUUSMANN",
       "candidacy_ids": [
         "ee:candidacy:79b9988d-374f-4708-b050-0e7092ae4de2"
       ]
     },
     "8ee187b0-8646-474b-8fd4-bbff1dee9d93": {
+      "name": "ANDRUS SEEME",
       "candidacy_ids": [
         "ee:candidacy:7fcac017-0f2b-4319-9d32-7f8a3160d325"
       ]
     },
     "b1cad66a-b92b-4548-8a8c-a53c43fefda9": {
+      "name": "AIVAR ROSENBERG",
       "candidacy_ids": [
         "ee:candidacy:7134b1f8-941b-4119-9a4d-24c2176cc804"
       ]
     },
     "125f17ab-c120-45c8-91bc-392d47e617f0": {
+      "name": "LAURI DRUBINŠ",
       "candidacy_ids": [
         "ee:candidacy:a282f082-8e4b-4e0d-b78d-116e0d17ac86"
       ]
     },
     "eaee4679-16c2-41d6-803f-c41a7dff12fc": {
+      "name": "ANTI HAUGAS",
       "candidacy_ids": [
         "ee:candidacy:a0db1cd0-93bb-4bc2-bab2-7d358754aeb5"
       ]
     },
     "2b906102-8285-48d4-b9bc-abf967c9d7cf": {
+      "name": "MARGUS LEPIK",
       "candidacy_ids": [
         "ee:candidacy:e66fe52f-e785-4406-8825-dcbcc873693d"
       ]
     },
     "3779093a-4ea6-4758-a87b-31e141310001": {
+      "name": "MIKK TARROS",
       "candidacy_ids": [
         "ee:candidacy:4c4864a7-afe5-45f2-9b12-ca4c274ecf4a"
       ]
     },
     "aa6f3ec0-fe02-42ae-aba1-9b6eeb296926": {
+      "name": "MAIT KLAASSEN",
       "candidacy_ids": [
         "ee:candidacy:c36b931d-5c2b-4b73-b145-c3abcb04f7a2"
       ]
     },
     "f8718381-d99b-478b-b2fe-3676b8b6cb59": {
+      "name": "TOOMAS KIVIMÄGI",
       "candidacy_ids": [
         "ee:candidacy:5aed64fb-0f26-4d66-aa56-c1c4b6143ad0"
       ]
     },
     "f008bce6-0e9b-4986-ad59-253d5f9aa01e": {
+      "name": "ANNELY AKKERMANN",
       "candidacy_ids": [
         "ee:candidacy:e178f136-ebb4-4fe1-a2c0-26e151ca9673"
       ]
     },
     "3392159f-dd97-4b14-b5f7-5522d788fb7a": {
+      "name": "JÜRI JAANSON",
       "candidacy_ids": [
         "ee:candidacy:6a8c07f3-884a-4209-90f2-0dde15baf13b"
       ]
     },
     "5a27c592-cafb-45d4-b6f9-d2479254447d": {
+      "name": "IRINA TALVISTE",
       "candidacy_ids": [
         "ee:candidacy:bdc7ce8c-1934-4b30-a759-dd2b1c2e2c14"
       ]
     },
     "ed434776-93d8-4fc0-9bb0-64c9195a27c0": {
+      "name": "TOOMAS RÕHU",
       "candidacy_ids": [
         "ee:candidacy:aacaa43b-7cc9-45c8-9127-529f090d6c47"
       ]
     },
     "7929b142-03db-430a-8f5a-7d06e3d50a41": {
+      "name": "MARIKA VALTER",
       "candidacy_ids": [
         "ee:candidacy:487f40bf-b034-4917-81ee-867a80f6ae44"
       ]
     },
     "428315ce-a3f2-4935-88bb-ce6a6399c5c5": {
+      "name": "RIIDO VILLUP",
       "candidacy_ids": [
         "ee:candidacy:ed2dc916-a0dd-4bf1-afef-4988f7655ef7"
       ]
     },
     "9c954375-8755-432f-b37f-3885a5a81a63": {
+      "name": "LAURA KIVISELG",
       "candidacy_ids": [
         "ee:candidacy:7e4fbd87-e73f-4170-923f-e83a950b3d3e"
       ]
     },
     "9da5f840-4290-471b-8df2-a70a2ad13b0a": {
+      "name": "JÜRI LEBEDEV",
       "candidacy_ids": [
         "ee:candidacy:c277447b-597e-4f15-9583-83a0bb6be55a"
       ]
     },
     "edd0fa1b-7399-4a0a-8e27-622da90d8aca": {
+      "name": "TANEL KIIK",
       "candidacy_ids": [
         "ee:candidacy:d6ea8158-166c-4ff5-a816-8c6328fe8cd3"
       ]
     },
     "6de49470-36cd-48ac-bb2a-56285e33509d": {
+      "name": "VADIM BELOBROVTSEV",
       "candidacy_ids": [
         "ee:candidacy:cbea57f8-81a5-47eb-b8b4-d1e9720a956d"
       ]
     },
     "d9362c20-c919-4e87-b39e-5c91a8c87642": {
+      "name": "MAREK JÜRGENSON",
       "candidacy_ids": [
         "ee:candidacy:91d5ba59-493d-4965-9992-fd454f4d0d06"
       ]
     },
     "4c64fd1d-6261-4e2f-a82f-711162621049": {
+      "name": "ANASTASSIA KOVALENKO-KÕLVART",
       "candidacy_ids": [
         "ee:candidacy:18f30968-ce47-4bc9-a2aa-a8aaa6a98e58"
       ]
     },
     "9c4050fb-00a1-4ea6-be4d-f9fad3e0bb1f": {
+      "name": "ANDRE HANIMÄGI",
       "candidacy_ids": [
         "ee:candidacy:3de49add-5a59-448b-9458-599630a2826f"
       ]
     },
     "35cb22a0-a561-48fb-8ae5-e81363902d75": {
+      "name": "BETINA BEŠKINA",
       "candidacy_ids": [
         "ee:candidacy:a2d8d13e-41d3-4457-86f5-4405d429cb09"
       ]
     },
     "2014c6cb-1c9d-4b03-aaae-dc12b69375ff": {
+      "name": "JAANUS RIIBE",
       "candidacy_ids": [
         "ee:candidacy:ce531321-a63a-4621-a152-7bb96f082529"
       ]
     },
     "50a55a43-8d30-4200-b935-e0c8f66ad44a": {
+      "name": "MANUELA PIHLAP",
       "candidacy_ids": [
         "ee:candidacy:c240e3ff-5dfe-44be-8c54-fcc74c6fc817"
       ]
     },
     "b97f2be0-e3b6-4758-8830-91f203d1140c": {
+      "name": "OLEG SILJANOV",
       "candidacy_ids": [
         "ee:candidacy:dec46b84-1170-4202-a80e-bfa332941b10"
       ]
     },
     "dd3dfd62-42ec-49a6-b539-2172154362c3": {
+      "name": "PEETER JÄRVELAID",
       "candidacy_ids": [
         "ee:candidacy:b519fb70-bf9e-4f7c-95f4-ba05b777828a"
       ]
     },
     "ad263cdc-cde1-47d4-8add-0f8fb07cb1ac": {
+      "name": "KRISTI RÜÜTEL",
       "candidacy_ids": [
         "ee:candidacy:35c087c5-3e14-4a45-9912-16722a3ddb08"
       ]
     },
     "6dbb82fe-76ea-4c5f-82b6-3612cc1d05ae": {
+      "name": "MÄRT SULTS",
       "candidacy_ids": [
         "ee:candidacy:590d766d-9dd2-4e4e-acf2-2d1c7dcd53c3"
       ]
     },
     "82b85173-ca1b-4206-b24a-c0117c4ec25a": {
+      "name": "MIHHAIL KÕLVART",
       "candidacy_ids": [
         "ee:candidacy:2a30b826-10e1-4f66-aba7-eac3c1347a88"
       ]
     },
     "6ce1e87a-8230-48c7-9fe8-ae6d0e86a9d4": {
+      "name": "TÕNIS MÖLDER",
       "candidacy_ids": [
         "ee:candidacy:b029eb4d-d385-486a-8d9a-7e34439bf30d"
       ]
     },
     "e8bdb04c-1137-42ac-97e8-9bcb355938a6": {
+      "name": "VLADIMIR SVET",
       "candidacy_ids": [
         "ee:candidacy:dbe42a33-c909-44c0-a625-beeee059d3ef"
       ]
     },
     "097ef103-db4b-4f84-acf1-9b7e1d2fc064": {
+      "name": "AIVAR RIISALU",
       "candidacy_ids": [
         "ee:candidacy:b75b8c56-88df-4e56-8837-da4fe807ba84"
       ]
     },
     "957e4f69-2acc-4072-bc71-6a81b23441b8": {
+      "name": "MARIA JUFEREVA-SKURATOVSKI",
       "candidacy_ids": [
         "ee:candidacy:fdebfa20-2541-46d7-8355-8fc1d989763d"
       ]
     },
     "b8d326a4-94e8-48a3-8d83-ef4598f7adf4": {
+      "name": "MONIKA HAUKANÕMM",
       "candidacy_ids": [
         "ee:candidacy:75cf28ac-e0f9-451d-a73f-4e6dc7c3ac4b"
       ]
     },
     "9cf81c0b-f6d5-41e4-bfd5-0e9863792cb1": {
+      "name": "KRISTA PAAL",
       "candidacy_ids": [
         "ee:candidacy:166e08e6-4fea-45c1-ad2d-b78d3e69b891"
       ]
     },
     "b219ddfc-8de5-4b8b-8d54-3da89f028bed": {
+      "name": "JULIANNA JURTŠENKO",
       "candidacy_ids": [
         "ee:candidacy:04244fbf-1ccb-47bd-97c9-a773df07a956"
       ]
     },
     "1ec436a7-824c-4b56-b393-76bd9e834b80": {
+      "name": "ALEKSANDR TŠAPLÕGIN",
       "candidacy_ids": [
         "ee:candidacy:695d2dc8-70b6-4b4d-999f-fc609ac9b033"
       ]
     },
     "0326a862-4833-4d4c-91c3-eb33b4cd342b": {
+      "name": "MERLE KLANDORF",
       "candidacy_ids": [
         "ee:candidacy:675689c1-b8d7-4e86-8ce5-774485a63a0f"
       ]
     },
     "744d5dbc-de2e-45fb-8fd9-defa6904a9d9": {
+      "name": "DENISS PRESNETSOV",
       "candidacy_ids": [
         "ee:candidacy:80dee282-0fa5-4255-8770-6c6514dee419"
       ]
     },
     "1cdb0492-6617-4e45-acf4-57061c5dd114": {
+      "name": "VLADIMIR AFANASJEV",
       "candidacy_ids": [
         "ee:candidacy:bb855a96-2451-4e22-8d88-1eed5ca6fd4c"
       ]
     },
     "cd3263ef-62ab-4ba9-8d15-aec6b92b6908": {
+      "name": "IZABELLA RIITSAAR",
       "candidacy_ids": [
         "ee:candidacy:56826855-7cb1-410f-bfe9-db73329580d6"
       ]
     },
     "666fbd2a-bb47-45e6-89de-e198589e0244": {
+      "name": "ANDRES JAADLA",
       "candidacy_ids": [
         "ee:candidacy:301cef45-b6a1-4da9-90cd-859432258e14"
       ]
     },
     "e8bd9d39-747b-45c7-92dc-c7bcd561c963": {
+      "name": "IRINA EMBRICH",
       "candidacy_ids": [
         "ee:candidacy:d4bde5b1-64f7-40e1-aa28-4389aaf262d4"
       ]
     },
     "79b694bb-f79c-4f0c-9fcc-577df844004e": {
+      "name": "LAURI LAATS",
       "candidacy_ids": [
         "ee:candidacy:95757a0f-a2b0-4c17-86a6-78fda5fb2cd3"
       ]
     },
     "62369423-e0f4-4aeb-9c15-1632152c4f78": {
+      "name": "TIIT TERIK",
       "candidacy_ids": [
         "ee:candidacy:af928a17-0b75-428c-bfa3-0055a74a639a"
       ]
     },
     "718c1b52-a0be-487d-a373-f71960904fc1": {
+      "name": "ARKADI POPOV",
       "candidacy_ids": [
         "ee:candidacy:fe3ca7f1-6f54-43a9-8506-a36b102122fe"
       ]
     },
     "1bbe463a-4707-4358-ae52-6861127e94df": {
+      "name": "HELVE SÄRGAVA",
       "candidacy_ids": [
         "ee:candidacy:17b282a2-1286-45ec-a15c-68ea2138792d"
       ]
     },
     "790aa4f2-0841-45cc-9cfc-2c102bcbf160": {
+      "name": "EDUARD TOMAN",
       "candidacy_ids": [
         "ee:candidacy:6879bb0f-f16f-49ba-9a2a-3719ca4d704b"
       ]
     },
     "34934fc6-68a3-4661-8ae9-2f761189a368": {
+      "name": "KERSTIN-OUDEKKI LOONE",
       "candidacy_ids": [
         "ee:candidacy:91ca50f6-0ceb-4073-8b83-8e22d906f477"
       ]
     },
     "88ce9848-38ae-42d9-9f46-58702db2ab4f": {
+      "name": "VAHUR KÕLVART",
       "candidacy_ids": [
         "ee:candidacy:ec81b6f5-1bbf-4eda-9e39-830ef2ed51c0"
       ]
     },
     "158fc4c6-218f-4ca6-9fe4-59301b521753": {
+      "name": "VLADIMIR RUSNAK",
       "candidacy_ids": [
         "ee:candidacy:68cb0fa9-391f-4462-b915-c66bdd46799f"
       ]
     },
     "e8d16ea1-1790-42de-a178-5a76fdc83113": {
+      "name": "MARIA DOROŠ",
       "candidacy_ids": [
         "ee:candidacy:9eec2e1f-1d71-4a4b-989e-00bfa78522eb"
       ]
     },
     "604db80d-659e-4ca9-bc9b-3b47fae59ab0": {
+      "name": "IGOR KRAVTŠENKO",
       "candidacy_ids": [
         "ee:candidacy:d9d991c4-8e8c-49bd-adfc-0ba831093cd7"
       ]
     },
     "9b281e22-9e0c-441f-9cde-15467d2cc0b7": {
+      "name": "JÜRI RATAS",
       "candidacy_ids": [
         "ee:candidacy:2e71faf3-6aea-4604-8c5a-05ca421aa04d"
       ]
     },
     "947d91db-620a-4ded-b6b9-5b2c7c97cee3": {
+      "name": "EVA-MARIA LIIMETS",
       "candidacy_ids": [
         "ee:candidacy:b8643174-0b21-4fdf-b644-ee381286dcf6"
       ]
     },
     "e9e3ee7d-b40e-4092-a471-3f05895d737e": {
+      "name": "SVEN SOIVER",
       "candidacy_ids": [
         "ee:candidacy:242be546-df8a-448c-acd5-3287fdd444a5"
       ]
     },
     "a78c3637-ba88-449e-899c-1492f828badd": {
+      "name": "VLADIMIR ARHIPOV",
       "candidacy_ids": [
         "ee:candidacy:75803fc6-1858-46b3-a263-1186f152d8ef"
       ]
     },
     "bef7a36b-d322-4da5-8b42-ae461eb6668f": {
+      "name": "ANNIKA VAIKLA",
       "candidacy_ids": [
         "ee:candidacy:f3385744-4e3d-488b-9c2f-28845c295a7f"
       ]
     },
     "1dbe1336-5f15-40d7-a9d6-8d9423fbb538": {
+      "name": "JAANUS KALEV",
       "candidacy_ids": [
         "ee:candidacy:c3fa17bf-6b0d-4ac8-bd6a-8b103e2140b5"
       ]
     },
     "69b35a8f-d4af-451e-aa0b-ddf9b5f28dc8": {
+      "name": "KATRIN ANTO",
       "candidacy_ids": [
         "ee:candidacy:03a76e17-7bd5-48cc-b7af-fecbb1df47fe"
       ]
     },
     "8d2f1417-2130-4cfa-a50f-a216c31b18ef": {
+      "name": "OLEG TŠUBAROV",
       "candidacy_ids": [
         "ee:candidacy:b851e759-3e42-4f30-8c72-cf58161ddde3"
       ]
     },
     "335b009b-fbd6-4cf7-96e0-b494e72b23b6": {
+      "name": "ENE LILL",
       "candidacy_ids": [
         "ee:candidacy:c517b14e-a545-4e9d-b961-0dbf1064d626"
       ]
     },
     "9eeddf33-1494-4f18-bb30-86ee6739aa17": {
+      "name": "ILJA BAN",
       "candidacy_ids": [
         "ee:candidacy:14f4b99e-51b3-4d26-9f92-3ecce2bc2cca"
       ]
     },
     "fa25a2be-9d41-4c7d-98b5-827678044676": {
+      "name": "ROBERT ANTROPOV",
       "candidacy_ids": [
         "ee:candidacy:8abfe32e-2913-4f41-ba78-062be817b38f"
       ]
     },
     "8f75ffad-3fa8-4bbd-849f-2ac4d5e8a54a": {
+      "name": "OKSANA JÕE",
       "candidacy_ids": [
         "ee:candidacy:a03f4228-10e4-4994-8e9c-f9ff99869cd5"
       ]
     },
     "196b03c1-d14a-4227-ba04-7c3518891da0": {
+      "name": "EINGARD TOPS",
       "candidacy_ids": [
         "ee:candidacy:15b89342-3f18-433b-83b3-ae397c1a9b04"
       ]
     },
     "05fb03bb-cb93-4cd4-b98b-782dc3674e09": {
+      "name": "SULIKO LIIV",
       "candidacy_ids": [
         "ee:candidacy:65a96fd8-0ce4-4756-9fb6-f2907f980184"
       ]
     },
     "0a974093-1487-46ec-9c2d-15a6c9d0ff99": {
+      "name": "NATALIA MALLEUS",
       "candidacy_ids": [
         "ee:candidacy:dc3ed311-e482-4357-ab7b-e3afb1bece00"
       ]
     },
     "2d17b743-3695-47bf-8181-08fb1d7ae21d": {
+      "name": "ANDRES KOLLIST",
       "candidacy_ids": [
         "ee:candidacy:ba86ea71-4203-41a7-ba7b-ce60aa8a93d3"
       ]
     },
     "df2a6f54-3c4a-42dd-aea1-52bb16ca7a49": {
+      "name": "ANDRES KALVIK",
       "candidacy_ids": [
         "ee:candidacy:15fedd10-1ac9-4b91-879f-dcc110fd4b2d"
       ]
     },
     "a6d17825-7a5e-43d5-bdc1-7c86bf39d914": {
+      "name": "RAIVO UUKKIVI",
       "candidacy_ids": [
         "ee:candidacy:2a166667-2d96-4083-9eea-79e70afa27dd"
       ]
     },
     "2bf0f31d-19ff-4cf9-939d-1eeffe18e150": {
+      "name": "JAANUS KARILAID",
       "candidacy_ids": [
         "ee:candidacy:9f5e236e-82f2-4480-8a27-4c5fef58dfa0"
       ]
     },
     "86f2d30f-fd10-44f2-90a6-ecc76ea6cb33": {
+      "name": "MIHKEL UNDREST",
       "candidacy_ids": [
         "ee:candidacy:a25a617b-63b1-4455-8369-fed4b305bd8e"
       ]
     },
     "2853f55e-2664-4fe8-9025-2ca8ef7b1d4e": {
+      "name": "ANTTI LEIGRI",
       "candidacy_ids": [
         "ee:candidacy:674aad8c-bd20-496b-bbaa-4e800f63b085"
       ]
     },
     "9daa2bc2-52be-4828-8ea8-694a1b9a5da2": {
+      "name": "NEEME VÄLI",
       "candidacy_ids": [
         "ee:candidacy:16df8f63-6f06-482b-9bdf-4d7443625322"
       ]
     },
     "ee358fe7-b6a8-49e9-a10d-112790405a14": {
+      "name": "ENE VAHTER",
       "candidacy_ids": [
         "ee:candidacy:6ce96218-decc-406b-af57-5f8369b03b78"
       ]
     },
     "9ad995e8-53db-4669-b86b-191fb8955500": {
+      "name": "KATRIN PAUTS",
       "candidacy_ids": [
         "ee:candidacy:480fee77-98aa-4779-afa2-20eafeb4e39d"
       ]
     },
     "43ac807f-7149-49d6-9d46-ebffa4cf16c5": {
+      "name": "EBEKAI HÄRM",
       "candidacy_ids": [
         "ee:candidacy:102f083e-8d08-444b-91cc-6e68ee0282b7"
       ]
     },
     "302a7a84-b0af-47da-b0ce-be3b7ec24c59": {
+      "name": "JANEK MÄGGI",
       "candidacy_ids": [
         "ee:candidacy:21850b51-9f99-4554-a9de-b5db555a5211"
       ]
     },
     "01c61ac1-2e1a-4960-8c98-dc232e5c4b45": {
+      "name": "SIRET KOTKA",
       "candidacy_ids": [
         "ee:candidacy:1d137234-012f-4d52-b7f1-2f2728616e69"
       ]
     },
     "ee32e5e9-0aa7-4d3c-b893-3647e08c2bc9": {
+      "name": "TRIIN VAREK",
       "candidacy_ids": [
         "ee:candidacy:c5d9da51-f75f-4aba-862d-6c5fb0b859be"
       ]
     },
     "fa590ca6-576e-404d-a9ed-abac437aa280": {
+      "name": "MAKSIM BUTŠENKOV",
       "candidacy_ids": [
         "ee:candidacy:7a06f2b6-43a4-484e-81de-5ad001030881"
       ]
     },
     "43c773ef-0433-4226-a4f4-4bb169428f7d": {
+      "name": "ANDRES SÕBER",
       "candidacy_ids": [
         "ee:candidacy:74624d71-2622-4278-a215-aebf89dff25a"
       ]
     },
     "3a644f3e-1e15-48ae-874a-a150d3fdab2a": {
+      "name": "ANDRI VÕSOKOVSKI",
       "candidacy_ids": [
         "ee:candidacy:bd01ffd3-7f8b-4858-8db7-0fef9392cd51"
       ]
     },
     "79e58302-475f-448c-a959-78692635fa65": {
+      "name": "HANS KRUUSAMÄGI",
       "candidacy_ids": [
         "ee:candidacy:1c62243d-2395-43d4-9bb0-d249407bcf94"
       ]
     },
     "d82f453b-028a-4c21-95d2-432edb63d12c": {
+      "name": "TOOMAS VÄINASTE",
       "candidacy_ids": [
         "ee:candidacy:045a4bc1-8428-44c3-adb0-281af9cb35ac"
       ]
     },
     "e167517a-d1c0-4191-9f2d-e194d90e7afc": {
+      "name": "KAIDO HÖÖVELSON",
       "candidacy_ids": [
         "ee:candidacy:773241cf-baee-46c1-b3ba-c0e083d84060"
       ]
     },
     "1fa17860-c088-4fc7-8339-9c2f7f57eb52": {
+      "name": "YANA TOOM",
       "candidacy_ids": [
         "ee:candidacy:e71ad7c2-c351-4fbd-84f3-c11ff65bf5d8"
       ]
     },
     "5744101c-f1a3-4afb-8a71-57d4dab6ca0b": {
+      "name": "DMITRI DMITRIJEV",
       "candidacy_ids": [
         "ee:candidacy:5ad7060d-66b5-4f4a-a421-5faa34b319fc"
       ]
     },
     "dd30fdd1-edc1-4ee1-9bd6-f7f6c7592ba9": {
+      "name": "ALEKSEI JEVGRAFOV",
       "candidacy_ids": [
         "ee:candidacy:c71b6202-beb8-40de-9c8c-03b8c4d2c3fa"
       ]
     },
     "97927429-baa5-4ebe-8e3c-b641fa9bd0f0": {
+      "name": "OLGA KURDOVSKAJA",
       "candidacy_ids": [
         "ee:candidacy:7152cbc3-a30a-4986-9a14-f24f1baf5161"
       ]
     },
     "7520256a-8aaa-4097-a4fb-97bf60425c80": {
+      "name": "ALEKSEI NAUMKIN",
       "candidacy_ids": [
         "ee:candidacy:416d45ce-c547-4564-bcba-fb74c4c69350"
       ]
     },
     "9f0952cc-c510-4f10-a48a-4c6a316b4cbb": {
+      "name": "VLADIMIR VÕSSOTSKI",
       "candidacy_ids": [
         "ee:candidacy:eb473e19-20a4-4e81-a9fc-c65a8e018ed0"
       ]
     },
     "7879acd5-b43f-4e43-ab0d-2b3b7092c048": {
+      "name": "VALERI KORB",
       "candidacy_ids": [
         "ee:candidacy:a2232ca3-09b3-440c-a62d-91e4b6a301b5"
       ]
     },
     "1f6de24d-e5ef-4644-a03b-cbc711a9a692": {
+      "name": "JAAK AAB",
       "candidacy_ids": [
         "ee:candidacy:0cc29c8f-48fc-464e-90da-ab2101a0de43"
       ]
     },
     "cf79c5a2-b949-40d7-b5fe-836faf4c37e7": {
+      "name": "KERSTI SARAPUU",
       "candidacy_ids": [
         "ee:candidacy:d68187e5-0003-457b-812f-5db7a0f967ce"
       ]
     },
     "3001bf13-5fbb-4615-aa83-eb13046f6067": {
+      "name": "PEETER RAHNEL",
       "candidacy_ids": [
         "ee:candidacy:92a6982a-bfff-44d2-ba92-f121ac0bbc65"
       ]
     },
     "9a984408-a02d-42cf-8722-63df6c964d81": {
+      "name": "PRIIT SEIRE",
       "candidacy_ids": [
         "ee:candidacy:2ca3c336-638f-4eec-92b4-615c231e53c5"
       ]
     },
     "a032145f-74ac-4e0a-ad65-ece78cb93904": {
+      "name": "PRIIT PRAMANN",
       "candidacy_ids": [
         "ee:candidacy:6e95d64b-d90b-44b5-b0d5-5da994a08966"
       ]
     },
     "f5742b94-4797-4e42-a143-da486b10dca1": {
+      "name": "TOOMAS TAMMIK",
       "candidacy_ids": [
         "ee:candidacy:b8b2f55e-8a20-481e-978d-fe9187cfaef0"
       ]
     },
     "bafec8c0-7669-48bd-913b-0172867c3102": {
+      "name": "KATRIN LINKOV",
       "candidacy_ids": [
         "ee:candidacy:b3f745ea-c7d9-4d4f-865c-2c4c9d9e847b"
       ]
     },
     "b909eac4-1295-4be2-97bf-b84ab4e37d6f": {
+      "name": "RAIVO MATSINA",
       "candidacy_ids": [
         "ee:candidacy:3c730686-6bdd-4be4-aec3-0c029584ef70"
       ]
     },
     "e0427366-a8d1-4ca3-8ede-3e0ff786416f": {
+      "name": "PRIIT TOOBAL",
       "candidacy_ids": [
         "ee:candidacy:5770ea72-ebf6-4477-89c0-0ccddc4dc2cd"
       ]
     },
     "52c129fc-f88b-414b-98e4-32fa7f2da27b": {
+      "name": "TAAVI AAS",
       "candidacy_ids": [
         "ee:candidacy:1c0af7b6-22d0-4018-a4fb-d96514590d38"
       ]
     },
     "bda808b7-71ed-400e-94d9-f8535b1f7fb3": {
+      "name": "IGOR GRÄZIN",
       "candidacy_ids": [
         "ee:candidacy:68ae8ad7-39e1-41d7-bce9-ddb3d22862f6"
       ]
     },
     "77d94c1c-bd95-425a-b69b-2de818dc5fbb": {
+      "name": "ANGELA SAKSING",
       "candidacy_ids": [
         "ee:candidacy:6fe461d2-41de-45a3-b6e6-eb944d795298"
       ]
     },
     "e71a4e9b-dc1e-47c5-9aab-e952b12aac22": {
+      "name": "PEETER LAASIK",
       "candidacy_ids": [
         "ee:candidacy:44d7d0ca-cc59-4012-90aa-2303edfc1f7e"
       ]
     },
     "7411f306-ab07-4434-a258-32af679bbd9e": {
+      "name": "PEEP PÕDDER",
       "candidacy_ids": [
         "ee:candidacy:eda4287f-e342-42c3-93bb-6f92b14cac5e"
       ]
     },
     "07dfe4a9-6c19-4cab-b1fd-99500a33487c": {
+      "name": "KALEV PARIK",
       "candidacy_ids": [
         "ee:candidacy:2ff01b65-8256-4042-af23-876065a04e1c"
       ]
     },
     "23015db3-01f5-4085-8ba3-f395e8b547fc": {
+      "name": "MARIANNE KIVIMURD-TARELKINA",
       "candidacy_ids": [
         "ee:candidacy:7671288c-ff95-44c0-8e2a-6337f4b48fa2"
       ]
     },
     "8ac6c8c3-96a7-4546-9055-0e4a7f2e2377": {
+      "name": "MAX KAUR",
       "candidacy_ids": [
         "ee:candidacy:6ea44ebf-618d-498c-a305-70da978060d2"
       ]
     },
     "cf861c9c-e3c2-4f62-b2fc-417114c6ab05": {
+      "name": "AIVAR ALEKSEJEV",
       "candidacy_ids": [
         "ee:candidacy:05ceea64-fa36-44f9-a8b3-2bea0848e174"
       ]
     },
     "a921b111-deac-4225-a59c-1f6b237f2ded": {
+      "name": "JAAN TOOTS",
       "candidacy_ids": [
         "ee:candidacy:34f167d7-e7d1-4b29-8eb4-c0ce3ba6e41b"
       ]
     },
     "cf9ef9c0-ca7a-4d62-a5b0-ef6c8bcdc621": {
+      "name": "AADU MUST",
       "candidacy_ids": [
         "ee:candidacy:449e3880-e919-42ab-b7cf-5e454839ddff"
       ]
     },
     "52781f62-8daa-4945-85e1-d251217480ba": {
+      "name": "ANNELI OTT",
       "candidacy_ids": [
         "ee:candidacy:912a95ce-b08c-413f-a186-82d5b11dabd9"
       ]
     },
     "e8cd4dbe-ab66-4d0c-b39a-de5319bad12d": {
+      "name": "ANDRO ROOS",
       "candidacy_ids": [
         "ee:candidacy:3691a523-6700-4fc2-b7f0-2d111ea0680b"
       ]
     },
     "3d156f28-f4d5-48ed-ad87-0d07581b7e68": {
+      "name": "NIKOLAI PÕDRAMÄGI",
       "candidacy_ids": [
         "ee:candidacy:e0286b27-b207-4119-99a2-a09d11e17e7e"
       ]
     },
     "9a4efa84-fddb-471e-9c15-b693934f062d": {
+      "name": "ISMAIL MIRZOJEV",
       "candidacy_ids": [
         "ee:candidacy:dcd9ad1d-5a3c-45c1-ad9c-134b0facd550"
       ]
     },
     "ba4e1447-3ae6-43df-9fb8-6c5e0dbf5042": {
+      "name": "KIRILL AVDEJEV",
       "candidacy_ids": [
         "ee:candidacy:15dff0bb-2c38-4a6a-b625-e85b23c6faf8"
       ]
     },
     "13090cfb-7c63-4b67-823c-c47236b7a4a0": {
+      "name": "VLADIMIR ŠOKMAN",
       "candidacy_ids": [
         "ee:candidacy:228af3a0-2de6-4ee3-a586-2a79c46b5568"
       ]
     },
     "15e95594-c6e9-4913-bb23-012f8fa8d316": {
+      "name": "IRINA PANOVA",
       "candidacy_ids": [
         "ee:candidacy:2d216001-4261-4145-838f-f415103bd5e9"
       ]
     },
     "1ab1bc18-5a0c-4680-a420-142d18b71614": {
+      "name": "ALEKSANDR ŠIROKOV",
       "candidacy_ids": [
         "ee:candidacy:48ebbb53-d1fa-4a18-b400-afe64973f8b4"
       ]
     },
     "016f5b86-35e6-4ffb-9fcc-e68261ec6a4a": {
+      "name": "ERKI SAVISAAR",
       "candidacy_ids": [
         "ee:candidacy:13976908-7a34-4d04-899a-cdbcc0c3b77d"
       ]
     },
     "027d164a-3bb8-4b57-8bae-d1d4e88dd16c": {
+      "name": "ESTER KARUSE",
       "candidacy_ids": [
         "ee:candidacy:778fa9dd-81c3-4a3f-b782-de021eed8690"
       ]
     },
     "64f5c5e1-93c6-44f7-a390-4952a761af87": {
+      "name": "TARMO TAMM",
       "candidacy_ids": [
         "ee:candidacy:9ae37516-fd2e-4e91-ba65-fc0e1b861e0b"
       ]
     },
     "2c286e53-0b28-4039-8648-e6dfd069583e": {
+      "name": "ANTI SAAREPUU",
       "candidacy_ids": [
         "ee:candidacy:9576b864-0c0e-4625-bbf7-eb8989693e4b"
       ]
     },
     "70123537-c1e8-4576-bb81-513da350eb24": {
+      "name": "ESTER TUIKSOO",
       "candidacy_ids": [
         "ee:candidacy:f3cc745c-2fbb-439f-876b-759a0a8accfb"
       ]
     },
     "1dc6e7ce-eae9-482f-9b81-45202f1414a4": {
+      "name": "ANDRE LAINE",
       "candidacy_ids": [
         "ee:candidacy:61da0a50-ebcb-460c-81d5-71943c182492"
       ]
     },
     "9701da9d-f931-41cf-826d-c3ec6af13de2": {
+      "name": "JULIA BELOVA",
       "candidacy_ids": [
         "ee:candidacy:1c20d62f-72cc-4215-be7a-c2b16c0463a7"
       ]
     },
     "ed9b006e-b83c-4421-8629-88f2585deb18": {
+      "name": "TAAVI TUVIKE",
       "candidacy_ids": [
         "ee:candidacy:fa77b1b3-6961-4da6-9049-3f61306879bc"
       ]
     },
     "bf4d90a5-82e8-4d6e-898f-abc1e20289c0": {
+      "name": "JÜRI SAAR",
       "candidacy_ids": [
         "ee:candidacy:6adb53ea-3d9c-4510-b2c2-513abd60b4cf"
       ]
     },
     "96269ad8-c89a-4b0a-90d6-5bb467e298a8": {
+      "name": "ÜLLE JUHT",
       "candidacy_ids": [
         "ee:candidacy:bd83b15d-0487-4c25-8ec3-80c6c447644d"
       ]
     },
     "a61940ec-2560-4be5-8f01-81a681908641": {
+      "name": "ANDREI KOROBEINIK",
       "candidacy_ids": [
         "ee:candidacy:4b27eee7-9f20-4a14-9c8b-23d9b79e3c8a"
       ]
     },
     "8aba7a35-7a56-49ca-8723-4192cf1591c8": {
+      "name": "MARKO ŠORIN",
       "candidacy_ids": [
         "ee:candidacy:ff54b238-5468-4477-b7a8-13abdeb4d366"
       ]
     },
     "786ff9da-848a-4e2c-8481-4edecf4c14bf": {
+      "name": "ENN EESMAA",
       "candidacy_ids": [
         "ee:candidacy:47a50e58-2fee-4757-8f56-f9451969003d"
       ]
     },
     "30cbc210-6ccd-4bb2-9c63-0085426c531f": {
+      "name": "KALEV KALJUSTE",
       "candidacy_ids": [
         "ee:candidacy:26e5cb54-48ae-4043-a261-72d850a767ef"
       ]
     },
     "36d3351d-506e-4e51-a539-0881fc770897": {
+      "name": "VARJE TIPP",
       "candidacy_ids": [
         "ee:candidacy:5b16fe09-1c0a-42bb-86c6-fb402c335b52"
       ]
     },
     "696df64e-8685-45e0-b143-a40d30bd0b56": {
+      "name": "JÜRI KIRSS",
       "candidacy_ids": [
         "ee:candidacy:192f3f2f-cc35-4e56-b8de-d1a6da632946"
       ]
     },
     "57d5e940-9994-4984-91ca-b7a97c7200ba": {
+      "name": "HARDI PIKKMETS",
       "candidacy_ids": [
         "ee:candidacy:7d6c8033-97ea-4366-ab52-c1a8ecae0fe3"
       ]
     },
     "2122d9c1-32a9-416b-904f-8970f975bc36": {
+      "name": "ERLI AASAMETS",
       "candidacy_ids": [
         "ee:candidacy:877a2689-e9be-450e-81f5-dcac9062f6f7"
       ]
     },
     "0b4c1bc2-7b19-4f7f-8343-e0f6b817755d": {
+      "name": "ANDE ARULA",
       "candidacy_ids": [
         "ee:candidacy:5473760a-81d6-4e9d-8a1e-28a82a7b101d"
       ]
     },
     "e90aa53a-7698-4c25-b0b9-8a56aabb1832": {
+      "name": "JULIA SOMMER",
       "candidacy_ids": [
         "ee:candidacy:27c4d419-d358-458c-be9d-d601eb78987f"
       ]
     },
     "81255010-872b-44a6-99b2-e332da7c8e32": {
+      "name": "SANDRA SIRGE",
       "candidacy_ids": [
         "ee:candidacy:a254de6c-35a1-4387-b634-96250ef8f302"
       ]
     },
     "2d486ae4-17e3-419c-a307-fef77a5c7ae1": {
+      "name": "TAIVO RIST",
       "candidacy_ids": [
         "ee:candidacy:21460486-d18b-4347-a749-626c7629f7c6"
       ]
     },
     "73d490d8-9ac4-4fbf-bb8e-d773d4fc7e5c": {
+      "name": "OKSANA GARMATJUK",
       "candidacy_ids": [
         "ee:candidacy:4cb952cd-90c5-43de-96d8-c2bd19e5d649"
       ]
     },
     "f5bbeda8-5064-4ec5-a472-70ba53625972": {
+      "name": "OLEG IVANOV",
       "candidacy_ids": [
         "ee:candidacy:381589e8-9a3b-4b37-ab05-935daf96f885"
       ]
     },
     "5a9a7577-e65a-4640-adb8-f7b648aba5e6": {
+      "name": "JULIA SMOLI",
       "candidacy_ids": [
         "ee:candidacy:42f385ca-0e49-4b0a-9263-18b3174b322a"
       ]
     },
     "8bfa508a-0c3e-4fda-8018-d10e85d8483e": {
+      "name": "EDUARD FEDOTOV",
       "candidacy_ids": [
         "ee:candidacy:6903de9d-f627-4e54-9c6d-5f710c9bbc52"
       ]
     },
     "adcdeb15-37d2-4f04-9d4b-89b8953b5b47": {
+      "name": "ALEKSEI TETEREV",
       "candidacy_ids": [
         "ee:candidacy:97b81b53-26b8-448a-866f-8b18cb2e3170"
       ]
     },
     "39169ffc-ff02-475b-903e-7f4eea81a85d": {
+      "name": "VALENTIN BESSONOV",
       "candidacy_ids": [
         "ee:candidacy:e640e5a3-fdcc-46bc-8998-b3c024fab86d"
       ]
     },
     "50745714-79ee-4475-b6fa-397664a03d58": {
+      "name": "VADIM GRI",
       "candidacy_ids": [
         "ee:candidacy:5e2609db-e45b-48cf-81b6-577a29ce5999"
       ]
     },
     "489e1ac0-705f-4cc8-987d-c7fa2b016ffe": {
+      "name": "LEILA EERITS",
       "candidacy_ids": [
         "ee:candidacy:0e1a1223-269f-4291-a4a3-ae24b12798a3"
       ]
     },
     "55416e91-5a45-454c-aa36-922879cef92c": {
+      "name": "IGOR HOPP",
       "candidacy_ids": [
         "ee:candidacy:26393513-64d5-474a-8574-e06c5a72599a"
       ]
     },
     "bdc7ffd9-11b2-4064-a9e5-e684d9350e10": {
+      "name": "ALEKSANDR TOLBIN",
       "candidacy_ids": [
         "ee:candidacy:323d8894-e86e-4061-b1f6-293fd2b5195b"
       ]
     },
     "6810c2d4-2815-410c-9041-4e6d722b7030": {
+      "name": "REDMOND DULGER",
       "candidacy_ids": [
         "ee:candidacy:6f360498-5b90-4113-bba2-babd1f11a6c5"
       ]
     },
     "640306c8-1b95-46e1-af22-d4cd09a2f495": {
+      "name": "STEPAN ROMANOV",
       "candidacy_ids": [
         "ee:candidacy:57db6b44-ed51-4f72-9184-f2a5cbee070a"
       ]
     },
     "c0ad9c35-3934-401f-be86-a1366ce166ec": {
+      "name": "JELENA FJODOROVA",
       "candidacy_ids": [
         "ee:candidacy:d999810b-464d-4de0-9450-e11e3a8ad5d5"
       ]
     },
     "dc1394d0-e23e-45db-b24a-39cf163fb424": {
+      "name": "AIVO PETERSON",
       "candidacy_ids": [
         "ee:candidacy:61da8b91-023e-45c2-bc27-ce1a0e7642f6"
       ]
     },
     "7dc9bcf3-b84f-4e71-8ce0-fde037c900c6": {
+      "name": "SILVIA POSSAŠKOVA",
       "candidacy_ids": [
         "ee:candidacy:5c331877-18ed-487e-a860-c66f3cfd3342"
       ]
     },
     "7059fb0d-c01f-4e9e-a6a0-35153aa5151b": {
+      "name": "OLGA TIMOFEJEVA",
       "candidacy_ids": [
         "ee:candidacy:424af9b4-dc80-4cf7-a3db-97191cb18010"
       ]
     },
     "ac9598a9-2925-4f60-990d-1f701c08f43e": {
+      "name": "ALEKSANDR SPOSSOBIN",
       "candidacy_ids": [
         "ee:candidacy:943a7393-12e0-40ef-ba39-654a5600b9a0"
       ]
     },
     "dec9e8ca-5abb-4bbe-9cdf-5100ba36d639": {
+      "name": "MARINA KOZITSKAJA",
       "candidacy_ids": [
         "ee:candidacy:a34d02d0-0aec-4750-848c-968c70e4769b"
       ]
     },
     "0259031d-d3be-4588-be5c-94d8ec5c3599": {
+      "name": "SERGEI JERJOMIN",
       "candidacy_ids": [
         "ee:candidacy:e86153f3-853a-45ef-9ff6-db7e764f7079"
       ]
     },
     "c7da93f2-140e-4a93-9a4c-1ead74c85f0e": {
+      "name": "IGOR ROSENFELD",
       "candidacy_ids": [
         "ee:candidacy:c6020602-5a20-4e1e-a7a3-ee32085b4191"
       ]
     },
     "6e116a42-ac82-415e-b1eb-9c7113d29708": {
+      "name": "VIIVI-HELBE PELJUHHOVSKA",
       "candidacy_ids": [
         "ee:candidacy:dc850e6a-e7b1-4dbd-b5dc-99a4fcff76e5"
       ]
     },
     "2e74cd76-4afe-46b4-8718-2035f573c1ac": {
+      "name": "VJATŠESLAV MAKARONSKI",
       "candidacy_ids": [
         "ee:candidacy:d29c5d94-5efd-4cf8-abb8-247574273752"
       ]
     },
     "e48b04d3-a6e7-47ac-a26e-cf4ab093abe1": {
+      "name": "TEHO PAULUS",
       "candidacy_ids": [
         "ee:candidacy:db98fd37-48c4-4ddc-b1ea-dcec12d0e537"
       ]
     },
     "6965614b-f198-49f1-9f99-0c778d5cc955": {
+      "name": "ALAR KOOKMAA",
       "candidacy_ids": [
         "ee:candidacy:dc54432a-a3db-4562-88b4-2d794123aebb"
       ]
     },
     "f8675c69-a8c8-43bb-8741-3f42e1cf669c": {
+      "name": "ANDRES LAIAPEA",
       "candidacy_ids": [
         "ee:candidacy:60a93a15-2216-44a4-be46-cd1d375943c5"
       ]
     },
     "ec3a6723-910d-4eda-870b-e3e95b50d89a": {
+      "name": "INDREK NICHOLAS NURMBERG",
       "candidacy_ids": [
         "ee:candidacy:faaaadc1-4c8e-48fc-a2c6-00bc0dc8c6c2"
       ]
     },
     "88d5374b-fee1-4fbe-9b44-9b7a69108dda": {
+      "name": "MIHHAIL STALNUHHIN",
       "candidacy_ids": [
         "ee:candidacy:745db47f-b3a7-4657-88cd-5fcec2e82d29"
       ]
     },
     "1c8bfb7e-fc91-4a1c-99d6-e9374d1f3418": {
+      "name": "TARMO KALDE",
       "candidacy_ids": [
         "ee:candidacy:e4e1089a-5dcd-4164-b9c4-175fa4f242f5"
       ]
     },
     "6c92ca36-7ac5-48a2-95d4-2af30700af09": {
+      "name": "ARGO MÕTTUS",
       "candidacy_ids": [
         "ee:candidacy:7f325f73-7999-4e49-805d-0fb279d984b2"
       ]
     },
     "bc6e23d7-1b81-495a-93bd-8caea747f8fd": {
+      "name": "VLADAS RADVILAVIČIUS",
       "candidacy_ids": [
         "ee:candidacy:8007ee92-2e15-4b7f-8dd4-7c784df919e9"
       ]
     },
     "efba102a-4346-4c9d-8763-b27eb5584282": {
+      "name": "VELLO KOOKMAA",
       "candidacy_ids": [
         "ee:candidacy:070c0a61-1a85-430b-b7f1-5ce4edac4449"
       ]
     },
     "5b3d631a-3b4f-4147-b489-e66b3eea65c0": {
+      "name": "SERGEI SVJATUŠENKO",
       "candidacy_ids": [
         "ee:candidacy:5113e290-8754-4be3-8d7f-08171afdbbe7"
       ]

@@ -24,11 +24,11 @@ class PeopleTest(unittest.TestCase):
         self.pid = str(uuid4())
         self.ids = [f'ee:candidacy:{uuid4()}' for _ in range(2)]
         metadata = {'country_code': 'ee', 'retrieved_on': '2026-12-21', 'sources': [SOURCE]}
-        self.index = dict(metadata, people={self.pid: {'candidacy_ids': self.ids}})
+        self.index = dict(metadata, people={self.pid: {'name': 'Example', 'candidacy_ids': self.ids}})
         self.snapshot = dict(metadata, candidacies={
-            key: {'person_id': self.pid, 'ballot_name': 'Example', 'source': SOURCE,
+            key: {'person_id': self.pid, 'source': SOURCE,
                   'election_id': f'ee:election:parliament:{year}', 'district_code': '1', 'independent': True}
-            for key, year in zip(self.ids, (2019, 2023))})
+            for key, year in zip(self.ids, (2023, 2019))})
 
     def test_minimal_identity(self):
         schema = validator(ROOT / 'people.schema.json')
@@ -36,9 +36,31 @@ class PeopleTest(unittest.TestCase):
         check_links(self.index, self.snapshot)
         person = self.index['people'][self.pid]
         for key, record in [('ee:person:example', person), ('00000000-0000-1000-8000-000000000000', person),
-                            (self.pid, dict(person, name='Example')), (self.pid, dict(person, national_id='forbidden')),
-                            (self.pid, {'candidacy_ids': []}), (self.pid, {'candidacy_ids': self.ids * 2})]:
+                            (self.pid, dict(person, name=' ')), (self.pid, dict(person, national_id='forbidden')),
+                            (self.pid, {'candidacy_ids': self.ids}), (self.pid, dict(person, name_history={})),
+                            (self.pid, dict(person, candidacy_ids=[])), (self.pid, dict(person, candidacy_ids=self.ids * 2))]:
             self.assertFalse(schema.is_valid(dict(self.index, people={key: record})))
+
+    def test_name_history_follows_election_dates_and_verified_links(self):
+        latest, earlier = self.ids
+        person = self.index['people'][self.pid]
+        person['name_history'] = {earlier: 'Earlier spelling'}
+        elections = {'country_code': 'ee', 'elections': {
+            f'ee:election:parliament:{year}': {'election_date': f'{year}-03-01'} for year in (2019, 2023)}}
+        schema = validator(ROOT / 'people.schema.json')
+        schema.validate(self.index)
+        check_links(self.index, self.snapshot, elections)
+        for history in ({earlier: ' '}, {'wrong-key': 'Alias'}):
+            person['name_history'] = history
+            self.assertFalse(schema.is_valid(self.index))
+        for key, name in [(latest, 'Old'), ('ee:candidacy:' + str(uuid4()), 'Other'), (earlier, person['name'])]:
+            person['name_history'] = {key: name}
+            with self.assertRaisesRegex(ValueError, 'Name history'):
+                check_links(self.index, self.snapshot, elections)
+        del person['name_history']
+        person['candidacy_ids'].reverse()
+        with self.assertRaisesRegex(ValueError, 'newest first'):
+            check_links(self.index, self.snapshot, elections)
 
     def test_split_namesakes_and_remove_last_link(self):
         # Two identical ballot names are not evidence that these are the same person.
@@ -48,7 +70,7 @@ class PeopleTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_links(self.index, self.snapshot)
         self.index['people'][self.pid]['candidacy_ids'] = [first]
-        self.index['people'][other] = {'candidacy_ids': [second]}
+        self.index['people'][other] = {'name': 'Example', 'candidacy_ids': [second]}
         check_links(self.index, self.snapshot)
 
         del self.snapshot['candidacies'][second]
@@ -71,7 +93,7 @@ class PeopleTest(unittest.TestCase):
     def test_unverified_links(self):
         for ids in [[], self.ids[:1], self.ids * 2, ['ee:candidacy:' + str(uuid4())]]:
             with self.assertRaises(ValueError):
-                check_links(dict(self.index, people={self.pid: {'candidacy_ids': ids}}), self.snapshot)
+                check_links(dict(self.index, people={self.pid: {'name': 'Example', 'candidacy_ids': ids}}), self.snapshot)
         for patch in [{'country_code': 'lv'}, {'sources': ['https://example.org/other']}]:
             with self.assertRaises(ValueError):
                 check_links({**self.index, **patch}, self.snapshot)

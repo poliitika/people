@@ -15,13 +15,22 @@
       "additionalProperties": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["candidacy_ids"],
+        "required": ["name", "candidacy_ids"],
         "properties": {
+          "name": {"$ref": "#/$defs/name", "description": "Latest verified ballot name in this country snapshot."},
+          "name_history": {
+            "type": "object",
+            "description": "Earlier ballot names that differ from name, keyed by candidacy ID.",
+            "minProperties": 1,
+            "propertyNames": {"$ref": "#/$defs/candidacyId"},
+            "additionalProperties": {"$ref": "#/$defs/name"}
+          },
           "candidacy_ids": {
             "type": "array",
+            "description": "Verified candidacies, most recent election first.",
             "minItems": 1,
             "uniqueItems": true,
-            "items": {"type": "string", "pattern": "^[a-z]{2}:candidacy:[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"}
+            "items": {"$ref": "#/$defs/candidacyId"}
           },
           "flags": {
             "type": "array",
@@ -32,7 +41,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"const": "candidacy_ids"},
+                "field": {"enum": ["name", "name_history", "candidacy_ids"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}
@@ -44,6 +53,8 @@
     }
   },
   "$defs": {
+    "name": {"type": "string", "pattern": "\\S"},
+    "candidacyId": {"type": "string", "pattern": "^[a-z]{2}:candidacy:[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"},
     "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
   }
 }

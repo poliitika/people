@@ -97,7 +97,11 @@ def import_pair(raw, elections, output):
         if len(snapshot['candidacies']) != len(rows):
             raise ValueError('Review changed coverage')
         for record in snapshot['candidacies'].values():
-            original = dict(record)
+            person = index['people'][record['person_id']]
+            # Read the original private pair without rewriting files or regenerating IDs.
+            if 'ballot_name' in record and 'name' not in person:
+                person['name'] = record.pop('ballot_name')
+            original = dict(record, ballot_name=person['name'])
             del original['person_id']
             if rows.pop(original['ballot_number']) != original:
                 raise ValueError('Review changed results before updating')
@@ -106,7 +110,7 @@ def import_pair(raw, elections, output):
         index, snapshot = dict(meta, people={}), dict(meta, candidacies={})
         for row in rows.values():
             pid, cid = str(uuid4()), 'ee:candidacy:' + str(uuid4())
-            index['people'][pid] = {'candidacy_ids': [cid]}
+            index['people'][pid] = {'name': row.pop('ballot_name'), 'candidacy_ids': [cid]}
             snapshot['candidacies'][cid] = dict(person_id=pid, **row)
     validate(snapshot, elections)
     schema = load(TOOLS.parent / 'people.schema.json')
