@@ -1,0 +1,11 @@
+# Candidate identity index
+
+Local design with synthetic tests only. No country data or releases. See the [Estonian privacy assessment](docs/ESTONIA.md) and [contribution rules](docs/CONTRIBUTING.md) before considering any real records.
+
+A future `data/<country_code>.json` maps each global UUIDv4 in `people` to its nonempty `candidacy_ids` for that country. The country describes the election, not citizenship. One person may appear in multiple country files under the same UUID. Each candidacy must point back to that person. The candidacy holds the election-time `ballot_name`, `election_id`, district, list and evidence. The index does not duplicate them. UUIDs remain linkable personal data.
+
+## Checks
+
+From this repository run `python3 -B -m unittest discover -s tools` with Python 3.9+ and `jsonschema` 4.18+. Tests use invented records only. The optional schema compatibility check requires a sibling `candidacies` repository.
+
+For synthetic country files, validate both snapshots first with the shared validator and check candidacies against the election snapshot. Then run `python3 -I tools/check_links.py path/to/people.json path/to/candidacies.json` to check the index in both directions. The tools check consistency, not a person's identity or the lawfulness of processing.
