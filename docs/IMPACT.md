@@ -2,7 +2,7 @@
 
 **Design review, 2026-12-21. Decision: keep development synthetic.** No approval to collect, link or release real records. The controller must complete the open actions below before changing that decision. See the [legal assessment](ESTONIA.md) for the applicable provisions, sources and limitations.
 
-**Subsequent implementation note, 2026-12-21:** A [one-election local import](RK2023.md) was performed despite the design recommendation above. This document records the pre-import assessment; its references to no processing or retention are not a current inventory. The private pair includes ballot numbers and vote counts as well as names and scoped links. No controller sign-off is documented here. Resolve the open actions, including retention, before further processing.
+**Subsequent implementation note, 2026-12-21:** The project subsequently performed a [one-election local import](RK2023.md) and stored earlier election results separately without person links. See the [actual inventory](COVERAGE.md). This document records the pre-import assessment; its references to no processing or retention are historical. The local records include ballot numbers and vote counts as well as names, districts, list or independent status and evidence. No controller sign-off is documented here. Resolve the open actions, including retention, before further processing.
 
 ## Purpose, scope and alternatives
 

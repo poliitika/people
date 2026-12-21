@@ -8,6 +8,10 @@ A person deliberately standing in a public election can reasonably expect public
 
 Where list association reveals political opinions, **Article 9(2)(e)** is the condition to examine for the fact the candidate deliberately made public by standing on that particular public list. An official website alone does not establish that condition. Public scrutiny of a candidacy does not automatically justify indefinite storage, linking elections, or publishing a downloadable directory. Those are separate decisions. Keep unresolved links out of the person index. Do not equate name matching with proof of identity. Reassess other countries, elections and purposes separately.
 
+## Evidence of deliberate participation
+
+The Riigikogu Election Act in force on each polling day required the candidate to express the wish to stand on a particular party list or independently: [2011, § 28(2)](https://www.riigiteataja.ee/akt/13325116), then § 28(1) in [2015](https://www.riigiteataja.ee/akt/112072014124), [2019](https://www.riigiteataja.ee/akt/117112017017) and [2023](https://www.riigiteataja.ee/akt/103012020013). The latter three editions explicitly require the candidate's signature in § 28(5). Section 33 provides for combined district lists with names and registration numbers, displayed at polling places. This supports an expectation of scrutiny of the specific candidacy, not permission for unrelated reuse. Check the rules in force for earlier elections separately.
+
 ## What the sources establish
 
 - The [Estonian Data Protection Inspectorate (AKI)](https://aastaraamat.aki.ee/aastaraamat-2021-2022/isikuandmete-tootlemine-erakondade-tegevuses) distinguishes candidates from ordinary members and identifies a stronger public interest for elected representatives. It also warns against unnecessary name indexing. This report predates changes to election law.
