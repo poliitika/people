@@ -16,7 +16,10 @@ def check_links(index, snapshot, elections=None):
         if not person['candidacy_ids']:
             raise ValueError('Person without a candidacy')
         history = person.get('name_history', {})
-        if not history.keys() <= set(person['candidacy_ids'][1:]) or person['name'] in history.values():
+        if any(entry['source'] not in sources for entry in person.get('other_names', [])):
+            raise ValueError('Missing name evidence in people index')
+        ballot = person.get('ballot_name', person['name'])
+        if not history.keys() <= set(person['candidacy_ids'][1:]) or ballot in history.values():
             raise ValueError('Name history must describe a different spelling on an earlier candidacy')
         previous = None
         for key in person['candidacy_ids']:

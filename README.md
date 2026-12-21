@@ -2,21 +2,29 @@
 
 [Estonia: 968 indexed candidates (JSON)](data/ee.json) · [9,434 named candidacies (JSON)](https://github.com/poliitika/candidacies/blob/main/data/ee.json) · [Coverage](docs/COVERAGE.md) · [2023 checks](docs/RK2023.md).
 
-The index covers the 2023 Riigikogu election. Read `people[person_id].name` directly for the latest verified ballot spelling in this country snapshot. It is not necessarily the person's current legal name. The 1992–2019 results are published without person links. Do not equate repeated ballot names with a single identity. Source: State Electoral Office of Estonia, [2023 final results](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml). UUIDs and links were added by this project.
+The index covers the 2023 Riigikogu election. Use `people[person_id].name` for display. It uses the latest verified ballot in this country snapshot, formatted for reading. It is not necessarily the person's current legal name. The 1992–2019 results are published without person links. Do not equate repeated ballot names with a single identity. Source: State Electoral Office of Estonia, [2023 final results](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml). UUIDs and links were added by this project.
 
 See the [Estonian legal assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [contribution rules](docs/CONTRIBUTING.md).
 
 Each `data/<country_code>.json` maps each global UUIDv4 in `people` to its nonempty `candidacy_ids` for that country. The country describes the election, not citizenship. One person may appear in multiple country files under the same UUID. Each candidacy must point back to that person. The candidacy holds the election, district, list and evidence. UUIDs remain linkable personal data.
 
+## Name formats
+
+`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. For RK 2023 it is `{given_name} {family_name}`. It is not executable code and never overrides an individual's `name`. The official XML separates `forename` and `surname` and uses all caps. The importer title-cases these fields for display and preserves the exact spelling as `ballot_name`. Capitalization is a formatting choice, not a verified personal preference.
+
+Name parts are optional and may contain several words. Only populate `middle_name` if the source identifies it separately. Never split a full name on spaces. Other countries may put the family name first, use a single name or omit separators.
+
+Optional `other_names` entries contain `type`, `name` and an evidence URL `source`. Distinguish `legal` (documented official name), `known_as` (established public usage, including a familiar short form) and `pseudonym` (a documented alias). The 2023 ballot alone does not establish any of these.
+
 ## Name history
 
-`candidacy_ids` is ordered by election date, newest first. Optional `name_history` maps earlier candidacy IDs to spellings that differ from `name`. For a given ballot, use the exact entry if present, otherwise `name`. This preserves a return to a previous spelling without inventing legal change dates. The linked candidacy supplies the source and its election supplies the date. With only one verified election per person, there is no history to report yet.
+`candidacy_ids` is ordered by election date, newest first. Optional `name_history` maps earlier candidacy IDs to spellings that differ from the latest exact ballot name (`ballot_name` or, if absent, `name`). This preserves a return to a previous spelling without inventing legal change dates. The linked candidacy supplies the source and its election supplies the date. With only one verified election per person, there is no history to report yet.
 
 ```js
 function ballotName(id, row, people) {
   if (!row.person_id) return row.ballot_name;
   const person = people[row.person_id];
-  return person.name_history?.[id] ?? person.name;
+  return person.name_history?.[id] ?? person.ballot_name ?? person.name;
 }
 ```
 

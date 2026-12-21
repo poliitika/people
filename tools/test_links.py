@@ -41,6 +41,33 @@ class PeopleTest(unittest.TestCase):
                             (self.pid, dict(person, candidacy_ids=[])), (self.pid, dict(person, candidacy_ids=self.ids * 2))]:
             self.assertFalse(schema.is_valid(dict(self.index, people={key: record})))
 
+    def test_name_patterns(self):
+        schema = validator(ROOT / 'people.schema.json')
+        for pattern in ('{family_name}{given_name}', '{family_name}, {given_name} {middle_name}', '{given_name}'):
+            schema.validate(dict(self.index, name_pattern=pattern))
+        for pattern in ('{name}', '{given_name} {given_name}', '{given_name} {family_name} {given_name}', ''):
+            self.assertFalse(schema.is_valid(dict(self.index, name_pattern=pattern)))
+
+    def test_name_parts_and_sourced_alternatives(self):
+        person = self.index['people'][self.pid]
+        person.update(name='Example A Test', given_name='Example', middle_name='A', family_name='Test',
+                      ballot_name='EXAMPLE A TEST', name_history={self.ids[1]: 'Example A Test'})
+        schema = validator(ROOT / 'people.schema.json')
+        for kind in ('legal', 'known_as', 'pseudonym'):
+            person['other_names'] = [{'type': kind, 'name': 'Example', 'source': SOURCE}]
+            schema.validate(self.index)
+            check_links(self.index, self.snapshot)
+        other = person['other_names'][0]
+        other['source'] = 'https://example.org/unlisted'
+        with self.assertRaisesRegex(ValueError, 'name evidence'):
+            check_links(self.index, self.snapshot)
+        del other['source']
+        self.assertFalse(schema.is_valid(self.index))
+        del person['other_names']
+        person['name_history'][self.ids[1]] = person['ballot_name']
+        with self.assertRaisesRegex(ValueError, 'Name history'):
+            check_links(self.index, self.snapshot)
+
     def test_name_history_follows_election_dates_and_verified_links(self):
         latest, earlier = self.ids
         person = self.index['people'][self.pid]

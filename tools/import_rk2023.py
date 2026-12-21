@@ -33,6 +33,21 @@ def value(node, field):
     return matches[0].text
 
 
+def name_fields(candidate):
+    fields = {}
+    for tag, key in [('forename', 'given_name'), ('surname', 'family_name')]:
+        part = value(candidate, tag)
+        if not part[0].isalpha() or not all(c.isalpha() or c in " -’'.‐‑" for c in part):
+            raise ValueError('Unexpected ballot name format')
+        # RK 2023 uses all caps. Never recase a supplied mixed-case spelling.
+        fields[key] = part.title() if part.isupper() else part
+    display = fields['given_name'] + ' ' + fields['family_name']
+    ballot = value(candidate, 'forename') + ' ' + value(candidate, 'surname')
+    if display != ballot:
+        fields['ballot_name'] = ballot
+    return dict(name=display, **fields)
+
+
 def parse(raw, election):
     if len(raw) > MAX_BYTES or b'<!' in raw or b'\x00' in raw:
         raise ValueError('Unexpected XML input')
@@ -69,10 +84,7 @@ def parse(raw, election):
             if (candidate.tag != NS + 'candidate' or not re.fullmatch('[1-9][0-9]{0,3}', number)
                     or number in rows):
                 raise ValueError('Invalid or duplicate ballot number')
-            name = value(candidate, 'forename') + ' ' + value(candidate, 'surname')
-            if not name[0].isalpha() or not all(c.isalpha() or c in " -’'.‐‑" for c in name):
-                raise ValueError('Unexpected ballot name format')
-            row = dict(election_id=ELECTION, ballot_number=number, ballot_name=name,
+            row = dict(election_id=ELECTION, ballot_number=number, person=name_fields(candidate),
                        district_code=value(candidate, 'districtNumber'), votes=int(value(candidate, 'votes')),
                        source=SOURCE)
             if party is None:
@@ -101,16 +113,21 @@ def import_pair(raw, elections, output):
             # Read the original private pair without rewriting files or regenerating IDs.
             if 'ballot_name' in record and 'name' not in person:
                 person['name'] = record.pop('ballot_name')
-            original = dict(record, ballot_name=person['name'])
+            original = dict(record)
             del original['person_id']
-            if rows.pop(original['ballot_number']) != original:
+            result = rows.pop(original['ballot_number'])
+            fields = result.pop('person')
+            if result != original or person.get('ballot_name', person['name']) != fields.get('ballot_name', fields['name']):
                 raise ValueError('Review changed results before updating')
+            if 'given_name' in person and any(person.get(k) != v for k, v in fields.items()):
+                raise ValueError('Review changed name parts')
     else:
         meta = dict(country_code='ee', sources=[SOURCE], retrieved_on=date.today().isoformat())
-        index, snapshot = dict(meta, people={}), dict(meta, candidacies={})
+        index = dict(meta, name_pattern='{given_name} {family_name}', people={})
+        snapshot = dict(meta, candidacies={})
         for row in rows.values():
             pid, cid = str(uuid4()), 'ee:candidacy:' + str(uuid4())
-            index['people'][pid] = {'name': row.pop('ballot_name'), 'candidacy_ids': [cid]}
+            index['people'][pid] = {**row.pop('person'), 'candidacy_ids': [cid]}
             snapshot['candidacies'][cid] = dict(person_id=pid, **row)
     validate(snapshot, elections)
     schema = load(TOOLS.parent / 'people.schema.json')

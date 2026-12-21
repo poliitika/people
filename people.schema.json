@@ -7,6 +7,11 @@
   "properties": {
     "country_code": {"type": "string", "pattern": "^[a-z]{2}$"},
     "retrieved_on": {"type": "string", "format": "date"},
+    "name_pattern": {
+      "type": "string",
+      "description": "Default full-name layout for records with the indicated parts. Individual name values take precedence.",
+      "pattern": "^(?!.*(\\{[a-z_]+\\}).*\\1)\\{(?:given_name|middle_name|family_name)\\}(?:(?:,? )?\\{(?:given_name|middle_name|family_name)\\}){0,2}$"
+    },
     "sources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/source"}},
     "people": {
       "type": "object",
@@ -17,10 +22,29 @@
         "additionalProperties": false,
         "required": ["name", "candidacy_ids"],
         "properties": {
-          "name": {"$ref": "#/$defs/name", "description": "Latest verified ballot name in this country snapshot."},
+          "name": {"$ref": "#/$defs/name", "description": "Full display name in the appropriate order, based on the latest ballot."},
+          "ballot_name": {"$ref": "#/$defs/name", "description": "Exact latest ballot spelling when different from name."},
+          "given_name": {"$ref": "#/$defs/name"},
+          "middle_name": {"$ref": "#/$defs/name"},
+          "family_name": {"$ref": "#/$defs/name"},
+          "other_names": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["type", "name", "source"],
+              "properties": {
+                "type": {"enum": ["legal", "known_as", "pseudonym"]},
+                "name": {"$ref": "#/$defs/name"},
+                "source": {"$ref": "#/$defs/source"}
+              }
+            }
+          },
           "name_history": {
             "type": "object",
-            "description": "Earlier ballot names that differ from name, keyed by candidacy ID.",
+            "description": "Earlier spellings that differ from the latest exact ballot name, keyed by candidacy ID.",
             "minProperties": 1,
             "propertyNames": {"$ref": "#/$defs/candidacyId"},
             "additionalProperties": {"$ref": "#/$defs/name"}
@@ -41,7 +65,7 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["name", "name_history", "candidacy_ids"]},
+                "field": {"enum": ["name", "ballot_name", "given_name", "middle_name", "family_name", "other_names", "name_history", "candidacy_ids"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
                 "source": {"$ref": "#/$defs/source"}

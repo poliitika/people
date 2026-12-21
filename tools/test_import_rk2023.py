@@ -62,6 +62,21 @@ class ImportTest(unittest.TestCase):
         self.assertEqual(import_pair(REPORT, ELECTIONS, self.output), result)
         self.assertEqual(before, (p.read_bytes(), c.read_bytes()))
 
+    def test_source_parts_and_display_case(self):
+        raw = REPORT.replace(b'>Test<', '>ÕIE ANN<'.encode()).replace(b'>Example<', b'>TEST-LIND<')
+        result = import_pair(raw, ELECTIONS, self.output)
+        index = json.loads((self.output / 'people.json').read_bytes())
+        self.assertEqual(index['name_pattern'], '{given_name} {family_name}')
+        for person in index['people'].values():
+            self.assertEqual(person['name'], 'Õie Ann Test-Lind')
+            self.assertEqual(person['ballot_name'], 'ÕIE ANN TEST-LIND')
+            self.assertEqual(person['given_name'], 'Õie Ann')
+            self.assertEqual(person['family_name'], 'Test-Lind')
+            self.assertNotIn('middle_name', person)
+        self.assertEqual(import_pair(raw, ELECTIONS, self.output), result)
+        with self.assertRaises(ValueError):
+            import_pair(raw.replace(b' ANN</forename><surname>', b'</forename><surname>ANN '), ELECTIONS, self.output)
+
     def test_incomplete_or_wrong_results_leave_no_files(self):
         for old, new in [(b'102', b'101'), (b'RK_2023', b'RK_2019'), (b'true', b'false'),
                          (b'Example', b'Example1'), (b'<votes>7', b'<votes>6'),
