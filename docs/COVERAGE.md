@@ -1,6 +1,6 @@
 # Estonia: Riigikogu candidacies
 
-Verified 2026-12-21. The [named results](https://github.com/poliitika/candidacies/blob/main/data/ee.json) count **candidacies, not distinct people**. The [person index](../data/ee.json) links 1,366 candidacies to 1,055 people. That includes all [968 candidates in 2023](RK2023.md) and 398 earlier candidacies. The 8,068 remaining results have no person link. This is not a census of repeat candidates.
+Verified 2026-12-21. The [named results](https://github.com/poliitika/candidacies/blob/main/data/ee.json) count **candidacies, not distinct people**. The [person index](../data/ee.json) links 1,391 candidacies to 1,063 people. That includes all [968 candidates in 2023](RK2023.md) and 423 earlier candidacies. The 8,043 remaining results have no person link. This is not a census of repeat candidates.
 
 | Official final results | Candidacies | Independent | Valid votes | Districts |
 | --- | ---: | ---: | ---: | ---: |
@@ -17,7 +17,7 @@ Verified 2026-12-21. The [named results](https://github.com/poliitika/candidacie
 
 ## Cross-election evidence
 
-150 people have 461 linked election results. We reused 63 existing 2023 UUIDs and assigned 87 new random UUIDs for documented historical groups. Linked historical results by year: 1992 **29**, 1995 **38**, 1999 **37**, 2003 **40**, 2007 **48**, 2011 **60**, 2015 **67**, 2019 **79**. We preserved all candidacy IDs and all original ballot spellings. The 122 `name_history` values preserve formatting differences, not evidence of legal name changes.
+159 people have 487 linked election results. We reused 64 existing 2023 UUIDs and assigned 95 new random UUIDs for documented historical groups. Linked historical results by year: 1992 **29**, 1995 **38**, 1999 **41**, 2003 **46**, 2007 **55**, 2011 **64**, 2015 **70**, 2019 **80**. We preserved all candidacy IDs and all original ballot spellings. The 128 `name_history` values preserve formatting differences, not evidence of legal name changes.
 
 To audit a link, follow `link_sources` by candidacy ID and compare the official election result cited in the candidacy. Each endpoint must match a unique ballot name within that year (ignoring case and normalizing whitespace), district and exact personal vote count. These checks identify the **result**. They do not by themselves identify a person across elections. The additional evidence is:
 
@@ -25,6 +25,8 @@ To audit a link, follow `link_sources` by candidacy ID and compare the official 
 - [X](https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=60), [XI](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=62), [XII](https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=58), [XIII](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=52) and [XIV](https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=53) Riigikogu, table 1.3.2, and [XV Riigikogu](https://www.riigikogu.ee/riigikogu/koosseis/muudatused-koosseisus/): the later row explicitly lists earlier terms served. Check the same name against the earlier term's own electoral row. Require consistent prior-term references between every pair in the group. A replacement member may have stood without winning an initial seat. We do not infer a mandate from inclusion here.
 
 A second pass recovered 122 earlier candidacies in 34 groups. The PDF text stream sometimes joins the final column to the preceding cell. We checked the rendered row and the coordinates of the name, district, vote and prior-term fields separately, including the three distinct year columns in table 2.2. We did not carry over a term number from an adjacent row.
+
+A third pass linked 25 earlier results in nine groups. A second PDF reader checked individual character positions where the first reader grouped text across columns or inserted spaces within names. The printed name, district, vote count and earlier terms had to agree with the electoral evidence. No approximate name matches were accepted.
 
 The review excluded ambiguous names, inconsistent histories, and groups with a later same-name ballot but no corroborating parliamentary result for it. It did not use birth details, contact information or national IDs. Links are limited to candidates documented in these tables; missing links do not establish that somebody ran only once. The sample overrepresents people who served. Combining results increases the consequences of misidentification: do not infer current affiliation or membership, and suspend disputed links for private review.
 
