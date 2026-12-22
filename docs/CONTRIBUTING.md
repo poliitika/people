@@ -8,3 +8,7 @@ Use invented examples only. Do not send real names, IDs, personal links, rosters
 - For multiple candidacies, supply `link_sources` for exactly the linked IDs. Each URL must be in the index's `sources` and distinct from the ordinary result cited by that candidacy. Check the [electoral evidence](COVERAGE.md) as a whole; two unrelated pages showing the same name do not establish identity. Remove the map when only one candidacy remains.
 - Cite the official candidacy evidence in `sources` in both snapshots. Preserve `retrieved_on` for note-only changes. For questions about an otherwise verified record, use `flags` with `checked_on`, a nonblank English `comment`, an HTTPS `source` in `sources` and optionally `field` naming an existing person field listed in the schema. Do not put personal information in comments.
 - Propose schema changes with a synthetic test. A future personal correction needs a private channel, not a public issue. Suspend a disputed link and review both datasets and downstream copies before restoring it.
+
+## Licensing
+
+By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.
