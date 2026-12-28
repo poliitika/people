@@ -1,0 +1,78 @@
+# People
+
+This index connects people to their candidacies in public elections. Include everyone who voluntarily stood for a political office chosen directly by voters, whether they won or lost. Each country record needs official evidence for that contest.
+
+## Country files
+
+| Country | Person IDs | Linked candidacies | Coverage |
+| --- | ---: | ---: | --- |
+| [Estonia](data/ee.json) | 25,134 | 25,777 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2024](docs/COVERAGE.md) |
+
+Coverage is partial. Of the [909 initial Riigikogu mandates](docs/COVERAGE.md#parliamentary-results), 740 link to 357 distinct people. The index covers everyone elected in the 2023 Riigikogu election and all seven [Estonian winners in the 2024 European Parliament election](docs/COVERAGE.md#european-parliament-2024). Country refers to the election and makes no citizenship claim.
+
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/0a956a5e7eca075577875d159de8e4b36e6d7acd) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+
+## Using the index
+
+Each key in `people` is a persistent UUIDv4. Use `name` for display. Follow verified links in the country of the election. A shared ID in another country supplies no evidence of local participation.
+
+```js
+const namesById = new Map(
+  Object.entries(snapshot.people)
+    .map(([id, person]) => [id, person.name])
+);
+```
+
+The [JSON Schema](people.schema.json) describes all fields. Optional [biographical metadata](docs/DATES.md) carries its own evidence and uncertainty. UUIDs remain linkable personal data. See the [Estonian assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [contribution rules](docs/CONTRIBUTING.md).
+
+## Name formats
+
+`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. For Estonia it is `{given_name} {family_name}`. It is not executable code and never overrides an individual's `name`. The public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
+
+Name parts are optional and may contain several words. Only populate `middle_name` if the source identifies it separately. Never split a full name on spaces. Other countries may put the family name first, use a single name or omit separators.
+
+Optional `other_names` entries contain `type`, `name` and an evidence URL `source`. Distinguish `legal` (documented official name), `known_as` (established public usage, including a familiar short form) and `pseudonym` (a documented alias). Verify these separately.
+
+## Name history
+
+For each [linked person](docs/COVERAGE.md#linked-records), the latest verified ballot supplies the display name. Each [candidacy](https://github.com/poliitika/candidacies) must point back to the person. For multiple links, `link_sources` maps each ID to [independent evidence](docs/COVERAGE.md#cross-election-evidence).
+
+`candidacy_ids` is ordered by election date, newest first. Optional `name_history` maps earlier candidacy IDs to spellings that differ from the latest exact ballot name (`ballot_name` or, if absent, `name`). This preserves a return to a previous spelling without inventing legal change dates. The linked candidacy supplies the source and its election supplies the date. The histories preserve capitalization and [documented surname variants](docs/COVERAGE.md#cross-election-evidence). Historical records without sourced name components keep the full name only.
+
+```js
+function ballotName(id, row, people) {
+  if (!row.person_id) return row.ballot_name;
+  const person = people[row.person_id];
+  return person.name_history?.[id] ?? person.ballot_name ?? person.name;
+}
+```
+
+## Checks
+
+From this repository run `python3 -B -m unittest discover -s tools` with Python 3.9+ and `jsonschema` 4.18+. Tests use invented records only. The optional schema compatibility check requires a sibling `candidacies` repository.
+
+Run `python3 -I ../.github/tools/validate.py .` with the sibling [shared checks](https://github.com/poliitika/.github) to check structure and shared IDs. The schema requires at least one candidacy per person. The link check requires both sibling snapshots and rejects unlisted or unused evidence.
+
+Before publication, validate the snapshots for **every** country file. Check [eligibility for each contest](docs/CONTRIBUTING.md), identity and lawful processing separately.
+
+```sh
+set -e
+for file in data/*.json; do
+  python3 -I ../candidacies/tools/validate.py "../candidacies/$file" "../elections/$file"
+  python3 -I tools/check_links.py "$file" "../candidacies/$file" "../elections/$file"
+done
+```
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue)](LICENSE)
+
+The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this repository, including the selection and arrangement of data where protected. It does not restrict reuse of public-domain facts or change the terms of third-party material. See `sources` in each country file for the original sources.
+
+We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
+
+We use the [Riigikogu open data](https://www.riigikogu.ee/avaandmed/) API for date evidence. We consolidated repeated observations and reduced precision for conflicting evidence. This material and its adaptation remain under [CC BY-SA 3.0 EE](https://creativecommons.org/licenses/by-sa/3.0/ee/). Individual records cite the supporting parliamentary tables and news reports.
+
+We use factual statements from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The [coverage report](docs/COVERAGE.md) describes the sources and transformations.
+
+These licenses do not provide a legal basis for processing personal data.

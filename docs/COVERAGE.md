@@ -1,0 +1,156 @@
+# Electoral coverage in Estonia
+
+As of 2026-12-28 the [index](../data/ee.json) contains 25,134 person IDs linked to 25,777 [candidacies](https://github.com/poliitika/candidacies/blob/main/data/ee.json) in 13 direct public elections. The [scope review](ROADMAP.md#scope-review) explains the change from v0.7.1.
+
+## Linked records
+
+| Source | Published candidacies | Linked to a person | Still to check |
+| --- | ---: | ---: | ---: |
+| [2013 municipal councils](https://www.valimised.ee/sites/default/files/2023-05/KOV_2013_CANDIDATE_LIST.csv) | 14,784 | 10,306 | 4,478 |
+| [2021 municipal councils](https://opendata.valimised.ee/api/KOV_2021/ELECTION_CANDIDATES.xml) | 10,025 | 4,841 | 5,184 |
+| [2025 municipal councils](https://opendata.valimised.ee/api/KOV_2025/ELECTION_CANDIDATES.xml) | 9,665 | 8,917 | 748 |
+| [2024 European Parliament](https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml) | 78 | 14 | 64 |
+| Candidate lists above | 34,552 | 24,078 | 10,474 |
+| [Riigikogu returns, 1992–2023](#parliamentary-results) | 9,434 | 1,699 | 7,735 |
+
+The two gaps count appearances. A missing link may belong to a person already covered in another election. The 10,474 remaining list entries have no local candidacy record. The 7,735 unlinked parliamentary results retain their ballot names. Of those results, 169 are verified wins.
+
+## Sources and identification
+
+On 2026-12-28 we checked the four official candidate reports against the [national totals](https://github.com/poliitika/elections/blob/main/data/ee.json) and the [rules for standing](ESTONIA.md#evidence-of-deliberate-participation). For each existing person citing one of these reports, we required exactly one row in that same report with the given name and surname matching separately ignoring case and the same complete birth date. We converted day.month.year to ISO format and checked the display name against the source fields. The original spelling is recoverable from `ballot_name` or `name`.
+
+At the scope correction, each of the 24,071 people received one link to the cited entry. That step preserved person IDs and made no new cross-election matches. Each candidacy has a separate random UUID. Its `candidate_list_row` counts CSV data records after the header or XML `candidate` elements in document order from one. The 2013 CSV uses semicolons and a UTF-8 byte order mark. Municipal candidate numbers repeat across municipalities. Never use a candidate number or row as a person identifier.
+
+Check the SHA-256 of the original report before relying on row positions. A revised report requires a fresh comparison.
+
+| Report | SHA-256 on 2026-12-28 |
+| --- | --- |
+| `KOV_2013` | `8a6174a9072e3c756ca9f1be695e6517f6a36fc8c5b1ffa95e48d80d35bfd02d` |
+| `KOV_2021` | `1d0ce84fb34cbc2e5a5c32da9c3bbd2715d2299b1f9e74a5884e4de8f793852b` |
+| `KOV_2025` | `c5b9c77263acbb1b75e3d8c72a95f34cc4c30959c1b88a8518127379d4a68423` |
+| `EP_2024` | `ec6a3059b6b5e2006060da90355abb36f2fe9eafcc1ab55f6b3c6a7c06527e84` |
+
+## European Parliament 2024
+
+Seven of the 78 candidates were already linked through the candidate report. The [official result](https://opendata.valimised.ee/api/EP_2024/RESULTS.xml) identifies seven different people as the initial winners. All 378 polling stations were confirmed, with electronic and foreign votes counted. The [seven winning results](https://github.com/poliitika/candidacies#european-parliament-2024) bring coverage to 14 appearances. The original seven list entries remain unchanged.
+
+On 2026-12-28 we matched the results to the [2024 candidate report](https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml) by registration number, both name fields and electoral group. Each winner matched a unique entry in the [2023 Riigikogu candidate report](https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml) by given name, surname and full birth date. We verified each earlier registration number, district and list against the 2023 result and reused its person ID. The dates and ballot spellings are unchanged. No later replacements were counted.
+
+## Parliamentary results
+
+The parliamentary subset links 1,699 results to 1,163 people, including all [968 candidates in 2023](RK2023.md) and 731 earlier candidacies. One hundred of these people also have a linked municipal candidacy.
+
+All [909 initial mandates](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) across nine elections have a verified result. Of these, 740 link to 357 distinct people. The remaining 169 still need identity checks. The [breakdown by election](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) shows 40 gaps across the six elections since 2003 and 129 across the three earlier elections. An initial win and actual parliamentary service are separate facts.
+
+| Official final results | Candidacies | Independent | Valid votes | Districts |
+| --- | ---: | ---: | ---: | ---: |
+| [1992](https://www.vvk.ee/varasemad/r92/htl_start.stm) | 628 | 25 | 458,247 | 12 |
+| [1995](https://www.vvk.ee/varasemad/r95/htl_start.stm) | 1,256 | 12 | 540,699 | 11 |
+| [1999](https://www.vvk.ee/varasemad/r99/htl_start.stm) | 1,884 | 19 | 484,239 | 11 |
+| [2003](https://www.vvk.ee/varasemad/r03/tulemus/eesti_tulemus.html) | 963 | 16 | 494,888 | 12 |
+| [2007](https://www.vvk.ee/varasemad/r07/tulemus/eesti_tulemus.html) | 975 | 7 | 550,213 | 12 |
+| [2011](https://www.vvk.ee/varasemad/rk2011/election_result.html) | 789 | 32 | 575,133 | 12 |
+| [2015](https://rk2015.vvk.ee/detailed.html) | 872 | 11 | 574,153 | 12 |
+| [2019](https://rk2019.valimised.ee/et/voting-result/voting-result-main.html) | 1,099 | 15 | 561,141 | 12 |
+| [2023](https://opendata.valimised.ee/api/RK_2023/RESULTS.xml) | 968 | 10 | 610,299 | 12 |
+| Total | 9,434 | 147 | 4,849,012 | 106 |
+
+## Birth and death dates
+
+The [optional metadata](DATES.md) includes full dates of birth for all 25,134 retained IDs and 162 death dates (159 days, two months and one year). The four candidate lists supply 24,071 birth dates. Of these records, 127 have death dates from Wikidata (109), the Riigikogu API (17) or an Estonian Wikipedia article (one). These sources support only the cited facts. Keep conflicting evidence flagged. Missing death dates leave vital status unknown.
+
+### Original v0.1.0 date checks
+
+In that release all 1,063 people had a full birth date. We matched the [State Electoral Office candidate report](https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml) to all 968 results from 2023 by registration number, exact ballot name, district and list or independent status. We converted `birthday` from day.month.year to ISO order. For the other 95 people we read the birth date in the same row as the previously verified parliamentary result. Each source points to the relevant PDF page. The 64 repeat candidates on the 2023 ballot also agree with the parliamentary tables.
+
+We found 35 deaths. For 32, the [Riigikogu membership API](https://api.riigikogu.ee/v3/api-docs) supplied a death date for a unique match on full name and full date of birth. We checked terms VII–XV with `status=ALL`. The Estonian Music Information Centre disagrees on one day, so the record retains the shared year and month and flags the discrepancy. For three further matches identified via Wikidata, we verified both dates and the name in two ERR reports and one Eesti Päevaleht report. The resulting 34 full dates and one month are partial coverage. The remaining 1,028 records have no verified death date.
+
+That enrichment left all person IDs, ballot names and candidacy links unchanged. The original matching and the [2023 results importer](RK2023.md) did not use dates of birth.
+
+## Cross-election evidence
+
+335 people have 978 linked appearances across multiple elections. Earlier Riigikogu results with person links total 49 in 1992, 66 in 1995, 74 in 1999, 98 in 2003, 106 in 2007, 111 in 2011, 108 in 2015 and 119 in 2019. The 360 `name_history` entries preserve the original ballot spellings.
+
+### Review of the 2019 winners
+
+On 2026-12-28 we checked the 41 [initial winners](https://rk2019.valimised.ee/et/election-result/acquired-mandates.html) who lacked a person link. We verified each electoral row against [XIV Riigikogu, table 1.3.2, pp. 53–78](https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=53) by ballot name, district, personal votes and mandate type. We checked the coordinates of the printed columns as well as the text, including wrapped surnames. For one earlier ballot spelling the table explicitly gives both surname forms. The data makes no claim about when a name changed.
+
+For 39 winners the same row supplied a full birth date and a name that uniquely matched an existing person and a later official candidate entry. We checked the name parts, exact date and election-specific evidence in the [2023 parliamentary report](https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml) for 35, the [2021 municipal report](https://opendata.valimised.ee/api/KOV_2021/ELECTION_CANDIDATES.xml) for one and the [2025 municipal report](https://opendata.valimised.ee/api/KOV_2025/ELECTION_CANDIDATES.xml) for three. We verified 2023 registration numbers, districts and ballot groups and rechecked municipal report hashes and row positions. For a municipal entry the parliamentary table supplies independent evidence for the match to that entry. We preserved all existing IDs and left two links open, one with an unresolved name flag and one without a confirmed match in the index.
+
+### Review of the 2015 winners
+
+On 2026-12-28 we reviewed the 47 [initial winners](https://rk2015.vvk.ee/acquired-mandates.html) who lacked a person link. We compared the name, electoral group, district, personal votes and mandate type with [XIII Riigikogu, table 1.3.2, pp. 52–76](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=52). For each new link, both the printed column positions and the text layout placed the full birth date in the same row as the winning result.
+
+For 38 winners the ballot name and full date matched a single existing ID. We also verified the given name, surname and date in a separate official candidate report. The [2023 parliamentary report](https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml) confirmed 26 matches, including the registration number, district and list for that election. We rechecked the [municipal report hashes and row positions](#sources-and-identification) for six matches in 2013, two in 2021 and four in 2025. The parliamentary table supplies independent evidence for the municipal links. We left nine results unlinked. Two parliamentary rows use a longer surname than the ballot and seven other rows lack an exact name and birth date match in the index.
+
+### Review of the 2011 winners
+
+On 2026-12-28 we reviewed the 52 [initial winners](https://www.vvk.ee/varasemad/rk2011/mandate_acquisition.html) who lacked a person link. For 47 winners the name, electoral group, district, personal votes and mandate type agreed with [XII Riigikogu, table 1.3.2, pp. 58–79](https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=58). We checked both the column positions and the text layout. Each name and full birth date matched one existing ID and a unique entry in another candidate report.
+
+We verified the name fields, date, registration number, district and list in the [2023 parliamentary report](https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml) for 26 winners. For 12 matches in 2013, four in 2021 and five in 2025 we checked the [municipal report hashes and row positions](#sources-and-identification) and verified both name fields and the date. We preserved all 47 earlier ballot spellings. Three name discrepancies and two rows without a verified match remain open.
+
+### Review of the 2007 and 2003 winners
+
+On 2026-12-28 we checked the 60 unlinked [2007 winners](https://www.vvk.ee/varasemad/r07/tulemus/mandaat_omand.html) and 67 unlinked [2003 winners](https://www.vvk.ee/varasemad/r03/tulemus/mandaat_omand.html). We checked the ballot name, electoral group, district, personal votes and mandate type in table 1.3.2 of the [XI Riigikogu volume, pp. 62–78](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=62) and the [X Riigikogu volume, pp. 60–84](https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=60). We checked both the column positions and the text layout to read each full birth date from the same row.
+
+For 102 wins the name and date matched one existing ID and a unique entry in another candidate report. We verified both name fields and the date, plus the registration number, district and list in [2023](https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml) or the [report hash and row position](#sources-and-identification) for a municipal election.
+
+| Election | Municipal 2013 | Municipal 2021 | Municipal 2025 | Riigikogu 2023 | Parliamentary tables only | Still open |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2007 | 12 | 5 | 8 | 25 | 1 | 9 |
+| 2003 | 18 | 7 | 11 | 16 | 0 | 15 |
+
+One additional 2007 row explicitly lists both surname forms. The later spelling and full date agree with the verified 2011 and 2015 results in the corresponding parliamentary tables. We preserved the original ballot spelling for each election. In 2003 one surname discrepancy remains unresolved. The other 23 open results lack an exact name and birth date match in the existing index.
+
+### Review of the 1992, 1995 and 1999 winners
+
+On 2026-12-28 we reviewed the 210 initial wins still missing a person link in the three earliest elections. In [VII–IX Riigikogu, table 2.2, pp. 33–103](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=33) a single row can cover several elections. We checked the position of each year column and compared the electoral group, district, personal votes and mandate type to the official result. We checked the ballot name and full birth date in the same row against both the column positions and the text layout.
+
+We confirmed 81 wins for 60 existing IDs. Each name and date matched a single ID and a unique candidate entry in a separate election. We rechecked both name fields and the date, plus the [municipal report hash and row position](#sources-and-identification) or the registration number, district and list in [2023](https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml).
+
+| Official allocation | Municipal 2013 | Municipal 2021 | Municipal 2025 | Riigikogu 2023 | Wins linked in this review | Still open |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [1992](https://www.vvk.ee/varasemad/r92/vtl_viis.stm) | 6 | 3 | 7 | 4 | 20 | 55 |
+| [1995](https://www.vvk.ee/varasemad/r95/vtl_viis.stm) | 13 | 7 | 1 | 7 | 28 | 40 |
+| [1999](https://www.vvk.ee/varasemad/r99/vtl_viis.stm) | 9 | 5 | 7 | 12 | 33 | 34 |
+
+Among the 129 open wins, 117 rows had no unique match in the existing index and one had an unresolved flag. Eleven results need further comparison with the parliamentary table, including ballot spellings and vote totals. The [official allocations](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) remain unchanged. A missing match does not establish that the person is absent from the index.
+
+### Original parliamentary links
+
+In v0.1.0, 159 people had 487 linked election results. We reused 64 existing 2023 UUIDs and assigned 95 new random UUIDs for documented historical groups.
+
+To audit a link, follow `link_sources` by candidacy ID and compare the official election result cited in the candidacy. Each endpoint must match a unique ballot name within that year (ignoring case and normalizing whitespace), district and exact personal vote count. These checks identify the **result**. They do not by themselves identify a person across elections. The additional evidence is:
+
+- [VII–IX Riigikogu, table 2.2](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=33): a single row groups results across terms. Match each district/vote pair to exactly one return in 1992, 1995 or 1999, in order. Never assume a blank term means zero votes.
+- [X](https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=60), [XI](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=62), [XII](https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=58), [XIII](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=52) and [XIV](https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=53) Riigikogu, table 1.3.2, and [XV Riigikogu](https://www.riigikogu.ee/riigikogu/koosseis/muudatused-koosseisus/): the later row explicitly lists earlier terms served. Check the same name against the earlier term's own electoral row. Require consistent prior-term references between every pair in the group. A replacement member may have stood without winning an initial seat. We do not infer a mandate from inclusion here.
+
+A second pass recovered 122 earlier candidacies in 34 groups. The PDF text stream sometimes joins the final column to the preceding cell. We checked the rendered row and the coordinates of the name, district, vote and prior-term fields separately, including the three distinct year columns in table 2.2. We did not carry over a term number from an adjacent row.
+
+A third pass linked 25 earlier results in nine groups. A second PDF reader checked individual character positions where the first reader grouped text across columns or inserted spaces within names. The printed name, district, vote count and earlier terms had to agree with the electoral evidence. No approximate name matches were accepted.
+
+The review excluded ambiguous names, inconsistent histories, and groups with a later same-name ballot but no corroborating parliamentary result for it. It did not use birth details, contact information or national IDs. Links are limited to candidates documented in these tables; missing links do not establish that somebody ran only once. The sample overrepresents people who served. Combining results increases the consequences of misidentification: do not infer current affiliation or membership, and suspend disputed links for private review.
+
+## How partial are the links?
+
+For successive election pairs, intersect the sets of linked `person_id` values in the two elections, excluding missing IDs. Compare these with the research totals in [Eesti Vabariigi teaduspreemiad 2008, table 1, PDF p. 141](https://www.akadeemia.ee/wp-content/uploads/2020/05/tp_2008.pdf#page=141):
+
+| Elections | Linked in this snapshot | Published repeat candidates |
+| --- | ---: | ---: |
+| 1992 → 1995 | 35 | 274 |
+| 1995 → 1999 | 33 | 419 |
+| 1999 → 2003 | 38 | 403 |
+| 2003 → 2007 | 55 | 371 |
+
+These are pair counts, not distinct people across all years. The study does not identify which ballots belong to the same person. Its aggregate totals are a coverage comparison, not evidence for individual links or an exact count of missing records.
+
+## Archive discrepancies
+
+Of the 9,435 candidacies in the national summaries, 9,434 are accounted for. The [statistical volume](https://www.valimised.ee/sites/default/files/uploads/misc/Valimised_Eestis_1992-2015.pdf) and the detailed returns differ in two elections:
+
+- **1992:** the 25 independents listed on p. 38 all match results. One additional district 12 row is absent from that table and is excluded pending clarification. Zero votes alone are not a reason to exclude a candidacy.
+- **1999:** the district results give 166 for Eesti Maarahva Erakond, against 167 on p. 50. The 1,884 observed results agree with [parliamentary table 1.1](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=9). No extra record was inferred.
+
+For each Riigikogu election, ballot numbers are unique and votes reconcile for every group in every district, including independents and zero votes. Count each result once, excluding subtotals, duplicate mobile tables and overlapping national lists. The sibling `candidacies/tools/archive_ee.py` records the district source for each historical result. No party membership is inferred.
+
+Keep the review files outside Git. See the [electoral scope](ESTONIA.md) and [outstanding decisions](IMPACT.md) on retention, rights and disclosure.
