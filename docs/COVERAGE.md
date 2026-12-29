@@ -1,6 +1,6 @@
 # Electoral coverage in Estonia
 
-As of 2026-12-28 the [index](../data/ee.json) contains 25,134 person IDs linked to 25,777 [candidacies](https://github.com/poliitika/candidacies/blob/main/data/ee.json) in 13 direct public elections. The [scope review](ROADMAP.md#scope-review) explains the change from v0.7.1.
+As of 2026-12-29 the [index](../data/ee.json) contains 25,136 person IDs linked to 25,811 [candidacies](https://github.com/poliitika/candidacies/blob/main/data/ee.json) in 17 direct public elections. The [scope review](ROADMAP.md#scope-review) explains the change from v0.7.1.
 
 ## Linked records
 
@@ -11,9 +11,11 @@ As of 2026-12-28 the [index](../data/ee.json) contains 25,134 person IDs linked 
 | [2025 municipal councils](https://opendata.valimised.ee/api/KOV_2025/ELECTION_CANDIDATES.xml) | 9,665 | 8,917 | 748 |
 | [2024 European Parliament](https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml) | 78 | 14 | 64 |
 | Candidate lists above | 34,552 | 24,078 | 10,474 |
-| [Riigikogu returns, 1992–2023](#parliamentary-results) | 9,434 | 1,699 | 7,735 |
+| [European Parliament, 2004–2019](#european-parliament-20042019) | 350 | 24 | 326 |
+| [Riigikogu returns, 1992–2023](#parliamentary-results) | 9,434 | 1,709 | 7,725 |
+| Total | 44,336 | 25,811 | 18,525 |
 
-The two gaps count appearances. A missing link may belong to a person already covered in another election. The 10,474 remaining list entries have no local candidacy record. The 7,735 unlinked parliamentary results retain their ballot names. Of those results, 169 are verified wins.
+The gaps count appearances. A missing link may belong to a person already covered in another election. The 10,474 remaining entries in the four candidate reports and 326 earlier European Parliament appearances have no local candidacy record. The 7,725 unlinked Riigikogu results retain their ballot names. Of those results, 159 are verified wins.
 
 ## Sources and identification
 
@@ -30,6 +32,23 @@ Check the SHA-256 of the original report before relying on row positions. A revi
 | `KOV_2025` | `c5b9c77263acbb1b75e3d8c72a95f34cc4c30959c1b88a8518127379d4a68423` |
 | `EP_2024` | `ec6a3059b6b5e2006060da90355abb36f2fe9eafcc1ab55f6b3c6a7c06527e84` |
 
+## European Parliament 2004–2019
+
+Across all five Estonian European Parliament elections, 20 people won 31 initial mandates. On 2026-12-29 we verified the [24 initial seats in 2004–2019](https://github.com/poliitika/candidacies#european-parliament-20042019) and linked them to 17 people. We checked the [rules for standing](ESTONIA.md#evidence-of-deliberate-participation) and each winner’s official candidate entry. The 2019 count excludes the additional seat that took effect on 1 February 2020.
+
+| Official allocation | Candidate entries | Initial wins linked | Other appearances to check |
+| --- | ---: | ---: | ---: |
+| [2004](https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html) | 95 | 6 | 89 |
+| [2009](https://www.vvk.ee/varasemad/ep09/index.php?id=11211) | 101 | 6 | 95 |
+| [2014](https://ep2014.vvk.ee/mandates.html) | 88 | 6 | 82 |
+| [2019](https://ep2019.valimised.ee/et/elected-members/index.html) | 66 | 6 | 60 |
+
+We matched each name and candidate number to the [2004 list](https://www.vvk.ee/varasemad/ep04/kandideerimine/kand_koond.html) or the 2014 and 2019 candidate pages. In [2009](https://www.vvk.ee/varasemad/ep09/index.php?id=11006) we checked the independent winner’s number and the full order of each winning closed list. We kept each exact ballot spelling. For identity comparisons we ignored case and normalized whitespace, then required an exact full date of birth and independent electoral evidence.
+
+Fifteen people matched existing IDs. We checked eight against the 2023 Riigikogu candidate report by both name fields, date, registration number, district and list. We checked two against the 2013 municipal report and one against the 2024 European Parliament report by name fields, date and [report row](#sources-and-identification). For four more, the cited parliamentary tables confirmed the name and date on the same row as the ballot result. A repeated name in the index had only one matching date.
+
+Two additional people account for three European Parliament wins. The official candidate entries agree with [ten Riigikogu wins](#additional-links-from-european-parliament-records) on identity. We assigned two new random person IDs and preserved all previous IDs. The individual evidence URLs are in `link_sources`.
+
 ## European Parliament 2024
 
 Seven of the 78 candidates were already linked through the candidate report. The [official result](https://opendata.valimised.ee/api/EP_2024/RESULTS.xml) identifies seven different people as the initial winners. All 378 polling stations were confirmed, with electronic and foreign votes counted. The [seven winning results](https://github.com/poliitika/candidacies#european-parliament-2024) bring coverage to 14 appearances. The original seven list entries remain unchanged.
@@ -38,9 +57,9 @@ On 2026-12-28 we matched the results to the [2024 candidate report](https://open
 
 ## Parliamentary results
 
-The parliamentary subset links 1,699 results to 1,163 people, including all [968 candidates in 2023](RK2023.md) and 731 earlier candidacies. One hundred of these people also have a linked municipal candidacy.
+The parliamentary subset links 1,709 results to 1,165 people, including all [968 candidates in 2023](RK2023.md) and 741 earlier candidacies. One hundred of these people also have a linked municipal candidacy.
 
-All [909 initial mandates](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) across nine elections have a verified result. Of these, 740 link to 357 distinct people. The remaining 169 still need identity checks. The [breakdown by election](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) shows 40 gaps across the six elections since 2003 and 129 across the three earlier elections. An initial win and actual parliamentary service are separate facts.
+All [909 initial mandates](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) across nine elections have a verified result. Of these, 750 link to 359 distinct people. The remaining 159 still need identity checks. The [breakdown by election](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) shows 35 gaps across the six elections since 2003 and 124 across the three earlier elections. An initial win and actual parliamentary service are separate facts.
 
 | Official final results | Candidacies | Independent | Valid votes | Districts |
 | --- | ---: | ---: | ---: | ---: |
@@ -57,7 +76,7 @@ All [909 initial mandates](https://github.com/poliitika/candidacies#initial-riig
 
 ## Birth and death dates
 
-The [optional metadata](DATES.md) includes full dates of birth for all 25,134 retained IDs and 162 death dates (159 days, two months and one year). The four candidate lists supply 24,071 birth dates. Of these records, 127 have death dates from Wikidata (109), the Riigikogu API (17) or an Estonian Wikipedia article (one). These sources support only the cited facts. Keep conflicting evidence flagged. Missing death dates leave vital status unknown.
+The [optional metadata](DATES.md) includes full dates of birth for all 25,136 IDs and 162 death dates (159 days, two months and one year). European Parliament candidate pages supply the two new dates. The four candidate reports checked on 2026-12-28 supply 24,071 birth dates. Of those 24,071 records, 127 have death dates from Wikidata (109), the Riigikogu API (17) or an Estonian Wikipedia article (one). These sources support only the cited facts. Keep conflicting evidence flagged. Missing death dates leave vital status unknown.
 
 ### Original v0.1.0 date checks
 
@@ -69,7 +88,13 @@ That enrichment left all person IDs, ballot names and candidacy links unchanged.
 
 ## Cross-election evidence
 
-335 people have 978 linked appearances across multiple elections. Earlier Riigikogu results with person links total 49 in 1992, 66 in 1995, 74 in 1999, 98 in 2003, 106 in 2007, 111 in 2011, 108 in 2015 and 119 in 2019. The 360 `name_history` entries preserve the original ballot spellings.
+338 people have 1,013 linked appearances across multiple elections. Earlier Riigikogu results with person links total 50 in 1992, 68 in 1995, 76 in 1999, 100 in 2003, 108 in 2007, 112 in 2011, 108 in 2015 and 119 in 2019. The 374 `name_history` entries preserve the original ballot spellings.
+
+### Additional links from European Parliament records
+
+On 2026-12-29 we linked ten previously unlinked parliamentary wins for the two new IDs. These cover one win in 1992, two each in 1995, 1999, 2003 and 2007, and one in 2011. For each result we compared the exact name and birth date with the [independent electoral evidence](#european-parliament-20042019). We checked the electoral group, district, votes and mandate type using both text layout and column positions in [VII–IX Riigikogu, pp. 72–73](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=72), [X, p. 72](https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=72), [XI, p. 70](https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=70) and [XII, p. 70](https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=70). A separate 1999 result remains unlinked because the name in the table differs from the ballot.
+
+The dated reviews below give counts at the time of each check. See the [current totals](#parliamentary-results) for the remaining gaps.
 
 ### Review of the 2019 winners
 
@@ -137,10 +162,10 @@ For successive election pairs, intersect the sets of linked `person_id` values i
 
 | Elections | Linked in this snapshot | Published repeat candidates |
 | --- | ---: | ---: |
-| 1992 → 1995 | 35 | 274 |
-| 1995 → 1999 | 33 | 419 |
-| 1999 → 2003 | 38 | 403 |
-| 2003 → 2007 | 55 | 371 |
+| 1992 → 1995 | 36 | 274 |
+| 1995 → 1999 | 35 | 419 |
+| 1999 → 2003 | 40 | 403 |
+| 2003 → 2007 | 57 | 371 |
 
 These are pair counts, not distinct people across all years. The study does not identify which ballots belong to the same person. Its aggregate totals are a coverage comparison, not evidence for individual links or an exact count of missing records.
 

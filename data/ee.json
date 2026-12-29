@@ -406,9 +406,36 @@
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=93",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=96",
     "https://www.vvk.ee/varasemad/r92/htl_4000000.stm",
-    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=58"
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=58",
+    "https://www.vvk.ee/varasemad/ep04/tulemus/mandaat_jaotus.html",
+    "https://www.vvk.ee/varasemad/ep04/kandidaadid/k1.html",
+    "https://www.vvk.ee/varasemad/ep04/kandidaadid/k2.html",
+    "https://www.vvk.ee/varasemad/ep04/kandidaadid/k15.html",
+    "https://www.vvk.ee/varasemad/ep09/index.php?id=11211",
+    "https://www.vvk.ee/varasemad/ep09/index.php?id=11077",
+    "https://www.vvk.ee/varasemad/ep04/kandidaadid/k5.html",
+    "https://www.vvk.ee/varasemad/ep09/index.php?id=11089",
+    "https://www.vvk.ee/varasemad/ep04/kandidaadid/k69.html",
+    "https://www.vvk.ee/varasemad/ep04/kandidaadid/k25.html",
+    "https://www.vvk.ee/varasemad/ep09/index.php?id=11109",
+    "https://ep2014.vvk.ee/mandates.html",
+    "https://info.ep2014.vvk.ee/kandidaadid/5/18/",
+    "https://www.vvk.ee/varasemad/ep09/index.php?id=11101",
+    "https://info.ep2014.vvk.ee/kandidaadid/10/83/",
+    "https://www.vvk.ee/varasemad/ep09/index.php?id=11087",
+    "https://info.ep2014.vvk.ee/kandidaadid/8/54/",
+    "https://ep2019.valimised.ee/et/elected-members/index.html",
+    "https://ep2019.valimised.ee/et/candidates/candidate-135.html",
+    "https://info.ep2014.vvk.ee/kandidaadid/6/41/",
+    "https://ep2019.valimised.ee/et/candidates/candidate-153.html",
+    "https://info.ep2014.vvk.ee/kandidaadid/3/2/",
+    "https://info.ep2014.vvk.ee/kandidaadid/8/55/",
+    "https://ep2019.valimised.ee/et/candidates/candidate-113.html",
+    "https://ep2019.valimised.ee/et/candidates/candidate-137.html",
+    "https://ep2019.valimised.ee/et/candidates/candidate-152.html",
+    "https://ep2019.valimised.ee/et/candidates/candidate-114.html"
   ],
-  "retrieved_on": "2026-12-28",
+  "retrieved_on": "2026-12-29",
   "name_pattern": "{given_name} {family_name}",
   "people": {
     "9632124e-036c-4a24-8ab4-828b59424227": {
@@ -3859,13 +3886,20 @@
       "birth_date_source": "https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml",
       "candidacy_ids": [
         "ee:candidacy:1e1af306-b378-4d14-bcb3-6aafff903710",
+        "ee:candidacy:ab45939a-88be-4675-8ffd-ce80dec82881",
+        "ee:candidacy:87cf7b36-65f4-4490-b027-51302e19845a",
+        "ee:candidacy:552ebaa4-1484-48e8-b6fd-b3de45abc3b1",
         "ee:candidacy:e4d0b59b-5b1a-4cb2-9d26-fb7f22b29bf5"
       ],
       "name_history": {
+        "ee:candidacy:552ebaa4-1484-48e8-b6fd-b3de45abc3b1": "Tunne-Väldo Kelam",
         "ee:candidacy:e4d0b59b-5b1a-4cb2-9d26-fb7f22b29bf5": "Tunne-Väldo Kelam"
       },
       "link_sources": {
         "ee:candidacy:1e1af306-b378-4d14-bcb3-6aafff903710": "https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml",
+        "ee:candidacy:ab45939a-88be-4675-8ffd-ce80dec82881": "https://info.ep2014.vvk.ee/kandidaadid/5/18/",
+        "ee:candidacy:87cf7b36-65f4-4490-b027-51302e19845a": "https://www.vvk.ee/varasemad/ep09/index.php?id=11109",
+        "ee:candidacy:552ebaa4-1484-48e8-b6fd-b3de45abc3b1": "https://www.vvk.ee/varasemad/ep04/kandidaadid/k25.html",
         "ee:candidacy:e4d0b59b-5b1a-4cb2-9d26-fb7f22b29bf5": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=64"
       }
     },
@@ -4419,6 +4453,7 @@
       "candidacy_ids": [
         "ee:candidacy:c73017e8-1e88-43d4-b0ba-0a2b21ea005c",
         "ee:candidacy:1a6ca1a6-c133-4f84-8daf-81c120350b70",
+        "ee:candidacy:43064384-7f93-4cb9-91f3-47bc1688523b",
         "ee:candidacy:54651752-6649-48c3-b2d9-2d2a95fd06a7",
         "ee:candidacy:5eaae255-76a9-43de-a82e-c8d01eb3699b",
         "ee:candidacy:57bf72db-d7b2-4c55-89ca-41695b2762a8",
@@ -4429,6 +4464,7 @@
       "link_sources": {
         "ee:candidacy:c73017e8-1e88-43d4-b0ba-0a2b21ea005c": "https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml",
         "ee:candidacy:1a6ca1a6-c133-4f84-8daf-81c120350b70": "https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml",
+        "ee:candidacy:43064384-7f93-4cb9-91f3-47bc1688523b": "https://ep2019.valimised.ee/et/candidates/candidate-114.html",
         "ee:candidacy:54651752-6649-48c3-b2d9-2d2a95fd06a7": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=67",
         "ee:candidacy:5eaae255-76a9-43de-a82e-c8d01eb3699b": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=63",
         "ee:candidacy:57bf72db-d7b2-4c55-89ca-41695b2762a8": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=68",
@@ -4549,12 +4585,14 @@
       "candidacy_ids": [
         "ee:candidacy:830af890-2248-45ce-bb40-b49ee4e6dbc0",
         "ee:candidacy:f75ec57d-0dd9-4618-8e35-5021195d5bb8",
+        "ee:candidacy:94e80d46-b8a9-47ed-be51-0c70b8009a5b",
         "ee:candidacy:a6b26b18-6f88-4bc5-8430-5056cc4e217b"
       ],
       "link_sources": {
+        "ee:candidacy:830af890-2248-45ce-bb40-b49ee4e6dbc0": "https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml",
         "ee:candidacy:f75ec57d-0dd9-4618-8e35-5021195d5bb8": "https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml",
-        "ee:candidacy:a6b26b18-6f88-4bc5-8430-5056cc4e217b": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=59",
-        "ee:candidacy:830af890-2248-45ce-bb40-b49ee4e6dbc0": "https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml"
+        "ee:candidacy:94e80d46-b8a9-47ed-be51-0c70b8009a5b": "https://ep2019.valimised.ee/et/candidates/candidate-113.html",
+        "ee:candidacy:a6b26b18-6f88-4bc5-8430-5056cc4e217b": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=59"
       }
     },
     "47228a7d-7347-4a54-9b68-0457059bb2c4": {
@@ -5411,7 +5449,9 @@
         "ee:candidacy:eff9452d-cb09-4b67-a7b3-ea1899cbe82c",
         "ee:candidacy:17780a89-140c-42ad-9a25-fc672e975a1b",
         "ee:candidacy:d86ff6d7-f7fc-460b-ae4f-6059ad2a3196",
+        "ee:candidacy:2ce0864c-1dee-4925-ad9d-99cc73206322",
         "ee:candidacy:ead8747d-ea70-4eab-8514-47d5c9ff58e6",
+        "ee:candidacy:7bd0fdb2-c6c6-418e-8fa9-539558038bc6",
         "ee:candidacy:689ca3a1-b9ee-4543-97d2-9e45c97db5ba"
       ],
       "link_sources": {
@@ -5419,12 +5459,15 @@
         "ee:candidacy:eff9452d-cb09-4b67-a7b3-ea1899cbe82c": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=68",
         "ee:candidacy:17780a89-140c-42ad-9a25-fc672e975a1b": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=66",
         "ee:candidacy:d86ff6d7-f7fc-460b-ae4f-6059ad2a3196": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=70",
+        "ee:candidacy:2ce0864c-1dee-4925-ad9d-99cc73206322": "https://www.vvk.ee/varasemad/ep09/index.php?id=11089",
         "ee:candidacy:ead8747d-ea70-4eab-8514-47d5c9ff58e6": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=70",
+        "ee:candidacy:7bd0fdb2-c6c6-418e-8fa9-539558038bc6": "https://www.vvk.ee/varasemad/ep04/kandidaadid/k5.html",
         "ee:candidacy:689ca3a1-b9ee-4543-97d2-9e45c97db5ba": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=72"
       },
       "name_history": {
         "ee:candidacy:d86ff6d7-f7fc-460b-ae4f-6059ad2a3196": "Ivari Padar",
         "ee:candidacy:ead8747d-ea70-4eab-8514-47d5c9ff58e6": "Ivari Padar",
+        "ee:candidacy:7bd0fdb2-c6c6-418e-8fa9-539558038bc6": "Ivari Padar",
         "ee:candidacy:689ca3a1-b9ee-4543-97d2-9e45c97db5ba": "Ivari Padar"
       }
     },
@@ -6570,12 +6613,14 @@
       "candidacy_ids": [
         "ee:candidacy:bd2cb688-99d6-4dab-8143-d5c7ccfeee1b",
         "ee:candidacy:bdfea15b-6630-403d-87e7-d79d601d115b",
+        "ee:candidacy:4e8daebe-a110-4ea3-88d6-2ce0911dafea",
         "ee:candidacy:541ef5fa-7344-4b9f-a9a0-e06a43f7755f",
         "ee:candidacy:dbeaddd0-0e0d-49e8-b39a-54da2ffb9fbe"
       ],
       "link_sources": {
         "ee:candidacy:bd2cb688-99d6-4dab-8143-d5c7ccfeee1b": "https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml",
         "ee:candidacy:bdfea15b-6630-403d-87e7-d79d601d115b": "https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml",
+        "ee:candidacy:4e8daebe-a110-4ea3-88d6-2ce0911dafea": "https://ep2019.valimised.ee/et/candidates/candidate-152.html",
         "ee:candidacy:541ef5fa-7344-4b9f-a9a0-e06a43f7755f": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=66",
         "ee:candidacy:dbeaddd0-0e0d-49e8-b39a-54da2ffb9fbe": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=62"
       }
@@ -8966,6 +9011,7 @@
       "candidacy_ids": [
         "ee:candidacy:d353d2c2-a600-469e-abb4-ca4dc7c76439",
         "ee:candidacy:da4c85a7-1512-48b7-a204-ae5f843cce24",
+        "ee:candidacy:38f74dce-6d29-4730-b103-7e2a5808c344",
         "ee:candidacy:c2800de4-8f21-4c88-9b8d-14b4fc6cc560",
         "ee:candidacy:a7a56266-fb24-4cd7-b8f1-53a18607298f",
         "ee:candidacy:4c6b20ca-2db3-44f9-b760-22b113e65ac2",
@@ -8975,6 +9021,7 @@
       "link_sources": {
         "ee:candidacy:d353d2c2-a600-469e-abb4-ca4dc7c76439": "https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml",
         "ee:candidacy:da4c85a7-1512-48b7-a204-ae5f843cce24": "https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml",
+        "ee:candidacy:38f74dce-6d29-4730-b103-7e2a5808c344": "https://ep2019.valimised.ee/et/candidates/candidate-137.html",
         "ee:candidacy:c2800de4-8f21-4c88-9b8d-14b4fc6cc560": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=68",
         "ee:candidacy:a7a56266-fb24-4cd7-b8f1-53a18607298f": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=66",
         "ee:candidacy:4c6b20ca-2db3-44f9-b760-22b113e65ac2": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=70",
@@ -9116,11 +9163,13 @@
       "candidacy_ids": [
         "ee:candidacy:17e20375-a551-4df1-92ab-248c8649f4a2",
         "ee:candidacy:7a904bf4-3db5-43d6-8e03-7c90ef15431d",
+        "ee:candidacy:0b477078-f1ec-4680-bdf1-6738055a866d",
         "ee:candidacy:480d2f37-0650-44f5-8e72-08dcd831bf35"
       ],
       "link_sources": {
         "ee:candidacy:17e20375-a551-4df1-92ab-248c8649f4a2": "https://www.riigikogu.ee/riigikogu/koosseis/muudatused-koosseisus/",
         "ee:candidacy:7a904bf4-3db5-43d6-8e03-7c90ef15431d": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=59",
+        "ee:candidacy:0b477078-f1ec-4680-bdf1-6738055a866d": "https://info.ep2014.vvk.ee/kandidaadid/8/55/",
         "ee:candidacy:480d2f37-0650-44f5-8e72-08dcd831bf35": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=62"
       },
       "name_history": {
@@ -11248,14 +11297,18 @@
       "birth_date_source": "https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml",
       "candidacy_ids": [
         "ee:candidacy:e71ad7c2-c351-4fbd-84f3-c11ff65bf5d8",
+        "ee:candidacy:10c968bc-54e7-4ffd-aaf3-3343bbced9f3",
         "ee:candidacy:17bea087-0b62-4147-8d45-67d70fb89e74",
         "ee:candidacy:66afb138-52b6-457d-9730-1cfd8dc717df",
+        "ee:candidacy:b0b04935-9bf0-4fff-958b-bd5e55631f2b",
         "ee:candidacy:5cfc79d8-f7c3-4484-9c7e-a83282fb4ba4"
       ],
       "link_sources": {
         "ee:candidacy:e71ad7c2-c351-4fbd-84f3-c11ff65bf5d8": "https://opendata.valimised.ee/api/RK_2023/ELECTION_CANDIDATES.xml",
+        "ee:candidacy:10c968bc-54e7-4ffd-aaf3-3343bbced9f3": "https://ep2019.valimised.ee/et/candidates/candidate-153.html",
         "ee:candidacy:17bea087-0b62-4147-8d45-67d70fb89e74": "https://www.riigikogu.ee/wp-content/uploads/2023/12/XIV-Riigikogu-koosseis.pdf#page=77",
         "ee:candidacy:66afb138-52b6-457d-9730-1cfd8dc717df": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=75",
+        "ee:candidacy:b0b04935-9bf0-4fff-958b-bd5e55631f2b": "https://info.ep2014.vvk.ee/kandidaadid/6/41/",
         "ee:candidacy:5cfc79d8-f7c3-4484-9c7e-a83282fb4ba4": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=77"
       },
       "name_history": {
@@ -13487,6 +13540,7 @@
       "candidacy_ids": [
         "ee:candidacy:de73a5b6-995e-4e29-a8f6-b579c18fdb62",
         "ee:candidacy:ed537b9b-a2f2-4e9e-addc-5d1e5c232d22",
+        "ee:candidacy:4397414c-21f1-44b0-9b17-7c2b3e5b4ab8",
         "ee:candidacy:01399d50-8a27-4812-88ec-ae02b87df050",
         "ee:candidacy:899e5c22-c9f5-4ee5-8f20-692f3eee6657",
         "ee:candidacy:c38d9a7a-c8f8-4254-aa77-4b65c8a905d7",
@@ -13496,6 +13550,7 @@
       "link_sources": {
         "ee:candidacy:de73a5b6-995e-4e29-a8f6-b579c18fdb62": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=71",
         "ee:candidacy:ed537b9b-a2f2-4e9e-addc-5d1e5c232d22": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=75",
+        "ee:candidacy:4397414c-21f1-44b0-9b17-7c2b3e5b4ab8": "https://www.vvk.ee/varasemad/ep09/index.php?id=11077",
         "ee:candidacy:01399d50-8a27-4812-88ec-ae02b87df050": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=74",
         "ee:candidacy:899e5c22-c9f5-4ee5-8f20-692f3eee6657": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=77",
         "ee:candidacy:c38d9a7a-c8f8-4254-aa77-4b65c8a905d7": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=85",
@@ -13900,10 +13955,12 @@
       "birth_date": "1953-12-26",
       "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=62",
       "candidacy_ids": [
+        "ee:candidacy:53202fb1-1b10-4946-95a1-c609e42ab317",
         "ee:candidacy:c814e723-fae8-4cc6-a7bb-8f6fd8d6e7c5",
         "ee:candidacy:468bebb1-5664-4bcf-be6c-76e95b39f0b3"
       ],
       "link_sources": {
+        "ee:candidacy:53202fb1-1b10-4946-95a1-c609e42ab317": "https://www.vvk.ee/varasemad/ep04/kandidaadid/k1.html",
         "ee:candidacy:c814e723-fae8-4cc6-a7bb-8f6fd8d6e7c5": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=62",
         "ee:candidacy:468bebb1-5664-4bcf-be6c-76e95b39f0b3": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=44"
       }
@@ -13913,11 +13970,13 @@
       "birth_date": "1942-12-30",
       "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=77",
       "candidacy_ids": [
+        "ee:candidacy:2b9dda26-2416-4bf0-99d1-420f68a22c03",
         "ee:candidacy:6e009fa6-2231-4a5f-b83b-36f548011182",
         "ee:candidacy:480b42d1-4342-477a-85b9-3aabbb45886e",
         "ee:candidacy:8bfb44f8-18ff-4c40-bb35-eb850f69ee37"
       ],
       "link_sources": {
+        "ee:candidacy:2b9dda26-2416-4bf0-99d1-420f68a22c03": "https://www.vvk.ee/varasemad/ep04/kandidaadid/k69.html",
         "ee:candidacy:6e009fa6-2231-4a5f-b83b-36f548011182": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=77",
         "ee:candidacy:480b42d1-4342-477a-85b9-3aabbb45886e": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=85",
         "ee:candidacy:8bfb44f8-18ff-4c40-bb35-eb850f69ee37": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=85"
@@ -13965,16 +14024,27 @@
       "birth_date": "1956-10-01",
       "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=59",
       "candidacy_ids": [
+        "ee:candidacy:2de73f50-9fcb-4ffe-9243-0f06278d2d26",
+        "ee:candidacy:c14014e3-ac3a-4eab-9afc-0300eace808f",
         "ee:candidacy:b1642d32-8819-4889-b8be-b0ab1e358ee4",
         "ee:candidacy:636e04d2-4db5-49a1-8de1-80ce1a205296",
         "ee:candidacy:9a3a6b35-ed7a-4fa9-aca6-8d1512ac3c8c",
         "ee:candidacy:862f2be3-c6e3-4f92-951a-078d67601bd1"
       ],
       "link_sources": {
+        "ee:candidacy:2de73f50-9fcb-4ffe-9243-0f06278d2d26": "https://ep2019.valimised.ee/et/candidates/candidate-135.html",
+        "ee:candidacy:c14014e3-ac3a-4eab-9afc-0300eace808f": "https://info.ep2014.vvk.ee/kandidaadid/8/54/",
         "ee:candidacy:b1642d32-8819-4889-b8be-b0ab1e358ee4": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=59",
         "ee:candidacy:636e04d2-4db5-49a1-8de1-80ce1a205296": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=62",
         "ee:candidacy:9a3a6b35-ed7a-4fa9-aca6-8d1512ac3c8c": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=60",
         "ee:candidacy:862f2be3-c6e3-4f92-951a-078d67601bd1": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=36"
+      },
+      "ballot_name": "ANDRUS ANSIP",
+      "name_history": {
+        "ee:candidacy:b1642d32-8819-4889-b8be-b0ab1e358ee4": "Andrus Ansip",
+        "ee:candidacy:636e04d2-4db5-49a1-8de1-80ce1a205296": "Andrus Ansip",
+        "ee:candidacy:9a3a6b35-ed7a-4fa9-aca6-8d1512ac3c8c": "Andrus Ansip",
+        "ee:candidacy:862f2be3-c6e3-4f92-951a-078d67601bd1": "Andrus Ansip"
       }
     },
     "54a95c8f-b31b-4cee-9822-54f86154d65f": {
@@ -121405,9 +121475,16 @@
       "birth_date": "1964-02-03",
       "birth_date_source": "https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml",
       "candidacy_ids": [
-        "ee:candidacy:4d82ac6d-a315-4b81-9bc1-6235ff6907f6"
+        "ee:candidacy:4d82ac6d-a315-4b81-9bc1-6235ff6907f6",
+        "ee:candidacy:41818a62-032d-4373-a508-c8d72dec7720",
+        "ee:candidacy:18cf00c7-1f59-4e70-a52d-d6ee5bf4309e"
       ],
-      "ballot_name": "INDREK TARAND"
+      "ballot_name": "INDREK TARAND",
+      "link_sources": {
+        "ee:candidacy:4d82ac6d-a315-4b81-9bc1-6235ff6907f6": "https://www.vvk.ee/varasemad/ep09/index.php?id=11101",
+        "ee:candidacy:41818a62-032d-4373-a508-c8d72dec7720": "https://info.ep2014.vvk.ee/kandidaadid/10/83/",
+        "ee:candidacy:18cf00c7-1f59-4e70-a52d-d6ee5bf4309e": "https://www.vvk.ee/varasemad/ep09/index.php?id=11101"
+      }
     },
     "5c69d6b8-3ecb-426a-98e3-41c0cb218947": {
       "name": "Vootele Päi",
@@ -298109,15 +298186,18 @@
       "birth_date_source": "https://www.valimised.ee/sites/default/files/2023-05/KOV_2013_CANDIDATE_LIST.csv",
       "candidacy_ids": [
         "ee:candidacy:bad38fac-081c-4d48-a27b-042758194daa",
-        "ee:candidacy:248253c4-4129-4769-aff3-e5193ca2b122"
+        "ee:candidacy:248253c4-4129-4769-aff3-e5193ca2b122",
+        "ee:candidacy:5613f88b-4304-4b9b-8416-8f535129a15d"
       ],
       "ballot_name": "MARIANNE MIKKO",
       "name_history": {
-        "ee:candidacy:248253c4-4129-4769-aff3-e5193ca2b122": "Marianne Mikko"
+        "ee:candidacy:248253c4-4129-4769-aff3-e5193ca2b122": "Marianne Mikko",
+        "ee:candidacy:5613f88b-4304-4b9b-8416-8f535129a15d": "Marianne Mikko"
       },
       "link_sources": {
         "ee:candidacy:bad38fac-081c-4d48-a27b-042758194daa": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=68",
-        "ee:candidacy:248253c4-4129-4769-aff3-e5193ca2b122": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=68"
+        "ee:candidacy:248253c4-4129-4769-aff3-e5193ca2b122": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=68",
+        "ee:candidacy:5613f88b-4304-4b9b-8416-8f535129a15d": "https://www.vvk.ee/varasemad/ep04/kandidaadid/k2.html"
       }
     },
     "2063c19a-f69c-41b3-9f31-d1f1584c0d43": {
@@ -303265,6 +303345,7 @@
       "birth_date": "1940-04-07",
       "birth_date_source": "https://www.valimised.ee/sites/default/files/2023-05/KOV_2013_CANDIDATE_LIST.csv",
       "candidacy_ids": [
+        "ee:candidacy:f4d3e79d-f93a-4b97-817f-0d700a25cfc5",
         "ee:candidacy:555f7545-fb5e-429b-84bb-74ea53790b81",
         "ee:candidacy:186227c1-c041-4585-a43d-c33e4b263e6f",
         "ee:candidacy:d5f46f29-19b9-4715-a5d3-d4def5856db0"
@@ -303275,6 +303356,7 @@
         "ee:candidacy:d5f46f29-19b9-4715-a5d3-d4def5856db0": "Marju Lauristin"
       },
       "link_sources": {
+        "ee:candidacy:f4d3e79d-f93a-4b97-817f-0d700a25cfc5": "https://info.ep2014.vvk.ee/kandidaadid/3/2/",
         "ee:candidacy:555f7545-fb5e-429b-84bb-74ea53790b81": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=60",
         "ee:candidacy:186227c1-c041-4585-a43d-c33e4b263e6f": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=60",
         "ee:candidacy:d5f46f29-19b9-4715-a5d3-d4def5856db0": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=60"
@@ -304153,6 +304235,62 @@
         "ee:candidacy:2bd6cf3c-8b88-4379-b83f-7dc74d2980cd"
       ],
       "ballot_name": "GILBERT NAHKSEPP"
+    },
+    "06ed0917-0ecc-4add-a307-e3052c9bddb9": {
+      "name": "Siiri Oviir",
+      "birth_date": "1947-11-03",
+      "birth_date_source": "https://www.vvk.ee/varasemad/ep04/kandidaadid/k15.html",
+      "candidacy_ids": [
+        "ee:candidacy:4bef3178-0b5a-4a1b-981a-2d6681ea02b4",
+        "ee:candidacy:f65917f0-b963-4167-9c8f-bf02c6afa1c3",
+        "ee:candidacy:e09ddc13-84f5-497e-a6e4-08d566b97f09",
+        "ee:candidacy:321cba41-c8a5-4afb-bafb-826ec98b4661",
+        "ee:candidacy:8f87804d-cd2c-40cc-b034-42fd3ad760e3",
+        "ee:candidacy:eda86239-1511-4d47-98e2-ff52103324a8",
+        "ee:candidacy:da2f595e-08d8-4c48-894d-a271139f6323"
+      ],
+      "ballot_name": "SIIRI OVIIR",
+      "name_history": {
+        "ee:candidacy:f65917f0-b963-4167-9c8f-bf02c6afa1c3": "Siiri Oviir",
+        "ee:candidacy:e09ddc13-84f5-497e-a6e4-08d566b97f09": "Siiri Oviir",
+        "ee:candidacy:321cba41-c8a5-4afb-bafb-826ec98b4661": "Siiri Oviir",
+        "ee:candidacy:8f87804d-cd2c-40cc-b034-42fd3ad760e3": "Siiri Oviir",
+        "ee:candidacy:eda86239-1511-4d47-98e2-ff52103324a8": "Siiri Oviir",
+        "ee:candidacy:da2f595e-08d8-4c48-894d-a271139f6323": "Siiri Oviir"
+      },
+      "link_sources": {
+        "ee:candidacy:4bef3178-0b5a-4a1b-981a-2d6681ea02b4": "https://www.vvk.ee/varasemad/ep09/index.php?id=11077",
+        "ee:candidacy:f65917f0-b963-4167-9c8f-bf02c6afa1c3": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=70",
+        "ee:candidacy:e09ddc13-84f5-497e-a6e4-08d566b97f09": "https://www.vvk.ee/varasemad/ep04/kandidaadid/k15.html",
+        "ee:candidacy:321cba41-c8a5-4afb-bafb-826ec98b4661": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=72",
+        "ee:candidacy:8f87804d-cd2c-40cc-b034-42fd3ad760e3": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=73",
+        "ee:candidacy:eda86239-1511-4d47-98e2-ff52103324a8": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=73",
+        "ee:candidacy:da2f595e-08d8-4c48-894d-a271139f6323": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=73"
+      }
+    },
+    "8ebde0d1-e56c-48c4-9b5a-c92d5ed4ddcc": {
+      "name": "Kristiina Ojuland",
+      "birth_date": "1966-12-17",
+      "birth_date_source": "https://www.vvk.ee/varasemad/ep09/index.php?id=11087",
+      "candidacy_ids": [
+        "ee:candidacy:a2373be9-2abf-4098-853e-60ad8bfed13f",
+        "ee:candidacy:3fdf6649-c236-4b55-b63d-2cbb4c82cb8d",
+        "ee:candidacy:62511e75-a7cf-4576-8447-722727b9f047",
+        "ee:candidacy:0ca02c2a-714a-4c1c-ae70-2e2ebbd9ec8c",
+        "ee:candidacy:7db79b10-6c85-4fd7-97f7-3c1d54609e85",
+        "ee:candidacy:268b7088-27f2-479c-bfdb-17b6e9244c33"
+      ],
+      "name_history": {
+        "ee:candidacy:3fdf6649-c236-4b55-b63d-2cbb4c82cb8d": "KRISTIINA OJULAND"
+      },
+      "link_sources": {
+        "ee:candidacy:a2373be9-2abf-4098-853e-60ad8bfed13f": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=70",
+        "ee:candidacy:3fdf6649-c236-4b55-b63d-2cbb4c82cb8d": "https://www.vvk.ee/varasemad/ep09/index.php?id=11087",
+        "ee:candidacy:62511e75-a7cf-4576-8447-722727b9f047": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=70",
+        "ee:candidacy:0ca02c2a-714a-4c1c-ae70-2e2ebbd9ec8c": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=72",
+        "ee:candidacy:7db79b10-6c85-4fd7-97f7-3c1d54609e85": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=72",
+        "ee:candidacy:268b7088-27f2-479c-bfdb-17b6e9244c33": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=72"
+      }
     }
   }
 }

@@ -6,11 +6,11 @@ This index connects people to their candidacies in public elections. Include eve
 
 | Country | Person IDs | Linked candidacies | Coverage |
 | --- | ---: | ---: | --- |
-| [Estonia](data/ee.json) | 25,134 | 25,777 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2024](docs/COVERAGE.md) |
+| [Estonia](data/ee.json) | 25,136 | 25,811 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
 
-Coverage is partial. Of the [909 initial Riigikogu mandates](docs/COVERAGE.md#parliamentary-results), 740 link to 357 distinct people. The index covers everyone elected in the 2023 Riigikogu election and all seven [Estonian winners in the 2024 European Parliament election](docs/COVERAGE.md#european-parliament-2024). Country refers to the election and makes no citizenship claim.
+Coverage is partial. Of the [909 initial Riigikogu mandates](docs/COVERAGE.md#parliamentary-results), 750 link to 359 distinct people, including all 101 winners in 2023. All [31 initial Estonian seats in five European Parliament elections](docs/COVERAGE.md#european-parliament-20042019) link to 20 people. Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/0a956a5e7eca075577875d159de8e4b36e6d7acd) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/a4bcbb23d23eb84cb27d3824abfcdcb49b5bc191) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 

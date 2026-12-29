@@ -4,7 +4,7 @@ Cover people who voluntarily stood for political office in an election decided d
 
 ## Next steps
 
-1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 30 elections in Estonia, 12 in Finland, 10 in Latvia and four in Lithuania. The [person index](COVERAGE.md#linked-records) currently covers parts of 13 Estonian elections.
+1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 30 elections in Estonia, 12 in Finland, 10 in Latvia and four in Lithuania. The [person index](COVERAGE.md#linked-records) currently covers parts of 17 Estonian elections.
 2. **Verify who won.** Match the official initial allocation to individual results. Reconcile seats by district, electoral group and mandate type where applicable. Verify each winner's identity separately. Keep substitutes and later changes in office out of the initial result.
 3. **Cover the remaining candidates.** Work through official ballots by election and district, including independents. Count each verified appearance once. Record missing results and unlinked appearances separately. An absent person link says nothing about the outcome.
 
@@ -12,14 +12,16 @@ Cover people who voluntarily stood for political office in an election decided d
 
 | Election | Initial seats | Next check |
 | --- | ---: | --- |
-| [Estonian Riigikogu, 1992–2023](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) | 909 | All mandates verified. We reviewed the initial winners in all nine elections. Of 169 unlinked wins, [129 date from 1992–1999](COVERAGE.md#review-of-the-1992-1995-and-1999-winners) and [40 from 2003–2019](COVERAGE.md#cross-election-evidence). Resolve discrepancies against the original returns and check independent identity evidence before adding a link. |
-| [European Parliament, Estonia 2024](COVERAGE.md#european-parliament-2024) | 7 | All seven initial winners are linked. Verify the 2019 allocation separately from the additional seat that took effect later. |
+| [Estonian Riigikogu, 1992–2023](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) | 909 | All mandates verified, 750 linked. After [ten further matches](COVERAGE.md#additional-links-from-european-parliament-records), 124 wins from 1992–1999 and 35 from 2003–2019 need identity checks. Compare spelling and vote discrepancies to the original returns and seek independent electoral evidence. |
+| [European Parliament, Estonia 2004–2024](COVERAGE.md#european-parliament-20042019) | 31 | All initial wins linked to 20 people. Keep the 2020 additional seat separate. The remaining 390 appearances await review. |
 | [Estonian municipal councils](https://github.com/poliitika/elections/blob/main/data/ee.json) | 1,684 in 2025 and 1,717 in 2021 | Reconcile winners by council and district across 78 and 79 municipalities respectively. Ballot numbers can repeat between municipalities. Then check 2017, 2013 and earlier contests. |
-| [Finnish Eduskunta, 2023](https://github.com/poliitika/elections/blob/main/docs/FI.md) | 200 | Check the final allocation in 13 constituencies. Scope ballot numbers to the constituency. Map municipal elections separately before using any municipal entries. |
-| [Latvian Saeima, 2022](https://github.com/poliitika/elections/blob/main/docs/LV.md) | 100 | Verify the five constituencies and official winners. Keep preference scores separate from personal votes. |
-| [Lithuanian Seimas, 2024](https://github.com/poliitika/elections/blob/main/docs/LT.md) | 141 | Reconcile 70 list seats, eight first-round wins and 63 runoff wins. Account for candidates appearing in both tiers. |
+| [Finnish Eduskunta, 2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#2023-initial-winners) | 200 | All 13 constituencies verified, 73 substitutes excluded. Check each winner using the constituency and candidate number together. The 200 winners share 149 distinct numbers. Map municipal contests separately. |
+| [Latvian Saeima, 2022](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-1-october-2022-election) | 100 | All five constituencies verified against the official winners. Check identities against the corresponding district and list entries. Keep preference scores separate from personal votes. |
+| [Lithuanian Seimas, 2024](https://github.com/poliitika/elections/blob/main/docs/LT.md#initial-allocation-checked-on-29-december-2026) | 141 | Verified 70 list seats, eight first-round wins and 63 runoff wins. Check identities across both tiers. The list rankings include 68 district winners who must be counted only once. |
 
-Once winners have been reviewed, return to the [remaining appearances](COVERAGE.md#linked-records). There are 7,735 unlinked parliamentary results including the 169 wins, plus 10,474 candidate list entries still to check. Keep the 1999 count discrepancy open. Extend coverage across Europe one contest at a time.
+The 441 verified seats in Finland, Latvia and Lithuania have no person links in this index yet. Check the rules on reuse and the evidence needed to distinguish each winner before adding records.
+
+Once winners have been reviewed, return to the [remaining appearances](COVERAGE.md#linked-records). In Estonia, 7,725 Riigikogu results are unlinked, including the 159 wins. Another 10,800 appearances are outside the snapshot, including 390 across the five European Parliament elections. Keep the 1999 count discrepancy open. Extend coverage across Europe one contest at a time.
 
 For every step, review [privacy, correction procedures and retention](IMPACT.md), rights to reuse sources and the need for each field. Preserve existing UUIDs where identity is verified. Never match by name alone. Keep unresolved links out of the index. Check [optional metadata](DATES.md) only for eligible people, births before deaths. Check both snapshots in both directions and update the [coverage table](COVERAGE.md#linked-records) with each verified batch.
 
