@@ -30,7 +30,9 @@ The [published lists](https://github.com/poliitika/elections/blob/main/docs/LV.m
 
 ## The 2014 election
 
-The [CVK XML and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-4-october-2014-election) agree on 100 winners among 1,156 candidates. Take the original position from the ballot table and match it to the result by `KandID` within this election. The result table uses the same field name for the final rank. The two numbers differ for 60 winners. We verified all 100 results against the elected returns and validated them as unlinked candidacies.
+The [CVK XML and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-4-october-2014-election) agree on 100 winners among 1,156 candidates. Take the original position from the ballot table and match it to the result by `KandID` within this election. The result table uses the same field name for the final rank. The two numbers differ for 60 winners.
+
+The XML has `Statuss` equal to `Nav info` for all 1,156 results. We reproduced the 65 constituency list allocations from the XML votes and district seat counts, then selected the top ranks within each allocation. All 100 winners matched the unlinked candidacies by constituency, list, original position and full spelling. The elected returns confirmed the winning names on each constituency list.
 
 ## The 2018 election
 
@@ -54,8 +56,8 @@ We checked [all 100 initial winners](https://github.com/poliitika/elections/blob
 
 ## Reuse and corrections
 
-The [CVK open data catalogue](https://data.gov.lv/dati/organization/cvk) lists CC0 datasets for the 2014, 2018 and 2022 elections. We could not verify equivalent terms for the 2010, 2011 or 2026 HTML returns. [Latvia’s Copyright Law](https://likumi.lv/ta/en/en/id/5138-copyright-law) excludes official decisions from copyright under section 6. Check database rights under sections 57–59 and any reuse conditions under [section 17 of the Freedom of Information Law](https://likumi.lv/ta/en/en/id/50601-freedom-of-information-law) separately.
+The [source review](PUBLICATION.md#latvia) distinguishes the three CC0 datasets from the archived returns and the official gazette. A decision can confirm an outcome even when a different source supplies the data.
 
 The 600 winning results from 2010 through 2026 passed the candidacy checks within their respective elections. Only the 2022 group has reciprocal person links under private review. No cross-election links have been established. The ballot label describes a nomination. It cannot establish party membership. An agreement to stand and an open licence do not by themselves authorize a public identity index.
 
-Before redistribution, assess the purpose, necessity, legal basis, possible disclosure of political opinions, notice to candidates and retention under [GDPR articles 5, 6, 9 and 14](https://eur-lex.europa.eu/eli/reg/2016/679/oj). Check the conditions in [sections 31–32 of Latvia’s Personal Data Processing Law](https://likumi.lv/ta/en/en/id/300099-personal-data-processing-law) before relying on research or journalism exceptions. Provide a private correction channel. Suspend disputed links during review, correct both records together and consider downstream copies, including Git history.
+[Report a correction](CONTRIBUTING.md) by opening an issue or submitting a pull request. The [publication review](PUBLICATION.md) covers the electoral facts needed for verification, safeguards and retention. We do not rely on the research or journalism exceptions in [sections 31–32 of Latvia’s Personal Data Processing Law](https://likumi.lv/ta/id/300099-fizisko-personu-datu-apstrades-likums#p31).

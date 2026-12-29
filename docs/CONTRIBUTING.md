@@ -1,6 +1,10 @@
 # Contributions and corrections
 
-Use invented examples only. Do not send real names, IDs, personal links, rosters or source dumps in issues, pull requests, fixtures, logs or commits. The [2023 index](RK2023.md) is not an invitation to submit identifiable data. See [Estonia](ESTONIA.md) for the open decisions.
+To correct a published record, [open an issue](https://github.com/poliitika/people/issues/new) or [submit a pull request](https://github.com/poliitika/people/compare). Give the record ID or a link to the entry, identify the disputed field and cite the official source. For a ballot or result error, use [candidacies](https://github.com/poliitika/candidacies/blob/main/docs/CONTRIBUTING.md). One report is enough if both files are affected.
+
+Anyone can report an error without identifying themselves as the candidate. Issues, pull requests and Git history are public. Limit the change to the relevant public facts. Leave out identity documents, personal contact details, private correspondence and raw source files. Use invented examples in tests and keep personal details out of logs.
+
+For a disputed match, suspend the link and check the original electoral evidence. Correct both references or remove the unsupported link. Preserve unrelated IDs, run the [checks](../README.md#checks) and document the outcome on the issue or pull request. Consider [earlier copies and recipients](PUBLICATION.md#corrections-and-retention).
 
 ## Who qualifies
 
@@ -18,7 +22,7 @@ Follow the [coverage plan](ROADMAP.md#next-steps). Map each election and reconci
 - For multiple candidacies, supply `link_sources` for exactly the linked IDs. Each URL must be in the index's `sources` and distinct from the ordinary result cited by that candidacy. Check the [electoral evidence](COVERAGE.md) as a whole. Two unrelated pages showing the same name do not establish identity. Remove the map when only one candidacy remains.
 - Cite the official candidacy evidence in `sources` in both snapshots. For a person linked only to a candidate list entry, set `source` to that same report. Remove unused sources when removing records or fields. Preserve `retrieved_on` for note-only changes. For questions about an otherwise verified record, use `flags` with `checked_on`, a nonblank English `comment`, an HTTPS `source` in `sources` and optionally `field` naming an existing person field listed in the schema. Do not put personal information in comments.
 - For [birth and death dates](DATES.md), verify the person independently of the name and list the field's source in `sources`. Keep only supported precision. Use a qualifier only with evidence, flag conflicting sources and omit unsupported dates. Never infer a death from age or inactivity.
-- Propose schema changes with a synthetic test. A future personal correction needs a private channel, not a public issue. Suspend a disputed link and review both datasets and downstream copies before restoring it.
+- Propose schema changes with a synthetic test.
 
 ## Licensing
 

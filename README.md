@@ -10,7 +10,7 @@ This index connects people to their candidacies in public elections. Include eve
 
 Coverage is partial. Of the [9,021 initial mandates](docs/COVERAGE.md#linked-records) in the candidacy data, 7,251 link to 4,804 distinct people. That covers 874 of 909 [Riigikogu mandates](docs/COVERAGE.md#parliamentary-results), all 31 [European Parliament mandates](docs/COVERAGE.md#european-parliament-20042019) and 6,346 of 8,081 [municipal council mandates](docs/COVERAGE.md#municipal-councils-in-2017). All 1,729 wins in 2017 still need independent identity evidence. Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/d044532a934f10c9a17a4f140c257098e6e525ed) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/d490a373b846c572410f460aadb45b99d847fe02) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
@@ -23,7 +23,9 @@ const namesById = new Map(
 );
 ```
 
-The [JSON Schema](people.schema.json) describes all fields. Optional [biographical metadata](docs/DATES.md) carries its own evidence and uncertainty. UUIDs remain linkable personal data. See the [Estonian assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [contribution rules](docs/CONTRIBUTING.md).
+The [JSON Schema](people.schema.json) describes all fields. Optional [biographical metadata](docs/DATES.md) carries its own evidence and uncertainty. UUIDs remain linkable personal data. See the [Estonian assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [Finnish and Latvian sources](docs/PUBLICATION.md).
+
+Found an error? [Open an issue](https://github.com/poliitika/people/issues/new) or [submit a pull request](https://github.com/poliitika/people/compare) with the record reference and public source. See the [correction guide](docs/CONTRIBUTING.md).
 
 ## Name formats
 

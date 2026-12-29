@@ -1,0 +1,49 @@
+# Public election results in Finland and Latvia
+
+On 29 December 2026 we checked the sources for [1,400 initial wins](ROADMAP.md#priority-contests) in ten direct parliamentary elections. Each candidacy and its outcome are public facts. **Open files support 1,100 results.** For the other 300 we verified the outcomes but could not confirm equivalent terms for reusing the archive tables in bulk. A person may win more than once.
+
+| Election | Wins | Source for an individual result |
+| --- | ---: | --- |
+| Finland 2011, 2015, 2019, 2023 | 800 | Ministry of Justice nomination and inspection files. The Ministry permits free use. |
+| Latvia 2018, 2022 | 200 | The election commission (CVK) provides list results and elected candidates under CC0. |
+| Latvia 2014 | 100 | Reproduce the winning ranks from the CC0 results XML and the constituency seat counts. Use the elected return to check the outcome. |
+| Latvia 2010, 2011, 2026 | 300 | The CVK archive gives the results. Check terms for bulk reuse of these tables separately from the official gazette. |
+
+## Finland
+
+We checked both download notices for each election. The Ministry describes the files as open and leaves responsibility for lawful handling of personal data with the user. Cite the Ministry, election and file. The notices name no specific Creative Commons licence.
+
+| Year | Nominations | Results |
+| --- | --- | --- |
+| 2011 | [CSV](https://tulospalvelu.vaalit.fi/EKV-2011/en/ladattavat_tiedostot_ehd.html) | [Inspection files](https://tulospalvelu.vaalit.fi/EKV-2011/en/ladattavat_tiedostot.html) |
+| 2015 | [CSV](https://tulospalvelu.vaalit.fi/E-2015/en/ladattavat_tiedostot_ehd.html) | [Inspection files](https://tulospalvelu.vaalit.fi/E-2015/en/ladattavat_tiedostot.html) |
+| 2019 | [CSV](https://tulospalvelu.vaalit.fi/EKV-2019/en/ladattavat_tiedostot_ehd.html) | [Inspection files](https://tulospalvelu.vaalit.fi/EKV-2019/en/ladattavat_tiedostot.html) |
+| 2023 | [CSV](https://tulospalvelu.vaalit.fi/EKV-2023/en/ladattavat_tiedostot_ehd.html) | [Inspection files](https://tulospalvelu.vaalit.fi/EKV-2023/en/ladattavat_tiedostot.html) |
+
+The [Election Act](https://www.finlex.fi/fi/lainsaadanto/1998/714) requires signed agreement to stand (§§ 122 and 124), public candidate lists (§§ 41 and 44) and publication of results (§ 94). These files come from the public results service. The national candidate register has separate disclosure rules (§§ 43 and 187). The notices above do not establish terms for the [2003](https://tulospalvelu.vaalit.fi/E2003/) and [2007](https://tulospalvelu.vaalit.fi/E2007/) HTML archives.
+
+## Latvia
+
+Section 11 of the Saeima Election Law required signed agreement to stand in each of the six elections. Compare the [2010](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=02.10.2010#p11) and [2026](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=03.10.2026#p11) texts. The [CVK catalogue](https://data.gov.lv/dati/organization/cvk) lists [2014](https://data.gov.lv/dati/dataset/2014-gada-12-saeimas-velesanu-rezultati-un-veletaju-aktivitate), [2018](https://data.gov.lv/dati/dataset/13-saeimas-velesanas) and [2022](https://data.gov.lv/dati/dataset/14-saeimas-velesanas-sv2022) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The [2014 calculation](LATVIA.md#the-2014-election) matters because the file contains no usable winner flag.
+
+For [2010](LATVIA.md#the-2010-election), [2011](LATVIA.md#the-2011-election) and [2026](LATVIA.md#the-2026-election), the CVK returns independently identify the winners. The current review also cites decisions in *Latvijas Vēstnesis*. The [gazette](https://www.vestnesis.lv/atkalizmantosana) requires users to agree on reuse of its material in writing and specify the intended product or service. Citing a decision to check a result obtained from CVK is a separate use. See [section 18](https://likumi.lv/ta/id/249322-oficialo-publikaciju-un-tiesiskas-informacijas-likums#p18) and the [Freedom of Information Law, sections 11¹ and 17](https://likumi.lv/ta/id/50601-informacijas-atklatibas-likums#p11_1).
+
+We could not confirm open terms for the [CVK archive](https://arhivs.cvk.lv/) or find equivalent CC0 datasets for these three elections. The 2011 open package covers a referendum. The [Copyright Law](https://likumi.lv/ta/id/5138-autortiesibu-likums#p6) excludes official decisions under section 6 and addresses substantial or repeated database extraction separately in sections 57–59.
+
+## What readers need to verify a win
+
+We apply the same [electoral scope](CONTRIBUTING.md#who-qualifies) as in [Estonia](ESTONIA.md#working-rule-for-election-verification). Our assessment under [GDPR Article 6(1)(f)](https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1#art_6) concerns one election at a time.
+
+- **Purpose.** Readers can verify who won each seat and reproduce the allocation across archives with different formats. Counts answer how many seats a list won. Identifying the winning entry requires the ballot spelling and enough information to locate it in the official return.
+- **Necessity.** Keep the election, constituency, ballot number or original list position, nomination, ballot spelling, result and source. A source link suffices for a single lookup. A consistent table lets readers reconcile every entry with the allocations. Individual votes are relevant when checking Finnish vote totals. Latvian ranking scores are not individual votes. A result can stand without a person ID, a birth date or a link to another election.
+- **Balance.** Deliberately standing for election and winning a public mandate favour named verification. A dated result limits the risk of treating a past nomination as a current affiliation. Public Git history also makes errors easier to copy and harder to recall. This assessment supports the current result for each seat. It does not establish a need for a permanent history of changes or links across elections. Omit uncertain links and unrelated details.
+
+Where a nomination reveals political opinions, [Article 9(2)(e)](https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1#art_9) concerns only what the candidate deliberately made public. Signed agreement to stand on a public ballot supports that assessment for the specific nomination. The election authority establishes the result. We do not rely on implied consent to reuse or infer membership or beliefs. See [C‑446/21, paragraphs 77–83](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0446) and the [European Data Protection Board election statement, note 1](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb-2019-03-13-statement-on-elections_en.pdf#page=2).
+
+## Corrections and retention
+
+Use a public [issue or pull request](CONTRIBUTING.md) to correct a record. Give the record reference and official evidence. A reporter need not be the candidate. Correct both sides of any affected link. Review copies under project control and notify recipients where required by Article 19. Forks, old commits and downloads can retain earlier versions. Remove working copies after integration or rejection. Reassess the need to keep each field when updating the dataset.
+
+For indirectly collected data, [Article 14](https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1#art_14) generally requires information within a reasonable time, at the latest within one month or at first communication or disclosure if earlier. The publisher's identity, notice and any applicable exception remain to be documented. To rely on disproportionate effort, weigh the effort against the impact on candidates and record safeguards, including public information. See [transparency guidelines, paragraphs 61–66](https://www.edpb.europa.eu/system/files/documents/2023-09/wp260rev01_en.pdf#page=30). The project cannot claim an exemption solely because the election authority must publish the result.
+
+Assess risk across the whole project, including [existing links](COVERAGE.md#linked-records). [Articles 35 and 36](https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1#art_35) require a prior impact assessment for likely high risk, including large-scale processing of special categories, and prior consultation if high risk remains after safeguards.
