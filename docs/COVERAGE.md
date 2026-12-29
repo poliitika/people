@@ -1,6 +1,6 @@
 # Electoral coverage in Estonia
 
-As of 2026-12-29 the [index](../data/ee.json) contains 25,222 person IDs linked to 29,294 [candidacies](https://github.com/poliitika/candidacies/blob/main/data/ee.json) in 17 direct public elections. The [scope review](ROADMAP.md#scope-review) explains the change from v0.7.1.
+As of 2026-12-29 the [index](../data/ee.json) contains 25,235 person IDs linked to 29,308 [candidacies](https://github.com/poliitika/candidacies/blob/main/data/ee.json) in 17 direct public elections. The [scope review](ROADMAP.md#scope-review) explains the change from v0.7.1.
 
 ## Linked records
 
@@ -12,12 +12,12 @@ As of 2026-12-29 the [index](../data/ee.json) contains 25,222 person IDs linked 
 | [2024 European Parliament](https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml) | 78 | 14 | 64 |
 | Subtotal for these four elections | 34,552 | 27,451 | 7,101 |
 | [European Parliament, 2004–2019](#european-parliament-20042019) | 350 | 24 | 326 |
-| [Riigikogu returns, 1992–2023](#parliamentary-results) | 9,434 | 1,819 | 7,615 |
-| Total | 44,336 | 29,294 | 15,042 |
+| [Riigikogu returns, 1992–2023](#parliamentary-results) | 9,434 | 1,833 | 7,601 |
+| Total | 44,336 | 29,308 | 15,028 |
 
-Of the 7,292 initial mandates in the candidacy data, 7,237 link to 4,791 people. The 55 unlinked wins comprise 49 Riigikogu and six municipal results. All 31 European Parliament mandates have links. The separate [2017 municipal allocation](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2017) covers 1,729 seats. The 11,804 candidacies in that election are outside this table.
+Of the 7,292 initial mandates in the candidacy data, 7,251 link to 4,804 people. The 41 unlinked wins comprise 35 Riigikogu and six municipal results. All 31 European Parliament mandates have links. The separate [2017 municipal allocation](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2017) covers 1,729 seats. The 11,804 candidacies in that election are outside this table.
 
-The gaps count appearances. A missing link may belong to a person already covered in another election. The 7,615 unlinked Riigikogu results and six unlinked council wins retain their ballot names. The other 7,421 appearances have no local candidacy record.
+The gaps count appearances. A missing link may belong to a person already covered in another election. The 7,601 unlinked Riigikogu results and six unlinked council wins retain their ballot names. The other 7,421 appearances have no local candidacy record.
 
 ## Sources and identification
 
@@ -91,9 +91,9 @@ On 2026-12-28 we matched the results to the [2024 candidate report](https://open
 
 ## Parliamentary results
 
-The parliamentary subset links 1,819 results to 1,251 people, including all [968 candidates in 2023](RK2023.md) and 851 earlier candidacies. Of these people, 618 also have a linked municipal candidacy.
+The parliamentary subset links 1,833 results to 1,264 people, including all [968 candidates in 2023](RK2023.md) and 865 earlier candidacies. Of these people, 618 also have a linked municipal candidacy.
 
-All [909 initial mandates](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) across nine elections have a verified result. Of these, 860 link to 445 distinct people. The remaining 49 still need identity checks. The [breakdown by election](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) shows 19 gaps across the six elections since 2003 and 30 across the three earlier elections. An initial win and actual parliamentary service are separate facts.
+All [909 initial mandates](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) across nine elections have a verified result. Of these, 874 link to 458 distinct people. The remaining 35 still need identity checks. The [breakdown by election](https://github.com/poliitika/candidacies#initial-riigikogu-mandates) shows 14 gaps across the six elections since 2003 and 21 across the three earlier elections. An initial win and actual parliamentary service are separate facts.
 
 | Official final results | Candidacies | Independent | Valid votes | Districts |
 | --- | ---: | ---: | ---: | ---: |
@@ -110,7 +110,7 @@ All [909 initial mandates](https://github.com/poliitika/candidacies#initial-riig
 
 ## Birth and death dates
 
-The [optional metadata](DATES.md) includes full dates of birth for all 25,222 IDs and 162 death dates (159 days, two months and one year). The [1992–1999 review](#new-identities-from-the-19921999-returns) supplies 68 dates, the [follow-up](#further-winners-from-1992-to-2015) supplies 18 and European Parliament candidate pages supply two. The four candidate reports checked on 2026-12-28 supply 24,071 birth dates. Of those 24,071 records, 127 have death dates from Wikidata (109), the Riigikogu API (17) or an Estonian Wikipedia article (one). These sources support only the cited facts. Keep conflicting evidence flagged. Missing death dates leave vital status unknown.
+The [optional metadata](DATES.md) includes full dates of birth for all 25,235 IDs and 171 death dates (168 days, two months and one year). The [1992–1999 review](#new-identities-from-the-19921999-returns) supplies 68 dates, the [follow-up](#further-winners-from-1992-to-2015) supplies 18, the [printed date check](#checking-the-printed-date-columns) supplies 13 and European Parliament candidate pages supply two. The four candidate reports checked on 2026-12-28 supply 24,071 birth dates. Of those 24,071 records, 127 have death dates from Wikidata (109), the Riigikogu API (17) or an Estonian Wikipedia article (one). These sources support only the cited facts. Keep conflicting evidence flagged. Missing death dates leave vital status unknown.
 
 ### Original v0.1.0 date checks
 
@@ -122,7 +122,7 @@ That enrichment left all person IDs, ballot names and candidacy links unchanged.
 
 ## Cross-election evidence
 
-2,656 people have 6,728 linked appearances across multiple elections. Earlier Riigikogu results with person links total 89 in 1992, 97 in 1995, 102 in 1999, 107 in 2003, 111 in 2007, 113 in 2011, 113 in 2015 and 119 in 2019. The 383 `name_history` entries preserve the original ballot spellings.
+2,657 people have 6,730 linked appearances across multiple elections. Earlier Riigikogu results with person links total 94 in 1992, 101 in 1995, 102 in 1999, 109 in 2003, 112 in 2007, 113 in 2011, 115 in 2015 and 119 in 2019. The 383 `name_history` entries preserve the original ballot spellings.
 
 ### New identities from the 1992–1999 returns
 
@@ -139,6 +139,14 @@ On 29 December 2026 we linked another 28 initial wins to 18 new IDs. The additio
 We used the [same parliamentary tables](#original-parliamentary-links) and the official returns. Each printed row had to agree on the ballot name after case and whitespace normalization, the electoral group, district, personal votes and mandate type. The name and the combination of district, group and votes each located one return in that election. We checked the full birth date in the same row. Where the PDF reader joined adjacent columns in table 2.2, we extracted the name, date and each year separately from their page coordinates and checked them against the text layout and word positions.
 
 Three sets of three wins shared a row in table 2.2. The five wins from 1999 through 2015 agreed on the full name and birth date across five volumes. Each later row also identified every earlier parliamentary term in that sequence. We preserved four earlier spellings that differ from the latest ballot in capitalization. We left uncertain spellings, conflicting records and possible matches to existing IDs for separate review.
+
+### Checking the printed date columns
+
+On 29 December 2026 we linked 14 more initial mandates to 13 new IDs. There were five wins in 1992, four in 1995, two in 2003, one in 2007 and two in 2015. The 1992 and 1995 results for one repeat winner share a single row in table 2.2. The other 12 people each have one verified result. All previous IDs and ballot spellings are unchanged.
+
+We compared the [parliamentary tables](#original-parliamentary-links) with the verified returns. Each name after case and whitespace normalization and each combination of year, district, electoral group and votes had to identify a unique result. We checked the mandate type, year column and position of the name and date on the page using text layout, word coordinates and separate cell extractions. We checked existing names and name histories against the complete birth date. Namesakes with different dates stayed separate.
+
+Nine rows print the birth and death dates together. We checked both dates in the name column, separately from the service dates. Each death followed the election. We left ambiguous readings and possible name variants unlinked.
 
 ### Additional links from European Parliament records
 
@@ -212,7 +220,7 @@ For successive election pairs, intersect the sets of linked `person_id` values i
 
 | Elections | Linked in this snapshot | Published repeat candidates |
 | --- | ---: | ---: |
-| 1992 → 1995 | 47 | 274 |
+| 1992 → 1995 | 48 | 274 |
 | 1995 → 1999 | 44 | 419 |
 | 1999 → 2003 | 41 | 403 |
 | 2003 → 2007 | 58 | 371 |

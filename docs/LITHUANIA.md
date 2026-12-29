@@ -14,6 +14,18 @@ Of [1,754 candidates](https://github.com/poliitika/elections/blob/main/docs/LT.m
 
 The [district returns and list registers](https://github.com/poliitika/elections/blob/main/docs/LT.md#lithuania-2016-seimas-election) identify 1,415 candidates, including 644 on both ballots. Of 141 initial winners, 129 stood in both tiers. Four of the five self-nominated district winners also appeared on national lists. Check each ballot separately. The detailed registers and first-round returns agree on 673 district entries. The summary omits two.
 
+## The 2012 election and two repeat elections
+
+The [VRK vote tables](https://github.com/poliitika/elections/blob/main/docs/LT.md#checking-the-2012-initial-allocation-and-2013-repeat-elections) contain 1,927 distinct references, including 923 on both ballots. Of 139 initial winners, 111 stood in both tiers. The first round in district 52 and the runoff in district 48 were annulled. Keep their two March 2013 winners separate from the October allocation. The March returns for district 61 concern a different election.
+
+## The 2008 election
+
+The [district and list returns](https://github.com/poliitika/elections/blob/main/docs/LT.md#2008) contain 1,603 distinct references. Two entries in one district have identical ballot names. Of 764 who stood on both ballots, 120 won. The 141 winners include four self-nominated district candidates. Keep the reported ballot discrepancies open.
+
+## The 2004 election
+
+The [VRK returns](https://github.com/poliitika/elections/blob/main/docs/LT.md#2004) show 70 list winners, five first-round district winners and 66 runoff winners. Counting the 534 references shared by the two tiers once gives 1,251 candidates. Keep the district nomination separate from the national list.
+
 ## Reuse and privacy
 
 The [VRK open data terms](https://pre-prod.vrk.lt/lt/atviri-duomenys) require attribution to VRK, compliance with Lithuanian law, accurate presentation and clarity about the source, conditions and official status. The calculations here are ours. The terms describe free reuse of open data. Their coverage of republication of a named candidate directory remains unverified.

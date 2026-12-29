@@ -1,5 +1,17 @@
 # Latvia’s Saeima winners
 
+## The 2010 election
+
+The [CVK decision and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election) identify 100 winners in five constituencies. Two entries on one list have identical full names in different constituencies. Count them separately. The source numbers indicate the order of winners on each list. Original positions and individual preference marks remain unverified.
+
+## The 2011 election
+
+The [published lists](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-17-september-2011-election) have 1,092 numbered entries across 63 constituency lists. Decision No. 85 and the CVK elected returns agree on 100 winners by list, constituency and full spelling. The elected returns give running numbers. We could verify the original list ranges but could not reconstruct individual preferences.
+
+## The 2014 election
+
+The [CVK XML and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-4-october-2014-election) agree on 100 winners among 1,156 candidates. Take the original position from the ballot table and match it to the result by `KandID` within this election. The result table uses the same field name for the final rank. The two numbers differ for 60 winners.
+
 ## The 2018 election
 
 The [CVK results](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-6-october-2018-election) matched all 1,461 registered candidacies on 16 lists in five constituencies. All 100 initial winners matched the elected file by result ID, constituency, list, original position and both name fields. Final ranks differed from original positions for 54 winners. Numbers restart on each constituency list.

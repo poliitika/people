@@ -318849,6 +318849,148 @@
       "candidacy_ids": [
         "ee:candidacy:49ac18b9-73df-4d0b-a205-ea657a6415dd"
       ]
+    },
+    "f481a716-e233-4c4d-b7dd-8b7c7435624e": {
+      "name": "Edgar Spriit",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=88",
+      "birth_date": "1922-09-29",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=88",
+      "candidacy_ids": [
+        "ee:candidacy:023aca3f-70e9-4a12-b3bd-cbe448cdd98f"
+      ],
+      "death_date": "1993-08-08",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=88"
+    },
+    "299e19fa-cd8c-4716-a168-50189df1a078": {
+      "name": "Robert Lepikson",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=67",
+      "birth_date": "1952-06-14",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=67",
+      "candidacy_ids": [
+        "ee:candidacy:11e7f1af-1d9f-41ad-a305-87e1a3f53bfe"
+      ],
+      "death_date": "2006-07-01",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=67"
+    },
+    "49ff7e72-df1d-493d-845c-680e2c78236e": {
+      "name": "Ülo Peets",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=76",
+      "birth_date": "1944-12-02",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=76",
+      "candidacy_ids": [
+        "ee:candidacy:1493e1b8-750d-45aa-a9a5-e5d74fb43cee"
+      ]
+    },
+    "501988a6-0149-45b0-88de-7ab826e93820": {
+      "name": "Mati Jostov",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=63",
+      "birth_date": "1958-09-14",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=63",
+      "candidacy_ids": [
+        "ee:candidacy:1da66ec9-f75a-40d3-b4fc-e327315d2e79"
+      ],
+      "death_date": "2006-07-25",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=63"
+    },
+    "931c2911-3c92-43c6-b4dc-23830340b62c": {
+      "name": "Mihkel Raud",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=70",
+      "birth_date": "1969-01-18",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=70",
+      "candidacy_ids": [
+        "ee:candidacy:1f907e35-9f28-4702-ba9a-289a3bccd937"
+      ],
+      "ballot_name": "MIHKEL RAUD"
+    },
+    "bdafba9d-a842-4139-9428-d7a020f2ccf0": {
+      "name": "Rein Helme",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=43",
+      "birth_date": "1954-02-21",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=43",
+      "candidacy_ids": [
+        "ee:candidacy:23f82c4c-dd31-44c7-8229-b392614a3d86"
+      ],
+      "death_date": "2003-12-31",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=43"
+    },
+    "9c2fa251-3442-4177-8327-a50c0a11d081": {
+      "name": "Vambola Põder",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=77",
+      "birth_date": "1929-08-06",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=77",
+      "candidacy_ids": [
+        "ee:candidacy:57391537-410c-438c-a6e3-6f39b4d6f287"
+      ],
+      "death_date": "1993-03-12",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=77"
+    },
+    "4ae91d54-03eb-46ef-868c-edd536cdbee0": {
+      "name": "Marek Strandberg",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=75",
+      "birth_date": "1965-09-25",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=75",
+      "candidacy_ids": [
+        "ee:candidacy:5c3fcbac-6174-405d-9c8c-49230b7b631a"
+      ]
+    },
+    "7f78ec4d-cbfa-4aa2-8748-b419e973e5d8": {
+      "name": "Andres Ammas",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=53",
+      "birth_date": "1962-02-25",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=53",
+      "candidacy_ids": [
+        "ee:candidacy:90babdd7-c415-4afd-93c2-55e630f97fee"
+      ],
+      "ballot_name": "ANDRES AMMAS",
+      "death_date": "2018-04-04",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=53"
+    },
+    "e76ed732-e02d-41d0-ad31-57d9646f22c2": {
+      "name": "Eldur Parder",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=76",
+      "birth_date": "1928-08-10",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=76",
+      "candidacy_ids": [
+        "ee:candidacy:a14dd663-1a94-42d6-a82d-ccbd269d63e9"
+      ],
+      "death_date": "2003-05-30",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=76"
+    },
+    "6c6a9a67-ef35-45f1-bfa1-bff963110273": {
+      "name": "Kalev Raave",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=80",
+      "birth_date": "1926-03-20",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=80",
+      "candidacy_ids": [
+        "ee:candidacy:b6742f1a-0015-4467-be0c-f851003726c9"
+      ],
+      "death_date": "2004-03-04",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=80"
+    },
+    "1b3ae1c1-f011-4501-856a-9eb39008277a": {
+      "name": "Peeter Lorents",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=63",
+      "birth_date": "1951-09-25",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=63",
+      "candidacy_ids": [
+        "ee:candidacy:f273d1b1-ffb6-4322-ae08-166ac3156689",
+        "ee:candidacy:dcee90b7-d42e-46ee-95c5-724d7282e6e8"
+      ],
+      "link_sources": {
+        "ee:candidacy:f273d1b1-ffb6-4322-ae08-166ac3156689": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=63",
+        "ee:candidacy:dcee90b7-d42e-46ee-95c5-724d7282e6e8": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=63"
+      }
+    },
+    "774d596e-41db-44ca-b344-7c8e2a771f24": {
+      "name": "Ülo Uluots",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=96",
+      "birth_date": "1930-02-04",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=96",
+      "candidacy_ids": [
+        "ee:candidacy:e23b34ea-61bb-4a34-8098-e4805325a4ef"
+      ],
+      "death_date": "1997-07-18",
+      "death_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=96"
     }
   }
 }
