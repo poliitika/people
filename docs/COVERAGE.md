@@ -15,7 +15,7 @@ As of 2026-12-29 the [index](../data/ee.json) contains 25,136 person IDs linked 
 | [Riigikogu returns, 1992–2023](#parliamentary-results) | 9,434 | 1,709 | 7,725 |
 | Total | 44,336 | 27,563 | 16,773 |
 
-Of the 4,341 verified initial mandates, 4,176 link to 2,672 people. The 165 unlinked wins comprise 159 Riigikogu and six municipal results. All 31 European Parliament mandates have links. The 2013 municipal election still has list entries only.
+Of the 4,341 initial mandates in the candidacy data, 4,176 link to 2,672 people. The 165 unlinked wins comprise 159 Riigikogu and six municipal results. All 31 European Parliament mandates have links. The 2013 municipal election still has list entries only. The separate [2017 municipal allocation](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2017) covers 1,729 seats. The 11,804 candidacies in that election are outside this table.
 
 The gaps count appearances. A missing link may belong to a person already covered in another election. The 7,725 unlinked Riigikogu results and six unlinked council wins retain their ballot names. The other 9,042 appearances have no local candidacy record.
 
