@@ -10,7 +10,7 @@ This index connects people to their candidacies in public elections. Include eve
 
 Coverage is partial. Of the [9,021 initial mandates](docs/COVERAGE.md#linked-records) in the candidacy data, 7,251 link to 4,804 distinct people. That covers 874 of 909 [Riigikogu mandates](docs/COVERAGE.md#parliamentary-results), all 31 [European Parliament mandates](docs/COVERAGE.md#european-parliament-20042019) and 6,346 of 8,081 [municipal council mandates](docs/COVERAGE.md#municipal-councils-in-2017). All 1,729 wins in 2017 still need independent identity evidence. Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/d579d81c9e5579dc21966d7ca8b95af6b7495acd) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/728675c9ccd14a59f1fc10555403dcc648a63b42) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
