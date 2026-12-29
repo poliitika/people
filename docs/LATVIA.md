@@ -1,5 +1,9 @@
 # Latvia’s Saeima winners
 
+## The 1993 election
+
+The [national return](https://github.com/poliitika/elections/blob/main/docs/LV.md#5th-saeima-1993) assigns 100 seats to eight of the 23 lists. The election law required written consent and allowed the same candidate to stand in several constituencies under one list name. The five pre-election seat allocations and national list totals do not identify the winners. Check the original constituency returns, ballot numbers and decisions resolving multiple wins before assigning any of the 100 seats to people.
+
 ## The 1995 election
 
 The [CVK decision and returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-30-september-and-1-october-1995) account for all 100 seats. The constituency tables have 1,765 entries for 1,007 candidates. One winner in Latgale requires the decision to resolve the archive marker. Check the irregular scores and positions before using these tables for individual records.
