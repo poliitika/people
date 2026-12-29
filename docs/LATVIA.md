@@ -20,7 +20,7 @@ Two spellings in 2002 differ from the official decision by one diacritic. In 200
 
 ## The 2010 election
 
-The [CVK decision and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election) identify 100 winners in five constituencies. Two entries on one list have identical full names in different constituencies. Count them separately. The source numbers indicate the order of winners on each list. The detailed returns give original positions on 65 district lists. We reproduced all 1,235 scores and 100 election markers. Kurzeme has 165 result rows and 164 registered candidates in the statistics. Keep the national registration count of 1,234 until the extra entry is explained.
+The [CVK decision and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election) identify 100 winners in five constituencies. Two entries on one list have identical full names in different constituencies. Count them separately. The source numbers indicate the order of winners on each list. The detailed returns give original positions on 65 district lists. We reproduced all 1,235 scores and 100 election markers. Kurzeme has 165 result rows and 164 registered candidates in the statistics. The [original list](https://www.vestnesis.lv/ta/id/217476) and [Decision No. 52](https://www.vestnesis.lv/ta/id/217505) account for the difference. One removal on list 13 leaves 1,234 registrations nationwide. The archive retains all original positions. List 13 won no seats.
 
 ## The 2011 election
 
@@ -28,11 +28,11 @@ The [published lists](https://github.com/poliitika/elections/blob/main/docs/LV.m
 
 ## The 2014 election
 
-The [CVK XML and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-4-october-2014-election) agree on 100 winners among 1,156 candidates. Take the original position from the ballot table and match it to the result by `KandID` within this election. The result table uses the same field name for the final rank. The two numbers differ for 60 winners.
+The [CVK XML and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-4-october-2014-election) agree on 100 winners among 1,156 candidates. Take the original position from the ballot table and match it to the result by `KandID` within this election. The result table uses the same field name for the final rank. The two numbers differ for 60 winners. We verified all 100 results against the elected returns and validated them as unlinked candidacies.
 
 ## The 2018 election
 
-The [CVK results](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-6-october-2018-election) matched all 1,461 registered candidacies on 16 lists in five constituencies. All 100 initial winners matched the elected file by result ID, constituency, list, original position and both name fields. Final ranks differed from original positions for 54 winners. Numbers restart on each constituency list.
+The [CVK results](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-6-october-2018-election) matched all 1,461 registered candidacies on 16 lists in five constituencies. All 100 initial winners matched the elected file by result ID, constituency, list, original position and both name fields. Final ranks differed from original positions for 54 winners. Numbers restart on each constituency list. Under [sections 10–11](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=06.10.2018#p10) candidates had to agree in writing to stand and could appear on only one list in one constituency. The 100 results passed the candidacy checks without person links.
 
 ## The 2022 election
 
