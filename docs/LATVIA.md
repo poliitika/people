@@ -22,9 +22,11 @@ Two spellings in 2002 differ from the official decision by one diacritic. In 200
 
 The [CVK decision and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election) identify 100 winners in five constituencies. Two entries on one list have identical full names in different constituencies. Count them separately. The source numbers indicate the order of winners on each list. The detailed returns give original positions on 65 district lists. We reproduced all 1,235 scores and 100 election markers. Kurzeme has 165 result rows and 164 registered candidates in the statistics. The [original list](https://www.vestnesis.lv/ta/id/217476) and [Decision No. 52](https://www.vestnesis.lv/ta/id/217505) account for the difference. One removal on list 13 leaves 1,234 registrations nationwide. The archive retains all original positions. List 13 won no seats.
 
+The printed lists and the detailed returns agree on the spelling and original position of all 100 winners. Keep the ballot spelling where two other sources put spaces around a hyphen. In 66 winning entries, the calculated rank differs from the original position.
+
 ## The 2011 election
 
-The [published lists](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-17-september-2011-election) have 1,092 numbered entries across 63 constituency lists. Decision No. 85 and the CVK elected returns agree on 100 winners by list, constituency and full spelling. The elected returns give running numbers. The detailed returns confirm every original position. Recomputing all 1,092 scores reproduced the 100 election markers. The only tie at the cutoff was on list 3 in Kurzeme, where the earlier original position won.
+The [published lists](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-17-september-2011-election) have 1,092 numbered entries across 63 constituency lists. Decision No. 85 and the CVK elected returns agree on 100 winners by list, constituency and full spelling. The elected returns give running numbers. The detailed returns confirm every original position. Recomputing all 1,092 scores reproduced the 100 election markers. The only tie at the cutoff was on list 3 in Kurzeme, where the earlier original position won. All 100 winners matched the printed lists by position and spelling. For 60 the final rank differed from the original position.
 
 ## The 2014 election
 
@@ -52,6 +54,8 @@ We checked [all 100 initial winners](https://github.com/poliitika/elections/blob
 
 ## Reuse and corrections
 
-The CVK publishes its open data under CC0. The ballot label describes a nomination. It cannot establish party membership. An agreement to stand and an open licence do not by themselves authorize a public identity index.
+The [CVK open data catalogue](https://data.gov.lv/dati/organization/cvk) lists CC0 datasets for the 2014, 2018 and 2022 elections. We could not verify equivalent terms for the 2010, 2011 or 2026 HTML returns. [Latvia’s Copyright Law](https://likumi.lv/ta/en/en/id/5138-copyright-law) excludes official decisions from copyright under section 6. Check database rights under sections 57–59 and any reuse conditions under [section 17 of the Freedom of Information Law](https://likumi.lv/ta/en/en/id/50601-freedom-of-information-law) separately.
+
+The 600 winning results from 2010 through 2026 passed the candidacy checks within their respective elections. Only the 2022 group has reciprocal person links under private review. No cross-election links have been established. The ballot label describes a nomination. It cannot establish party membership. An agreement to stand and an open licence do not by themselves authorize a public identity index.
 
 Before redistribution, assess the purpose, necessity, legal basis, possible disclosure of political opinions, notice to candidates and retention under [GDPR articles 5, 6, 9 and 14](https://eur-lex.europa.eu/eli/reg/2016/679/oj). Check the conditions in [sections 31–32 of Latvia’s Personal Data Processing Law](https://likumi.lv/ta/en/en/id/300099-personal-data-processing-law) before relying on research or journalism exceptions. Provide a private correction channel. Suspend disputed links during review, correct both records together and consider downstream copies, including Git history.
