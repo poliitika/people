@@ -26,6 +26,14 @@ The [district and list returns](https://github.com/poliitika/elections/blob/main
 
 The [VRK returns](https://github.com/poliitika/elections/blob/main/docs/LT.md#2004) show 70 list winners, five first-round district winners and 66 runoff winners. Counting the 534 references shared by the two tiers once gives 1,251 candidates. Keep the district nomination separate from the national list.
 
+## The 2000 election
+
+The [VRK results](https://github.com/poliitika/elections/blob/main/docs/LT.md#2000) identify 1,271 participants. There were 582 on both ballots, including 114 of the 141 initial winners. All 71 district seats were decided in one round. In district 35 two candidates tied for first. Use the official elected entry to identify the winner. Excluding the 68 district winners who stood on lists gives the reported 70 list winners.
+
+## The 1996 election and repeat elections
+
+The [1996 returns](https://github.com/poliitika/elections/blob/main/docs/LT.md#1996) show 1,352 registered candidates, including 767 in both tiers. Of the 137 initial winners, 115 stood on both ballots. Four districts missed the turnout requirement. [Repeat elections](https://github.com/poliitika/elections/blob/main/docs/LT.md#repeat-elections-after-1996) filled seats in districts 56 and 58 in 1997. Districts 10 and 57 again missed the threshold in 1997, 1998 and 1999. Keep the later winners separate. The national list keys for 1996 refer to source order only.
+
 ## Reuse and privacy
 
 The [VRK open data terms](https://pre-prod.vrk.lt/lt/atviri-duomenys) require attribution to VRK, compliance with Lithuanian law, accurate presentation and clarity about the source, conditions and official status. The calculations here are ours. The terms describe free reuse of open data. Their coverage of republication of a named candidate directory remains unverified.

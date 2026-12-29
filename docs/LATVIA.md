@@ -1,12 +1,26 @@
 # Latvia’s Saeima winners
 
+## The 1995 election
+
+The [CVK decision and returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-30-september-and-1-october-1995) account for all 100 seats. The constituency tables have 1,765 entries for 1,007 candidates. One winner in Latgale requires the decision to resolve the archive marker. Check the irregular scores and positions before using these tables for individual records.
+
+## The 1998 election
+
+The [CVK returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-3-october-1998-election) show 1,958 entries for 1,081 candidates. Each of the 100 elected entries matches the official decision by list, constituency and ballot spelling. A candidate winning in multiple constituencies kept one seat. The tables lack a common candidate reference across constituencies. Keep distinct counts by list open.
+
+## The 2002 and 2006 elections
+
+The [2002 returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-5-october-2002-election) show 1,897 constituency entries for 1,019 people. The [2006 returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-7-october-2006-election) show 1,954 entries for 1,024 people. The same person could stand on one list in several constituencies and keep only one seat. The 100 mandates in each election include 53 and 49 winners respectively who advanced when higher-ranked candidates won elsewhere.
+
+Two spellings in 2002 differ from the official decision by one diacritic. In 2006 two winners on different lists have identical names. Preserve these distinctions in any identity review. A person’s entries in several constituencies belong to a single candidacy.
+
 ## The 2010 election
 
-The [CVK decision and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election) identify 100 winners in five constituencies. Two entries on one list have identical full names in different constituencies. Count them separately. The source numbers indicate the order of winners on each list. Original positions and individual preference marks remain unverified.
+The [CVK decision and elected returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election) identify 100 winners in five constituencies. Two entries on one list have identical full names in different constituencies. Count them separately. The source numbers indicate the order of winners on each list. The detailed returns give original positions on 65 district lists. We reproduced all 1,235 scores and 100 election markers. Kurzeme has 165 result rows and 164 registered candidates in the statistics. Keep the national registration count of 1,234 until the extra entry is explained.
 
 ## The 2011 election
 
-The [published lists](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-17-september-2011-election) have 1,092 numbered entries across 63 constituency lists. Decision No. 85 and the CVK elected returns agree on 100 winners by list, constituency and full spelling. The elected returns give running numbers. We could verify the original list ranges but could not reconstruct individual preferences.
+The [published lists](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-17-september-2011-election) have 1,092 numbered entries across 63 constituency lists. Decision No. 85 and the CVK elected returns agree on 100 winners by list, constituency and full spelling. The elected returns give running numbers. The detailed returns confirm every original position. Recomputing all 1,092 scores reproduced the 100 election markers. The only tie at the cutoff was on list 3 in Kurzeme, where the earlier original position won.
 
 ## The 2014 election
 

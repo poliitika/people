@@ -11,13 +11,14 @@ As of 2026-12-29 the [index](../data/ee.json) contains 25,235 person IDs linked 
 | [2025 municipal councils](https://opendata.valimised.ee/api/KOV_2025/ELECTION_CANDIDATES.xml) | 9,665 | 9,240 | 425 |
 | [2024 European Parliament](https://opendata.valimised.ee/api/EP_2024/ELECTION_CANDIDATES.xml) | 78 | 14 | 64 |
 | Subtotal for these four elections | 34,552 | 27,451 | 7,101 |
+| [2017 municipal councils](#municipal-councils-in-2017) | 11,804 | 0 | 11,804 |
 | [European Parliament, 2004–2019](#european-parliament-20042019) | 350 | 24 | 326 |
 | [Riigikogu returns, 1992–2023](#parliamentary-results) | 9,434 | 1,833 | 7,601 |
-| Total | 44,336 | 29,308 | 15,028 |
+| Total | 56,140 | 29,308 | 26,832 |
 
-Of the 7,292 initial mandates in the candidacy data, 7,251 link to 4,804 people. The 41 unlinked wins comprise 35 Riigikogu and six municipal results. All 31 European Parliament mandates have links. The separate [2017 municipal allocation](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2017) covers 1,729 seats. The 11,804 candidacies in that election are outside this table.
+Of the 9,021 initial mandates in the [18 elections with candidacy records](https://github.com/poliitika/candidacies), 7,251 link to 4,804 people across 17 elections. The 1,770 unlinked wins comprise 35 Riigikogu results, all 1,729 council wins from 2017 and six other council wins. All 31 European Parliament mandates have links.
 
-The gaps count appearances. A missing link may belong to a person already covered in another election. The 7,601 unlinked Riigikogu results and six unlinked council wins retain their ballot names. The other 7,421 appearances have no local candidacy record.
+The gaps count appearances. A missing link may belong to a person already covered in another election. The 7,601 unlinked Riigikogu results and 1,735 unlinked council wins retain their ballot names. The other 17,496 appearances have no local candidacy record.
 
 ## Sources and identification
 
@@ -50,6 +51,14 @@ We matched each winner in the [council reports](https://www.valimised.ee/sites/d
 | Unlinked | 2 |
 
 The 1,619 new links required a unique name and full birth date in the index and 2013 report. We verified both name fields and the date in the other candidate report, then checked the existing list position or result by ballot number, district, nomination and council where applicable. For the 25 parliamentary table matches, we verified the printed name, birth date, district and votes in 2007 (one), 2011 (one), 2015 (11) and 2019 (12). We kept the two unmatched ballot names without assigning person IDs. No new people or dates were added.
+
+## Municipal councils in 2017
+
+The [2017 allocation](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2017) covers 79 councils and 106 districts. The [candidacy snapshot](https://github.com/poliitika/candidacies#initial-municipal-council-mandates) records 179 personal, 1,519 district and 31 compensation wins. Across all four municipal elections, 6,346 of 8,081 initial mandates link to 4,549 people.
+
+On 29 December 2026 we checked the State Electoral Office’s [results archive](https://www.valimised.ee/sites/default/files/2022-02/KOV2017_election_result_data.zip) (SHA-256 `e09bece27774ade88e125c0c16dc754f2524aa0bdbd831301ada54b9e217e407`). For each entry, the paper and electronic counts agree with the reported total. Within each council every winning number, name, vote count and nomination matches the elected table. We checked the district and mandate type in the additional Tallinn and Tartu tables and applied the [law in force](ESTONIA.md#evidence-of-deliberate-participation) to the Tartu labels.
+
+Neither table supplies a birth date or an independent link to another election. We left all 1,729 results without a person ID. The 10,075 other appearances are outside the snapshot.
 
 ## Municipal councils in 2021 and 2025
 
