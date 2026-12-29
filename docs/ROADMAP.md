@@ -17,7 +17,7 @@ Cover people who voluntarily stood for political office in an election decided d
 | [Estonian municipal councils, 2013](COVERAGE.md#municipal-councils-in-2013) | 2,951 | All 215 council allocations verified. Two wins need independent identity evidence. Keep the two-vote discrepancy separate from the verified seats. |
 | [Estonian municipal councils, 2021 and 2025](COVERAGE.md#municipal-councils-in-2021-and-2025) | 3,401 | All 157 council allocations verified. One win in 2021 and three in 2025 need further identity checks. |
 | [Estonian municipal councils, 2017](https://github.com/poliitika/elections/blob/main/docs/CONTRIBUTING.md#initial-council-mandates-in-2017) | 1,729 | Verified the seat allocation across 79 councils and 106 districts. The archive identifies each winner within the contest. Check independent identity evidence before linking to other elections. No individual results from this election are in the index yet. |
-| [Finnish Eduskunta, 2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#2023-initial-winners) | 200 | All 13 constituencies verified, 73 substitutes excluded. Check each winner using the constituency and candidate number together. The 200 winners share 149 distinct numbers. Map municipal contests separately. |
+| [Finnish Eduskunta, 2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#2023-votes-and-seats-by-list) | 200 | Recomputed all 200 seats and matched the winning entries across 13 constituencies. Excluded 73 substitutes. Review [identity evidence and reuse](#finland-in-2023) before assigning IDs. Map municipal contests separately. |
 | [Latvian Saeima, 2022](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-1-october-2022-election) | 100 | All five constituencies verified against the official winners. Check identities against the corresponding district and list entries. Keep preference scores separate from personal votes. |
 | [Lithuanian Seimas, 2024](https://github.com/poliitika/elections/blob/main/docs/LT.md#initial-allocation-checked-on-29-december-2026) | 141 | Verified 70 list seats, eight first-round wins and 63 runoff wins. Check identities across both tiers. The list rankings include 68 district winners who must be counted only once. |
 
@@ -26,6 +26,14 @@ The 441 verified seats in Finland, Latvia and Lithuania have no person links in 
 Once winners have been reviewed, return to the [remaining appearances](COVERAGE.md#linked-records). In Estonia, 7,731 recorded results await a person link, including 165 wins. Another 7,421 appearances in these 17 elections are outside the snapshot, including 390 across the five European Parliament elections. Keep the 1999 count discrepancy open. Extend coverage across Europe one contest at a time.
 
 For every step, review [privacy, correction procedures and retention](IMPACT.md), rights to reuse sources and the need for each field. Preserve existing UUIDs where identity is verified. Never match by name alone. Keep unresolved links out of the index. Check [optional metadata](DATES.md) only for eligible people, births before deaths. Check both snapshots in both directions and update the [coverage table](COVERAGE.md#linked-records) with each verified batch.
+
+### Finland in 2023
+
+The [official reports](https://github.com/poliitika/elections/blob/main/docs/FI.md#2023-initial-winners) identify each winning candidacy by election, constituency and candidate number. The 200 winners share only 149 numbers. We checked the ballot name, votes and comparative index against the winning entry in each constituency. The [validator](https://github.com/poliitika/candidacies#reading-the-snapshot) now checks the number range and uniqueness in that constituency.
+
+The [Election Act, §§ 41, 122 and 124](https://www.finlex.fi/fi/lainsaadanto/1998/714), required signed agreement to stand and allowed customary or abbreviated given names on the ballot. The reports describe one contest. Matching another election requires independent evidence for that person. The earlier municipal age references cannot establish these links.
+
+The [Ministry's open data notice](https://tulospalvelu.vaalit.fi/EKV-2023/en/ladattavat_tiedostot.html) permits free use and leaves personal data compliance to users. For public redistribution, the controller still needs to assess necessity, the applicable legal basis and any political information, retention and corrections. Check [Finland's Data Protection Act, §§ 4, 6 and 27](https://www.finlex.fi/fi/lainsaadanto/2018/1050) alongside the [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679) where applicable. Do not assume a general election index qualifies for a journalistic or research exception.
 
 ## Scope review
 
