@@ -318644,6 +318644,211 @@
       "candidacy_ids": [
         "ee:candidacy:7559460b-6015-4c33-a091-cae0f2a61ccb"
       ]
+    },
+    "f0714e47-652e-493b-9a69-e83ce37d01a6": {
+      "name": "Tiit Käbin",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=57",
+      "birth_date": "1937-05-12",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=57",
+      "candidacy_ids": [
+        "ee:candidacy:696f364c-f1b1-479f-8221-4fef034cfb38",
+        "ee:candidacy:5ac414f2-83e3-486e-b2f4-b49855a9c01a",
+        "ee:candidacy:c3231baf-b65a-4387-8ff8-1478e160b633"
+      ],
+      "link_sources": {
+        "ee:candidacy:696f364c-f1b1-479f-8221-4fef034cfb38": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=57",
+        "ee:candidacy:5ac414f2-83e3-486e-b2f4-b49855a9c01a": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=57",
+        "ee:candidacy:c3231baf-b65a-4387-8ff8-1478e160b633": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=57"
+      }
+    },
+    "7fbf736b-bf46-4139-ac1c-fa70e58da6de": {
+      "name": "Liia Hänni",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=44",
+      "birth_date": "1946-10-04",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=44",
+      "candidacy_ids": [
+        "ee:candidacy:3fb98575-23e1-4412-9ec3-d9cb477b7168",
+        "ee:candidacy:1fb7415f-166d-4213-8eb7-7760e70a2325",
+        "ee:candidacy:b432c40c-94e3-442a-94cc-909b7af84e01"
+      ],
+      "link_sources": {
+        "ee:candidacy:3fb98575-23e1-4412-9ec3-d9cb477b7168": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=44",
+        "ee:candidacy:1fb7415f-166d-4213-8eb7-7760e70a2325": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=44",
+        "ee:candidacy:b432c40c-94e3-442a-94cc-909b7af84e01": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=44"
+      }
+    },
+    "6d018c7b-ba6d-4bb5-9fb7-1e0c3da22a64": {
+      "name": "Tiit Sinissaar",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=87",
+      "birth_date": "1947-12-07",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=87",
+      "candidacy_ids": [
+        "ee:candidacy:9d88e436-537e-406d-9168-a27cba681d20",
+        "ee:candidacy:4c4f01b4-62b1-450f-ae50-42e865a6df15",
+        "ee:candidacy:dd0ebc85-2b2b-4cb1-93a3-04af53ad70a3"
+      ],
+      "link_sources": {
+        "ee:candidacy:9d88e436-537e-406d-9168-a27cba681d20": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=87",
+        "ee:candidacy:4c4f01b4-62b1-450f-ae50-42e865a6df15": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=87",
+        "ee:candidacy:dd0ebc85-2b2b-4cb1-93a3-04af53ad70a3": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=87"
+      }
+    },
+    "14392133-752e-4798-a043-e8b94455175e": {
+      "name": "Paul-Olev Mõtsküla",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=68",
+      "birth_date": "1934-12-05",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=68",
+      "candidacy_ids": [
+        "ee:candidacy:55f49a60-aab2-4a9c-bdfa-806ce30d6a2d"
+      ]
+    },
+    "1ed6f0e9-0ed4-4580-bcd6-d47b2ed3f7c3": {
+      "name": "Andres Herkel",
+      "ballot_name": "ANDRES HERKEL",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=55",
+      "birth_date": "1962-08-14",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=55",
+      "candidacy_ids": [
+        "ee:candidacy:18750fa3-5ce0-483a-a854-9bfb07482af5",
+        "ee:candidacy:62a2bb88-0561-4faf-b733-b4a7e94e95de",
+        "ee:candidacy:9798c1d1-9c65-4b38-bec5-3d1643bc5a17",
+        "ee:candidacy:ab84ffda-2b14-4d6b-8fba-5f33add3e7c0",
+        "ee:candidacy:d0efcd0b-ca2e-4aab-b726-412f0a45a58d"
+      ],
+      "link_sources": {
+        "ee:candidacy:18750fa3-5ce0-483a-a854-9bfb07482af5": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=55",
+        "ee:candidacy:62a2bb88-0561-4faf-b733-b4a7e94e95de": "https://www.riigikogu.ee/wp-content/uploads/2014/11/Riigikogu-XII-koosseis.-Statistikat-ja-levaated.pdf#page=61",
+        "ee:candidacy:9798c1d1-9c65-4b38-bec5-3d1643bc5a17": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=63",
+        "ee:candidacy:ab84ffda-2b14-4d6b-8fba-5f33add3e7c0": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=62",
+        "ee:candidacy:d0efcd0b-ca2e-4aab-b726-412f0a45a58d": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=43"
+      },
+      "name_history": {
+        "ee:candidacy:62a2bb88-0561-4faf-b733-b4a7e94e95de": "Andres Herkel",
+        "ee:candidacy:9798c1d1-9c65-4b38-bec5-3d1643bc5a17": "Andres Herkel",
+        "ee:candidacy:ab84ffda-2b14-4d6b-8fba-5f33add3e7c0": "Andres Herkel",
+        "ee:candidacy:d0efcd0b-ca2e-4aab-b726-412f0a45a58d": "Andres Herkel"
+      }
+    },
+    "69dc6826-145c-4f2c-a433-fdd8298a2567": {
+      "name": "Tõnu Kauba",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=51",
+      "birth_date": "1952-03-04",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=51",
+      "candidacy_ids": [
+        "ee:candidacy:a0042123-8196-4ab0-ac4f-7e2592dfa697"
+      ]
+    },
+    "42be1dc3-d09b-4dd2-a596-db4bcf06b46a": {
+      "name": "Jüri Šehovtsov",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=79",
+      "birth_date": "1952-01-31",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=79",
+      "candidacy_ids": [
+        "ee:candidacy:14260b67-423a-4b24-89d5-ca6f5eedda06"
+      ]
+    },
+    "730f3093-5409-4040-9892-926a1ca14cf7": {
+      "name": "Olari Taal",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=79",
+      "birth_date": "1953-08-07",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=79",
+      "candidacy_ids": [
+        "ee:candidacy:1e3f0c11-3de3-4924-9b2c-7e10c4504d26"
+      ]
+    },
+    "24022c65-61bb-4933-801b-25e184180897": {
+      "name": "Arnold Kimber",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=64",
+      "birth_date": "1947-03-24",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=64",
+      "candidacy_ids": [
+        "ee:candidacy:d6daa89f-7fc4-4561-83e5-bc6db877603a"
+      ]
+    },
+    "ba7dbcc5-3094-4ce3-9322-8ae581a95175": {
+      "name": "Urmo Kööbi",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=66",
+      "birth_date": "1939-08-14",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=66",
+      "candidacy_ids": [
+        "ee:candidacy:30779c02-8c81-4b4c-a02e-bfbbf55f9dae"
+      ]
+    },
+    "7f66431e-e4a9-4251-9d6e-808f2a4b0e5f": {
+      "name": "Margus Leivo",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=67",
+      "birth_date": "1954-05-28",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=67",
+      "candidacy_ids": [
+        "ee:candidacy:d4aee44f-3b7d-40b6-a4c4-4a8b9b723a93"
+      ]
+    },
+    "7077aea2-9271-4998-95d9-9dea9f38e0f4": {
+      "name": "Hannes Võrno",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=83",
+      "birth_date": "1969-05-01",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/X_statistikakogumik.pdf#page=83",
+      "candidacy_ids": [
+        "ee:candidacy:1b251a4e-1355-4f09-8561-ae93654b1234"
+      ]
+    },
+    "6205e75e-f0c8-49df-a1e9-cc4403b0679b": {
+      "name": "Valdur Lahtvee",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=66",
+      "birth_date": "1958-01-19",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=66",
+      "candidacy_ids": [
+        "ee:candidacy:6abdd989-dc6c-476f-9d3c-95d2a77689bb"
+      ]
+    },
+    "ebb9950c-962b-4473-88f3-fcca948dea44": {
+      "name": "Toomas Trapido",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=76",
+      "birth_date": "1972-04-15",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIstatistikakogumik.pdf#page=76",
+      "candidacy_ids": [
+        "ee:candidacy:05a453ad-d512-4b38-bdb5-66fbc9a13cb4"
+      ]
+    },
+    "360c92b9-573f-4da8-9ba4-fd397765be74": {
+      "name": "Ain Lutsepp",
+      "ballot_name": "AIN LUTSEPP",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=62",
+      "birth_date": "1954-05-06",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=62",
+      "candidacy_ids": [
+        "ee:candidacy:e3155de3-1abb-44c0-ac46-58f6db14b298"
+      ]
+    },
+    "76215363-4de4-4ea3-8620-0a367373c5ba": {
+      "name": "Artur Talvik",
+      "ballot_name": "ARTUR TALVIK",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=74",
+      "birth_date": "1964-06-13",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=74",
+      "candidacy_ids": [
+        "ee:candidacy:a16b7ddd-6605-4d06-9e53-993a370d80f8"
+      ]
+    },
+    "47c927ba-626b-4167-9470-233a1caa55cf": {
+      "name": "Anne Sulling",
+      "ballot_name": "ANNE SULLING",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=73",
+      "birth_date": "1976-10-12",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=73",
+      "candidacy_ids": [
+        "ee:candidacy:a802efbc-7942-49ff-83e4-9dda3acd9be6"
+      ]
+    },
+    "0678b851-3742-4472-8962-6e419aeaf181": {
+      "name": "Maire Aunaste",
+      "ballot_name": "MAIRE AUNASTE",
+      "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=54",
+      "birth_date": "1953-11-07",
+      "birth_date_source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/XIII-Riigikogu-statistikakogumik.pdf#page=54",
+      "candidacy_ids": [
+        "ee:candidacy:49ac18b9-73df-4d0b-a205-ea657a6415dd"
+      ]
     }
   }
 }

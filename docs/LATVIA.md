@@ -1,5 +1,9 @@
 # Latvia’s Saeima winners
 
+## The 2018 election
+
+The [CVK results](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-6-october-2018-election) matched all 1,461 registered candidacies on 16 lists in five constituencies. All 100 initial winners matched the elected file by result ID, constituency, list, original position and both name fields. Final ranks differed from original positions for 54 winners. Numbers restart on each constituency list.
+
 ## The 2022 election
 
 On 29 December 2026 we checked all 100 initial winners of the direct election on 1 October 2022 against the [five constituency returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-1-october-2022-election). [Section 10(3) of the election law](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p10) limited each candidate to one list in one constituency. Section 11, point 1 required signed agreement to stand. Section 15 provided for publication of the lists.

@@ -10,6 +10,10 @@ All 141 [elected entries](https://pre-prod.vrk.lt/statiniai/puslapiai/rinkimai/1
 
 Of [1,754 candidates](https://github.com/poliitika/elections/blob/main/docs/LT.md#lithuania-2020-seimas-election), 728 stood on both ballots, including 125 of the 141 initial winners. We checked the list rankings after excluding district winners. Two pairs of ranks and two nomination labels differed between sources. These discrepancies affected only unsuccessful candidates. The verified 70 list, three first-round and 68 runoff wins counted each person once.
 
+## The 2016 election
+
+The [district returns and list registers](https://github.com/poliitika/elections/blob/main/docs/LT.md#lithuania-2016-seimas-election) identify 1,415 candidates, including 644 on both ballots. Of 141 initial winners, 129 stood in both tiers. Four of the five self-nominated district winners also appeared on national lists. Check each ballot separately. The detailed registers and first-round returns agree on 673 district entries. The summary omits two.
+
 ## Reuse and privacy
 
 The [VRK open data terms](https://pre-prod.vrk.lt/lt/atviri-duomenys) require attribution to VRK, compliance with Lithuanian law, accurate presentation and clarity about the source, conditions and official status. The calculations here are ours. The terms describe free reuse of open data. Their coverage of republication of a named candidate directory remains unverified.
