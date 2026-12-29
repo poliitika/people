@@ -6,11 +6,11 @@ This index connects people to their candidacies in public elections. Include eve
 
 | Country | Person IDs | Linked candidacies | Coverage |
 | --- | ---: | ---: | --- |
-| [Estonia](data/ee.json) | 25,136 | 25,811 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
+| [Estonia](data/ee.json) | 25,136 | 27,563 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
 
-Coverage is partial. Of the [909 initial Riigikogu mandates](docs/COVERAGE.md#parliamentary-results), 750 link to 359 distinct people, including all 101 winners in 2023. All [31 initial Estonian seats in five European Parliament elections](docs/COVERAGE.md#european-parliament-20042019) link to 20 people. Country refers to the election and makes no citizenship claim.
+Coverage is partial. Of the [4,341 initial mandates](docs/COVERAGE.md#linked-records) checked so far, 4,176 link to 2,672 distinct people. That covers 750 of 909 [Riigikogu mandates](docs/COVERAGE.md#parliamentary-results), all 31 [European Parliament mandates](docs/COVERAGE.md#european-parliament-20042019) and 3,395 of 3,401 [municipal council mandates in 2021 and 2025](docs/COVERAGE.md#municipal-councils-in-2021-and-2025). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/a4bcbb23d23eb84cb27d3824abfcdcb49b5bc191) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/8967b4542cd8d7e0f196782e95536ff61cb62c0a) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
