@@ -1,7 +1,8 @@
 {
   "country_code": "ro",
   "sources": [
-    "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf"
+    "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
+    "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
@@ -201,6 +202,102 @@
       "name": "Nicolae-Bogdănel Ștefănuță",
       "candidacy_ids": [
         "ro:candidacy:7659dd6f-a4c9-43a5-9885-29c52520feb0"
+      ]
+    },
+    "8edfd5dc-8486-4353-9d80-9c82e8281005": {
+      "name": "Rovana Plumb",
+      "candidacy_ids": [
+        "ro:candidacy:81aa4dd1-7d9a-43f2-904f-c5e92ce1f2cd"
+      ]
+    },
+    "32683481-e375-47c2-9bda-653678d83f23": {
+      "name": "Carmen-Gabriela Avram",
+      "candidacy_ids": [
+        "ro:candidacy:217f7527-cd3b-46e2-bd92-b965060a1bf5"
+      ]
+    },
+    "4ec50356-2435-4952-845d-387abc1b72e7": {
+      "name": "Tudor Ciuhodaru",
+      "candidacy_ids": [
+        "ro:candidacy:db54478f-3d74-4838-ac8d-345f3c0faf9e"
+      ]
+    },
+    "29dc166c-80d5-40bc-88e2-5081f1fefe40": {
+      "name": "Dacian Julien Cioloș",
+      "candidacy_ids": [
+        "ro:candidacy:00319d61-1e13-4631-8d93-847fa84bd44a"
+      ]
+    },
+    "2f470dc2-a774-42c9-a247-58ccb630c216": {
+      "name": "Cristian Ghinea",
+      "candidacy_ids": [
+        "ro:candidacy:e3fc6121-690d-46f6-a6ad-0d86552ceba5"
+      ]
+    },
+    "b340be0d-691e-4794-8992-59019aa07b30": {
+      "name": "Dragoș-Nicolae Pislaru",
+      "candidacy_ids": [
+        "ro:candidacy:49d072be-19fd-4664-89ca-d5271ed65e11"
+      ]
+    },
+    "f315e11e-225c-4084-8e9d-af927eeddd72": {
+      "name": "Clotilde-Marie-Brigitte Armand",
+      "candidacy_ids": [
+        "ro:candidacy:3b6cb7d5-b13e-4991-8e25-015984207b74"
+      ]
+    },
+    "7285233a-0fbc-430b-a929-079e2bcd69f5": {
+      "name": "Ioan-Dragoș Tudorache",
+      "candidacy_ids": [
+        "ro:candidacy:a3ee52fe-ebf1-4d19-af59-e9b20d693f59"
+      ]
+    },
+    "462b0023-6266-4540-a86b-f69af798044d": {
+      "name": "Vlad-Marius Botoș",
+      "candidacy_ids": [
+        "ro:candidacy:406d884b-5cab-4cb2-83ad-c3543ab611ff"
+      ]
+    },
+    "f1b02abc-bac2-437a-9d81-e47eb29d0a46": {
+      "name": "Ramona-Victoria Strugariu",
+      "candidacy_ids": [
+        "ro:candidacy:bfa25b17-5fe8-45e8-a563-abca9b284e1e"
+      ]
+    },
+    "f94d192e-8919-4cc3-8d5a-fa1b1ef6a1bf": {
+      "name": "Victor-Viorel Ponta",
+      "candidacy_ids": [
+        "ro:candidacy:e6a88eb9-f838-44fd-af01-d495007f8ca5"
+      ]
+    },
+    "10d1e09f-78cc-4db1-9ecb-7243e6f09a85": {
+      "name": "Corina Crețu",
+      "candidacy_ids": [
+        "ro:candidacy:30527c8d-7de7-4056-88bb-e2cd07b5422b"
+      ]
+    },
+    "ab1e6f95-4d9e-455b-ace1-0a34157d66a7": {
+      "name": "Vasile Blaga",
+      "candidacy_ids": [
+        "ro:candidacy:3c618437-7391-48cd-a524-019066d0ff3a"
+      ]
+    },
+    "c75ca0f4-e880-4039-b8a3-f7062ef66c6e": {
+      "name": "Cristian-Silviu Bușoi",
+      "candidacy_ids": [
+        "ro:candidacy:5f30a311-2bd3-4138-af6c-50fd47113139"
+      ]
+    },
+    "00f2b1b7-b9b6-47ea-8912-55cdb3724285": {
+      "name": "Marian-Jean Marinescu",
+      "candidacy_ids": [
+        "ro:candidacy:6e3f2463-6d70-4c93-8301-5d64ac0115f2"
+      ]
+    },
+    "55a96818-4b7e-417c-98bc-182785fad72f": {
+      "name": "Traian Băsescu",
+      "candidacy_ids": [
+        "ro:candidacy:a26e00d1-a9d6-4d44-8bd0-e720a861b310"
       ]
     }
   }

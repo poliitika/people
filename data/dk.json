@@ -2,20 +2,33 @@
   "country_code": "dk",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf"
+    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
+    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
+    "https://www.altinget.dk/artikel/her-er-danmarks-15-nyvalgte-eu-parlamentarikere",
+    "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
   ],
   "people": {
     "5bec3086-f8a7-49ea-82a7-283a9afd880f": {
       "name": "Christel Schaldemose",
       "candidacy_ids": [
-        "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361"
-      ]
+        "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361",
+        "dk:candidacy:2391f91f-1480-48eb-87a6-674fb7320b03"
+      ],
+      "link_sources": {
+        "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": "https://www.altinget.dk/artikel/her-er-danmarks-15-nyvalgte-eu-parlamentarikere",
+        "dk:candidacy:2391f91f-1480-48eb-87a6-674fb7320b03": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+      }
     },
     "9a862266-d460-4892-96a5-a3f1b7649c94": {
       "name": "Niels Fuglsang",
       "candidacy_ids": [
-        "dk:candidacy:1b515b35-4491-4e92-9eed-05106f13e7f9"
-      ]
+        "dk:candidacy:1b515b35-4491-4e92-9eed-05106f13e7f9",
+        "dk:candidacy:d756fcf5-7e24-44d3-affc-d0911f50210b"
+      ],
+      "link_sources": {
+        "dk:candidacy:1b515b35-4491-4e92-9eed-05106f13e7f9": "https://www.altinget.dk/artikel/her-er-danmarks-15-nyvalgte-eu-parlamentarikere",
+        "dk:candidacy:d756fcf5-7e24-44d3-affc-d0911f50210b": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+      }
     },
     "04454814-907f-4875-a3c2-1f96d66a06d7": {
       "name": "Marianne Vind",
@@ -74,14 +87,24 @@
     "85141c3a-eaa3-4ee4-b44f-a4e4ee073f34": {
       "name": "Morten Løkkegaard",
       "candidacy_ids": [
-        "dk:candidacy:988ff5bc-9372-4323-8196-1be1589e74c3"
-      ]
+        "dk:candidacy:988ff5bc-9372-4323-8196-1be1589e74c3",
+        "dk:candidacy:e40e99a1-c236-4072-8bc4-a32bd3286a04"
+      ],
+      "link_sources": {
+        "dk:candidacy:988ff5bc-9372-4323-8196-1be1589e74c3": "https://www.altinget.dk/artikel/her-er-danmarks-15-nyvalgte-eu-parlamentarikere",
+        "dk:candidacy:e40e99a1-c236-4072-8bc4-a32bd3286a04": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+      }
     },
     "6c19e4e2-5cd2-45c7-bf48-97aeb9f54311": {
       "name": "Asger Christensen",
       "candidacy_ids": [
-        "dk:candidacy:f0f2d3c0-beaa-4751-9f7e-d625df44bb64"
-      ]
+        "dk:candidacy:f0f2d3c0-beaa-4751-9f7e-d625df44bb64",
+        "dk:candidacy:985d1577-eed2-472a-99c9-eff0085bb669"
+      ],
+      "link_sources": {
+        "dk:candidacy:f0f2d3c0-beaa-4751-9f7e-d625df44bb64": "https://www.altinget.dk/artikel/her-er-danmarks-15-nyvalgte-eu-parlamentarikere",
+        "dk:candidacy:985d1577-eed2-472a-99c9-eff0085bb669": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+      }
     },
     "ddcd2908-b46e-4508-ba0e-ecd0cb2b5bd4": {
       "name": "Kristoffer Storm",
@@ -93,6 +116,60 @@
       "name": "Per Clausen",
       "candidacy_ids": [
         "dk:candidacy:9bfd3939-3550-4604-990d-19d55a58f6a5"
+      ]
+    },
+    "36e28e3c-7ee8-4a81-8820-1dac28d6b057": {
+      "name": "Jeppe Kofod",
+      "candidacy_ids": [
+        "dk:candidacy:7b7a3724-8586-4718-8536-fff7e4f2a70e"
+      ]
+    },
+    "ea9fa7b2-4d84-4e5f-a8ce-39f00ff0aa1c": {
+      "name": "Morten Helveg Petersen",
+      "candidacy_ids": [
+        "dk:candidacy:6a009a4e-e1da-4d74-bb2d-6dc7f10821c1"
+      ]
+    },
+    "7f2c16ce-9ec6-47f9-a9fd-918bb07f65b3": {
+      "name": "Karen Melchior",
+      "candidacy_ids": [
+        "dk:candidacy:d482513c-2e22-4f6d-a209-a4e7a0aeb252"
+      ]
+    },
+    "b6a4ac95-3a4f-4991-a3f6-aa11c71b6115": {
+      "name": "Pernille Weiss",
+      "candidacy_ids": [
+        "dk:candidacy:f184db1d-3499-4568-b27d-197284e6d764"
+      ]
+    },
+    "0e089551-2db3-4e82-97dc-4cd5203be3fc": {
+      "name": "Margrete Auken",
+      "candidacy_ids": [
+        "dk:candidacy:9c2d03f0-04c2-4cb7-bebc-4875c394bcee"
+      ]
+    },
+    "625d8400-cc11-4d00-bfbd-9933ea0e3277": {
+      "name": "Karsten Hønge",
+      "candidacy_ids": [
+        "dk:candidacy:dcf3d943-80ca-40b7-9dfd-ba43152b0722"
+      ]
+    },
+    "ac5f05a4-c7f2-436f-90ee-fccf266e2bee": {
+      "name": "Peter Kofod",
+      "candidacy_ids": [
+        "dk:candidacy:1100e4fe-cb82-4de2-b1fe-265ee5a62223"
+      ]
+    },
+    "fe1e6f92-93d3-4e02-acd3-7f4a349c6b68": {
+      "name": "Søren Gade",
+      "candidacy_ids": [
+        "dk:candidacy:22286f77-e696-4853-8966-d690cb087a71"
+      ]
+    },
+    "b6f3f56d-0349-4da8-a40f-25c834ee55dc": {
+      "name": "Nikolaj Villumsen",
+      "candidacy_ids": [
+        "dk:candidacy:f8db1af2-438d-4d45-8afd-1fe1975bd7ad"
       ]
     }
   }

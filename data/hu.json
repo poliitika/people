@@ -2,7 +2,8 @@
   "country_code": "hu",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json"
+    "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
+    "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json"
   ],
   "people": {
     "ad9aa7fa-a5b3-4fb6-a47f-110d3f09e37c": {
@@ -129,6 +130,90 @@
       "name": "TOROCZKAI LÁSZLÓ",
       "candidacy_ids": [
         "hu:candidacy:db4dfad3-abba-4c1e-8be0-4fa6a5c7e589"
+      ]
+    },
+    "82863acf-b51e-4a12-8a39-1ebd821d6385": {
+      "name": "TÓTH BERTALAN",
+      "candidacy_ids": [
+        "hu:candidacy:8a609097-9cb3-4de8-a654-7b1aee2ea6ac"
+      ]
+    },
+    "a27c1ba5-0d06-499e-a850-a97129764cbc": {
+      "name": "GYÖNGYÖSI MÁRTON",
+      "candidacy_ids": [
+        "hu:candidacy:210d0e47-755a-48c4-a71d-3f1946a8a706"
+      ]
+    },
+    "a0214b21-183a-4b67-85a1-d7b289ce2167": {
+      "name": "TRÓCSÁNYI LÁSZLÓ",
+      "candidacy_ids": [
+        "hu:candidacy:43fd1021-6b67-4ee3-b517-c72c49e94309"
+      ]
+    },
+    "821f5163-78a2-4d06-81a2-78834799e205": {
+      "name": "SZÁJER JÓZSEF",
+      "candidacy_ids": [
+        "hu:candidacy:215ef017-f4ce-43fa-aeb8-f85600d0ba1a"
+      ]
+    },
+    "12c945c2-ef90-4e82-a7b3-13cffc09f6dc": {
+      "name": "JÁRÓKA LIVIA",
+      "candidacy_ids": [
+        "hu:candidacy:3f1b5b26-0475-412e-a5f8-b18274d3aa50"
+      ]
+    },
+    "2ec3f980-1bef-4cf0-8c70-87d70330eb14": {
+      "name": "KÓSA ÁDÁM",
+      "candidacy_ids": [
+        "hu:candidacy:1b4fdb1a-df77-4267-bd61-1f6ed6452e06"
+      ]
+    },
+    "a1a7f120-5245-4fa7-b95d-beac1fa4d587": {
+      "name": "BOCSKOR ANDREA",
+      "candidacy_ids": [
+        "hu:candidacy:481daf51-5602-47c9-95da-314b751321be"
+      ]
+    },
+    "454ca363-7eec-4bcd-85b5-35c61104e1f2": {
+      "name": "DELI ANDOR",
+      "candidacy_ids": [
+        "hu:candidacy:0cca524f-242e-4b2e-999f-ac7d37d04701"
+      ]
+    },
+    "ae148325-bdbf-4da4-96b9-3766ab4668fd": {
+      "name": "HIDVÉGHI BALÁZS",
+      "candidacy_ids": [
+        "hu:candidacy:2fdbfcda-20ee-43d4-a291-f29a66b50e1a"
+      ]
+    },
+    "4428fcc0-cbe6-4fd7-847f-85276ee832ff": {
+      "name": "TÓTH EDINA",
+      "candidacy_ids": [
+        "hu:candidacy:ce27e3c8-b9eb-41ad-aba3-8758da039051"
+      ]
+    },
+    "4247fc97-3b20-461f-9e5a-b9e95f35dee3": {
+      "name": "CSEH KATALIN",
+      "candidacy_ids": [
+        "hu:candidacy:8b2f8cfb-384b-4014-9479-1c48ed80f336"
+      ]
+    },
+    "e8750aa6-1dbd-466a-bb01-8fe30dfee969": {
+      "name": "DONÁTH ANNA JÚLIA",
+      "candidacy_ids": [
+        "hu:candidacy:2686efec-5ddd-4c7e-8f84-a08b76c5ad7f"
+      ]
+    },
+    "ed2015d7-863d-4678-9ac9-3cfce633faee": {
+      "name": "RÓNAI SÁNDOR",
+      "candidacy_ids": [
+        "hu:candidacy:34a0ad33-915c-4e8e-bdf0-32ae1b6dbd27"
+      ]
+    },
+    "6bb250c6-f530-49d0-9415-f1bc01f369af": {
+      "name": "ARA-KOVÁCS ATTILA",
+      "candidacy_ids": [
+        "hu:candidacy:6209e96e-4b40-482b-a1a1-3a247bb5b260"
       ]
     }
   }
