@@ -2,7 +2,8 @@
   "country_code": "hr",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json"
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json"
   ],
   "people": {
     "a2fdc90a-9460-4a1c-aa64-5d4bff080db4": {
@@ -75,6 +76,36 @@
       "name": "TONINO PICULA",
       "candidacy_ids": [
         "hr:candidacy:3409db3e-a3f0-481b-b3f6-6b12b3406e2b"
+      ]
+    },
+    "d00d73c4-6a6f-4183-9dfe-62183319aef3": {
+      "name": "RUŽA TOMAŠIĆ",
+      "candidacy_ids": [
+        "hr:candidacy:9339af06-29ab-41d3-9812-15b7c3e3ba5b"
+      ]
+    },
+    "f4853e01-36af-40f6-98d4-049ba71d64b7": {
+      "name": "TOMISLAV SOKOL",
+      "candidacy_ids": [
+        "hr:candidacy:f146f1db-3d81-40ae-b1f0-0c3fe4e0040a"
+      ]
+    },
+    "3f3df8de-2a58-48d3-9889-f205d8765bea": {
+      "name": "VALTER FLEGO",
+      "candidacy_ids": [
+        "hr:candidacy:2f351d12-187d-4ac1-b2a4-b76e20941e0c"
+      ]
+    },
+    "227c0ee1-0226-4594-ab95-591b66116bc1": {
+      "name": "MISLAV KOLAKUŠIĆ",
+      "candidacy_ids": [
+        "hr:candidacy:6f0235e1-b7f8-4de2-8f03-0b3f950a892a"
+      ]
+    },
+    "86a7cf0f-a990-40f0-a80a-56c12b19e2cf": {
+      "name": "IVAN VILIBOR SINČIĆ",
+      "candidacy_ids": [
+        "hr:candidacy:05b30b9c-ea12-40c0-93a5-1feca1c9d814"
       ]
     }
   }

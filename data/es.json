@@ -2,7 +2,9 @@
   "country_code": "es",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984"
   ],
   "people": {
     "c4ed200d-8cea-4c40-b28e-28daff4c204a": {
@@ -369,6 +371,174 @@
       "name": "José Carmelo Cepeda García de León",
       "candidacy_ids": [
         "es:candidacy:c4a0851e-439f-40bf-9079-de8493edc701"
+      ]
+    },
+    "58fcffe5-e69d-4b88-aedd-a1db1e128cc0": {
+      "name": "Josep Borrell Fontelles",
+      "candidacy_ids": [
+        "es:candidacy:75f345ff-1176-42f6-9e76-92e32665e916"
+      ]
+    },
+    "bc11b279-33a4-46d8-806c-c04dab773824": {
+      "name": "Luis Garicano Gabilondo",
+      "candidacy_ids": [
+        "es:candidacy:5e944934-b961-4a52-ac4a-2057ef7c0828"
+      ]
+    },
+    "6f25437b-c4e8-454b-91c9-d8b06391d731": {
+      "name": "Maria Eugenia Rodríguez Palop",
+      "candidacy_ids": [
+        "es:candidacy:944ca341-48c8-40d6-8a4b-2ef0309b09ea"
+      ]
+    },
+    "9d985111-6504-4fd7-978c-93b1a487970e": {
+      "name": "Inmaculada Rodríguez-Piñero Fernández",
+      "candidacy_ids": [
+        "es:candidacy:c3049fa6-ce4b-4646-81fe-51d1b2ab552f"
+      ]
+    },
+    "218bdef4-07ff-44af-ab55-fe22a60867a4": {
+      "name": "Mª Teresa Pagazaurtundúa Ruiz",
+      "candidacy_ids": [
+        "es:candidacy:3d0c0109-0329-48ae-8c14-70ec22a35eb4"
+      ]
+    },
+    "14d21d06-6ecc-4846-b476-03459b81aad3": {
+      "name": "Oriol Junqueras i Vies",
+      "candidacy_ids": [
+        "es:candidacy:142cc3a1-be7c-4116-b2cc-e7ec594e104a"
+      ]
+    },
+    "a3b7663b-41bf-47ab-8127-dc4368581048": {
+      "name": "Iban García Del Blanco",
+      "candidacy_ids": [
+        "es:candidacy:ff8d4a13-fc2e-4578-beec-3c4097ea1721"
+      ]
+    },
+    "49fa7ab5-50a7-49eb-8066-d6c22a6c4283": {
+      "name": "Sira Abed Rego",
+      "candidacy_ids": [
+        "es:candidacy:ac495391-90c2-4164-92c0-3d176e15275c"
+      ]
+    },
+    "53b3e57c-ecbf-43c0-858e-6658b21e8be6": {
+      "name": "Eider Gardiazabal Rubial",
+      "candidacy_ids": [
+        "es:candidacy:1907a652-cfe9-4890-96b3-be483945e6f4"
+      ]
+    },
+    "14c0ecfa-9bc7-4419-b01a-561a68213003": {
+      "name": "Carles Puigdemont Casamajó",
+      "candidacy_ids": [
+        "es:candidacy:705806a7-fe5a-4024-af0f-1ac22b8927b1"
+      ]
+    },
+    "c4f35204-131b-4057-9992-2111c2bbcb80": {
+      "name": "Mª Soraya Rodríguez Ramos",
+      "candidacy_ids": [
+        "es:candidacy:3eafcb63-b7f9-48b2-a709-09687841f042"
+      ]
+    },
+    "ffb4e50c-37c2-4d2d-8e82-681230ca9739": {
+      "name": "Ernest Urtasun Domenech",
+      "candidacy_ids": [
+        "es:candidacy:9fb99d29-1c4a-41e0-bd12-c77e6e4fa533"
+      ]
+    },
+    "87712b1f-fe0e-41a8-b085-b4bbd0b473dd": {
+      "name": "Mazaly Aguilar",
+      "candidacy_ids": [
+        "es:candidacy:8810c020-9b7a-4fea-8de5-dd3a14f9fdc2"
+      ]
+    },
+    "3c2c253d-78c4-4fb1-8399-f5777c5bde06": {
+      "name": "Javier Nart Peñalver",
+      "candidacy_ids": [
+        "es:candidacy:7a15ad3b-2543-4086-875a-8569aa01407a"
+      ]
+    },
+    "5615ecc6-5413-41c8-b6da-47c5e7c4be81": {
+      "name": "Clara Eugenia Aguilera García",
+      "candidacy_ids": [
+        "es:candidacy:8e0b750b-f27e-4701-88e1-8a25e317241b"
+      ]
+    },
+    "94b39450-70b3-49ec-8b15-9a5fa3532eac": {
+      "name": "José Manuel García-Margallo y Marfil",
+      "candidacy_ids": [
+        "es:candidacy:3e04b875-278a-47fe-9663-af8e8a08756d"
+      ]
+    },
+    "db7ad401-9f12-4ec7-8d8e-7a480684703e": {
+      "name": "Izaskun Bilbao Barandica",
+      "candidacy_ids": [
+        "es:candidacy:00a3e037-41dd-4af8-86e1-d65d81622249"
+      ]
+    },
+    "ec46e3cf-fb23-4a71-9a8a-8224e3725776": {
+      "name": "Mónica Silvana González González",
+      "candidacy_ids": [
+        "es:candidacy:1227fd16-f8b0-4890-8164-38c7d856041d"
+      ]
+    },
+    "fad6d758-d851-4950-9b42-074ba981e35e": {
+      "name": "Idoia Villanueva Ruiz",
+      "candidacy_ids": [
+        "es:candidacy:05bade2c-6c9f-4c5a-8b03-875f129e18b3"
+      ]
+    },
+    "bca02a00-78c4-4a51-a64a-67473fa8660f": {
+      "name": "Jose Ramón Bauza Díaz",
+      "candidacy_ids": [
+        "es:candidacy:308153d4-91da-461f-a72e-da47d90686b5"
+      ]
+    },
+    "e4ae3c2b-1e13-4e6e-abd2-10eac03c7b6c": {
+      "name": "Adriana Maldonado López",
+      "candidacy_ids": [
+        "es:candidacy:200686bd-67a7-44e9-b10f-81c97405e350"
+      ]
+    },
+    "cbafbdf5-fcc2-4eb9-b20b-1ee3d0c12519": {
+      "name": "Jordi Cañas Pérez",
+      "candidacy_ids": [
+        "es:candidacy:d2f36db7-e37d-4701-8a88-53396e686ae6"
+      ]
+    },
+    "038eaf6a-c8fa-476a-af45-7b4695bd572e": {
+      "name": "Miguel Urbán Crespo",
+      "candidacy_ids": [
+        "es:candidacy:df9d7075-91be-4f15-856d-b46620f6a288"
+      ]
+    },
+    "062b5f4b-3c8f-46c8-aef1-d8127cacf733": {
+      "name": "Alicia Homs Ginel",
+      "candidacy_ids": [
+        "es:candidacy:e80a0690-a275-4d58-9df7-21600cca33d6"
+      ]
+    },
+    "be69dec3-a036-411b-bef6-bbfc6c17e5f0": {
+      "name": "Isabel García Muñoz",
+      "candidacy_ids": [
+        "es:candidacy:338d806f-e245-46c6-8cba-5e341c6ab6aa"
+      ]
+    },
+    "8cf5689c-b4c1-4f78-9902-de00b266ba24": {
+      "name": "Leopoldo López Gil",
+      "candidacy_ids": [
+        "es:candidacy:2db3b8ea-c4b4-4573-9b05-f42e8276fa49"
+      ]
+    },
+    "86cb3561-57f1-446f-8fd6-170f3dfca5af": {
+      "name": "Manu Pineda Marín",
+      "candidacy_ids": [
+        "es:candidacy:b85a9281-9a1d-4351-9915-9c5f871074f8"
+      ]
+    },
+    "db8aed40-2498-402d-b98b-89a1c4de254a": {
+      "name": "Domènec Miguel Ruiz Devesa",
+      "candidacy_ids": [
+        "es:candidacy:5f014395-bf0d-44dd-a176-18f1b4858442"
       ]
     }
   }
