@@ -87,7 +87,8 @@
     "https://tulospalvelu.vaalit.fi/KV-2021/kv-2021_ehd_maa.csv.zip",
     "https://www.asub.ax/sites/default/files/statistics/riksdagsval11.pdf",
     "https://www.asub.ax/sites/default/files/statistics/statistik_val_1999_1.pdf",
-    "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+    "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+    "https://tulospalvelu.vaalit.fi/EPV-2019/en/ehd_maa.csv"
   ],
   "retrieved_on": "2026-12-30",
   "name_pattern": "{given_name} {family_name}",
@@ -6819,6 +6820,15 @@
         "fi:candidacy:e388ce04-038c-458d-a711-234927d49ae5": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
         "fi:candidacy:0dd7eab1-bb52-4ec9-bb36-9667b1d85847": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
       }
+    },
+    "c25fdc24-29f5-4f72-a418-4acf76f61791": {
+      "name": "Petri Sarvamaa",
+      "given_name": "Petri",
+      "family_name": "Sarvamaa",
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2019/en/ehd_maa.csv",
+      "candidacy_ids": [
+        "fi:candidacy:db8a9ee3-07fb-42a1-b3b0-303d6691b55d"
+      ]
     }
   }
 }

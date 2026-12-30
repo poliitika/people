@@ -121,7 +121,15 @@
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7273/KandidataiApygardos7273.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7275/KandidataiApygardos7275.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7279/KandidataiApygardos7279.html",
-    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7280/KandidataiApygardos7280.html"
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7280/KandidataiApygardos7280.html",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34436.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28086.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34436.csv",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34430.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28068.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34430.csv"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
@@ -2234,6 +2242,48 @@
       "family_name": "Tomaszewski",
       "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34424.csv",
       "ballot_name": "Waldemar TOMASZEWSKI"
+    },
+    "57053094-4b68-47ff-8501-643d5b15033b": {
+      "name": "Andrius KUBILIUS",
+      "candidacy_ids": [
+        "lt:candidacy:48056de9-0155-45a5-9cbd-aa44cb6dfdaf",
+        "lt:candidacy:ea289a76-1f3e-4e82-a4c1-a30ac6893724"
+      ],
+      "given_name": "Andrius",
+      "family_name": "KUBILIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34436.csv",
+      "link_sources": {
+        "lt:candidacy:48056de9-0155-45a5-9cbd-aa44cb6dfdaf": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "lt:candidacy:ea289a76-1f3e-4e82-a4c1-a30ac6893724": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
+    },
+    "fd0c39cd-13d6-41e6-b899-7fadce0f5c62": {
+      "name": "Rasa JUKNEVIČIENĖ",
+      "candidacy_ids": [
+        "lt:candidacy:a222f6b5-5ccc-40b8-8b8f-f77ab76656c6",
+        "lt:candidacy:07e7c473-7503-485f-9f1c-1b5a347d7fbc"
+      ],
+      "given_name": "Rasa",
+      "family_name": "JUKNEVIČIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34436.csv",
+      "link_sources": {
+        "lt:candidacy:a222f6b5-5ccc-40b8-8b8f-f77ab76656c6": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "lt:candidacy:07e7c473-7503-485f-9f1c-1b5a347d7fbc": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
+    },
+    "0fcb8e3c-0cf1-4088-a88f-29b88b2af697": {
+      "name": "Petras AUŠTREVIČIUS",
+      "candidacy_ids": [
+        "lt:candidacy:250abab5-53b8-482d-b01e-d1b58c315199",
+        "lt:candidacy:0f871fd8-e26e-4f43-b8b1-3ad8c0dd0499"
+      ],
+      "given_name": "Petras",
+      "family_name": "AUŠTREVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34430.csv",
+      "link_sources": {
+        "lt:candidacy:250abab5-53b8-482d-b01e-d1b58c315199": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "lt:candidacy:0f871fd8-e26e-4f43-b8b1-3ad8c0dd0499": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     }
   }
 }
