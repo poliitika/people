@@ -1,0 +1,658 @@
+{
+  "country_code": "fr",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://static.data.gouv.fr/resources/elections-europeennes-du-9-juin-2024-candidatures-enregistrees/20240527-082635/candidats-eur-2024.csv"
+  ],
+  "people": {
+    "e8382cd2-b46a-4e7c-ab03-30348f3da66a": {
+      "name": "Marion MARÉCHAL",
+      "candidacy_ids": [
+        "fr:candidacy:9dafffa9-9858-4ccc-910e-a236361bb41c"
+      ],
+      "given_name": "Marion",
+      "family_name": "MARÉCHAL"
+    },
+    "e7b0ed0a-7b12-47bd-8ae2-dc5ebfbcbdc7": {
+      "name": "Guillaume PELTIER",
+      "candidacy_ids": [
+        "fr:candidacy:0f977999-0359-41a7-8033-ef1982bae04e"
+      ],
+      "given_name": "Guillaume",
+      "family_name": "PELTIER"
+    },
+    "ce11d1e8-4774-4950-a0dd-631f2951edef": {
+      "name": "Sarah KNAFO",
+      "candidacy_ids": [
+        "fr:candidacy:9a13f2d1-b9f7-43d4-bf27-a7caea7ac1e5"
+      ],
+      "given_name": "Sarah",
+      "family_name": "KNAFO"
+    },
+    "b77cb8f4-7b95-4e33-a494-90c9750d7c68": {
+      "name": "Nicolas BAY",
+      "candidacy_ids": [
+        "fr:candidacy:e093c331-51cb-431c-ab97-b5edc4511bfc"
+      ],
+      "given_name": "Nicolas",
+      "family_name": "BAY"
+    },
+    "04b0b3e1-1afb-458d-9e2f-c9c39c779317": {
+      "name": "Laurence TROCHU",
+      "candidacy_ids": [
+        "fr:candidacy:44847995-8230-4598-b970-6976da1b103c"
+      ],
+      "given_name": "Laurence",
+      "family_name": "TROCHU"
+    },
+    "88d00fbc-457f-4e24-8eb7-78bfd4662f92": {
+      "name": "Manon AUBRY",
+      "candidacy_ids": [
+        "fr:candidacy:2069b093-ae35-4a7c-a298-3b4ac215e20f"
+      ],
+      "given_name": "Manon",
+      "family_name": "AUBRY"
+    },
+    "b41607e0-8230-41be-aebc-29b30a085eb2": {
+      "name": "Younous OMARJEE",
+      "candidacy_ids": [
+        "fr:candidacy:14f7d1fb-5ad7-4df7-b176-e6cf7f055e7d"
+      ],
+      "given_name": "Younous",
+      "family_name": "OMARJEE"
+    },
+    "5c86b226-b1be-43ef-8171-a1706868f492": {
+      "name": "Marina MESURE",
+      "candidacy_ids": [
+        "fr:candidacy:ef729b21-7c48-4413-9ef4-6a0b743490d0"
+      ],
+      "given_name": "Marina",
+      "family_name": "MESURE"
+    },
+    "8cce9602-c3e8-4762-bf55-4ad7983bdce1": {
+      "name": "Anthony SMITH",
+      "candidacy_ids": [
+        "fr:candidacy:9b185d35-fddb-4c60-a199-27c731bba12e"
+      ],
+      "given_name": "Anthony",
+      "family_name": "SMITH"
+    },
+    "ff41582c-ba65-4a4f-97c1-7dfe463d6855": {
+      "name": "Leïla CHAIBI",
+      "candidacy_ids": [
+        "fr:candidacy:596b759e-73ff-489c-83ca-1a364f0e8bd3"
+      ],
+      "given_name": "Leïla",
+      "family_name": "CHAIBI"
+    },
+    "3d766071-fe25-4374-9127-d17491cb3aff": {
+      "name": "Arash SAEIDI",
+      "candidacy_ids": [
+        "fr:candidacy:6e2f4e6b-e1ee-4666-86d7-5720699ce384"
+      ],
+      "given_name": "Arash",
+      "family_name": "SAEIDI"
+    },
+    "261f6218-a59d-42f2-af05-c2adae4fa482": {
+      "name": "Rima HASSAN",
+      "candidacy_ids": [
+        "fr:candidacy:d95a741b-0e35-4b99-ad00-3d451bc5792b"
+      ],
+      "given_name": "Rima",
+      "family_name": "HASSAN"
+    },
+    "1ed71246-02c5-4d83-914e-84742c932642": {
+      "name": "Damien CAREME",
+      "candidacy_ids": [
+        "fr:candidacy:73edb743-8775-465d-b63c-f3a6a9d08f63"
+      ],
+      "given_name": "Damien",
+      "family_name": "CAREME"
+    },
+    "55c7d4de-2563-4a0e-8164-816e9c5e19b0": {
+      "name": "Emma FOURREAU",
+      "candidacy_ids": [
+        "fr:candidacy:900bb070-4092-42fa-bec0-a7f28258e503"
+      ],
+      "given_name": "Emma",
+      "family_name": "FOURREAU"
+    },
+    "0c37c6ea-53e5-464e-ac4f-9a45d9097291": {
+      "name": "Jordan BARDELLA",
+      "candidacy_ids": [
+        "fr:candidacy:18e362cc-9e58-4f54-8588-fcd47c7dfce6"
+      ],
+      "given_name": "Jordan",
+      "family_name": "BARDELLA"
+    },
+    "fa2656ff-b7d9-406b-ae49-a0e129962fbf": {
+      "name": "Malika SOREL",
+      "candidacy_ids": [
+        "fr:candidacy:a124f608-d4bb-4f74-acac-178ee84aa3c1"
+      ],
+      "given_name": "Malika",
+      "family_name": "SOREL"
+    },
+    "404f7402-1203-4f24-96e0-1907638d999f": {
+      "name": "Fabrice LEGGERI",
+      "candidacy_ids": [
+        "fr:candidacy:5e1ffc73-cb23-49be-8ff0-48c676d97c80"
+      ],
+      "given_name": "Fabrice",
+      "family_name": "LEGGERI"
+    },
+    "6cdccc61-eeae-4f75-b989-685639f1ed75": {
+      "name": "Mathilde ANDROUËT",
+      "candidacy_ids": [
+        "fr:candidacy:722c360b-9b67-40af-81f7-da5e0c593ac2"
+      ],
+      "given_name": "Mathilde",
+      "family_name": "ANDROUËT"
+    },
+    "3c08baf5-0032-40a1-917f-9c30d5ad7ddf": {
+      "name": "Jean-Paul GARRAUD",
+      "candidacy_ids": [
+        "fr:candidacy:c1e4a112-26be-49b8-9703-18e6ad665dfd"
+      ],
+      "given_name": "Jean-Paul",
+      "family_name": "GARRAUD"
+    },
+    "b621d644-1914-4978-82c0-0579ac6c42c2": {
+      "name": "Mélanie DISDIER",
+      "candidacy_ids": [
+        "fr:candidacy:ff790fea-6212-469e-805c-9170a45b7556"
+      ],
+      "given_name": "Mélanie",
+      "family_name": "DISDIER"
+    },
+    "765a299d-9fff-4486-98e2-12210857b496": {
+      "name": "Matthieu VALET",
+      "candidacy_ids": [
+        "fr:candidacy:14e67d96-fbaf-4466-9245-41249c77f30a"
+      ],
+      "given_name": "Matthieu",
+      "family_name": "VALET"
+    },
+    "991ebf37-1c4e-4051-af84-c64233ac911e": {
+      "name": "Anne-Sophie FRIGOUT",
+      "candidacy_ids": [
+        "fr:candidacy:be8b1950-4678-48bc-9c7f-586904698129"
+      ],
+      "given_name": "Anne-Sophie",
+      "family_name": "FRIGOUT"
+    },
+    "dc12789c-7918-411f-99d5-fbfe034bf3a3": {
+      "name": "Thierry MARIANI",
+      "candidacy_ids": [
+        "fr:candidacy:1bfa8f95-a87d-40d9-8c17-7abe008058a4"
+      ],
+      "given_name": "Thierry",
+      "family_name": "MARIANI"
+    },
+    "a9692c87-844a-41b6-986f-379eb3077e0b": {
+      "name": "Pascale PIERA",
+      "candidacy_ids": [
+        "fr:candidacy:36256580-6520-4d8a-a7aa-bbefadd894f4"
+      ],
+      "given_name": "Pascale",
+      "family_name": "PIERA"
+    },
+    "d80b6f6d-ca8d-4027-b4bd-4d699bd93101": {
+      "name": "Philippe OLIVIER",
+      "candidacy_ids": [
+        "fr:candidacy:0a7fd4f4-1daf-4106-920b-56f4b950bdfe"
+      ],
+      "given_name": "Philippe",
+      "family_name": "OLIVIER"
+    },
+    "dcaf4fa8-e484-434c-a896-aae1e40f4c75": {
+      "name": "Marie-Luce BRASIER-CLAIN",
+      "candidacy_ids": [
+        "fr:candidacy:dc9f3782-ec26-4a48-8941-a84e3d620f1c"
+      ],
+      "given_name": "Marie-Luce",
+      "family_name": "BRASIER-CLAIN"
+    },
+    "c8d8f2f8-c7bc-4b6a-8ab6-6d2335f74bd8": {
+      "name": "Alexandre VARAUT",
+      "candidacy_ids": [
+        "fr:candidacy:bcb95cb4-2934-43be-bb47-f37e215e9bb4"
+      ],
+      "given_name": "Alexandre",
+      "family_name": "VARAUT"
+    },
+    "3306fe58-038e-4cb5-ad60-d967c98c4a0f": {
+      "name": "Catherine GRISET",
+      "candidacy_ids": [
+        "fr:candidacy:081e1b42-abc5-487e-84a8-99488bc8fb9a"
+      ],
+      "given_name": "Catherine",
+      "family_name": "GRISET"
+    },
+    "9c65d449-e73b-48a6-9b25-340c442f3773": {
+      "name": "Gilles PENNELLE",
+      "candidacy_ids": [
+        "fr:candidacy:1899e876-f69e-44d3-8e3d-bf5257a178e0"
+      ],
+      "given_name": "Gilles",
+      "family_name": "PENNELLE"
+    },
+    "fe129689-ba9a-4109-b5a8-d99577c44833": {
+      "name": "Virginie JORON",
+      "candidacy_ids": [
+        "fr:candidacy:171d3a9b-0869-4b5e-8951-5dbd6bebc6ef"
+      ],
+      "given_name": "Virginie",
+      "family_name": "JORON"
+    },
+    "9537b3f9-1a55-4a8d-9652-7191cdf095b8": {
+      "name": "Julien SANCHEZ",
+      "candidacy_ids": [
+        "fr:candidacy:c7c0a273-5c38-438b-8e31-786b65f07662"
+      ],
+      "given_name": "Julien",
+      "family_name": "SANCHEZ"
+    },
+    "c4a47aad-beed-49e0-8ea0-be0be46464be": {
+      "name": "Julie RECHAGNEUX",
+      "candidacy_ids": [
+        "fr:candidacy:4950ec7a-5b2d-4ebf-83d1-99714e6dce7f"
+      ],
+      "given_name": "Julie",
+      "family_name": "RECHAGNEUX"
+    },
+    "8bade6bc-4e17-472f-ad25-fa7759fda475": {
+      "name": "Aleksandar NIKOLIC",
+      "candidacy_ids": [
+        "fr:candidacy:271ddb0c-180a-4ab5-96be-ef446ca95b83"
+      ],
+      "given_name": "Aleksandar",
+      "family_name": "NIKOLIC"
+    },
+    "973fc95b-dce8-4d1d-af66-34329b4ca10d": {
+      "name": "Valérie DELOGE",
+      "candidacy_ids": [
+        "fr:candidacy:a674dab9-b4fc-470d-847e-2143c9e029b7"
+      ],
+      "given_name": "Valérie",
+      "family_name": "DELOGE"
+    },
+    "480af344-fd7a-43f6-a46e-25587c790202": {
+      "name": "Rody TOLASSY",
+      "candidacy_ids": [
+        "fr:candidacy:aa48143c-46d1-4787-ac08-87b04d1464a7"
+      ],
+      "given_name": "Rody",
+      "family_name": "TOLASSY"
+    },
+    "2f4c35f4-8a62-4f9b-b923-62110fcea371": {
+      "name": "Marie DAUCHY",
+      "candidacy_ids": [
+        "fr:candidacy:4a7626fc-de46-45da-b47b-a6e986f9ff5a"
+      ],
+      "given_name": "Marie",
+      "family_name": "DAUCHY"
+    },
+    "f020a7b7-d082-48ed-b154-81cadce076c2": {
+      "name": "Pierre-Romain THIONNET",
+      "candidacy_ids": [
+        "fr:candidacy:e0686195-d37a-4d27-a4fd-618b0968c929"
+      ],
+      "given_name": "Pierre-Romain",
+      "family_name": "THIONNET"
+    },
+    "65428ae2-13a8-45b4-944c-fd85130508c6": {
+      "name": "Nathaly ANTONA",
+      "candidacy_ids": [
+        "fr:candidacy:46161571-39a6-4dba-ae92-e493b3b79d2c"
+      ],
+      "given_name": "Nathaly",
+      "family_name": "ANTONA"
+    },
+    "47786c1c-1bf3-442c-a5b3-ee7208e03c4a": {
+      "name": "Pierre PIMPIE",
+      "candidacy_ids": [
+        "fr:candidacy:a89bb817-b474-4b96-93c4-18ed1b529587"
+      ],
+      "given_name": "Pierre",
+      "family_name": "PIMPIE"
+    },
+    "fa8b4e5f-00f5-4663-a464-0efcb3c27c02": {
+      "name": "Sylvie JOSSERAND",
+      "candidacy_ids": [
+        "fr:candidacy:597d1563-b04c-4286-8caa-ec44218ed01d"
+      ],
+      "given_name": "Sylvie",
+      "family_name": "JOSSERAND"
+    },
+    "9b47a1e1-2406-479f-ba43-3c2d6fac864f": {
+      "name": "Julien LEONARDELLI",
+      "candidacy_ids": [
+        "fr:candidacy:913b5950-51c4-49f6-90ef-aa5928e9003a"
+      ],
+      "given_name": "Julien",
+      "family_name": "LEONARDELLI"
+    },
+    "72202f27-d61c-4a4e-a063-8c4dba9e81c5": {
+      "name": "Angéline FURET",
+      "candidacy_ids": [
+        "fr:candidacy:5edcfc69-3166-43aa-9040-959290f8d3cd"
+      ],
+      "given_name": "Angéline",
+      "family_name": "FURET"
+    },
+    "3a29de40-87e8-4e31-ba61-85e7d748b349": {
+      "name": "Gaëtan DUSSAUSAYE",
+      "candidacy_ids": [
+        "fr:candidacy:8ca03eb5-900b-42b1-8bd1-911a25368b97"
+      ],
+      "given_name": "Gaëtan",
+      "family_name": "DUSSAUSAYE"
+    },
+    "ad448452-a4cb-4071-9e82-9dc520c4e425": {
+      "name": "France JAMET",
+      "candidacy_ids": [
+        "fr:candidacy:845386d4-f020-4a0a-bf2b-6547384be6c9"
+      ],
+      "given_name": "France",
+      "family_name": "JAMET"
+    },
+    "7433f36a-fea1-4468-95d0-0d5782d06d59": {
+      "name": "Marie TOUSSAINT",
+      "candidacy_ids": [
+        "fr:candidacy:9fab01ee-f245-4eae-b517-63d27e6da44b"
+      ],
+      "given_name": "Marie",
+      "family_name": "TOUSSAINT"
+    },
+    "524b7020-e399-4da9-bc22-436daaa53119": {
+      "name": "David CORMAND",
+      "candidacy_ids": [
+        "fr:candidacy:755052bd-c818-4698-9585-5e69e9236eb1"
+      ],
+      "given_name": "David",
+      "family_name": "CORMAND"
+    },
+    "eb6fca23-7bc6-4453-a4ba-4e0d666141ea": {
+      "name": "Mélissa CAMARA",
+      "candidacy_ids": [
+        "fr:candidacy:892397ec-869f-4a69-a69b-e4619227769c"
+      ],
+      "given_name": "Mélissa",
+      "family_name": "CAMARA"
+    },
+    "82ea09c7-4a52-47e6-9147-070f46b8e231": {
+      "name": "Mounir SATOURI",
+      "candidacy_ids": [
+        "fr:candidacy:b12862b1-bd70-4e63-a025-77857c92ee11"
+      ],
+      "given_name": "Mounir",
+      "family_name": "SATOURI"
+    },
+    "d3960c2b-d61d-41f4-9dea-c2c1d13c5ab0": {
+      "name": "Majdouline SBAI",
+      "candidacy_ids": [
+        "fr:candidacy:c746c79e-e7ae-4dcb-a2c9-66b271ace812"
+      ],
+      "given_name": "Majdouline",
+      "family_name": "SBAI"
+    },
+    "3e34a03b-956a-4995-ad5d-217a77b38abe": {
+      "name": "Valérie HAYER",
+      "candidacy_ids": [
+        "fr:candidacy:3e68ee31-0a57-4d02-876f-f6a2ccc3e5b9"
+      ],
+      "given_name": "Valérie",
+      "family_name": "HAYER"
+    },
+    "5cbf0498-8bc7-43f7-8877-4cca78c1f845": {
+      "name": "Bernard GUETTA",
+      "candidacy_ids": [
+        "fr:candidacy:ed42dc3b-b5ce-4f44-98e2-7005ffd36d1b"
+      ],
+      "given_name": "Bernard",
+      "family_name": "GUETTA"
+    },
+    "1cdf2284-4ae7-4e1c-b81a-bf60ef341192": {
+      "name": "Marie-Pierre VEDRENNE",
+      "candidacy_ids": [
+        "fr:candidacy:fdbd1049-9898-4e1d-bdd7-b7bc26f9e08c"
+      ],
+      "given_name": "Marie-Pierre",
+      "family_name": "VEDRENNE"
+    },
+    "23886d30-97ad-411e-abc7-5196a8f772b3": {
+      "name": "Pascal CANFIN",
+      "candidacy_ids": [
+        "fr:candidacy:b5c25d26-2919-44f5-ba13-dc6511311308"
+      ],
+      "given_name": "Pascal",
+      "family_name": "CANFIN"
+    },
+    "2d4020bb-e32f-44c8-8dcb-27a3afad80d6": {
+      "name": "Nathalie LOISEAU",
+      "candidacy_ids": [
+        "fr:candidacy:96355e12-7826-4458-8a60-c709d3196ad6"
+      ],
+      "given_name": "Nathalie",
+      "family_name": "LOISEAU"
+    },
+    "3a2d6b6c-1c41-480c-b2e4-a23a398a38be": {
+      "name": "Sandro GOZI",
+      "candidacy_ids": [
+        "fr:candidacy:3ea8915c-4755-4b95-b8a0-b7b6ad8524a9"
+      ],
+      "given_name": "Sandro",
+      "family_name": "GOZI"
+    },
+    "519f9117-6a57-46cf-8561-88248158fae2": {
+      "name": "Fabienne KELLER",
+      "candidacy_ids": [
+        "fr:candidacy:87bc44d4-d272-491f-ae74-44da7e484589"
+      ],
+      "given_name": "Fabienne",
+      "family_name": "KELLER"
+    },
+    "8fe70af3-740d-4760-a487-50565b74c700": {
+      "name": "Grégory ALLIONE",
+      "candidacy_ids": [
+        "fr:candidacy:9508df84-1f3b-460a-9796-2fd22884f4c3"
+      ],
+      "given_name": "Grégory",
+      "family_name": "ALLIONE"
+    },
+    "02d574e6-df72-4bb2-b9b2-c41181456e85": {
+      "name": "Laurence FARRENG",
+      "candidacy_ids": [
+        "fr:candidacy:b051a44b-83f7-4a06-8655-9445066ef88b"
+      ],
+      "given_name": "Laurence",
+      "family_name": "FARRENG"
+    },
+    "e1d0591e-bf3c-430b-8c4b-b273b5858c96": {
+      "name": "Gilles BOYER",
+      "candidacy_ids": [
+        "fr:candidacy:f99f414b-4b2e-4e12-ace4-fe3034ccb02b"
+      ],
+      "given_name": "Gilles",
+      "family_name": "BOYER"
+    },
+    "f596eece-1c05-4453-9c64-c07a40b671c3": {
+      "name": "Valérie DEVAUX",
+      "candidacy_ids": [
+        "fr:candidacy:a9363bb2-a464-4a36-9c34-1d00ab5ca701"
+      ],
+      "given_name": "Valérie",
+      "family_name": "DEVAUX"
+    },
+    "600d99b5-a468-4161-bc6e-5260fa0a35ac": {
+      "name": "Christophe GRUDLER",
+      "candidacy_ids": [
+        "fr:candidacy:bf19b3a3-f4a5-4691-ad77-0db50c8f065d"
+      ],
+      "given_name": "Christophe",
+      "family_name": "GRUDLER"
+    },
+    "7eee1389-e20a-4a25-aaf8-efc8383ec2df": {
+      "name": "Stéphanie YON-COURTIN",
+      "candidacy_ids": [
+        "fr:candidacy:d18f6695-491c-4b06-a12c-be145f0f63f1"
+      ],
+      "given_name": "Stéphanie",
+      "family_name": "YON-COURTIN"
+    },
+    "b138c643-7f9d-4d1a-8de9-07e315af8933": {
+      "name": "François-Xavier BELLAMY",
+      "candidacy_ids": [
+        "fr:candidacy:03e19362-8a3a-4ee3-a845-404589d382d8"
+      ],
+      "given_name": "François-Xavier",
+      "family_name": "BELLAMY"
+    },
+    "3e95eeb0-2d4d-4347-a106-6d2a8165bca3": {
+      "name": "Céline IMART",
+      "candidacy_ids": [
+        "fr:candidacy:27950bc9-5bb9-4208-928c-7d7e7c29c7e2"
+      ],
+      "given_name": "Céline",
+      "family_name": "IMART"
+    },
+    "10be838c-73bb-4deb-a450-b7a714baf5b3": {
+      "name": "Christophe GOMART",
+      "candidacy_ids": [
+        "fr:candidacy:efb44235-e69b-4f7a-a735-14877201eae6"
+      ],
+      "given_name": "Christophe",
+      "family_name": "GOMART"
+    },
+    "3debf1b8-3433-4b85-8951-bc263b4af0f4": {
+      "name": "Isabelle LE CALLENNEC",
+      "candidacy_ids": [
+        "fr:candidacy:e43c06d4-7d0a-4cb8-a19a-d7b0f697dcb7"
+      ],
+      "given_name": "Isabelle",
+      "family_name": "LE CALLENNEC"
+    },
+    "6d97bea6-30f6-4bd3-8cbc-d986d0aa5fb6": {
+      "name": "Laurent CASTILLO",
+      "candidacy_ids": [
+        "fr:candidacy:d8ee94e3-ec8a-404a-bad8-19ad43a7c99b"
+      ],
+      "given_name": "Laurent",
+      "family_name": "CASTILLO"
+    },
+    "19991048-3090-4932-bab2-25268254f597": {
+      "name": "Nadine MORANO",
+      "candidacy_ids": [
+        "fr:candidacy:aaa2dc3c-4025-4407-ab74-c53b4965c8fa"
+      ],
+      "given_name": "Nadine",
+      "family_name": "MORANO"
+    },
+    "415c1c67-7c3b-4a15-8b63-b510d6bd09a0": {
+      "name": "Raphaël GLUCKSMANN",
+      "candidacy_ids": [
+        "fr:candidacy:63d51e25-3baf-47c0-9c5b-9b083482efa7"
+      ],
+      "given_name": "Raphaël",
+      "family_name": "GLUCKSMANN"
+    },
+    "d009bfc1-39bb-4a11-9e20-f5454f3d4d51": {
+      "name": "Nora MEBAREK",
+      "candidacy_ids": [
+        "fr:candidacy:215e3cda-a657-478c-9598-ca7422b950bd"
+      ],
+      "given_name": "Nora",
+      "family_name": "MEBAREK"
+    },
+    "d1f7c1de-73f7-46d0-a3d2-cddef517d0aa": {
+      "name": "Pierre JOUVET",
+      "candidacy_ids": [
+        "fr:candidacy:c94b765a-0c04-49e9-bbcb-fb7c90510b5b"
+      ],
+      "given_name": "Pierre",
+      "family_name": "JOUVET"
+    },
+    "e1a5d05b-63c1-4e2e-a794-59c6aadcf77f": {
+      "name": "Aurore LALUCQ",
+      "candidacy_ids": [
+        "fr:candidacy:0b7c8d98-c511-42e3-919d-6d530dd12d60"
+      ],
+      "given_name": "Aurore",
+      "family_name": "LALUCQ"
+    },
+    "a541b27d-20b1-4479-a161-591cdec0cc4e": {
+      "name": "Christophe CLERGEAU",
+      "candidacy_ids": [
+        "fr:candidacy:93c198bd-2a74-45a9-99fe-bfd9b2a165ca"
+      ],
+      "given_name": "Christophe",
+      "family_name": "CLERGEAU"
+    },
+    "6d8d73df-8711-4aac-8262-f02a5a843074": {
+      "name": "Murielle LAURENT",
+      "candidacy_ids": [
+        "fr:candidacy:f279cd7c-fd02-4793-81b1-661a45154f96"
+      ],
+      "given_name": "Murielle",
+      "family_name": "LAURENT"
+    },
+    "5cb49596-15e9-4bea-a404-aab0311535f3": {
+      "name": "Jean-Marc GERMAIN",
+      "candidacy_ids": [
+        "fr:candidacy:9f7b4bfb-7968-4db3-8060-02513996b5b6"
+      ],
+      "given_name": "Jean-Marc",
+      "family_name": "GERMAIN"
+    },
+    "7f9b750d-cc8f-41f3-a910-9a270e842c99": {
+      "name": "Emma RAFOWICZ",
+      "candidacy_ids": [
+        "fr:candidacy:00c91727-a04d-4881-938e-ddf37babc344"
+      ],
+      "given_name": "Emma",
+      "family_name": "RAFOWICZ"
+    },
+    "2aea8a61-47c0-44c8-884d-31f60a06ea7f": {
+      "name": "Thomas PELLERIN-CARLIN",
+      "candidacy_ids": [
+        "fr:candidacy:a01e68cf-7b08-4f5d-be7d-27c97c0ec0bf"
+      ],
+      "given_name": "Thomas",
+      "family_name": "PELLERIN-CARLIN"
+    },
+    "6827adfe-894d-40d3-a1a4-bc4df990e32d": {
+      "name": "Chloé RIDEL",
+      "candidacy_ids": [
+        "fr:candidacy:035741c5-88af-477e-a0ee-16aa419d57cd"
+      ],
+      "given_name": "Chloé",
+      "family_name": "RIDEL"
+    },
+    "35b68121-d9a0-4d49-be50-fcf3a3590b1a": {
+      "name": "Eric SARGIACOMO",
+      "candidacy_ids": [
+        "fr:candidacy:db9fdb7b-f59e-437b-afcd-af8baa29d573"
+      ],
+      "given_name": "Eric",
+      "family_name": "SARGIACOMO"
+    },
+    "c71787d4-4ac9-4ceb-b0b2-154bfa4e778d": {
+      "name": "Claire FITA",
+      "candidacy_ids": [
+        "fr:candidacy:8b20e17a-bc80-461d-b884-f7c063c5b399"
+      ],
+      "given_name": "Claire",
+      "family_name": "FITA"
+    },
+    "af9bc3e0-e3b9-47ec-a538-52b06ecb077f": {
+      "name": "François KALFON",
+      "candidacy_ids": [
+        "fr:candidacy:31efaef9-598a-4455-a773-25aa33b45b15"
+      ],
+      "given_name": "François",
+      "family_name": "KALFON"
+    }
+  },
+  "name_pattern": "{given_name} {family_name}"
+}

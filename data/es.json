@@ -1,0 +1,375 @@
+{
+  "country_code": "es",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687"
+  ],
+  "people": {
+    "c4ed200d-8cea-4c40-b28e-28daff4c204a": {
+      "name": "Dolors Montserrat Montserrat",
+      "candidacy_ids": [
+        "es:candidacy:d29a5d10-7a6e-4962-8434-acbf8e041171"
+      ]
+    },
+    "ebb7e59b-dc02-4606-b575-6f14d30329a7": {
+      "name": "Teresa Ribera Rodríguez",
+      "candidacy_ids": [
+        "es:candidacy:cff73e3c-5e4f-4fe8-992b-f3c11fa498a7"
+      ]
+    },
+    "97ecc73c-9f65-48dd-8724-5b1539b9fae8": {
+      "name": "María Carmen Crespo Díaz",
+      "candidacy_ids": [
+        "es:candidacy:920a4cef-8dcb-4930-9bfa-0082d1179730"
+      ]
+    },
+    "4546e21d-ec81-4377-8738-30860e350178": {
+      "name": "Iratxe García Pérez",
+      "candidacy_ids": [
+        "es:candidacy:91a39d43-c188-4dee-9579-02a4fd2bb130"
+      ]
+    },
+    "cd91cad9-c906-4e4d-a66c-8435fe35e9ad": {
+      "name": "Alma Lucía Ezcurra Almansa",
+      "candidacy_ids": [
+        "es:candidacy:cd6ce624-8a05-442d-8eff-74b14830bde1"
+      ]
+    },
+    "b7550b30-0b20-4c2c-b070-10001bffa918": {
+      "name": "Javi López Fernández",
+      "candidacy_ids": [
+        "es:candidacy:cde41584-fc12-48ca-9282-2bcf3e027d39"
+      ]
+    },
+    "eefc0896-c94f-4299-93bd-8f1ae504f596": {
+      "name": "Jorge Buxadé Villalba",
+      "candidacy_ids": [
+        "es:candidacy:899b9876-19c7-43ac-94ba-14711ed49fcf"
+      ]
+    },
+    "bea5bcbc-de42-4845-8540-03cdef9b3dd4": {
+      "name": "Esteban González Pons",
+      "candidacy_ids": [
+        "es:candidacy:a5dde890-b035-4f42-978e-4e985b345870"
+      ]
+    },
+    "7c1de5e5-16ce-4cbd-a1fe-bdda40a92fd4": {
+      "name": "Hana Jalloul Muro",
+      "candidacy_ids": [
+        "es:candidacy:85c7b00e-8c4e-4d38-bcb1-2892395ee52c"
+      ]
+    },
+    "639429ac-44fd-475b-a04a-415e481de3fb": {
+      "name": "Fernando Francisco Navarrete Rojas",
+      "candidacy_ids": [
+        "es:candidacy:a3dd6dd7-becd-482c-9879-58026d8c2a89"
+      ]
+    },
+    "932b600c-6c97-42e5-8343-6371205abe46": {
+      "name": "Javier Moreno Sánchez",
+      "candidacy_ids": [
+        "es:candidacy:93e55dfd-fdc4-4d9e-97d7-485d9a2d0318"
+      ]
+    },
+    "cc7f635c-2076-453d-b543-f55670b70e03": {
+      "name": "Francisco Javier Zarzalejos Nieto",
+      "candidacy_ids": [
+        "es:candidacy:d6a84608-f354-47d8-9f49-45e92782e965"
+      ]
+    },
+    "cd35a948-09dd-489e-9c52-7da6eb21aa10": {
+      "name": "Lina Gálvez Muñoz",
+      "candidacy_ids": [
+        "es:candidacy:627b4fe2-db2f-4071-99d0-e4ca40520f2e"
+      ]
+    },
+    "5ba12d27-8eb2-4b3b-8226-79da4d15d0a1": {
+      "name": "Diana Riba Giner",
+      "candidacy_ids": [
+        "es:candidacy:fdadedea-0987-43b1-8b5d-45b0d5f06b54"
+      ]
+    },
+    "1ea47ed3-a15e-4ceb-9f32-fe713992b0de": {
+      "name": "María Rosa Estarás Ferragut",
+      "candidacy_ids": [
+        "es:candidacy:9d1a9dc6-5f04-474c-a31a-65dd30370f12"
+      ]
+    },
+    "de91338b-f900-4d09-8998-da74fca82720": {
+      "name": "Hermann Leopold Tertsch del Valle-Lersundi",
+      "candidacy_ids": [
+        "es:candidacy:3f7b4c6c-cdbe-4ce9-a6cb-7f878edcf20d"
+      ]
+    },
+    "e1e43c7f-c460-41c5-b482-ca833cc716db": {
+      "name": "Estrella Galán Pérez",
+      "candidacy_ids": [
+        "es:candidacy:399c82e1-b1ea-409a-8390-6df7b731d873"
+      ]
+    },
+    "ca993d9d-a191-4676-b78d-6236d1e33771": {
+      "name": "Luis (Alvise) Pérez Fernández",
+      "candidacy_ids": [
+        "es:candidacy:38136cb4-896f-4e54-aefb-83de518ae8dd"
+      ]
+    },
+    "a9a8fc64-4f4a-496a-a1ac-2e4b0b1b882c": {
+      "name": "Jonás Fernández Álvarez",
+      "candidacy_ids": [
+        "es:candidacy:60372115-a973-4f95-99e2-3f43b14f5d49"
+      ]
+    },
+    "c6bf62ce-700b-4db5-ac66-eca97039c1f1": {
+      "name": "Francisco José Ricardo Millán Mon",
+      "candidacy_ids": [
+        "es:candidacy:bdb8840d-6f39-4431-9e99-3c00ead3dc57"
+      ]
+    },
+    "e5962c53-beee-4065-aaf9-027da62f2cb0": {
+      "name": "Pilar del Castillo Vera",
+      "candidacy_ids": [
+        "es:candidacy:40431628-715e-4386-9118-c8679f91b5b3"
+      ]
+    },
+    "4e1baea9-e780-4684-a708-5bdcbcc9d364": {
+      "name": "Leire Pajín Iraola",
+      "candidacy_ids": [
+        "es:candidacy:0c2b4d8e-73c9-4838-9610-15bd9909efb1"
+      ]
+    },
+    "c660fd4e-ef87-4c98-bb8e-a222606d6e60": {
+      "name": "Adrián Vázquez Lázara",
+      "candidacy_ids": [
+        "es:candidacy:5a0c9b2a-8399-4278-b330-76ab2aea9088"
+      ]
+    },
+    "0043e77c-55c0-4db8-9bdc-0336a4564ab4": {
+      "name": "César Luena López",
+      "candidacy_ids": [
+        "es:candidacy:dcdccb02-5b68-4695-b369-e9cae5610f10"
+      ]
+    },
+    "6ec820bb-8070-4085-ab52-3be13e3134b2": {
+      "name": "Irene Montero Gil",
+      "candidacy_ids": [
+        "es:candidacy:39969490-07bc-40d9-a946-ea4e9c5f3eb6"
+      ]
+    },
+    "a867f185-0a1b-4c3b-9eaf-61ec9217bd04": {
+      "name": "Juan Carlos Girauta Vidal",
+      "candidacy_ids": [
+        "es:candidacy:0aed11ea-4828-4c6d-8440-b16d373c3991"
+      ]
+    },
+    "fab9d29d-c9a8-4c5c-ade1-a532599463d3": {
+      "name": "Gabriel Mato Adrover",
+      "candidacy_ids": [
+        "es:candidacy:9520283d-0d8f-4074-a9d8-cf2c3a61749f"
+      ]
+    },
+    "30ae3bef-352c-44ba-a65b-2344fb507aef": {
+      "name": "Idoia Mendía Cueva",
+      "candidacy_ids": [
+        "es:candidacy:8336da61-6bd1-46cc-8756-6dabd9e61b14"
+      ]
+    },
+    "a4977e39-9440-4302-a4fd-702f997f5f6e": {
+      "name": "Raúl de la Hoz Quintano",
+      "candidacy_ids": [
+        "es:candidacy:f6069015-8ad2-4287-a693-bd7ac0fb286d"
+      ]
+    },
+    "269755f9-a600-4685-8e6a-fc908a39345a": {
+      "name": "Nicolás González Casares",
+      "candidacy_ids": [
+        "es:candidacy:b724e0b7-cfbe-474a-9780-a798c53550dd"
+      ]
+    },
+    "9ac22ece-cb07-4caa-974e-5d95d1865ef3": {
+      "name": "María Esther Herranz García",
+      "candidacy_ids": [
+        "es:candidacy:511c6960-1ab1-4b94-9acb-42552aacf14e"
+      ]
+    },
+    "a4997dd1-0f8f-4eed-9f83-9e4c5a70cd40": {
+      "name": "Antoni (Toni) Comín i Oliveres",
+      "candidacy_ids": [
+        "es:candidacy:8b3a4e17-04f2-4660-80bc-db6550fc6223"
+      ]
+    },
+    "87ff925a-7e41-487b-a771-2f33a494ba54": {
+      "name": "Cristina Maestre Martín de Almagro",
+      "candidacy_ids": [
+        "es:candidacy:0d8d75cd-cb6a-4adb-8d10-82981c96c064"
+      ]
+    },
+    "1a6559db-752e-416f-affe-da868553ce5c": {
+      "name": "Pernando Barrena Arza",
+      "candidacy_ids": [
+        "es:candidacy:61051c21-ab63-47b4-96b8-46edacadc86d"
+      ]
+    },
+    "0298d50f-8866-4eb9-9245-6c40a4f308fd": {
+      "name": "Juan Ignacio Zoido Álvarez",
+      "candidacy_ids": [
+        "es:candidacy:ba06ffe3-0b8d-486b-bcb8-e51e462e2301"
+      ]
+    },
+    "365ae0df-8eac-4392-adfc-a399b6123465": {
+      "name": "Mireia Borrás Pabón",
+      "candidacy_ids": [
+        "es:candidacy:6e3eafd8-4c52-4985-8e34-cbd0f5f8dad4"
+      ]
+    },
+    "9f6ad4e8-094c-4598-b833-b67cb51fd06c": {
+      "name": "Jaume Asens Llodrà",
+      "candidacy_ids": [
+        "es:candidacy:9ea621e6-2b36-49c7-9dd2-531a43e3938d"
+      ]
+    },
+    "fd19f989-82de-43a0-9c36-dbea6b700198": {
+      "name": "Juan Fernando López Aguilar",
+      "candidacy_ids": [
+        "es:candidacy:a31674b8-9388-4b83-9781-c5c587a7230d"
+      ]
+    },
+    "b73bbe97-6897-4ce2-bae4-2929ff3ee79f": {
+      "name": "Diego Solier Fernández",
+      "candidacy_ids": [
+        "es:candidacy:31a483b1-f27f-4d1b-9ed6-feee8803f511"
+      ]
+    },
+    "c7174991-87bb-4b72-9a6d-7bf78a2389ac": {
+      "name": "Susana Solís Pérez",
+      "candidacy_ids": [
+        "es:candidacy:7f1e4350-57b9-4169-9878-016db6971a9a"
+      ]
+    },
+    "e0513a42-197c-43b9-b278-2c1e6cf8efd0": {
+      "name": "Sandra Gómez López",
+      "candidacy_ids": [
+        "es:candidacy:1529a48b-dc64-4a5a-9324-7ff21176c2bd"
+      ]
+    },
+    "e50ba4c6-b6b7-4a4d-bb05-e3252a4ac7bb": {
+      "name": "Pablo Arias Echeverría",
+      "candidacy_ids": [
+        "es:candidacy:6ad15fd1-802d-4a1b-a940-bd46b8979edb"
+      ]
+    },
+    "caa9cf50-649f-4fb5-b5f2-531f6da784be": {
+      "name": "Antonio Javier López-Istúriz White",
+      "candidacy_ids": [
+        "es:candidacy:cef5cbd8-75f5-4a01-bf9e-063fd9d7c418"
+      ]
+    },
+    "b9b1057f-d622-4b96-94f7-f636a1f625d8": {
+      "name": "Ignacio Sánchez Amor",
+      "candidacy_ids": [
+        "es:candidacy:fb7dc0ae-86e9-4929-a25c-f341ddce85ae"
+      ]
+    },
+    "3148799e-52e9-4413-86b9-53cdfcfefc42": {
+      "name": "Margarita de la Pisa Carrión",
+      "candidacy_ids": [
+        "es:candidacy:04f85985-6347-4a9f-b840-b70e35fac973"
+      ]
+    },
+    "0374af9e-807c-4373-8121-587b766d16a0": {
+      "name": "Isabel Benjumea Benjumea",
+      "candidacy_ids": [
+        "es:candidacy:3f26d7b1-9037-42a3-a398-cedd1b603fe4"
+      ]
+    },
+    "1097bd64-ac7a-415d-add4-daf384a0695d": {
+      "name": "Laura Ballarín Cereza",
+      "candidacy_ids": [
+        "es:candidacy:921e248d-0d42-4aaa-80fd-60d94a8e6497"
+      ]
+    },
+    "e2d8de40-893e-4104-856d-ff945dc1da23": {
+      "name": "Francisco de Borja Giménez Larraz",
+      "candidacy_ids": [
+        "es:candidacy:e000a55f-365b-4930-a336-f684f6a7cfd3"
+      ]
+    },
+    "d6639e24-75ca-4333-8512-dce59412f5a6": {
+      "name": "Marcos Ros Sempere",
+      "candidacy_ids": [
+        "es:candidacy:bde29bf3-f940-473e-813f-69ac886ffe9a"
+      ]
+    },
+    "7beddfca-18d6-4778-b804-acc412a49133": {
+      "name": "María Elena Nevado del Campo",
+      "candidacy_ids": [
+        "es:candidacy:71559a66-ce88-4fb2-891c-0527de01e7c7"
+      ]
+    },
+    "507849f7-6408-411c-a85b-42c170eae47f": {
+      "name": "Rosa María Serrano Sierra",
+      "candidacy_ids": [
+        "es:candidacy:132fe00b-fe69-4d70-b24b-618832a1379c"
+      ]
+    },
+    "76798076-74b1-4f5f-9084-5378c854972a": {
+      "name": "Isabel Serra Sánchez",
+      "candidacy_ids": [
+        "es:candidacy:4fe826f1-c22d-477f-b36b-2a7244fb9898"
+      ]
+    },
+    "0e35c753-7365-4e38-af36-b848500f98b4": {
+      "name": "Ana Miranda Paz",
+      "candidacy_ids": [
+        "es:candidacy:e2acf4fe-5d36-41e8-90ca-44852303e088"
+      ]
+    },
+    "9ebecf2d-e7e2-4db5-acbb-79d233032f29": {
+      "name": "Nicolás Pascual de la Parte",
+      "candidacy_ids": [
+        "es:candidacy:02706942-0bc6-483b-82e8-9f9ad1fa47ce"
+      ]
+    },
+    "74bd72c5-1ba2-47da-be26-41893170616a": {
+      "name": "Oihane Agirregoitia Martinez",
+      "candidacy_ids": [
+        "es:candidacy:53e7fc4d-9cf2-4c61-9d75-a39a745ed654"
+      ]
+    },
+    "f1fe246d-910f-4e6b-8451-67ee5429315d": {
+      "name": "Jorge Martín Frías",
+      "candidacy_ids": [
+        "es:candidacy:679e6847-ac2e-4642-b513-ba7637d7a765"
+      ]
+    },
+    "ae3437d3-e076-4eb0-9ae8-15b4d511787c": {
+      "name": "Elena Sancho Murillo",
+      "candidacy_ids": [
+        "es:candidacy:0cb2b50c-c117-4f1b-b097-9cf4dd4ef621"
+      ]
+    },
+    "337498f0-4522-467c-a696-4f56021b2177": {
+      "name": "Vicent Marzà Ibáñez",
+      "candidacy_ids": [
+        "es:candidacy:2f31ddbf-035e-433b-874f-1e2a0ca0bd1a"
+      ]
+    },
+    "39df49d4-54e5-4624-8832-2768b81b864c": {
+      "name": "Maravillas Inmaculada Abadía Jover",
+      "candidacy_ids": [
+        "es:candidacy:6955bd2d-b3f7-4fa5-9ba3-800d230638bc"
+      ]
+    },
+    "bc61eb36-09cb-4b8c-a272-729969de1b2a": {
+      "name": "Nora Junco García",
+      "candidacy_ids": [
+        "es:candidacy:a86f61d9-295f-4997-ae0c-3503947c9586"
+      ]
+    },
+    "238e91db-9945-461a-8989-381baad514b1": {
+      "name": "José Carmelo Cepeda García de León",
+      "candidacy_ids": [
+        "es:candidacy:c4a0851e-439f-40bf-9079-de8493edc701"
+      ]
+    }
+  }
+}
