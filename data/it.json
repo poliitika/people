@@ -7,7 +7,9 @@
     "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
     "https://www.eunews.it/2024/06/13/eurodeputati-italiani-elezioni-europee/",
     "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
-    "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+    "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
@@ -63,8 +65,13 @@
       "family_name": "FIOCCHI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:a891c84b-8e2c-47b2-a78b-11a942bbe2a0"
-      ]
+        "it:candidacy:a891c84b-8e2c-47b2-a78b-11a942bbe2a0",
+        "it:candidacy:d58fd9ba-7813-4b11-86b4-c513fca5547c"
+      ],
+      "link_sources": {
+        "it:candidacy:a891c84b-8e2c-47b2-a78b-11a942bbe2a0": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "it:candidacy:d58fd9ba-7813-4b11-86b4-c513fca5547c": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "4663255d-7ca9-4ea7-8d54-d50bfbe14d5f": {
       "name": "Mariateresa VIVALDINI",
@@ -253,8 +260,13 @@
       "family_name": "MILAZZO",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:a06f740e-a7e7-486a-83e5-081d627016cf"
-      ]
+        "it:candidacy:a06f740e-a7e7-486a-83e5-081d627016cf",
+        "it:candidacy:6b1bc568-6442-4cb3-9575-ad1b695d10b6"
+      ],
+      "link_sources": {
+        "it:candidacy:a06f740e-a7e7-486a-83e5-081d627016cf": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "it:candidacy:6b1bc568-6442-4cb3-9575-ad1b695d10b6": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "417dd4eb-2e8a-42b5-a840-c8e4241902fe": {
       "name": "Ruggero Benedetto Italo RAZZA",
@@ -780,8 +792,13 @@
       "family_name": "CECCARDI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:52f55970-ea33-4852-98fe-31f1778d9605"
-      ]
+        "it:candidacy:52f55970-ea33-4852-98fe-31f1778d9605",
+        "it:candidacy:72c38d1b-d5e1-4957-824d-668ec30f42e0"
+      ],
+      "link_sources": {
+        "it:candidacy:52f55970-ea33-4852-98fe-31f1778d9605": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "it:candidacy:72c38d1b-d5e1-4957-824d-668ec30f42e0": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "d15ccfbc-6693-4f82-97cf-d012d08ee8ed": {
       "name": "Aldo PATRICIELLO",
@@ -790,8 +807,13 @@
       "family_name": "PATRICIELLO",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:74012d81-0c46-4166-ad93-d173a3742d29"
-      ]
+        "it:candidacy:74012d81-0c46-4166-ad93-d173a3742d29",
+        "it:candidacy:9417b35b-4a98-4bd0-8384-752e0a667d7c"
+      ],
+      "link_sources": {
+        "it:candidacy:74012d81-0c46-4166-ad93-d173a3742d29": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "it:candidacy:9417b35b-4a98-4bd0-8384-752e0a667d7c": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "8a098421-984b-492e-b44e-bde31eb0405b": {
       "name": "Raffaele STANCANELLI",

@@ -209,6 +209,16 @@
       ],
       "ballot_name": "IVO VAJGL",
       "source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+    },
+    "973db088-c7b0-4180-870a-e3ec21829e29": {
+      "name": "Milan Brglez",
+      "candidacy_ids": [
+        "si:candidacy:e243634d-cd41-42d4-94f7-ff6858bc2331"
+      ],
+      "given_name": "Milan",
+      "family_name": "Brglez",
+      "ballot_name": "MILAN BRGLEZ",
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json"
     }
   },
   "name_pattern": "{given_name} {family_name}"

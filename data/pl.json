@@ -4,7 +4,9 @@
     "https://eli.gov.pl/api/acts/DU/2019/989/text/O/D20190989.pdf",
     "https://oko.press/na-zywo/na-zywo-relacja/wybory-pe-lista-europoslow-polska",
     "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
-    "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip"
+    "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10"
   ],
   "retrieved_on": "2026-12-30",
   "name_pattern": "{given_name} {family_name}",
@@ -242,12 +244,17 @@
     "32606ef6-04f4-4506-abcf-93f686b5de62": {
       "name": "Krzysztof Andrzej Hetman",
       "candidacy_ids": [
-        "pl:candidacy:84dd7a58-8a00-42dd-9c95-e3e877eda92c"
+        "pl:candidacy:84dd7a58-8a00-42dd-9c95-e3e877eda92c",
+        "pl:candidacy:111ad6f3-7945-42fc-b9c1-b0762b6fae40"
       ],
       "given_name": "Krzysztof Andrzej",
       "family_name": "Hetman",
       "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
-      "ballot_name": "Krzysztof Andrzej HETMAN"
+      "ballot_name": "Krzysztof Andrzej HETMAN",
+      "link_sources": {
+        "pl:candidacy:84dd7a58-8a00-42dd-9c95-e3e877eda92c": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "pl:candidacy:111ad6f3-7945-42fc-b9c1-b0762b6fae40": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "cce66083-8f40-4ac0-996b-84f679cc6669": {
       "name": "Anna Mirosława Bryłka",
@@ -597,12 +604,17 @@
     "e1d1f21c-035d-4e6a-9705-5b761b9238ce": {
       "name": "Bartosz Adam Arłukowicz",
       "candidacy_ids": [
-        "pl:candidacy:240ef0ef-6d02-4b23-8d7b-092d1bffa7f2"
+        "pl:candidacy:240ef0ef-6d02-4b23-8d7b-092d1bffa7f2",
+        "pl:candidacy:1c48d7df-a13d-45a1-97e1-4a134572719e"
       ],
       "given_name": "Bartosz Adam",
       "family_name": "Arłukowicz",
       "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
-      "ballot_name": "Bartosz Adam ARŁUKOWICZ"
+      "ballot_name": "Bartosz Adam ARŁUKOWICZ",
+      "link_sources": {
+        "pl:candidacy:240ef0ef-6d02-4b23-8d7b-092d1bffa7f2": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "pl:candidacy:1c48d7df-a13d-45a1-97e1-4a134572719e": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "a82fafd8-515d-4610-b907-7eb9f99f0e10": {
       "name": "Joachim Stanisław Brudziński",

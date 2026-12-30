@@ -2,21 +2,33 @@
   "country_code": "ro",
   "sources": [
     "https://www.datocms-assets.com/43475/1714404891-specimen_buletin-vot.pdf",
-    "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf"
+    "https://arquivo.pt/wayback/20190710142732id_/http://europarlamentare2019.bec.ro/wp-content/uploads/2019/04/specimen_bv.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
     "52285c1e-bf7e-4698-9741-e3d462ff873f": {
       "name": "Iuliu Winkler",
       "candidacy_ids": [
-        "ro:candidacy:5c768cd6-f13c-48a8-a2d3-344731bb8c0d"
-      ]
+        "ro:candidacy:5c768cd6-f13c-48a8-a2d3-344731bb8c0d",
+        "ro:candidacy:54c2ba1d-a8b2-4ee7-8eed-9400a86ef3e7"
+      ],
+      "link_sources": {
+        "ro:candidacy:5c768cd6-f13c-48a8-a2d3-344731bb8c0d": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:54c2ba1d-a8b2-4ee7-8eed-9400a86ef3e7": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "0548b1ed-2b9c-4191-8074-dc965be5009e": {
       "name": "Loránt-Győrgy Vincze",
       "candidacy_ids": [
-        "ro:candidacy:678ef267-5927-459a-88f1-9643936c792f"
-      ]
+        "ro:candidacy:678ef267-5927-459a-88f1-9643936c792f",
+        "ro:candidacy:3180ffc4-d1d4-4f00-99cf-7d81410fa73f"
+      ],
+      "link_sources": {
+        "ro:candidacy:678ef267-5927-459a-88f1-9643936c792f": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:3180ffc4-d1d4-4f00-99cf-7d81410fa73f": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "3d50caac-140b-46b4-b1db-bbc5a0959b00": {
       "name": "Mihai Tudose",
@@ -27,8 +39,13 @@
     "d7946e4d-04bb-4351-a3d6-8a93469a598b": {
       "name": "Ioan-Rareș Bogdan",
       "candidacy_ids": [
-        "ro:candidacy:e5ebb576-ba77-414c-88b4-1eea3741af88"
-      ]
+        "ro:candidacy:e5ebb576-ba77-414c-88b4-1eea3741af88",
+        "ro:candidacy:ba7dfe35-b57f-4a92-853c-06ed562dd70f"
+      ],
+      "link_sources": {
+        "ro:candidacy:e5ebb576-ba77-414c-88b4-1eea3741af88": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:ba7dfe35-b57f-4a92-853c-06ed562dd70f": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "e95e7077-836a-4007-8bf3-d230b0261497": {
       "name": "Gabriela Firea",
@@ -39,20 +56,35 @@
     "b5ef6f77-7cc1-4e70-a627-0921cbee2b8e": {
       "name": "Dan-Ștefan Motreanu",
       "candidacy_ids": [
-        "ro:candidacy:a55ca3ac-decb-4bce-aed8-82717599b3dd"
-      ]
+        "ro:candidacy:a55ca3ac-decb-4bce-aed8-82717599b3dd",
+        "ro:candidacy:fd52f42b-c04f-4ebd-8379-cc22aa51cf96"
+      ],
+      "link_sources": {
+        "ro:candidacy:a55ca3ac-decb-4bce-aed8-82717599b3dd": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:fd52f42b-c04f-4ebd-8379-cc22aa51cf96": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "b60f0bd3-cf07-4547-b3b5-7841deff4ea8": {
       "name": "Iulian-Claudiu Manda",
       "candidacy_ids": [
-        "ro:candidacy:e3b1e365-25fa-489a-a63e-4fe84db9f5f4"
-      ]
+        "ro:candidacy:e3b1e365-25fa-489a-a63e-4fe84db9f5f4",
+        "ro:candidacy:d351769f-97d3-4b99-affe-dc482add3ff9"
+      ],
+      "link_sources": {
+        "ro:candidacy:e3b1e365-25fa-489a-a63e-4fe84db9f5f4": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:d351769f-97d3-4b99-affe-dc482add3ff9": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "20efe3b2-df67-41b3-9ddf-a2bd128ace2f": {
       "name": "Adina-Ioana Valean",
       "candidacy_ids": [
-        "ro:candidacy:f663c8c4-bff0-415f-b57f-e6dc72a93cfc"
-      ]
+        "ro:candidacy:f663c8c4-bff0-415f-b57f-e6dc72a93cfc",
+        "ro:candidacy:cd1a55c6-5ad6-44db-81bc-ba011473a0eb"
+      ],
+      "link_sources": {
+        "ro:candidacy:f663c8c4-bff0-415f-b57f-e6dc72a93cfc": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:cd1a55c6-5ad6-44db-81bc-ba011473a0eb": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "c3319147-a278-4e64-8b78-6a296e62a11b": {
       "name": "Victor Negrescu",
@@ -69,14 +101,24 @@
     "22c180c8-e877-41f8-bbfe-4049720dc600": {
       "name": "Daniel Buda",
       "candidacy_ids": [
-        "ro:candidacy:b439e7ee-c8f6-40da-8542-54b722681ecd"
-      ]
+        "ro:candidacy:b439e7ee-c8f6-40da-8542-54b722681ecd",
+        "ro:candidacy:62442608-0f8c-45b2-a1d3-82bd800eb94d"
+      ],
+      "link_sources": {
+        "ro:candidacy:b439e7ee-c8f6-40da-8542-54b722681ecd": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:62442608-0f8c-45b2-a1d3-82bd800eb94d": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "cfa3abcc-ff63-4b6c-a8a0-e244890fcc5f": {
       "name": "Maria Grapini",
       "candidacy_ids": [
-        "ro:candidacy:d15f2b38-ccab-46f2-901a-068510650609"
-      ]
+        "ro:candidacy:d15f2b38-ccab-46f2-901a-068510650609",
+        "ro:candidacy:60dac49d-f969-4379-b074-921c0b82fbf3"
+      ],
+      "link_sources": {
+        "ro:candidacy:d15f2b38-ccab-46f2-901a-068510650609": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:60dac49d-f969-4379-b074-921c0b82fbf3": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "9144f9f4-fdc8-41a3-9ba1-f3ac1197a1c9": {
       "name": "Gheorghe-Florin Cârciu",
@@ -87,32 +129,60 @@
     "e01a40a1-0d38-4277-b777-5c826bcc0750": {
       "name": "Siegfried-Vasile Mureșan",
       "candidacy_ids": [
-        "ro:candidacy:541f4afc-d1d9-4e12-abf1-e2ce2e518399"
-      ]
+        "ro:candidacy:541f4afc-d1d9-4e12-abf1-e2ce2e518399",
+        "ro:candidacy:6913b560-712e-4766-ab44-8d83f0d21a40"
+      ],
+      "name_history": {
+        "ro:candidacy:6913b560-712e-4766-ab44-8d83f0d21a40": "Siegfried Vasile Mureșan"
+      },
+      "link_sources": {
+        "ro:candidacy:541f4afc-d1d9-4e12-abf1-e2ce2e518399": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:6913b560-712e-4766-ab44-8d83f0d21a40": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "41a68000-8ae7-4543-adba-34c4d7fd95b8": {
       "name": "Adrian-Dragoș Benea",
       "candidacy_ids": [
-        "ro:candidacy:238659f6-e21a-4524-bbd2-f67b6a249d3b"
-      ]
+        "ro:candidacy:238659f6-e21a-4524-bbd2-f67b6a249d3b",
+        "ro:candidacy:7d882d89-584d-4381-9c86-ba6b0dfe38f4"
+      ],
+      "link_sources": {
+        "ro:candidacy:238659f6-e21a-4524-bbd2-f67b6a249d3b": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:7d882d89-584d-4381-9c86-ba6b0dfe38f4": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "7c4066c2-6d7e-4d35-ad9c-ab71d3f7b70b": {
       "name": "Mircea-Gheorghe Hava",
       "candidacy_ids": [
-        "ro:candidacy:7a4a3667-1830-477e-9c82-22bc2517d762"
-      ]
+        "ro:candidacy:7a4a3667-1830-477e-9c82-22bc2517d762",
+        "ro:candidacy:7754bfe3-4a91-40a1-b124-1af14ffb3ee0"
+      ],
+      "link_sources": {
+        "ro:candidacy:7a4a3667-1830-477e-9c82-22bc2517d762": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:7754bfe3-4a91-40a1-b124-1af14ffb3ee0": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "f6f43240-082a-45b6-8cce-b1ce84ddd1fe": {
       "name": "Dan Nica",
       "candidacy_ids": [
-        "ro:candidacy:dd0f3561-a0e5-4743-a516-4bf979cdfae9"
-      ]
+        "ro:candidacy:dd0f3561-a0e5-4743-a516-4bf979cdfae9",
+        "ro:candidacy:85def2d6-80c6-43a2-8126-f74c60c96f6f"
+      ],
+      "link_sources": {
+        "ro:candidacy:dd0f3561-a0e5-4743-a516-4bf979cdfae9": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:85def2d6-80c6-43a2-8126-f74c60c96f6f": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "176899bb-fc74-434d-a302-6ee529cdbe3e": {
       "name": "Gheorghe Falcă",
       "candidacy_ids": [
-        "ro:candidacy:48a87171-5e3b-4a07-b104-d80d1ba48530"
-      ]
+        "ro:candidacy:48a87171-5e3b-4a07-b104-d80d1ba48530",
+        "ro:candidacy:34cfd633-864a-4bbd-bc74-9663bf46e567"
+      ],
+      "link_sources": {
+        "ro:candidacy:48a87171-5e3b-4a07-b104-d80d1ba48530": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:34cfd633-864a-4bbd-bc74-9663bf46e567": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "ba985510-c946-4256-a5e5-89746a06a9fd": {
       "name": "Ștefan Mușoiu",
@@ -135,8 +205,13 @@
     "2d6256a0-d7dd-44a8-ac8a-ad8e9c2895dc": {
       "name": "Cristian-Vasile Terheș",
       "candidacy_ids": [
-        "ro:candidacy:0837ab03-7b68-404b-a13c-04264d52ce5e"
-      ]
+        "ro:candidacy:0837ab03-7b68-404b-a13c-04264d52ce5e",
+        "ro:candidacy:e8f3793c-e188-43b7-8604-fef534227954"
+      ],
+      "link_sources": {
+        "ro:candidacy:0837ab03-7b68-404b-a13c-04264d52ce5e": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:e8f3793c-e188-43b7-8604-fef534227954": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "7abeabb6-7851-4720-b9d6-b9d3ff71ae99": {
       "name": "Claudiu-Richard Târziu",
@@ -183,8 +258,13 @@
     "ba75db1a-9aeb-48df-b076-5bf64146c739": {
       "name": "Eugen Tomac",
       "candidacy_ids": [
-        "ro:candidacy:59e9971c-a9c7-4217-b4d2-dd86266571ca"
-      ]
+        "ro:candidacy:59e9971c-a9c7-4217-b4d2-dd86266571ca",
+        "ro:candidacy:b4add369-6eb1-4c15-a2ca-dbd2bca4e03a"
+      ],
+      "link_sources": {
+        "ro:candidacy:59e9971c-a9c7-4217-b4d2-dd86266571ca": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:b4add369-6eb1-4c15-a2ca-dbd2bca4e03a": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "a3d3102e-a335-47ca-832c-6b0fad8dcbdc": {
       "name": "Diana Iovanovici-Șoșoacă",
@@ -201,8 +281,13 @@
     "c6425523-d4c1-4ffd-85b7-01965100d332": {
       "name": "Nicolae-Bogdănel Ștefănuță",
       "candidacy_ids": [
-        "ro:candidacy:7659dd6f-a4c9-43a5-9885-29c52520feb0"
-      ]
+        "ro:candidacy:7659dd6f-a4c9-43a5-9885-29c52520feb0",
+        "ro:candidacy:065727bc-1e8e-45ae-a7fe-367d9793b21c"
+      ],
+      "link_sources": {
+        "ro:candidacy:7659dd6f-a4c9-43a5-9885-29c52520feb0": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+        "ro:candidacy:065727bc-1e8e-45ae-a7fe-367d9793b21c": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+      }
     },
     "8edfd5dc-8486-4353-9d80-9c82e8281005": {
       "name": "Rovana Plumb",
