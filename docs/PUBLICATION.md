@@ -49,12 +49,16 @@ The [Lithuanian copyright law](https://www.wipo.int/wipolex/en/legislation/detai
 
 ## European Parliament in 2014
 
-We verified [74 wins outside Estonia](https://github.com/poliitika/elections#european-parliament-in-2014) on 30 December 2026. Of these, 69 link to people. Two Finnish and three Latvian winners retain their ballot names.
+We verified [213 wins outside Estonia](https://github.com/poliitika/elections#european-parliament-in-2014) on 30 December 2026. Of these, 208 link to people. Two Finnish and three Latvian winners retain their ballot names.
 
 * [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2014.md) has 18 links. We checked nominations and preferences against the federal declaration. Four winners also won in 2019. The original electoral registers and the European Parliament directories corroborate continuity.
 * [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2014.md) has 21 links. The register, preference returns and Commission notice agree on every award. Ten winners won again in 2019, including three who also won in 2024. The registers and parliamentary references confirm the matches.
 * [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2014.md) has six links. The final protocol supersedes the election-night counts. RTL Infos independently confirms one returning winner. See the separate reuse notes on the official portal and XML.
+* [Poland](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2014.md) has 51 links. PKW’s district lists and proclamation establish the wins. The full electoral names and Parliament’s directories confirm 20 repeat winners, including five who won in all three elections.
+* [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2014.md) has 21 links. The 16 Ministry of Internal Administration lists agree with the corrected CNE return on every win. Full names and the Parliament’s term directories confirm eight repeat winners in 2019 and one in 2024.
+* [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2014.md) has 13 links. The register, preference returns and seat table identify each win. Later nominations and Parliament’s directories confirm two repeat winners. We preserved the additional name component in one 2014 entry.
 * [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2014.md) has eight links. The official electoral returns and independent election reports confirm four repeat winners. Credit Državna volilna komisija for its data.
+* [Spain](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2014.md) has 54 links. The nominations, corrected returns and declarations establish each award. The electoral registers and Parliament’s directories corroborate 19 repeat winners, including three who next won in 2024.
 
 In [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2014.md#identity-and-reuse), the Ministry of Justice’s nomination and inspection files permit free use. We checked both name fields, official incumbent indicators, earlier personal votes where available and each initial result. Eight wins link to existing IDs. Three pairs of European wins in 2014 and 2019 share new IDs. We excluded unconfirmed parliamentary matches.
 

@@ -11,7 +11,10 @@
     "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv",
     "https://arquivo.pt/wayback/20240617181118id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab0b.csv",
     "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
-    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10"
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+    "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9"
   ],
   "people": {
     "da28c920-34dd-46cf-bbe0-4246de4d86fe": {
@@ -47,11 +50,16 @@
       "name": "Monika Beňová",
       "candidacy_ids": [
         "sk:candidacy:960966ac-9043-4ae7-acfd-12a09a4e49fd",
-        "sk:candidacy:e3cd9794-0219-4428-8dc7-c2c17cbe2f6a"
+        "sk:candidacy:e3cd9794-0219-4428-8dc7-c2c17cbe2f6a",
+        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493"
       ],
       "link_sources": {
         "sk:candidacy:960966ac-9043-4ae7-acfd-12a09a4e49fd": "https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/60_zapisnice_ep/EP24_n000St.pdf",
-        "sk:candidacy:e3cd9794-0219-4428-8dc7-c2c17cbe2f6a": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv"
+        "sk:candidacy:e3cd9794-0219-4428-8dc7-c2c17cbe2f6a": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv",
+        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493": "https://www.europarl.europa.eu/meps/en/directory/8"
+      },
+      "name_history": {
+        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493": "Monika Flašíková Beňová"
       }
     },
     "14012686-7e3a-4027-a2b0-09a6a63e3a2b": {
@@ -159,10 +167,15 @@
     "59c95a6f-23c9-4047-b353-26202cd02aa1": {
       "name": "Ivan Štefanec",
       "candidacy_ids": [
-        "sk:candidacy:dc597838-f764-4803-b216-e0f341294447"
+        "sk:candidacy:dc597838-f764-4803-b216-e0f341294447",
+        "sk:candidacy:f31c5bb0-344c-4859-97a5-cc53832b749d"
       ],
       "given_name": "Ivan",
-      "family_name": "Štefanec"
+      "family_name": "Štefanec",
+      "link_sources": {
+        "sk:candidacy:dc597838-f764-4803-b216-e0f341294447": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "sk:candidacy:f31c5bb0-344c-4859-97a5-cc53832b749d": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "94644d17-d8ae-4018-9489-33b5dbe9dea4": {
       "name": "Lucia Ďuriš Nicholsonová",
@@ -195,6 +208,72 @@
       ],
       "given_name": "Vladimír",
       "family_name": "Bilčík"
+    },
+    "2ab7514a-81ed-4f3e-8f04-dc03b62af5b0": {
+      "name": "Jana Žitňanská",
+      "candidacy_ids": [
+        "sk:candidacy:2e82ab23-74a5-45a5-afda-2ec13ad61e17"
+      ]
+    },
+    "88bef921-fc16-44e5-ab85-c0420ba114cf": {
+      "name": "Anna Záborská",
+      "candidacy_ids": [
+        "sk:candidacy:c69616ae-ed46-4c76-b365-290cbf22e5c0"
+      ]
+    },
+    "50bb9020-ac2b-47fa-a879-c431f2dd47db": {
+      "name": "Miroslav Mikolášik",
+      "candidacy_ids": [
+        "sk:candidacy:8e13ab0c-d277-4ada-a127-f051a79e533f"
+      ]
+    },
+    "6d134ad0-cb3a-4ad4-a0aa-b4a4fc905a9e": {
+      "name": "Maroš Šefčovič",
+      "candidacy_ids": [
+        "sk:candidacy:9b0d893b-f0e4-4adc-a201-369639d452ad"
+      ]
+    },
+    "a9038b75-0e84-4e11-a3a9-431052cfab03": {
+      "name": "Boris Zala",
+      "candidacy_ids": [
+        "sk:candidacy:2e923277-5f11-4e43-a5bb-4badee90bb36"
+      ]
+    },
+    "44d7feec-b826-4ab3-ac50-ea93b1b0a0dc": {
+      "name": "Vladimír Maňka",
+      "candidacy_ids": [
+        "sk:candidacy:947d0aca-6902-41e5-ba92-04934a91a0dc"
+      ]
+    },
+    "00e86cd7-5295-4d9f-b6fa-89a178c49be0": {
+      "name": "József Nagy",
+      "candidacy_ids": [
+        "sk:candidacy:8ceeb9e8-4c14-4136-8bca-3e22bdeec6b4"
+      ]
+    },
+    "41493668-9d0e-4a53-9602-c4fbfd4c5a4c": {
+      "name": "Branislav Škripek",
+      "candidacy_ids": [
+        "sk:candidacy:db13f2b8-d98a-477c-b7df-cb15e4f46632"
+      ]
+    },
+    "e0fbec47-22e5-4b52-b4d3-fdf7fa45075b": {
+      "name": "Richard Sulík",
+      "candidacy_ids": [
+        "sk:candidacy:f7513fb9-6e67-4d9f-ae60-a86a649d5392"
+      ]
+    },
+    "0cf84918-2e59-41c7-a60f-36f5a849e63b": {
+      "name": "Eduard Kukan",
+      "candidacy_ids": [
+        "sk:candidacy:80e183db-811b-4276-b8d5-857183484507"
+      ]
+    },
+    "9fe007cb-8264-469a-b54c-dc64e8e179e4": {
+      "name": "Pál Csáky",
+      "candidacy_ids": [
+        "sk:candidacy:acc0cb75-10c4-4820-8cde-8ff5466104e3"
+      ]
     }
   }
 }

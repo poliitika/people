@@ -5,7 +5,11 @@
     "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf",
     "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
     "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
-    "https://www.rtp.pt/noticias/politica/eleicoes-europeias-quem-sao-os-21-eurodeputados-portugueses-eleitos_n1578316"
+    "https://www.rtp.pt/noticias/politica/eleicoes-europeias-quem-sao-os-21-eurodeputados-portugueses-eleitos_n1578316",
+    "https://www.eleicoes.mai.gov.pt/europeias2014/candidatos.html",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.europarl.europa.eu/meps/en/directory/10"
   ],
   "people": {
     "9f5ef49d-56b2-4585-9938-4a4f92635b46": {
@@ -17,8 +21,13 @@
     "29b50038-b5aa-47ec-8afb-ec6bb9ad05a6": {
       "name": "Francisco José Pereira de Assis Miranda",
       "candidacy_ids": [
-        "pt:candidacy:ac86ca97-3d66-4ffe-93ed-90ce25e711c3"
-      ]
+        "pt:candidacy:ac86ca97-3d66-4ffe-93ed-90ce25e711c3",
+        "pt:candidacy:98f7ddce-fedc-4174-80a7-5d763770a761"
+      ],
+      "link_sources": {
+        "pt:candidacy:ac86ca97-3d66-4ffe-93ed-90ce25e711c3": "https://www.europarl.europa.eu/meps/en/directory/10",
+        "pt:candidacy:98f7ddce-fedc-4174-80a7-5d763770a761": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "d1378c6e-da99-4d4d-962b-bc9add2d36ca": {
       "name": "Ana Catarina Veiga dos Santos Mendonça Mendes",
@@ -160,8 +169,13 @@
     "db3e3b32-a8c8-4601-99e7-53cee544dba5": {
       "name": "Manuel Pedro Cunha da Silva Pereira",
       "candidacy_ids": [
-        "pt:candidacy:55b89987-51f0-411a-8a6a-75c9289a9edd"
-      ]
+        "pt:candidacy:55b89987-51f0-411a-8a6a-75c9289a9edd",
+        "pt:candidacy:7ddf7adc-51c4-479d-9cdf-62bc2ab54f0f"
+      ],
+      "link_sources": {
+        "pt:candidacy:55b89987-51f0-411a-8a6a-75c9289a9edd": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "pt:candidacy:7ddf7adc-51c4-479d-9cdf-62bc2ab54f0f": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "1ed49969-548b-4c22-8dfc-b44490d01f61": {
       "name": "Maria Margarida Ferreira Marques",
@@ -184,8 +198,13 @@
     "e63643a1-31d8-4a83-8643-9f1d26715888": {
       "name": "José Carlos das Dores Zorrinho",
       "candidacy_ids": [
-        "pt:candidacy:c6471413-7ee2-4aed-8a74-cc8cbf8955b3"
-      ]
+        "pt:candidacy:c6471413-7ee2-4aed-8a74-cc8cbf8955b3",
+        "pt:candidacy:234da3f8-c8f4-4666-acdd-1a6109c2807b"
+      ],
+      "link_sources": {
+        "pt:candidacy:c6471413-7ee2-4aed-8a74-cc8cbf8955b3": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "pt:candidacy:234da3f8-c8f4-4666-acdd-1a6109c2807b": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "5d3109d7-d279-4389-b8a9-853079ca6c1d": {
       "name": "Maria Isabel Coelho Santos",
@@ -202,14 +221,24 @@
     "2db1fa2e-23ed-40fd-8223-afdef70d43e1": {
       "name": "Paulo Artur dos Santos Castro de Campos Rangel",
       "candidacy_ids": [
-        "pt:candidacy:16bbc7d3-859d-412a-bfd0-fd68a6696b30"
-      ]
+        "pt:candidacy:16bbc7d3-859d-412a-bfd0-fd68a6696b30",
+        "pt:candidacy:f8c1e4b8-3fcf-41c1-8d5e-781fb773c9df"
+      ],
+      "link_sources": {
+        "pt:candidacy:16bbc7d3-859d-412a-bfd0-fd68a6696b30": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "pt:candidacy:f8c1e4b8-3fcf-41c1-8d5e-781fb773c9df": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "cbf60071-a80e-4e48-9e07-ac83c4a1111b": {
       "name": "José Manuel Ferreira Fernandes",
       "candidacy_ids": [
-        "pt:candidacy:5a91c8cd-ee48-43a2-a17b-d887efef04e0"
-      ]
+        "pt:candidacy:5a91c8cd-ee48-43a2-a17b-d887efef04e0",
+        "pt:candidacy:e73ac913-9455-4cdf-b547-46f2c2d6b377"
+      ],
+      "link_sources": {
+        "pt:candidacy:5a91c8cd-ee48-43a2-a17b-d887efef04e0": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "pt:candidacy:e73ac913-9455-4cdf-b547-46f2c2d6b377": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "a92dab55-7e6a-4fb9-bb6b-e54d52f6d120": {
       "name": "Maria da Graça Martins da Silva Carvalho",
@@ -226,14 +255,24 @@
     "d36e4e58-0ffb-4993-b691-34e75bc2de35": {
       "name": "Cláudia Sofia Gomes Monteiro de Aguiar",
       "candidacy_ids": [
-        "pt:candidacy:ce5345ef-fc7d-4029-b196-8e27eaaf5f6f"
-      ]
+        "pt:candidacy:ce5345ef-fc7d-4029-b196-8e27eaaf5f6f",
+        "pt:candidacy:481afe7d-c9a3-440e-bf12-d52eb69484c4"
+      ],
+      "link_sources": {
+        "pt:candidacy:ce5345ef-fc7d-4029-b196-8e27eaaf5f6f": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "pt:candidacy:481afe7d-c9a3-440e-bf12-d52eb69484c4": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "480c2e85-86bd-4ea7-bb4d-d7f4dc1f8736": {
       "name": "Marisa Isabel dos Santos Matias",
       "candidacy_ids": [
-        "pt:candidacy:fcede976-9524-440a-be35-a845b756d9d9"
-      ]
+        "pt:candidacy:fcede976-9524-440a-be35-a845b756d9d9",
+        "pt:candidacy:bd57ce74-61d1-4eec-b587-a15a280e4db7"
+      ],
+      "link_sources": {
+        "pt:candidacy:fcede976-9524-440a-be35-a845b756d9d9": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "pt:candidacy:bd57ce74-61d1-4eec-b587-a15a280e4db7": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "3db05475-6cae-41f6-903a-596789f94ff0": {
       "name": "José Guilherme Figueiredo Nobre de Gusmão",
@@ -244,19 +283,101 @@
     "72778f8a-79a3-41bf-8e50-46079a440531": {
       "name": "João Nuno Lacerda Teixeira de Melo",
       "candidacy_ids": [
-        "pt:candidacy:2bc25d54-51a4-48f7-914c-fa849597b086"
-      ]
+        "pt:candidacy:2bc25d54-51a4-48f7-914c-fa849597b086",
+        "pt:candidacy:33f3ef9c-2dd2-431f-a57a-a7134145eee7"
+      ],
+      "link_sources": {
+        "pt:candidacy:2bc25d54-51a4-48f7-914c-fa849597b086": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "pt:candidacy:33f3ef9c-2dd2-431f-a57a-a7134145eee7": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "ae1ffa0f-c4af-4cf7-a179-e40a7347ed0b": {
       "name": "João Manuel Peixoto Ferreira",
       "candidacy_ids": [
-        "pt:candidacy:739fa92a-6921-40f3-93ff-6ce32a5d4847"
-      ]
+        "pt:candidacy:739fa92a-6921-40f3-93ff-6ce32a5d4847",
+        "pt:candidacy:21ed1e31-a67f-46f8-9a34-86fb845611d3"
+      ],
+      "link_sources": {
+        "pt:candidacy:739fa92a-6921-40f3-93ff-6ce32a5d4847": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "pt:candidacy:21ed1e31-a67f-46f8-9a34-86fb845611d3": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "5226f45e-389d-4b08-a7ee-9b3b9345563b": {
       "name": "Sandra Maria de Brito Pereira",
       "candidacy_ids": [
         "pt:candidacy:89680a4a-6d1c-4675-bceb-a9298b0eaaed"
+      ]
+    },
+    "4238f2c6-31cc-401a-9e9f-0bdd920e94e6": {
+      "name": "Maria João Fernandes Rodrigues",
+      "candidacy_ids": [
+        "pt:candidacy:5402119f-cd2e-42aa-a14c-751f8a55d691"
+      ]
+    },
+    "790f636c-4e61-4642-8714-9eb1bf850ebb": {
+      "name": "Elisa Maria da Costa Guimarães Ferreira",
+      "candidacy_ids": [
+        "pt:candidacy:1239d8a7-2278-4906-b818-decfc592f0b5"
+      ]
+    },
+    "28f64966-890d-4fde-a4bf-7d2563e388a5": {
+      "name": "Ricardo da Piedade Abreu Serrão Santos",
+      "candidacy_ids": [
+        "pt:candidacy:bba4a562-b893-4dc9-b0d1-91f11be4f2f7"
+      ]
+    },
+    "60cf172d-500f-4ee6-8700-0e1fa85ba511": {
+      "name": "Ana Maria Rosa Martins Gomes",
+      "candidacy_ids": [
+        "pt:candidacy:3354ee5e-0230-406a-aee8-9bfb8639fb8d"
+      ]
+    },
+    "e445993f-93f3-41fb-a176-aa3a249e7e71": {
+      "name": "Liliana Maria Gonçalves Rodrigues de Góis",
+      "candidacy_ids": [
+        "pt:candidacy:796c4e9e-0761-45de-8dcf-4fa4932c6d94"
+      ]
+    },
+    "e9c621e8-eee4-4e9c-82c7-ac0c1120ef95": {
+      "name": "António de Sousa Marinho e Pinto",
+      "candidacy_ids": [
+        "pt:candidacy:31f102ca-8076-4fb1-ae16-9214a2e05066"
+      ]
+    },
+    "80ab5197-08f6-450a-8ac8-a354284fa34f": {
+      "name": "José Inácio da Silva Ramos Antunes de Faria",
+      "candidacy_ids": [
+        "pt:candidacy:1695985e-a1e4-46ea-b461-45c5617cf76b"
+      ]
+    },
+    "92c84aaa-d40b-415a-ba5a-b9f025db8d3d": {
+      "name": "Inês Cristina Quintas Zuber",
+      "candidacy_ids": [
+        "pt:candidacy:28345e5d-414a-4eda-ae95-8f7367bd774a"
+      ]
+    },
+    "494161b3-83a0-485f-9cf5-653561af3165": {
+      "name": "Miguel Lopes Batista Viegas",
+      "candidacy_ids": [
+        "pt:candidacy:629ac757-6ebd-49f0-a5c5-02cb5c92ad15"
+      ]
+    },
+    "9f4b9dfa-2f19-4048-966f-ff87306c2ba9": {
+      "name": "Fernando de Carvalho Ruas",
+      "candidacy_ids": [
+        "pt:candidacy:dc7fc933-5e67-4b71-b545-330c03466fb5"
+      ]
+    },
+    "38eb023c-f811-47d0-8510-8874a58d02ea": {
+      "name": "Sofia Heleno Santos Roque Ribeiro",
+      "candidacy_ids": [
+        "pt:candidacy:f653c157-7c92-467b-b834-8fb65e883934"
+      ]
+    },
+    "d5ce587c-e0ba-4d70-919b-c8627ea8d15c": {
+      "name": "Carlos Miguel Maximiano de Almeida Coelho",
+      "candidacy_ids": [
+        "pt:candidacy:88c5009d-dfbc-454b-8ed7-62668977311d"
       ]
     }
   }

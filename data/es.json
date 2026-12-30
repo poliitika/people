@@ -8,7 +8,11 @@
     "https://www.eltime.es/politica/48908-mato-pp-y-lopez-aguilar-psoe-repiten-como-eurodiputados-canarios.html",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
     "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
-    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10"
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-4577",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.europarl.europa.eu/meps/en/directory/10"
   ],
   "people": {
     "c4ed200d-8cea-4c40-b28e-28daff4c204a": {
@@ -38,11 +42,13 @@
       "name": "Iratxe García Pérez",
       "candidacy_ids": [
         "es:candidacy:91a39d43-c188-4dee-9579-02a4fd2bb130",
-        "es:candidacy:f549c59e-a6e8-4356-84c5-ae05d364c2c9"
+        "es:candidacy:f549c59e-a6e8-4356-84c5-ae05d364c2c9",
+        "es:candidacy:fcd64ea5-9aa5-4f48-81ef-3038e72196e4"
       ],
       "link_sources": {
         "es:candidacy:91a39d43-c188-4dee-9579-02a4fd2bb130": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "es:candidacy:f549c59e-a6e8-4356-84c5-ae05d364c2c9": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "es:candidacy:f549c59e-a6e8-4356-84c5-ae05d364c2c9": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "es:candidacy:fcd64ea5-9aa5-4f48-81ef-3038e72196e4": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "cd91cad9-c906-4e4d-a66c-8435fe35e9ad": {
@@ -55,11 +61,16 @@
       "name": "Javi López Fernández",
       "candidacy_ids": [
         "es:candidacy:cde41584-fc12-48ca-9282-2bcf3e027d39",
-        "es:candidacy:e7daaef7-af6a-43f6-a31f-48ddbedbe254"
+        "es:candidacy:e7daaef7-af6a-43f6-a31f-48ddbedbe254",
+        "es:candidacy:0c985568-f6c6-4efa-876f-e6b6b61477f7"
       ],
       "link_sources": {
         "es:candidacy:cde41584-fc12-48ca-9282-2bcf3e027d39": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "es:candidacy:e7daaef7-af6a-43f6-a31f-48ddbedbe254": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "es:candidacy:e7daaef7-af6a-43f6-a31f-48ddbedbe254": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "es:candidacy:0c985568-f6c6-4efa-876f-e6b6b61477f7": "https://www.europarl.europa.eu/meps/en/directory/8"
+      },
+      "name_history": {
+        "es:candidacy:0c985568-f6c6-4efa-876f-e6b6b61477f7": "Javier López Fernández"
       }
     },
     "eefc0896-c94f-4299-93bd-8f1ae504f596": {
@@ -77,11 +88,13 @@
       "name": "Esteban González Pons",
       "candidacy_ids": [
         "es:candidacy:a5dde890-b035-4f42-978e-4e985b345870",
-        "es:candidacy:e2209add-98d4-470b-9c81-aab36009acea"
+        "es:candidacy:e2209add-98d4-470b-9c81-aab36009acea",
+        "es:candidacy:df37159e-126b-41d4-a76e-22aee2acef4e"
       ],
       "link_sources": {
         "es:candidacy:a5dde890-b035-4f42-978e-4e985b345870": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "es:candidacy:e2209add-98d4-470b-9c81-aab36009acea": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "es:candidacy:e2209add-98d4-470b-9c81-aab36009acea": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "es:candidacy:df37159e-126b-41d4-a76e-22aee2acef4e": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "7c1de5e5-16ce-4cbd-a1fe-bdda40a92fd4": {
@@ -147,11 +160,13 @@
       "name": "María Rosa Estarás Ferragut",
       "candidacy_ids": [
         "es:candidacy:9d1a9dc6-5f04-474c-a31a-65dd30370f12",
-        "es:candidacy:5da42b18-69ef-4179-87bb-dbb41af9b2fc"
+        "es:candidacy:5da42b18-69ef-4179-87bb-dbb41af9b2fc",
+        "es:candidacy:cc793a49-3b6d-474e-b564-985eef029ec3"
       ],
       "link_sources": {
         "es:candidacy:9d1a9dc6-5f04-474c-a31a-65dd30370f12": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "es:candidacy:5da42b18-69ef-4179-87bb-dbb41af9b2fc": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "es:candidacy:5da42b18-69ef-4179-87bb-dbb41af9b2fc": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "es:candidacy:cc793a49-3b6d-474e-b564-985eef029ec3": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "de91338b-f900-4d09-8998-da74fca82720": {
@@ -181,33 +196,42 @@
       "name": "Jonás Fernández Álvarez",
       "candidacy_ids": [
         "es:candidacy:60372115-a973-4f95-99e2-3f43b14f5d49",
-        "es:candidacy:13906cf2-245e-4d0a-bf06-b4e5d25e38b5"
+        "es:candidacy:13906cf2-245e-4d0a-bf06-b4e5d25e38b5",
+        "es:candidacy:8f10b892-47f4-45d6-bf28-fe9c195b36c3"
       ],
       "link_sources": {
         "es:candidacy:60372115-a973-4f95-99e2-3f43b14f5d49": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "es:candidacy:13906cf2-245e-4d0a-bf06-b4e5d25e38b5": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "es:candidacy:13906cf2-245e-4d0a-bf06-b4e5d25e38b5": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "es:candidacy:8f10b892-47f4-45d6-bf28-fe9c195b36c3": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "c6bf62ce-700b-4db5-ac66-eca97039c1f1": {
       "name": "Francisco José Ricardo Millán Mon",
       "candidacy_ids": [
         "es:candidacy:bdb8840d-6f39-4431-9e99-3c00ead3dc57",
-        "es:candidacy:ade1da9f-255b-438d-9e38-1dbe6e68d07c"
+        "es:candidacy:ade1da9f-255b-438d-9e38-1dbe6e68d07c",
+        "es:candidacy:fc6b37a1-d8a7-4091-b25e-b7c264471304"
       ],
       "link_sources": {
         "es:candidacy:bdb8840d-6f39-4431-9e99-3c00ead3dc57": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "es:candidacy:ade1da9f-255b-438d-9e38-1dbe6e68d07c": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "es:candidacy:ade1da9f-255b-438d-9e38-1dbe6e68d07c": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "es:candidacy:fc6b37a1-d8a7-4091-b25e-b7c264471304": "https://www.europarl.europa.eu/meps/en/directory/8"
+      },
+      "name_history": {
+        "es:candidacy:fc6b37a1-d8a7-4091-b25e-b7c264471304": "Francisco José Millán Mon"
       }
     },
     "e5962c53-beee-4065-aaf9-027da62f2cb0": {
       "name": "Pilar del Castillo Vera",
       "candidacy_ids": [
         "es:candidacy:40431628-715e-4386-9118-c8679f91b5b3",
-        "es:candidacy:e86b8ab4-107d-411f-95f3-a6358add9039"
+        "es:candidacy:e86b8ab4-107d-411f-95f3-a6358add9039",
+        "es:candidacy:0c35f227-cabd-4a14-b420-21522b1c658e"
       ],
       "link_sources": {
         "es:candidacy:40431628-715e-4386-9118-c8679f91b5b3": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "es:candidacy:e86b8ab4-107d-411f-95f3-a6358add9039": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "es:candidacy:e86b8ab4-107d-411f-95f3-a6358add9039": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "es:candidacy:0c35f227-cabd-4a14-b420-21522b1c658e": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "4e1baea9-e780-4684-a708-5bdcbcc9d364": {
@@ -242,14 +266,24 @@
     "a867f185-0a1b-4c3b-9eaf-61ec9217bd04": {
       "name": "Juan Carlos Girauta Vidal",
       "candidacy_ids": [
-        "es:candidacy:0aed11ea-4828-4c6d-8440-b16d373c3991"
-      ]
+        "es:candidacy:0aed11ea-4828-4c6d-8440-b16d373c3991",
+        "es:candidacy:12940194-e204-4b78-991d-d96b76040223"
+      ],
+      "link_sources": {
+        "es:candidacy:0aed11ea-4828-4c6d-8440-b16d373c3991": "https://www.europarl.europa.eu/meps/en/directory/10",
+        "es:candidacy:12940194-e204-4b78-991d-d96b76040223": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "fab9d29d-c9a8-4c5c-ade1-a532599463d3": {
       "name": "Gabriel Mato Adrover",
       "candidacy_ids": [
-        "es:candidacy:9520283d-0d8f-4074-a9d8-cf2c3a61749f"
-      ]
+        "es:candidacy:9520283d-0d8f-4074-a9d8-cf2c3a61749f",
+        "es:candidacy:e02b12d6-515f-4bc1-8a65-59f5a93c1062"
+      ],
+      "link_sources": {
+        "es:candidacy:9520283d-0d8f-4074-a9d8-cf2c3a61749f": "https://www.europarl.europa.eu/meps/en/directory/10",
+        "es:candidacy:e02b12d6-515f-4bc1-8a65-59f5a93c1062": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "30ae3bef-352c-44ba-a65b-2344fb507aef": {
       "name": "Idoia Mendía Cueva",
@@ -277,8 +311,13 @@
     "9ac22ece-cb07-4caa-974e-5d95d1865ef3": {
       "name": "María Esther Herranz García",
       "candidacy_ids": [
-        "es:candidacy:511c6960-1ab1-4b94-9acb-42552aacf14e"
-      ]
+        "es:candidacy:511c6960-1ab1-4b94-9acb-42552aacf14e",
+        "es:candidacy:79996414-0d91-43b5-baa1-11930ac96257"
+      ],
+      "link_sources": {
+        "es:candidacy:511c6960-1ab1-4b94-9acb-42552aacf14e": "https://www.europarl.europa.eu/meps/en/directory/10",
+        "es:candidacy:79996414-0d91-43b5-baa1-11930ac96257": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "a4997dd1-0f8f-4eed-9f83-9e4c5a70cd40": {
       "name": "Antoni (Toni) Comín i Oliveres",
@@ -343,11 +382,13 @@
       "name": "Juan Fernando López Aguilar",
       "candidacy_ids": [
         "es:candidacy:a31674b8-9388-4b83-9781-c5c587a7230d",
-        "es:candidacy:21b0f29f-8d32-49b6-9e19-8bc9da14dba0"
+        "es:candidacy:21b0f29f-8d32-49b6-9e19-8bc9da14dba0",
+        "es:candidacy:82b6b44d-cd4e-4987-ba3a-90030604785a"
       ],
       "link_sources": {
         "es:candidacy:a31674b8-9388-4b83-9781-c5c587a7230d": "https://www.eltime.es/politica/48908-mato-pp-y-lopez-aguilar-psoe-repiten-como-eurodiputados-canarios.html",
-        "es:candidacy:21b0f29f-8d32-49b6-9e19-8bc9da14dba0": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+        "es:candidacy:21b0f29f-8d32-49b6-9e19-8bc9da14dba0": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953",
+        "es:candidacy:82b6b44d-cd4e-4987-ba3a-90030604785a": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "b73bbe97-6897-4ce2-bae4-2929ff3ee79f": {
@@ -391,11 +432,16 @@
       "name": "Antonio Javier López-Istúriz White",
       "candidacy_ids": [
         "es:candidacy:cef5cbd8-75f5-4a01-bf9e-063fd9d7c418",
-        "es:candidacy:117bb71c-c103-4482-928e-b3c62693dcb0"
+        "es:candidacy:117bb71c-c103-4482-928e-b3c62693dcb0",
+        "es:candidacy:55b72859-a21a-4667-8544-a5833c35962a"
       ],
       "link_sources": {
         "es:candidacy:cef5cbd8-75f5-4a01-bf9e-063fd9d7c418": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "es:candidacy:117bb71c-c103-4482-928e-b3c62693dcb0": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "es:candidacy:117bb71c-c103-4482-928e-b3c62693dcb0": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "es:candidacy:55b72859-a21a-4667-8544-a5833c35962a": "https://www.europarl.europa.eu/meps/en/directory/8"
+      },
+      "name_history": {
+        "es:candidacy:55b72859-a21a-4667-8544-a5833c35962a": "Antonio López-Istúriz White"
       }
     },
     "b9b1057f-d622-4b96-94f7-f636a1f625d8": {
@@ -532,14 +578,27 @@
     "9d985111-6504-4fd7-978c-93b1a487970e": {
       "name": "Inmaculada Rodríguez-Piñero Fernández",
       "candidacy_ids": [
-        "es:candidacy:c3049fa6-ce4b-4646-81fe-51d1b2ab552f"
-      ]
+        "es:candidacy:c3049fa6-ce4b-4646-81fe-51d1b2ab552f",
+        "es:candidacy:3275ccb4-e88c-40da-9a31-e7aaa5c838f2"
+      ],
+      "link_sources": {
+        "es:candidacy:c3049fa6-ce4b-4646-81fe-51d1b2ab552f": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "es:candidacy:3275ccb4-e88c-40da-9a31-e7aaa5c838f2": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "218bdef4-07ff-44af-ab55-fe22a60867a4": {
       "name": "Mª Teresa Pagazaurtundúa Ruiz",
       "candidacy_ids": [
-        "es:candidacy:3d0c0109-0329-48ae-8c14-70ec22a35eb4"
-      ]
+        "es:candidacy:3d0c0109-0329-48ae-8c14-70ec22a35eb4",
+        "es:candidacy:5721d416-4d28-49ba-8eb3-9cb2c7443ccc"
+      ],
+      "link_sources": {
+        "es:candidacy:3d0c0109-0329-48ae-8c14-70ec22a35eb4": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "es:candidacy:5721d416-4d28-49ba-8eb3-9cb2c7443ccc": "https://www.europarl.europa.eu/meps/en/directory/8"
+      },
+      "name_history": {
+        "es:candidacy:5721d416-4d28-49ba-8eb3-9cb2c7443ccc": "María Teresa Pagazaurtundúa Ruiz"
+      }
     },
     "14d21d06-6ecc-4846-b476-03459b81aad3": {
       "name": "Oriol Junqueras i Vies",
@@ -562,8 +621,16 @@
     "53b3e57c-ecbf-43c0-858e-6658b21e8be6": {
       "name": "Eider Gardiazabal Rubial",
       "candidacy_ids": [
-        "es:candidacy:1907a652-cfe9-4890-96b3-be483945e6f4"
-      ]
+        "es:candidacy:1907a652-cfe9-4890-96b3-be483945e6f4",
+        "es:candidacy:e2a1a07d-248e-445f-918d-713696ef59f6"
+      ],
+      "link_sources": {
+        "es:candidacy:1907a652-cfe9-4890-96b3-be483945e6f4": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "es:candidacy:e2a1a07d-248e-445f-918d-713696ef59f6": "https://www.europarl.europa.eu/meps/en/directory/8"
+      },
+      "name_history": {
+        "es:candidacy:e2a1a07d-248e-445f-918d-713696ef59f6": "Eider Gardiazábal Rubial"
+      }
     },
     "14c0ecfa-9bc7-4419-b01a-561a68213003": {
       "name": "Carles Puigdemont Casamajó",
@@ -580,8 +647,13 @@
     "ffb4e50c-37c2-4d2d-8e82-681230ca9739": {
       "name": "Ernest Urtasun Domenech",
       "candidacy_ids": [
-        "es:candidacy:9fb99d29-1c4a-41e0-bd12-c77e6e4fa533"
-      ]
+        "es:candidacy:9fb99d29-1c4a-41e0-bd12-c77e6e4fa533",
+        "es:candidacy:e9560b88-f2ce-4bb1-9c4b-e935688d6d1e"
+      ],
+      "link_sources": {
+        "es:candidacy:9fb99d29-1c4a-41e0-bd12-c77e6e4fa533": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "es:candidacy:e9560b88-f2ce-4bb1-9c4b-e935688d6d1e": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "87712b1f-fe0e-41a8-b085-b4bbd0b473dd": {
       "name": "Mazaly Aguilar",
@@ -592,14 +664,24 @@
     "3c2c253d-78c4-4fb1-8399-f5777c5bde06": {
       "name": "Javier Nart Peñalver",
       "candidacy_ids": [
-        "es:candidacy:7a15ad3b-2543-4086-875a-8569aa01407a"
-      ]
+        "es:candidacy:7a15ad3b-2543-4086-875a-8569aa01407a",
+        "es:candidacy:e373da7f-710e-4abe-a4d8-fee8a6e2ed68"
+      ],
+      "link_sources": {
+        "es:candidacy:7a15ad3b-2543-4086-875a-8569aa01407a": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "es:candidacy:e373da7f-710e-4abe-a4d8-fee8a6e2ed68": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "5615ecc6-5413-41c8-b6da-47c5e7c4be81": {
       "name": "Clara Eugenia Aguilera García",
       "candidacy_ids": [
-        "es:candidacy:8e0b750b-f27e-4701-88e1-8a25e317241b"
-      ]
+        "es:candidacy:8e0b750b-f27e-4701-88e1-8a25e317241b",
+        "es:candidacy:104c2449-7f67-4e81-9100-a46e70ff47f3"
+      ],
+      "link_sources": {
+        "es:candidacy:8e0b750b-f27e-4701-88e1-8a25e317241b": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "es:candidacy:104c2449-7f67-4e81-9100-a46e70ff47f3": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "94b39450-70b3-49ec-8b15-9a5fa3532eac": {
       "name": "José Manuel García-Margallo y Marfil",
@@ -610,8 +692,13 @@
     "db7ad401-9f12-4ec7-8d8e-7a480684703e": {
       "name": "Izaskun Bilbao Barandica",
       "candidacy_ids": [
-        "es:candidacy:00a3e037-41dd-4af8-86e1-d65d81622249"
-      ]
+        "es:candidacy:00a3e037-41dd-4af8-86e1-d65d81622249",
+        "es:candidacy:73317bdf-e1a5-4de3-af5e-3587e8155725"
+      ],
+      "link_sources": {
+        "es:candidacy:00a3e037-41dd-4af8-86e1-d65d81622249": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "es:candidacy:73317bdf-e1a5-4de3-af5e-3587e8155725": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "ec46e3cf-fb23-4a71-9a8a-8224e3725776": {
       "name": "Mónica Silvana González González",
@@ -677,6 +764,216 @@
       "name": "Domènec Miguel Ruiz Devesa",
       "candidacy_ids": [
         "es:candidacy:5f014395-bf0d-44dd-a176-18f1b4858442"
+      ]
+    },
+    "4955177a-99ee-48ca-8b8a-2005357b64d8": {
+      "name": "Miguel Arias Cañete",
+      "candidacy_ids": [
+        "es:candidacy:dbd2c2a9-7d40-4489-b315-29eb8d6ea7d9"
+      ]
+    },
+    "f1ecb908-cefd-4ea1-96e2-7b563c6f815f": {
+      "name": "Elena Valenciano Martínez-Orozco",
+      "candidacy_ids": [
+        "es:candidacy:faab49c6-2442-47e0-9295-ea88200186bf"
+      ]
+    },
+    "0afcf9dc-e7cd-4f57-8b59-2d6e2df7323f": {
+      "name": "Ramón Jáuregui Atondo",
+      "candidacy_ids": [
+        "es:candidacy:f7797536-9994-41b8-9b04-95852ad85732"
+      ]
+    },
+    "e93f53d0-19fe-4ed2-94a3-da7bc923eb98": {
+      "name": "Willy Enrique Meyer Pleite",
+      "candidacy_ids": [
+        "es:candidacy:b9310e4f-2373-486e-a859-3790c9d866c9"
+      ]
+    },
+    "a8b23513-69cc-4174-a5a1-eaf631f3bb7e": {
+      "name": "María Teresa Jiménez Becerril Barrio",
+      "candidacy_ids": [
+        "es:candidacy:f227af0e-2c1a-4f75-86c0-1f78ab90a3f4"
+      ]
+    },
+    "f380e2cc-3103-4f43-bc25-311d11eed72f": {
+      "name": "Pablo Iglesias Turrión",
+      "candidacy_ids": [
+        "es:candidacy:52492037-3607-4788-8cff-59bbd1e9ef4a"
+      ]
+    },
+    "e1f8967b-831b-48c7-9f01-6539393909bf": {
+      "name": "Soledad Cabezón Ruiz",
+      "candidacy_ids": [
+        "es:candidacy:380e3797-ffb3-4151-a966-c1959c4cefdc"
+      ]
+    },
+    "73c8ec8f-ef57-4b13-b288-daaf81501334": {
+      "name": "Luis de Grandes Pascual",
+      "candidacy_ids": [
+        "es:candidacy:a8431a62-9724-4ac6-9042-d9db690602e3"
+      ]
+    },
+    "6cf06f4e-7c52-418c-b622-d6292a66bf40": {
+      "name": "Francisco Sosa Wagner",
+      "candidacy_ids": [
+        "es:candidacy:40be0c1d-b270-46a9-b21c-6a14b06f4bdf"
+      ]
+    },
+    "2293d609-21f4-4e2f-aa7d-5bb095c0af4a": {
+      "name": "Ramón Tremosa i Balcells",
+      "candidacy_ids": [
+        "es:candidacy:a9cd398e-57ef-41cb-85b1-51e666578411"
+      ]
+    },
+    "8c3fd334-cd2d-4f38-a5da-4c312493af6c": {
+      "name": "Paloma López Bermejo",
+      "candidacy_ids": [
+        "es:candidacy:094ea642-6147-43c8-9fd4-ee17d640c3e0"
+      ]
+    },
+    "f5b479cc-cd9b-47db-85ee-43f833f7c9b1": {
+      "name": "Ramón Luis Valcárcel Siso",
+      "candidacy_ids": [
+        "es:candidacy:0c077f6f-e667-429e-b2fe-1d199631d700"
+      ]
+    },
+    "0a6a4216-7554-434c-939a-15223ef03c2a": {
+      "name": "Josep Maria Terricabras i Nogueras",
+      "candidacy_ids": [
+        "es:candidacy:d4f8c63f-c4a0-4ef2-9d52-12f70a8efd9d"
+      ]
+    },
+    "0c9a0333-c71e-49a4-bef7-f93bb9c383c4": {
+      "name": "María Teresa Rodríguez-Rubio Vázquez",
+      "candidacy_ids": [
+        "es:candidacy:58090c34-7e1e-4f0f-950d-5a48dea0d8df"
+      ]
+    },
+    "e8b03f5d-19d6-466d-a40a-8e8d61354c24": {
+      "name": "Pablo Zalba Bidegain",
+      "candidacy_ids": [
+        "es:candidacy:a4edbcec-f7c9-4d4c-8927-0eb295a24c72"
+      ]
+    },
+    "6d95d9eb-e663-428c-92d3-cd0762db0ba0": {
+      "name": "Enrique Guerrero Salom",
+      "candidacy_ids": [
+        "es:candidacy:b4f33fc8-4166-4694-8422-a382fc51fadf"
+      ]
+    },
+    "33c805d0-f13a-402d-84b8-9edeb93819b2": {
+      "name": "Carlos Jiménez Villarejo",
+      "candidacy_ids": [
+        "es:candidacy:fea8f815-90a4-417c-bfb5-595fae825a75"
+      ]
+    },
+    "7632c47f-5ba4-44d3-b052-020f23ff4b20": {
+      "name": "Verónica Lope Fontagne",
+      "candidacy_ids": [
+        "es:candidacy:04660a8f-fbaf-4fa3-b5e4-8da86d8a0f7f"
+      ]
+    },
+    "2b3e92f1-5f79-4c18-8b36-3cce8eb199ae": {
+      "name": "Marina Albiol Guzmán",
+      "candidacy_ids": [
+        "es:candidacy:cea0c8d0-e5de-483c-a29f-08c8f18efd36"
+      ]
+    },
+    "e5b74353-316c-4dd5-9aa1-9b353457a078": {
+      "name": "José Blanco López",
+      "candidacy_ids": [
+        "es:candidacy:c82ad4c8-01ac-41ef-a3e0-7a5f8e384aff"
+      ]
+    },
+    "4563a889-aa8e-4fd0-88f5-541c8dc17b55": {
+      "name": "Santiago Fisas Ayxela",
+      "candidacy_ids": [
+        "es:candidacy:f35e9589-fd94-4223-b7bb-43d6183c4836"
+      ]
+    },
+    "53e737c9-6e93-4038-ac6d-cd64e98cfb2b": {
+      "name": "Fernando Maura Barandiarán",
+      "candidacy_ids": [
+        "es:candidacy:cd823cb3-d7c1-4eb3-bad0-35123f6f6bce"
+      ]
+    },
+    "4f853678-1536-4f9c-8d18-1ae35d7ff5d3": {
+      "name": "Iosu Mirena Juaristi Abaunz",
+      "candidacy_ids": [
+        "es:candidacy:41fcd59f-a2ff-454c-9848-360f33309901"
+      ]
+    },
+    "03bf8e16-0255-4b8b-bc48-b8aff86e38c7": {
+      "name": "Ernest Maragall i Mira",
+      "candidacy_ids": [
+        "es:candidacy:5943ff27-e090-47e2-8e70-afca5924220b"
+      ]
+    },
+    "c563708b-63ff-42e8-b8f4-672584c5173d": {
+      "name": "Maria Lidia Senra Rodríguez",
+      "candidacy_ids": [
+        "es:candidacy:0e0ad6a2-fe95-4bba-8dca-2f97ede0a791"
+      ]
+    },
+    "cdcff21b-4a5d-4449-8d58-d9a1db91fcb6": {
+      "name": "María Dolores Lola Sánchez Caldentey",
+      "candidacy_ids": [
+        "es:candidacy:06f0272b-f256-4058-95a6-c2e1647d7fd0"
+      ]
+    },
+    "0e711612-2092-49cc-8685-836f718b4e61": {
+      "name": "Jordi Sebastià Talavera",
+      "candidacy_ids": [
+        "es:candidacy:3658e2c0-c2c9-4631-bdb9-50a6008b2569"
+      ]
+    },
+    "b31255a9-833a-436c-85e5-93b28283eadf": {
+      "name": "Sergio Gutiérrez Prieto",
+      "candidacy_ids": [
+        "es:candidacy:07208795-b9da-409b-a936-fe3de92bafcb"
+      ]
+    },
+    "a6a09a30-527e-4d4a-8dbc-ad94e78898e1": {
+      "name": "María del Pilar Ayuso González",
+      "candidacy_ids": [
+        "es:candidacy:7015aef5-4f87-432f-b26e-b62d9c866fc2"
+      ]
+    },
+    "c8c134bb-11fd-487e-9463-ffa98830889c": {
+      "name": "Francesc de P. Gambús i Millet",
+      "candidacy_ids": [
+        "es:candidacy:d8dfcac9-4d2b-40db-89b4-0ab836555080"
+      ]
+    },
+    "f9f6bcb4-4aa2-480e-85d2-7aa43d9afb8e": {
+      "name": "Inés Ayala Sender",
+      "candidacy_ids": [
+        "es:candidacy:1b06de62-766f-4c00-a22d-02f2c2117667"
+      ]
+    },
+    "7bd768e9-267f-4d92-9be1-16365c6a29b2": {
+      "name": "Ángela Rosa Vallina de la Noval",
+      "candidacy_ids": [
+        "es:candidacy:cb52dbaf-fbe8-4f30-b900-9305b8c5c595"
+      ]
+    },
+    "f645bc44-82ef-4323-bf6b-120b598b4437": {
+      "name": "Agustín Díaz de Mera García Consuegra",
+      "candidacy_ids": [
+        "es:candidacy:37d7d10e-73b3-45fe-8422-051fd272578b"
+      ]
+    },
+    "650f436f-7363-44b9-a078-11c7d5bce9a3": {
+      "name": "Beatriz Becerra Basterrechea",
+      "candidacy_ids": [
+        "es:candidacy:9394716b-6ef4-4798-bc26-26a884c9e2fc"
+      ]
+    },
+    "8017498f-97fe-451a-85e5-27719e548738": {
+      "name": "Pablo Echenique Robba",
+      "candidacy_ids": [
+        "es:candidacy:618d3cce-696d-40a1-94c2-11050b5d6986"
       ]
     }
   }
