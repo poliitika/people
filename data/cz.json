@@ -5,7 +5,9 @@
     "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
     "https://www.volby.cz/opendata/ep2024/EP2024reg20240609_xml.zip",
     "https://www.volby.cz/pls/ep2019/vysledky",
-    "https://www.volby.cz/pls/ep2024/vysledky"
+    "https://www.volby.cz/pls/ep2024/vysledky",
+    "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip",
+    "https://www.volby.cz/pls/ep2014/vysledky"
   ],
   "people": {
     "ab1eeae1-fb11-4921-81c3-b42bd9df3b3a": {
@@ -114,22 +116,26 @@
       "name": "Luděk Niedermayer",
       "candidacy_ids": [
         "cz:candidacy:8e524bfd-7928-4bb4-915d-89cfa4d87de0",
-        "cz:candidacy:e988e023-aaea-451c-ab54-23e20566fdc1"
+        "cz:candidacy:e988e023-aaea-451c-ab54-23e20566fdc1",
+        "cz:candidacy:c085dcd1-b73f-44b4-ba5d-87259b4ec609"
       ],
       "link_sources": {
         "cz:candidacy:8e524bfd-7928-4bb4-915d-89cfa4d87de0": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
-        "cz:candidacy:e988e023-aaea-451c-ab54-23e20566fdc1": "https://www.volby.cz/opendata/ep2024/EP2024reg20240609_xml.zip"
+        "cz:candidacy:e988e023-aaea-451c-ab54-23e20566fdc1": "https://www.volby.cz/opendata/ep2024/EP2024reg20240609_xml.zip",
+        "cz:candidacy:c085dcd1-b73f-44b4-ba5d-87259b4ec609": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
       }
     },
     "35c43da0-3f81-4f7f-8efd-634c13cee612": {
       "name": "Tomáš Zdechovský",
       "candidacy_ids": [
         "cz:candidacy:6cd17d10-5fd0-4f76-b933-bbc76b13a019",
-        "cz:candidacy:203d15eb-1fa5-4273-b006-b83bc5e4e8f7"
+        "cz:candidacy:203d15eb-1fa5-4273-b006-b83bc5e4e8f7",
+        "cz:candidacy:9d9aefd8-99d1-42e1-bd7a-b550690d1f8c"
       ],
       "link_sources": {
         "cz:candidacy:6cd17d10-5fd0-4f76-b933-bbc76b13a019": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
-        "cz:candidacy:203d15eb-1fa5-4273-b006-b83bc5e4e8f7": "https://www.volby.cz/opendata/ep2024/EP2024reg20240609_xml.zip"
+        "cz:candidacy:203d15eb-1fa5-4273-b006-b83bc5e4e8f7": "https://www.volby.cz/opendata/ep2024/EP2024reg20240609_xml.zip",
+        "cz:candidacy:9d9aefd8-99d1-42e1-bd7a-b550690d1f8c": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
       }
     },
     "3453f4ff-366a-4b23-b118-e83fd38f5ee2": {
@@ -171,11 +177,13 @@
       "name": "Kateřina Konečná",
       "candidacy_ids": [
         "cz:candidacy:9064a556-b273-4be9-a529-8cfe84dc00bb",
-        "cz:candidacy:748d8310-9938-4ffc-8a2d-d50ab00f8700"
+        "cz:candidacy:748d8310-9938-4ffc-8a2d-d50ab00f8700",
+        "cz:candidacy:b8d2c1ac-7e1a-4e3f-9271-286f736bb95a"
       ],
       "link_sources": {
         "cz:candidacy:9064a556-b273-4be9-a529-8cfe84dc00bb": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
-        "cz:candidacy:748d8310-9938-4ffc-8a2d-d50ab00f8700": "https://www.volby.cz/opendata/ep2024/EP2024reg20240609_xml.zip"
+        "cz:candidacy:748d8310-9938-4ffc-8a2d-d50ab00f8700": "https://www.volby.cz/opendata/ep2024/EP2024reg20240609_xml.zip",
+        "cz:candidacy:b8d2c1ac-7e1a-4e3f-9271-286f736bb95a": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
       }
     },
     "4e897972-cd6f-483c-b6c5-d004ed00fd64": {
@@ -187,20 +195,35 @@
     "10906d1b-1cf0-4c26-86f3-65ea8583df75": {
       "name": "Evžen Tošenovský",
       "candidacy_ids": [
-        "cz:candidacy:4b132aab-1279-4ca6-aa9f-14a0663f86e2"
-      ]
+        "cz:candidacy:4b132aab-1279-4ca6-aa9f-14a0663f86e2",
+        "cz:candidacy:afa85ef5-8907-4712-949d-8915eba8c658"
+      ],
+      "link_sources": {
+        "cz:candidacy:4b132aab-1279-4ca6-aa9f-14a0663f86e2": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
+        "cz:candidacy:afa85ef5-8907-4712-949d-8915eba8c658": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+      }
     },
     "1c412ca0-72af-43ea-91e9-894e911fb7c4": {
       "name": "Jiří Pospíšil",
       "candidacy_ids": [
-        "cz:candidacy:86cc00e1-fc67-4f35-a071-576e63b19763"
-      ]
+        "cz:candidacy:86cc00e1-fc67-4f35-a071-576e63b19763",
+        "cz:candidacy:bd012aa8-6a16-469d-b82e-ed2902188bc1"
+      ],
+      "link_sources": {
+        "cz:candidacy:86cc00e1-fc67-4f35-a071-576e63b19763": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
+        "cz:candidacy:bd012aa8-6a16-469d-b82e-ed2902188bc1": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+      }
     },
     "8715ee99-6674-4171-930a-d3106c82d229": {
       "name": "Stanislav Polčák",
       "candidacy_ids": [
-        "cz:candidacy:db7fd8c9-6740-4d9b-ad74-6e4ac52aaff4"
-      ]
+        "cz:candidacy:db7fd8c9-6740-4d9b-ad74-6e4ac52aaff4",
+        "cz:candidacy:be6e833c-dc5b-45b4-b93d-f44916f9e549"
+      ],
+      "link_sources": {
+        "cz:candidacy:db7fd8c9-6740-4d9b-ad74-6e4ac52aaff4": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
+        "cz:candidacy:be6e833c-dc5b-45b4-b93d-f44916f9e549": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+      }
     },
     "03359608-c93f-4b56-8bb1-ec2d140af99d": {
       "name": "Marcel Kolaja",
@@ -223,14 +246,24 @@
     "65a7ea3a-e381-4850-8155-e18e5f7c4a74": {
       "name": "Dita Charanzová",
       "candidacy_ids": [
-        "cz:candidacy:9e6dda21-7e87-486e-8c47-656273ba294e"
-      ]
+        "cz:candidacy:9e6dda21-7e87-486e-8c47-656273ba294e",
+        "cz:candidacy:924bf3b7-7dc2-40d1-8114-85b4143bbaf5"
+      ],
+      "link_sources": {
+        "cz:candidacy:9e6dda21-7e87-486e-8c47-656273ba294e": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
+        "cz:candidacy:924bf3b7-7dc2-40d1-8114-85b4143bbaf5": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+      }
     },
     "88f0547f-94f0-4207-a5f7-1f1e26898cbb": {
       "name": "Martina Dlabajová",
       "candidacy_ids": [
-        "cz:candidacy:b43e3c25-c074-4caa-bce1-528510ff6f8e"
-      ]
+        "cz:candidacy:b43e3c25-c074-4caa-bce1-528510ff6f8e",
+        "cz:candidacy:22f068cc-a66d-486c-b142-f11632859cc3"
+      ],
+      "link_sources": {
+        "cz:candidacy:b43e3c25-c074-4caa-bce1-528510ff6f8e": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
+        "cz:candidacy:22f068cc-a66d-486c-b142-f11632859cc3": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+      }
     },
     "3427fda7-a37b-4ba2-81ab-686e5c99bf66": {
       "name": "Radka Maxová",
@@ -241,7 +274,89 @@
     "0edba9e4-360b-4b4e-a341-e27a0517fd12": {
       "name": "Michaela Šojdrová",
       "candidacy_ids": [
-        "cz:candidacy:d22dc1eb-3869-4089-8ec0-47d5d4b43154"
+        "cz:candidacy:d22dc1eb-3869-4089-8ec0-47d5d4b43154",
+        "cz:candidacy:2504e226-0287-4e93-9526-6fa30f85fa9b"
+      ],
+      "link_sources": {
+        "cz:candidacy:d22dc1eb-3869-4089-8ec0-47d5d4b43154": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
+        "cz:candidacy:2504e226-0287-4e93-9526-6fa30f85fa9b": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+      }
+    },
+    "ff452ca5-474b-4948-b436-cebc2f28298d": {
+      "name": "Pavel Svoboda",
+      "candidacy_ids": [
+        "cz:candidacy:7aac3d3d-bc6c-412a-955c-c9613c53f725"
+      ]
+    },
+    "a49888a9-8cb0-4837-af0a-2a974bb41f8e": {
+      "name": "Jaromír Štětina",
+      "candidacy_ids": [
+        "cz:candidacy:76d6c54b-fe3d-40b3-a623-46b0c4010ddc"
+      ]
+    },
+    "a44daddc-503c-4e3c-80f4-c79710008e01": {
+      "name": "Jiří Maštálka",
+      "candidacy_ids": [
+        "cz:candidacy:068cf8d3-14df-41f1-ab9f-ccbdb378e1e2"
+      ]
+    },
+    "9df14930-537e-425f-8f68-8e8d284db937": {
+      "name": "Miloslav Ransdorf",
+      "candidacy_ids": [
+        "cz:candidacy:69065b61-44d3-4fc5-bd32-3097e7a95d0b"
+      ]
+    },
+    "d88e1027-06aa-4dc1-a170-39002298ad78": {
+      "name": "Jan Keller",
+      "candidacy_ids": [
+        "cz:candidacy:1588efe7-d731-44df-9721-5cae8492bf75"
+      ]
+    },
+    "3028fca9-4e88-41eb-b8c8-3189982508e9": {
+      "name": "Olga Sehnalová",
+      "candidacy_ids": [
+        "cz:candidacy:a89ca838-3896-47ae-9c48-74b3455a04d8"
+      ]
+    },
+    "61ad337a-2560-45db-95a6-1e62f1ed9e11": {
+      "name": "Pavel Poc",
+      "candidacy_ids": [
+        "cz:candidacy:56e503c8-3527-42c8-a342-2acd88a74848"
+      ]
+    },
+    "f867ec85-12f4-4b64-a062-b64256370bc1": {
+      "name": "Miroslav Poche",
+      "candidacy_ids": [
+        "cz:candidacy:de046246-8bbb-41b9-b38c-804e01b5f5c4"
+      ]
+    },
+    "fe6b296a-2f82-4863-ba28-cfebe6bdafce": {
+      "name": "Pavel Telička",
+      "candidacy_ids": [
+        "cz:candidacy:b9e6353c-a053-42ae-8217-cbc33eef1a97"
+      ]
+    },
+    "0ff8f6fc-af4a-4295-b58d-f85c491c1468": {
+      "name": "Petr Ježek",
+      "candidacy_ids": [
+        "cz:candidacy:fb9183b0-620e-47ca-95dc-d4245f670cf4"
+      ]
+    },
+    "1853b8f1-4cec-482a-a8f3-bc614a51e556": {
+      "name": "Jan Zahradil",
+      "candidacy_ids": [
+        "cz:candidacy:95e52bb7-de8a-4a93-9c70-15f220e2d025",
+        "cz:candidacy:00970e12-1857-448c-bcde-c936138b1500"
+      ],
+      "link_sources": {
+        "cz:candidacy:95e52bb7-de8a-4a93-9c70-15f220e2d025": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
+        "cz:candidacy:00970e12-1857-448c-bcde-c936138b1500": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+      }
+    },
+    "8725a9e8-e8cd-4339-96ce-3ed389c3e885": {
+      "name": "Petr Mach",
+      "candidacy_ids": [
+        "cz:candidacy:63a75c63-fc19-49b9-b866-27ecc4b41d84"
       ]
     }
   }

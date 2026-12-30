@@ -5,7 +5,10 @@
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_der_bundeswahlbehoerde_eu_wahl_2024.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/verlautbarung_der_bundeswahlbehoerde_v2_endfassung.pdf",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
-    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_2014/files/verlautbarung_bwb_kandidaten.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+    "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=8"
   ],
   "people": {
     "a72e21fe-b56c-4606-b29a-8f720daccdcb": {
@@ -80,13 +83,15 @@
       "name": "Evelyn Regner",
       "candidacy_ids": [
         "at:candidacy:3a1e1967-5cf6-4a41-9ec9-97e1489e8903",
-        "at:candidacy:97d6d29e-851c-4930-a1a1-75a5c1602b8d"
+        "at:candidacy:97d6d29e-851c-4930-a1a1-75a5c1602b8d",
+        "at:candidacy:1b8213f0-cd69-45da-8756-fae78a3c2192"
       ],
       "given_name": "Evelyn",
       "family_name": "Regner",
       "link_sources": {
         "at:candidacy:3a1e1967-5cf6-4a41-9ec9-97e1489e8903": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
-        "at:candidacy:97d6d29e-851c-4930-a1a1-75a5c1602b8d": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+        "at:candidacy:97d6d29e-851c-4930-a1a1-75a5c1602b8d": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
+        "at:candidacy:1b8213f0-cd69-45da-8756-fae78a3c2192": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=8"
       }
     },
     "43dec9b5-d182-4cab-8f3e-790ef0aa0136": {
@@ -127,13 +132,15 @@
       "name": "Harald Vilimsky",
       "candidacy_ids": [
         "at:candidacy:1542f62a-9171-43ad-899d-3f57efcf98d7",
-        "at:candidacy:291a2f70-a818-4c3d-ba9e-a9240bcc17b6"
+        "at:candidacy:291a2f70-a818-4c3d-ba9e-a9240bcc17b6",
+        "at:candidacy:d30b3b07-11f1-45b6-b9e8-4b840bc2a099"
       ],
       "given_name": "Harald",
       "family_name": "Vilimsky",
       "link_sources": {
         "at:candidacy:1542f62a-9171-43ad-899d-3f57efcf98d7": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
-        "at:candidacy:291a2f70-a818-4c3d-ba9e-a9240bcc17b6": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+        "at:candidacy:291a2f70-a818-4c3d-ba9e-a9240bcc17b6": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
+        "at:candidacy:d30b3b07-11f1-45b6-b9e8-4b840bc2a099": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=8"
       }
     },
     "08e6d07d-b4fd-4ea3-b0e7-53a3861a97b6": {
@@ -148,13 +155,15 @@
       "name": "Georg Mayer",
       "candidacy_ids": [
         "at:candidacy:692d2f36-39ce-4684-b5d2-b8a68c2083d3",
-        "at:candidacy:85a0b894-28cc-40c1-b525-ed26d700b688"
+        "at:candidacy:85a0b894-28cc-40c1-b525-ed26d700b688",
+        "at:candidacy:8328bb34-d2b3-496a-a9c7-2580817d6315"
       ],
       "given_name": "Georg",
       "family_name": "Mayer",
       "link_sources": {
         "at:candidacy:692d2f36-39ce-4684-b5d2-b8a68c2083d3": "https://www.bmi.gv.at/412/europawahlen/europawahl_2024/files/verlautbarung_europawahl_2024.pdf",
-        "at:candidacy:85a0b894-28cc-40c1-b525-ed26d700b688": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf"
+        "at:candidacy:85a0b894-28cc-40c1-b525-ed26d700b688": "https://www.bmi.gv.at/412/europawahlen/europawahl_2019/files/endgueltiges_ergebnis/verlautbarung_bwb_endgueltiges_ergebnis_ew19.pdf",
+        "at:candidacy:8328bb34-d2b3-496a-a9c7-2580817d6315": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=8"
       }
     },
     "70ae2190-7da2-45a2-9201-820b942b7681": {
@@ -224,10 +233,15 @@
     "933a35c7-5c06-445b-9fbc-fd9ab617f22a": {
       "name": "Othmar Karas",
       "candidacy_ids": [
-        "at:candidacy:32dc516d-3e3f-46f2-a2a2-413cf3ec46b6"
+        "at:candidacy:32dc516d-3e3f-46f2-a2a2-413cf3ec46b6",
+        "at:candidacy:53038e7e-0e89-4e3c-9a59-acfad14629b6"
       ],
       "given_name": "Othmar",
-      "family_name": "Karas"
+      "family_name": "Karas",
+      "link_sources": {
+        "at:candidacy:32dc516d-3e3f-46f2-a2a2-413cf3ec46b6": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "at:candidacy:53038e7e-0e89-4e3c-9a59-acfad14629b6": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=8"
+      }
     },
     "c866c11c-e764-4ea3-9099-aa476836e888": {
       "name": "Simone Schmiedtbauer",
@@ -284,6 +298,118 @@
       ],
       "given_name": "Claudia",
       "family_name": "Gamon"
+    },
+    "167d047f-79d9-42e6-9b0b-9353627d4272": {
+      "name": "Elisabeth Köstinger",
+      "candidacy_ids": [
+        "at:candidacy:6232b62f-e15d-4a02-9a2a-513806225b22"
+      ],
+      "given_name": "Elisabeth",
+      "family_name": "Köstinger"
+    },
+    "0bf8fd24-e481-41c1-8f02-f48579d30f79": {
+      "name": "Paul Rübig",
+      "candidacy_ids": [
+        "at:candidacy:8866182b-0933-4464-bc34-828fb8cc1876"
+      ],
+      "given_name": "Paul",
+      "family_name": "Rübig"
+    },
+    "d731d4de-b397-4b72-a6d9-37c73584d72a": {
+      "name": "Claudia Schmidt",
+      "candidacy_ids": [
+        "at:candidacy:d7825501-3a26-4919-a4f5-3c3a1cfa71d4"
+      ],
+      "given_name": "Claudia",
+      "family_name": "Schmidt"
+    },
+    "e84da32e-f5b3-4ef5-831a-2cb5f23557cd": {
+      "name": "Heinz Kurt Becker",
+      "candidacy_ids": [
+        "at:candidacy:7d495b30-87ce-40fc-be44-666a72d811aa"
+      ],
+      "given_name": "Heinz Kurt",
+      "family_name": "Becker"
+    },
+    "acb8456c-23ef-4153-a0d3-45c9afffef3c": {
+      "name": "Eugen Freund",
+      "candidacy_ids": [
+        "at:candidacy:d6faedb9-6a47-4f4f-81ed-1c3247de702d"
+      ],
+      "given_name": "Eugen",
+      "family_name": "Freund"
+    },
+    "754cb224-ff41-448c-b214-d6ca39daaebf": {
+      "name": "Jörg Leichtfried",
+      "candidacy_ids": [
+        "at:candidacy:7116da87-6aa7-4d2f-a8e4-46979c7c8924"
+      ],
+      "given_name": "Jörg",
+      "family_name": "Leichtfried"
+    },
+    "2ab7b456-2e0a-4ac1-8691-903228ab90a6": {
+      "name": "Karin Ingeborg Kadenbach",
+      "candidacy_ids": [
+        "at:candidacy:415f350a-84f6-42f4-b1aa-e96c5d9a293b"
+      ],
+      "given_name": "Karin Ingeborg",
+      "family_name": "Kadenbach"
+    },
+    "ff93a254-9bd7-4193-ada1-d207f836f2fd": {
+      "name": "Josef Weidenholzer",
+      "candidacy_ids": [
+        "at:candidacy:acae043f-334b-4d1f-9302-b50874f9f6ed"
+      ],
+      "given_name": "Josef",
+      "family_name": "Weidenholzer"
+    },
+    "c6496819-3a34-4d6f-abe4-dabd761f6cb9": {
+      "name": "Franz Obermayr",
+      "candidacy_ids": [
+        "at:candidacy:77c6df71-2bd8-415b-8a2e-c082afde8659"
+      ],
+      "given_name": "Franz",
+      "family_name": "Obermayr"
+    },
+    "4f962915-b93b-4b7a-a9b7-2d8765a86fc0": {
+      "name": "Barbara Kappel",
+      "candidacy_ids": [
+        "at:candidacy:574895d3-b0e2-494b-b12c-db2fe291380f"
+      ],
+      "given_name": "Barbara",
+      "family_name": "Kappel"
+    },
+    "5c781600-8594-4f63-a8d1-163e1d10faa8": {
+      "name": "Ulrike Lunacek",
+      "candidacy_ids": [
+        "at:candidacy:f75a1eb6-365a-4f46-9a08-620624590bca"
+      ],
+      "given_name": "Ulrike",
+      "family_name": "Lunacek"
+    },
+    "52b48ec9-15a0-45b6-8427-c2cd9131c692": {
+      "name": "Michel Reimon",
+      "candidacy_ids": [
+        "at:candidacy:3d99606c-644f-4aa3-b481-5e8f794535cd"
+      ],
+      "given_name": "Michel",
+      "family_name": "Reimon"
+    },
+    "48acd699-5e07-4cef-a1aa-f32bc719e8d6": {
+      "name": "Monika Vana",
+      "candidacy_ids": [
+        "at:candidacy:26fbf8e1-5596-42ee-bfba-a115ffca721c"
+      ],
+      "given_name": "Monika",
+      "family_name": "Vana"
+    },
+    "ec309a89-4fad-43ed-9f87-2b223fa79458": {
+      "name": "Angelika Mlinar",
+      "candidacy_ids": [
+        "at:candidacy:48028163-d1cd-4f64-b2be-4e5ea47e6e8b"
+      ],
+      "given_name": "Angelika",
+      "family_name": "Mlinar"
     }
   },
   "name_pattern": "{given_name} {family_name}"
