@@ -1,4 +1,4 @@
-# Latvia’s Saeima winners
+# Latvia’s election winners
 
 ## The 1993 election
 
@@ -78,6 +78,12 @@ We matched the [2018 candidate file](https://data.gov.lv/dati/dataset/cb8d1838-4
 The result IDs apply only within their election. Both name fields together with the year were unique among the 1,461 valid entries in 2018 and separately among the 1,829 in 2022. For 25 earlier wins those three fields matched a 2022 winner. Two more shared one name field and the year. We left these 27 results without a person ID pending independent evidence.
 
 We linked one 2026 result to an existing 2022 ID. The [2022 decision, point 1.5.1](https://www.vestnesis.lv/op/2022/202.2) and the [2026 decision, point 2.2.1](https://www.vestnesis.lv/op/2026/201.5) verify the initial wins. Both ballot name fields and the published year agree. [Latvian Public Media on 3 November 2026](https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-jaunas-un-labi-zinamas-sejas-kas-ir-15-saeimas-deputati.a667748/) explicitly confirms election to the preceding Saeima. A similar entry from 2010 lacks that independent confirmation and remains separate.
+
+## European Parliament in 2024
+
+We compared the nine initial European Parliament winners with all 600 Saeima wins. Five names had no recurring name component and birth year together. We checked the [2024 registrations](https://www.vestnesis.lv/laidiens/2024/05/20/nr/96) against the published years for the older and later ballots, including [2011](https://www.vestnesis.lv/ta/id/235387), [2014](https://www.vestnesis.lv/op/2014/180.16) and lists [5](https://www.vestnesis.lv/op/2026/176A.5) and [8](https://www.vestnesis.lv/op/2026/176A.8) in 2026. For two 2022 winners the names and years agreed. The [Saeima on 25 July 2024](https://www.saeima.lv/lv/aktualitates/33747-saeima-apstiprina-deputata-mandatu-jurgim-klotinam-un-ilzei-stobovai/) explicitly confirms both deputies’ election to the European Parliament. Two other winning names recurred in 2018 or in 2010 and 2011. Those results await independent election evidence.
+
+The two repeat links use the 2022 CVK register and the Saeima comparison. We checked the corresponding 2024 nominations on lists [5](https://www.vestnesis.lv/op/2024/96.5) and [6](https://www.vestnesis.lv/op/2024/96.6). With five new IDs, seven of the nine European results link to the index. Together the two election series cover 318 linked wins by 315 people.
 
 ## Reuse and corrections
 

@@ -36,7 +36,14 @@
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b451a81a-e242-4533-81e1-73cd440548b4/download/candidate-list-results-nr-16.json",
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b49d0819-df72-42c8-ab4c-5d2ff5ffad90/download/candidate-list-results-nr-10.json",
     "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/da0ec54a-1624-4e3f-b941-f0ecb71b5d69/download/candidate-list-results-nr-4.json",
-    "https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-jaunas-un-labi-zinamas-sejas-kas-ir-15-saeimas-deputati.a667748/"
+    "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
+    "https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-jaunas-un-labi-zinamas-sejas-kas-ir-15-saeimas-deputati.a667748/",
+    "https://www.saeima.lv/lv/aktualitates/33747-saeima-apstiprina-deputata-mandatu-jurgim-klotinam-un-ilzei-stobovai/",
+    "https://www.vestnesis.lv/op/2024/96.10",
+    "https://www.vestnesis.lv/op/2024/96.17",
+    "https://www.vestnesis.lv/op/2024/96.3",
+    "https://www.vestnesis.lv/op/2024/96.5",
+    "https://www.vestnesis.lv/op/2024/96.7"
   ],
   "retrieved_on": "2026-12-30",
   "name_pattern": "{given_name} {family_name}",
@@ -489,8 +496,13 @@
       "birth_date": "1984",
       "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
       "candidacy_ids": [
+        "lv:candidacy:96dbbe0b-0c20-48c1-87f5-a8c7b3cd2df0",
         "lv:candidacy:2dc8f619-1cbe-406b-9ffe-4a4d479357b5"
-      ]
+      ],
+      "link_sources": {
+        "lv:candidacy:96dbbe0b-0c20-48c1-87f5-a8c7b3cd2df0": "https://www.saeima.lv/lv/aktualitates/33747-saeima-apstiprina-deputata-mandatu-jurgim-klotinam-un-ilzei-stobovai/",
+        "lv:candidacy:2dc8f619-1cbe-406b-9ffe-4a4d479357b5": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json"
+      }
     },
     "8ee48c96-a252-477e-b876-83030157860c": {
       "name": "Dmitrijs Kovaļenko",
@@ -566,8 +578,13 @@
       "birth_date": "1954",
       "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
       "candidacy_ids": [
+        "lv:candidacy:27c2c202-a9e8-4008-96b9-7c33a1ab5233",
         "lv:candidacy:f2af2f94-1cd6-49a2-a0fa-7d1e4a6d001e"
-      ]
+      ],
+      "link_sources": {
+        "lv:candidacy:27c2c202-a9e8-4008-96b9-7c33a1ab5233": "https://www.saeima.lv/lv/aktualitates/33747-saeima-apstiprina-deputata-mandatu-jurgim-klotinam-un-ilzei-stobovai/",
+        "lv:candidacy:f2af2f94-1cd6-49a2-a0fa-7d1e4a6d001e": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json"
+      }
     },
     "3212bc2d-e184-4dcc-83ca-b64592711271": {
       "name": "Māris Kučinskis",
@@ -3085,6 +3102,51 @@
       "candidacy_ids": [
         "lv:candidacy:9786e032-5d43-4548-bdfb-00ae7c062fae"
       ]
+    },
+    "0896d0a8-2639-48ec-89a6-147c39380d8c": {
+      "name": "Nils Ušakovs",
+      "candidacy_ids": [
+        "lv:candidacy:89148032-a2c3-4c3a-9a58-9a1158f0ece2"
+      ],
+      "given_name": "Nils",
+      "family_name": "Ušakovs",
+      "source": "https://www.vestnesis.lv/op/2024/96.3"
+    },
+    "dfc7b153-b89f-4310-ac5d-67795e08c265": {
+      "name": "Roberts Zīle",
+      "candidacy_ids": [
+        "lv:candidacy:ea9d9626-69f0-4e78-a5cc-01d5693da182"
+      ],
+      "given_name": "Roberts",
+      "family_name": "Zīle",
+      "source": "https://www.vestnesis.lv/op/2024/96.5"
+    },
+    "219155bb-2d07-464f-80fa-ecf940276843": {
+      "name": "Ivars Ijabs",
+      "candidacy_ids": [
+        "lv:candidacy:7af52f58-7c5d-4de3-b3d4-41cd631330cb"
+      ],
+      "given_name": "Ivars",
+      "family_name": "Ijabs",
+      "source": "https://www.vestnesis.lv/op/2024/96.7"
+    },
+    "5908716b-4daf-43e0-8a85-66b4cf86089d": {
+      "name": "Reinis Pozņaks",
+      "candidacy_ids": [
+        "lv:candidacy:1de10c98-dba9-4e56-9ecb-47c95fd81be2"
+      ],
+      "given_name": "Reinis",
+      "family_name": "Pozņaks",
+      "source": "https://www.vestnesis.lv/op/2024/96.10"
+    },
+    "54d43227-fa84-43dc-9067-0255d21a3ac5": {
+      "name": "Sandra Kalniete",
+      "candidacy_ids": [
+        "lv:candidacy:eb02e62b-9a4a-4d9f-ba6a-2be32de73d4d"
+      ],
+      "given_name": "Sandra",
+      "family_name": "Kalniete",
+      "source": "https://www.vestnesis.lv/op/2024/96.17"
     }
   }
 }

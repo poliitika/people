@@ -72,6 +72,8 @@
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34668.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34686.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34898.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34424.csv",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34424.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1605.htm",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1610.htm",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1612.htm",
@@ -2222,6 +2224,16 @@
       "candidacy_ids": [
         "lt:candidacy:ff429b49-6523-4b98-a817-65f5d7354db4"
       ]
+    },
+    "7443ce71-0136-4b0d-9ea7-f1081515dbfd": {
+      "name": "Waldemar Tomaszewski",
+      "candidacy_ids": [
+        "lt:candidacy:da038106-bef4-414d-a4aa-54cc3d7ec758"
+      ],
+      "given_name": "Waldemar",
+      "family_name": "Tomaszewski",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34424.csv",
+      "ballot_name": "Waldemar TOMASZEWSKI"
     }
   }
 }

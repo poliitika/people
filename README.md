@@ -8,24 +8,29 @@ This index connects people to their candidacies in public elections. Include eve
 | --- | ---: | ---: | --- |
 | [Estonia](data/ee.json) | 25,235 | 29,308 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
 | [Finland](data/fi.json) | 485 | 869 | [Eduskunta winners in 1995–2023](docs/ROADMAP.md#linking-finnish-winners) |
-| [Latvia](data/lv.json) | 310 | 311 | [Saeima winners in 2010–2026](docs/LATVIA.md#identity-checks) |
-| [Lithuania](data/lt.json) | 300 | 300 | [Seimas winners in 1996–2024](docs/LITHUANIA.md#checking-the-winning-entries) |
+| [Latvia](data/lv.json) | 315 | 318 | [Saeima winners in 2010–2026](docs/LATVIA.md#identity-checks) and [seven European Parliament wins in 2024](docs/LATVIA.md#european-parliament-in-2024) |
+| [Lithuania](data/lt.json) | 301 | 301 | [Seimas winners in 1996–2024](docs/LITHUANIA.md#checking-the-winning-entries) and [one European Parliament win in 2024](docs/PUBLICATION.md#european-parliament-in-2024) |
 | [Austria](data/at.json) | 20 | 20 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) |
+| [Bulgaria](data/bg.json) | 17 | 17 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/BG-EP-2024.md) |
 | [Croatia](data/hr.json) | 12 | 12 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) |
 | [Czechia](data/cz.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) |
 | [Denmark](data/dk.json) | 15 | 15 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) |
 | [France](data/fr.json) | 81 | 81 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2024.md) |
+| [Greece](data/gr.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/GR-EP-2024.md) |
 | [Hungary](data/hu.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2024.md) |
+| [Luxembourg](data/lu.json) | 6 | 6 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2024.md) |
+| [Netherlands](data/nl.json) | 31 | 31 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2024.md) |
+| [Poland](data/pl.json) | 53 | 53 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2024.md) |
 | [Portugal](data/pt.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) |
 | [Slovakia](data/sk.json) | 15 | 15 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) |
 | [Slovenia](data/si.json) | 9 | 9 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) |
 | [Spain](data/es.json) | 61 | 61 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2024.md) |
 | [Sweden](data/se.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md) |
-| Total | 26,627 | 31,085 | 50 elections |
+| Total | 26,761 | 31,221 | 57 elections |
 
-Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 12,640 initial wins. Of these, **9,028 link to 6,196 people**. The other 3,612 retain their ballot names, including 731 [Finnish wins](docs/ROADMAP.md#linking-finnish-winners), 822 [Lithuanian wins](docs/LITHUANIA.md#checking-the-winning-entries), all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 289 [Latvian wins](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
+Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 12,803 initial wins. Of these, **9,164 link to 6,330 people**. The other 3,639 retain their ballot names, including 27 [European Parliament wins in 2024](docs/PUBLICATION.md#european-parliament-in-2024), 1,770 [Estonian wins](docs/COVERAGE.md) and parliamentary wins in [Finland](docs/ROADMAP.md#linking-finnish-winners) (731), [Latvia](docs/LATVIA.md#identity-checks) (289) and [Lithuania](docs/LITHUANIA.md#checking-the-winning-entries) (822). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/bece15e47d88f875d7c0426989c9ba83bdea4413) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/f3de3f42730f8031306ebebbe22100f6f963ecb5) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
@@ -44,7 +49,7 @@ Found an error? [Open an issue](https://github.com/poliitika/people/issues/new) 
 
 ## Name formats
 
-`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. Austria, Estonia, Finland, France, Latvia and Slovenia use `{given_name} {family_name}` where both parts are available. The Finnish workbooks for 1995 and 1999 and the Lithuanian registers supply full names that we keep intact. The pattern is descriptive and never overrides an individual's `name`. The Estonian public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
+`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. Austria, Estonia, Finland, France, Latvia, the Netherlands, Poland and Slovenia use `{given_name} {family_name}` where both parts are available. The Finnish workbooks for 1995 and 1999 and the Lithuanian Seimas registers supply full names that we keep intact. The pattern is descriptive and never overrides an individual's `name`. The Estonian public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
 
 Name parts are optional and may contain several words. Only populate `middle_name` if the source identifies it separately. Never split a full name on spaces. Other countries may put the family name first, use a single name or omit separators.
 
@@ -93,6 +98,8 @@ We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/ge
 Source: Statistics and Research Åland (ÅSUB). We used the [re-election comparisons](docs/ROADMAP.md#earlier-finnish-links) to connect existing results. ÅSUB publishes its own material under [CC BY 4.0](https://www.asub.ax/sv/om-asub/om-asubax/anvandarvillkor-och-hanvisningar). We also cite the City of Helsinki’s election report for repeat wins.
 
 For the 2024 European Parliament results we used the Austrian Federal Electoral Authority, Croatia’s DIP, Český statistický úřad (ČSÚ), Denmark’s Ministry of the Interior and Health, Portugal’s Comissão Nacional de Eleições, Slovakia’s State Commission and Ministry of the Interior, Slovenia’s Državna volilna komisija and Sweden’s Valmyndigheten. We selected and reformatted election facts. See the [country notes and terms](https://github.com/poliitika/elections#european-parliament-in-2024) and [ČSÚ terms](https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the statistical information covered there).
+
+For the 2024 European Parliament election we also used the Bulgarian Central Election Commission, the Finnish Ministry of Justice, the Greek Ministry of the Interior and Supreme Court, Latvia’s CVK, Lithuania’s VRK, the Luxembourg government, the Dutch Kiesraad and Poland’s Państwowa Komisja Wyborcza. We matched initial winners to original nominations and reformatted the electoral facts. The [country notes](https://github.com/poliitika/elections#european-parliament-in-2024) give sources and terms.
 
 For France we used the Ministère de l’intérieur’s [candidate lists](https://www.data.gouv.fr/datasets/elections-europeennes-du-9-juin-2024-candidatures-enregistrees), updated 28 May 2024, and [results](https://www.data.gouv.fr/datasets/resultats-des-elections-europeennes-du-9-juin-2024), updated 13 June 2024, under [Licence Ouverte 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf). The [Journal officiel archive](https://www.data.gouv.fr/datasets/jorf-les-donnees-de-l-edition-lois-et-decrets-du-journal-officiel) from the Premier ministre and DILA, updated 9 November 2026, provides the [proclamation and corrections](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2024.md#official-notices). Hungary’s [Nemzeti Választási Iroda](https://vtr.valasztas.hu/ep2024/) published the [register and national return](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2024.md). We retained the original electoral facts and checked mandate positions.
 

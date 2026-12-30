@@ -1,0 +1,45 @@
+{
+  "country_code": "lu",
+  "sources": [
+    "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx"
+  ],
+  "retrieved_on": "2026-12-30",
+  "people": {
+    "606350c2-5c02-40fb-9710-c02c83995b66": {
+      "name": "ANGEL Marc",
+      "candidacy_ids": [
+        "lu:candidacy:9cccd850-c529-42ee-8e08-2d5d6defc184"
+      ]
+    },
+    "a1ba4f9f-5926-4703-8766-1d7da1bdbdf5": {
+      "name": "GOERENS Charles",
+      "candidacy_ids": [
+        "lu:candidacy:6109cc97-d3e0-4f12-8af8-a03ed36f0ac3"
+      ]
+    },
+    "8742e1f2-478a-4aaf-b134-a946ef2042a4": {
+      "name": "KARTHEISER Fernand",
+      "candidacy_ids": [
+        "lu:candidacy:79bf401c-3ae6-4a97-b2e0-d250e3853b80"
+      ]
+    },
+    "6f475493-4568-483c-b4f0-34d1a32d50f6": {
+      "name": "HANSEN Christophe",
+      "candidacy_ids": [
+        "lu:candidacy:58bf6650-72c0-414d-8bc5-fe565931f888"
+      ]
+    },
+    "a609d2f7-cbe2-4893-b8bc-a69772d28a22": {
+      "name": "WISELER-LIMA Isabel",
+      "candidacy_ids": [
+        "lu:candidacy:821f3ad5-7d76-48d0-8a42-b87824e3119b"
+      ]
+    },
+    "d51dd958-cb78-4efe-a19b-c128c0e70a6f": {
+      "name": "METZ Tilly",
+      "candidacy_ids": [
+        "lu:candidacy:a422f9e9-acfd-4a2d-a05f-44d60752c6e4"
+      ]
+    }
+  }
+}

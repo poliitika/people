@@ -1,0 +1,321 @@
+{
+  "country_code": "nl",
+  "sources": [
+    "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+    "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024"
+  ],
+  "retrieved_on": "2026-12-30",
+  "name_pattern": "{given_name} {family_name}",
+  "people": {
+    "a699ef8b-46f7-4c5d-93c8-4881b9b81d1d": {
+      "name": "Bas Eickhout",
+      "candidacy_ids": [
+        "nl:candidacy:e9a76e4d-ab45-4599-92ee-5e2ebddd58f0"
+      ],
+      "given_name": "Bas",
+      "family_name": "Eickhout",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Eickhout, B. (Bas)"
+    },
+    "85c80c34-2c41-4e89-84a3-5f3ad1183fe6": {
+      "name": "Marit Maij",
+      "candidacy_ids": [
+        "nl:candidacy:3555fb86-fde0-4096-bc9c-3629774c2ad9"
+      ],
+      "given_name": "Marit",
+      "family_name": "Maij",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Maij, M.E. (Marit)"
+    },
+    "47a340dd-b4c9-43c1-a3df-ec2474481a7c": {
+      "name": "Kim van Sparrentak",
+      "candidacy_ids": [
+        "nl:candidacy:ba64d0f5-3194-4948-841f-71979f7ac379"
+      ],
+      "given_name": "Kim",
+      "family_name": "van Sparrentak",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "van Sparrentak, K. (Kim)"
+    },
+    "461c9ace-5c58-46a8-840d-5309f9636461": {
+      "name": "Mohammed Chahim",
+      "candidacy_ids": [
+        "nl:candidacy:733aa863-db68-4264-ad4f-9b8412891df0"
+      ],
+      "given_name": "Mohammed",
+      "family_name": "Chahim",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Chahim, M. (Mohammed)"
+    },
+    "ac4a85bc-8b83-4215-ab94-1a2f22e4be96": {
+      "name": "Tineke Strik",
+      "candidacy_ids": [
+        "nl:candidacy:cb564abc-6573-4eb4-93f3-59ea42e96fdc"
+      ],
+      "given_name": "Tineke",
+      "family_name": "Strik",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Strik, M.H.A. (Tineke)"
+    },
+    "113c68c1-2ff8-4790-afba-f374b3d3355e": {
+      "name": "Lara Wolters",
+      "candidacy_ids": [
+        "nl:candidacy:4c769923-20ea-4991-8091-336141d31b78"
+      ],
+      "given_name": "Lara",
+      "family_name": "Wolters",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Wolters, L.I. (Lara)"
+    },
+    "0cbd3832-1881-4231-bb60-aca24270a4cd": {
+      "name": "Catarina Cordeiro Vieira",
+      "candidacy_ids": [
+        "nl:candidacy:01f1f12b-72e8-4302-8e9b-1eea51b754c6"
+      ],
+      "given_name": "Catarina",
+      "family_name": "Cordeiro Vieira",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Cordeiro Vieira, C. (Catarina)"
+    },
+    "df85f2a6-7da5-4106-a9dd-b376f921f2b1": {
+      "name": "Hedy d'Ancona",
+      "candidacy_ids": [
+        "nl:candidacy:5a751877-125f-4a30-879f-d0c99bcb099f"
+      ],
+      "given_name": "Hedy",
+      "family_name": "d'Ancona",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "d' Ancona, H. (Hedy)"
+    },
+    "8b1ae61e-a069-44fb-9a1a-faa2ea452e8e": {
+      "name": "Malik Azmani",
+      "candidacy_ids": [
+        "nl:candidacy:d5a47dcb-e567-4ac4-86ce-75a968f8f78b"
+      ],
+      "given_name": "Malik",
+      "family_name": "Azmani",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Azmani, M. (Malik)"
+    },
+    "0390341a-56b8-4f31-a41b-307b7606c0e4": {
+      "name": "Bart Groothuis",
+      "candidacy_ids": [
+        "nl:candidacy:a9323dfa-d0af-4232-88c4-aa1d868440ff"
+      ],
+      "given_name": "Bart",
+      "family_name": "Groothuis",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Groothuis, B. (Bart)"
+    },
+    "12ed8975-eb47-4015-b29b-2b0097fccaa0": {
+      "name": "Jeannette Baljeu",
+      "candidacy_ids": [
+        "nl:candidacy:d3cd30f7-fb42-4987-a262-e09c907bd317"
+      ],
+      "given_name": "Jeannette",
+      "family_name": "Baljeu",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Baljeu, J.N. (Jeannette)"
+    },
+    "be0c91a9-e27c-4736-94e4-69b967b90539": {
+      "name": "Anouk van Brug",
+      "candidacy_ids": [
+        "nl:candidacy:e5af8871-cfb4-4711-beda-072efcccd968"
+      ],
+      "given_name": "Anouk",
+      "family_name": "van Brug",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "van Brug, A. (Anouk)"
+    },
+    "5bbdc659-b8e4-4654-bf4e-5f387e2c4a96": {
+      "name": "Tom Berendsen",
+      "candidacy_ids": [
+        "nl:candidacy:542edf4b-b76f-4094-acc4-24aac26b6db8"
+      ],
+      "given_name": "Tom",
+      "family_name": "Berendsen",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Berendsen, T.B.W. (Tom)"
+    },
+    "4b69e859-aa6b-451b-b98b-865b11591471": {
+      "name": "Ingeborg ter Laak",
+      "candidacy_ids": [
+        "nl:candidacy:68bca2aa-53c4-4fd0-b95c-a7b8e895c223"
+      ],
+      "given_name": "Ingeborg",
+      "family_name": "ter Laak",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "ter Laak, I. (Ingeborg)"
+    },
+    "f0fda155-a577-455c-a99d-32f7339ac27b": {
+      "name": "Jeroen Lenaers",
+      "candidacy_ids": [
+        "nl:candidacy:0666c7d3-f5bb-4030-81ce-2a27dfb1d5c2"
+      ],
+      "given_name": "Jeroen",
+      "family_name": "Lenaers",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Lenaers, J.J.M. (Jeroen)"
+    },
+    "e8144efe-3d90-4acc-80ca-74fe4646b265": {
+      "name": "Gerben-Jan Gerbrandij",
+      "candidacy_ids": [
+        "nl:candidacy:ceb5c53d-b4aa-44c2-8dd1-ab28901f9621"
+      ],
+      "given_name": "Gerben-Jan",
+      "family_name": "Gerbrandij",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Gerbrandij, G.M. (Gerben-Jan)"
+    },
+    "5d085117-d373-4d7e-9e79-b11c90afdd1e": {
+      "name": "Raquel Garcia Hermida-van der Walle",
+      "candidacy_ids": [
+        "nl:candidacy:4937d628-139e-48c5-b010-4a9416dfd0c1"
+      ],
+      "given_name": "Raquel",
+      "family_name": "Garcia Hermida-van der Walle",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Garcia Hermida-van der Walle, R. (Raquel)"
+    },
+    "6bb0ecfe-01f6-48c8-872a-4362b58cb429": {
+      "name": "Brigitte van den Berg",
+      "candidacy_ids": [
+        "nl:candidacy:c934bd29-bff8-45d3-b4c9-fb0ec23356da"
+      ],
+      "given_name": "Brigitte",
+      "family_name": "van den Berg",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "van den Berg, B.G.P. (Brigitte)"
+    },
+    "9ebe6b00-1273-48b0-80db-0ba38099184b": {
+      "name": "Anja Hazekamp",
+      "candidacy_ids": [
+        "nl:candidacy:24b06c2b-626f-4aba-aa37-9d9e9300207d"
+      ],
+      "given_name": "Anja",
+      "family_name": "Hazekamp",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Hazekamp, A.A.H. (Anja)"
+    },
+    "ae38987f-cbe6-4893-a194-abe36fc5e11e": {
+      "name": "Sebastiaan Stöteler",
+      "candidacy_ids": [
+        "nl:candidacy:76dbf294-f588-482a-b31b-6dce6223e7f0"
+      ],
+      "given_name": "Sebastiaan",
+      "family_name": "Stöteler",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Stöteler, T.S.M. (Sebastiaan)"
+    },
+    "8c8e1a1b-a26c-438f-9582-e2e8cb1c498d": {
+      "name": "Geert Wilders",
+      "candidacy_ids": [
+        "nl:candidacy:e12e34d1-8240-44da-9322-a7b229c08bde"
+      ],
+      "given_name": "Geert",
+      "family_name": "Wilders",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Wilders, G. (Geert)"
+    },
+    "7e10ccc3-d242-461d-844f-74e8bf5b8168": {
+      "name": "Marieke Ehlers",
+      "candidacy_ids": [
+        "nl:candidacy:c7150e4d-83db-412c-9c5d-e58a2b1f12ed"
+      ],
+      "given_name": "Marieke",
+      "family_name": "Ehlers",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Ehlers, M. (Marieke)"
+    },
+    "f4478e1e-52d5-442b-b10e-e54dcf2376bf": {
+      "name": "Auke Zijlstra",
+      "candidacy_ids": [
+        "nl:candidacy:13afaf25-3b5a-4a2e-a762-97b7fc80db04"
+      ],
+      "given_name": "Auke",
+      "family_name": "Zijlstra",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Zijlstra, A.J. (Auke)"
+    },
+    "5c3913a7-4ce9-42ad-85b8-06054851ae3e": {
+      "name": "Sebastian Kruis",
+      "candidacy_ids": [
+        "nl:candidacy:db677731-0bb0-4766-baec-f8a64497a83c"
+      ],
+      "given_name": "Sebastian",
+      "family_name": "Kruis",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Kruis, A.S. (Sebastian)"
+    },
+    "80af3d2f-07b2-4111-a344-58d00f00082e": {
+      "name": "Rachel Blom",
+      "candidacy_ids": [
+        "nl:candidacy:65ea98ce-5791-4586-a611-a61693b21a56"
+      ],
+      "given_name": "Rachel",
+      "family_name": "Blom",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Blom, R.M. (Rachel)"
+    },
+    "8652496b-0a05-412b-89f1-adeb6f7a7d41": {
+      "name": "Bert-Jan Ruissen",
+      "candidacy_ids": [
+        "nl:candidacy:ea0bf23c-5701-46f7-8231-506a56a89739"
+      ],
+      "given_name": "Bert-Jan",
+      "family_name": "Ruissen",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Ruissen, H.J.A. (Bert-Jan)"
+    },
+    "d069accb-d00f-4fe5-87df-1d28c40e88cf": {
+      "name": "Sander Smit",
+      "candidacy_ids": [
+        "nl:candidacy:668977ce-bcd8-40f7-8f71-92e622213595"
+      ],
+      "given_name": "Sander",
+      "family_name": "Smit",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Smit, S. (Sander)"
+    },
+    "6f6cc387-da4a-480c-849c-2956b71405e3": {
+      "name": "Jessika van Leeuwen",
+      "candidacy_ids": [
+        "nl:candidacy:82037517-63b3-496a-9a5c-6d670bf22082"
+      ],
+      "given_name": "Jessika",
+      "family_name": "van Leeuwen",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "van Leeuwen, J.J.J. (Jessika)"
+    },
+    "ad6b7f82-9b86-41bf-b1d6-61969cbb958d": {
+      "name": "Reinier van Lanschot",
+      "candidacy_ids": [
+        "nl:candidacy:b4a3e503-a61f-46e0-871d-e311ce9b2c7a"
+      ],
+      "given_name": "Reinier",
+      "family_name": "van Lanschot",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "van Lanschot, R.J.A. (Reinier)"
+    },
+    "ada0648a-9fb4-4092-b4ab-9baf6e803679": {
+      "name": "Anna Strolenberg",
+      "candidacy_ids": [
+        "nl:candidacy:8e0cd2d0-e985-4971-a688-3cee4874e33f"
+      ],
+      "given_name": "Anna",
+      "family_name": "Strolenberg",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Strolenberg, A.B.R. (Anna)"
+    },
+    "357e37ff-4b77-4794-ae25-a94bbcafd3b5": {
+      "name": "Dirk Gotink",
+      "candidacy_ids": [
+        "nl:candidacy:77637300-63de-4a23-a34e-9c2491b94308"
+      ],
+      "given_name": "Dirk",
+      "family_name": "Gotink",
+      "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
+      "ballot_name": "Gotink, H.G.P. (Dirk)"
+    }
+  }
+}

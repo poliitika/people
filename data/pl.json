@@ -1,0 +1,540 @@
+{
+  "country_code": "pl",
+  "sources": [
+    "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip"
+  ],
+  "retrieved_on": "2026-12-30",
+  "name_pattern": "{given_name} {family_name}",
+  "people": {
+    "53ad8b4d-17f4-49c3-9100-af668aaca380": {
+      "name": "Janusz Antoni Lewandowski",
+      "candidacy_ids": [
+        "pl:candidacy:d5affd6c-a6b6-431e-a4be-9720a26570e3"
+      ],
+      "given_name": "Janusz Antoni",
+      "family_name": "Lewandowski",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Janusz Antoni LEWANDOWSKI"
+    },
+    "9ab212f0-550d-4e33-9aa3-98677a788a6c": {
+      "name": "Magdalena Adamowicz",
+      "candidacy_ids": [
+        "pl:candidacy:9c8d1957-4646-4e86-b273-f3795530426e"
+      ],
+      "given_name": "Magdalena",
+      "family_name": "Adamowicz",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Magdalena ADAMOWICZ"
+    },
+    "f85e2f5e-43b6-4963-ba75-611c5c93be16": {
+      "name": "Piotr Józef Müller",
+      "candidacy_ids": [
+        "pl:candidacy:81df613f-8e9d-44b0-acb0-46c5daef6754"
+      ],
+      "given_name": "Piotr Józef",
+      "family_name": "Müller",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Piotr Józef MÜLLER"
+    },
+    "772d6f2b-15a9-42ef-9a30-abf5c2a2652e": {
+      "name": "Krzysztof Brejza",
+      "candidacy_ids": [
+        "pl:candidacy:0282eb0e-6b01-45ae-83a4-3f250b7e9765"
+      ],
+      "given_name": "Krzysztof",
+      "family_name": "Brejza",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Krzysztof BREJZA"
+    },
+    "8a546f5e-ff46-4b2d-a240-8567265261a8": {
+      "name": "Kosma Tadeusz Złotowski",
+      "candidacy_ids": [
+        "pl:candidacy:11400afd-4279-48fa-9e37-7d1bdf7d4190"
+      ],
+      "given_name": "Kosma Tadeusz",
+      "family_name": "Złotowski",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Kosma Tadeusz ZŁOTOWSKI"
+    },
+    "60577118-5cab-408e-9b5b-9b64fb207a10": {
+      "name": "Jacek Protas",
+      "candidacy_ids": [
+        "pl:candidacy:7c2d9505-2f29-4bbf-a677-06654cb148cc"
+      ],
+      "given_name": "Jacek",
+      "family_name": "Protas",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Jacek PROTAS"
+    },
+    "e2809664-0ddb-4d14-a52e-e311006c248c": {
+      "name": "Maciej Roman Wąsik",
+      "candidacy_ids": [
+        "pl:candidacy:c7e47ae3-2eaa-409c-a264-5088da4d77b0"
+      ],
+      "given_name": "Maciej Roman",
+      "family_name": "Wąsik",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Maciej Roman WĄSIK"
+    },
+    "2fd84157-985c-41b1-b2ce-4e01b6c4f11f": {
+      "name": "Michał Andrzej Kobosko",
+      "candidacy_ids": [
+        "pl:candidacy:e2b5b94a-7f2f-4dbb-a50b-da0911348e60"
+      ],
+      "given_name": "Michał Andrzej",
+      "family_name": "Kobosko",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Michał Andrzej KOBOSKO"
+    },
+    "45a47bf2-454b-471a-a047-16f34f37a80f": {
+      "name": "Ewa Zajączkowska-Hernik",
+      "candidacy_ids": [
+        "pl:candidacy:509e66d8-066c-4675-aa02-2e6a9aaeceb4"
+      ],
+      "given_name": "Ewa",
+      "family_name": "Zajączkowska-Hernik",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Ewa ZAJĄCZKOWSKA-HERNIK"
+    },
+    "8b23a399-0e0a-40f7-8f36-b3ffbac6b628": {
+      "name": "Marcin Piotr Kierwiński",
+      "candidacy_ids": [
+        "pl:candidacy:6ef23833-07ad-4597-8de7-949b0260dfea"
+      ],
+      "given_name": "Marcin Piotr",
+      "family_name": "Kierwiński",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Marcin Piotr KIERWIŃSKI"
+    },
+    "5cc3cca4-14f0-41dd-b406-d0557073a664": {
+      "name": "Kamila Gasiuk-Pihowicz",
+      "candidacy_ids": [
+        "pl:candidacy:ce698b7e-5791-497f-8809-88c5f9ff4293"
+      ],
+      "given_name": "Kamila",
+      "family_name": "Gasiuk-Pihowicz",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Kamila GASIUK-PIHOWICZ"
+    },
+    "784814ea-a35c-4e1a-bb9e-a108c2ac99d6": {
+      "name": "Michał Roch Szczerba",
+      "candidacy_ids": [
+        "pl:candidacy:5c0df010-5a5e-4fb4-b245-97280bb9230a"
+      ],
+      "given_name": "Michał Roch",
+      "family_name": "Szczerba",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Michał Roch SZCZERBA"
+    },
+    "b4aa2198-a1a5-4c2d-898e-f361f89703dc": {
+      "name": "Robert Biedroń",
+      "candidacy_ids": [
+        "pl:candidacy:bcc7645e-f6cb-4c4c-aa0a-ebe09039cfb8"
+      ],
+      "given_name": "Robert",
+      "family_name": "Biedroń",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Robert BIEDROŃ"
+    },
+    "809f1705-94f1-4e2d-bbee-a0b17b5fba2e": {
+      "name": "Małgorzata Maria Gosiewska",
+      "candidacy_ids": [
+        "pl:candidacy:ddf899ce-734e-4194-8924-9e142e29f852"
+      ],
+      "given_name": "Małgorzata Maria",
+      "family_name": "Gosiewska",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Małgorzata Maria GOSIEWSKA"
+    },
+    "9bd413d7-25ec-4f3f-9ee6-8f3c4fb49662": {
+      "name": "Tobiasz Adam Bocheński",
+      "candidacy_ids": [
+        "pl:candidacy:50eb3dc4-dec1-46ae-970a-af93aea614fd"
+      ],
+      "given_name": "Tobiasz Adam",
+      "family_name": "Bocheński",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Tobiasz Adam BOCHEŃSKI"
+    },
+    "490c5249-97e7-497c-b8cb-83364b7820d5": {
+      "name": "Andrzej Witold Halicki",
+      "candidacy_ids": [
+        "pl:candidacy:db2ee4eb-445a-403f-943d-d1ab3dbd2eca"
+      ],
+      "given_name": "Andrzej Witold",
+      "family_name": "Halicki",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Andrzej Witold HALICKI"
+    },
+    "9ef0ba8b-2d1a-491d-858f-ce38b22e8923": {
+      "name": "Adam Jerzy Bielan",
+      "candidacy_ids": [
+        "pl:candidacy:51de6cd2-0275-4400-8976-33826d2efbc7"
+      ],
+      "given_name": "Adam Jerzy",
+      "family_name": "Bielan",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Adam Jerzy BIELAN"
+    },
+    "0be28a40-1855-4d74-99c1-360cffe1db98": {
+      "name": "Jacek Dawid Ozdoba",
+      "candidacy_ids": [
+        "pl:candidacy:dbc2a09f-4b44-4c5f-8945-5254a99d5f94"
+      ],
+      "given_name": "Jacek Dawid",
+      "family_name": "Ozdoba",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Jacek Dawid OZDOBA"
+    },
+    "1f0b108f-f54f-429a-a5b9-358a2d460673": {
+      "name": "Dariusz Joński",
+      "candidacy_ids": [
+        "pl:candidacy:8f7e0d57-21ed-45d2-994f-458bb573d737"
+      ],
+      "given_name": "Dariusz",
+      "family_name": "Joński",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Dariusz JOŃSKI"
+    },
+    "dfee5aab-64a5-4482-b168-1cf69e953250": {
+      "name": "Waldemar Grzegorz Buda",
+      "candidacy_ids": [
+        "pl:candidacy:00df7a95-b3ac-492e-89d0-c27c0810e067"
+      ],
+      "given_name": "Waldemar Grzegorz",
+      "family_name": "Buda",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Waldemar Grzegorz BUDA"
+    },
+    "32606ef6-04f4-4506-abcf-93f686b5de62": {
+      "name": "Krzysztof Andrzej Hetman",
+      "candidacy_ids": [
+        "pl:candidacy:84dd7a58-8a00-42dd-9c95-e3e877eda92c"
+      ],
+      "given_name": "Krzysztof Andrzej",
+      "family_name": "Hetman",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Krzysztof Andrzej HETMAN"
+    },
+    "cce66083-8f40-4ac0-996b-84f679cc6669": {
+      "name": "Anna Mirosława Bryłka",
+      "candidacy_ids": [
+        "pl:candidacy:c972664b-81a9-4f42-8168-436b6478f0b8"
+      ],
+      "given_name": "Anna Mirosława",
+      "family_name": "Bryłka",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Anna Mirosława BRYŁKA"
+    },
+    "3d902ced-632b-4429-bfff-48df5ee70dc6": {
+      "name": "Ewa Bożena Kopacz",
+      "candidacy_ids": [
+        "pl:candidacy:e624d981-a8b7-425b-b8b1-7a5f9068db35"
+      ],
+      "given_name": "Ewa Bożena",
+      "family_name": "Kopacz",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Ewa Bożena KOPACZ"
+    },
+    "f056afa1-2dd3-454f-8389-4aa06290e32c": {
+      "name": "Michał Wawrykiewicz",
+      "candidacy_ids": [
+        "pl:candidacy:c24e8f99-6f34-4e39-9af8-dcf520e087c7"
+      ],
+      "given_name": "Michał",
+      "family_name": "Wawrykiewicz",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Michał WAWRYKIEWICZ"
+    },
+    "0ff06d8d-b9c5-48d0-abfe-f382af0e9be1": {
+      "name": "Joanna Izabela Scheuring-Wielgus",
+      "candidacy_ids": [
+        "pl:candidacy:c78e18d7-9930-454d-991f-1610bd9845ec"
+      ],
+      "given_name": "Joanna Izabela",
+      "family_name": "Scheuring-Wielgus",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Joanna Izabela SCHEURING-WIELGUS"
+    },
+    "683bb4c5-0e40-47bc-8c85-967558cad36c": {
+      "name": "Marlena Magdalena Maląg",
+      "candidacy_ids": [
+        "pl:candidacy:2d35506a-4359-4aa8-a0a2-5de479d9b43c"
+      ],
+      "given_name": "Marlena Magdalena",
+      "family_name": "Maląg",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Marlena Magdalena MALĄG"
+    },
+    "ec51a050-ff1e-4adb-bd2a-3dd3a8582015": {
+      "name": "Marta Anna Wcisło",
+      "candidacy_ids": [
+        "pl:candidacy:d3258fdb-84cf-4b91-8c5d-f37d7a30f2e9"
+      ],
+      "given_name": "Marta Anna",
+      "family_name": "Wcisło",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Marta Anna WCISŁO"
+    },
+    "cb09b582-cede-4273-ad90-bdf337d52486": {
+      "name": "Mariusz Kamiński",
+      "candidacy_ids": [
+        "pl:candidacy:30dcb66d-44ea-4889-bde7-3297332ae113"
+      ],
+      "given_name": "Mariusz",
+      "family_name": "Kamiński",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Mariusz KAMIŃSKI"
+    },
+    "13f05e6b-31f2-42c4-9ec4-eea913aa50ba": {
+      "name": "Tomasz Wojciech Buczek",
+      "candidacy_ids": [
+        "pl:candidacy:3c646b37-9c23-45b8-95d3-bdd981f3de6f"
+      ],
+      "given_name": "Tomasz Wojciech",
+      "family_name": "Buczek",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Tomasz Wojciech BUCZEK"
+    },
+    "24615cd3-82b9-4389-8adf-ddd5e48dab53": {
+      "name": "Elżbieta Katarzyna Łukacijewska",
+      "candidacy_ids": [
+        "pl:candidacy:0909c186-bffa-45e3-ba56-ec898631ca54"
+      ],
+      "given_name": "Elżbieta Katarzyna",
+      "family_name": "Łukacijewska",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Elżbieta Katarzyna ŁUKACIJEWSKA"
+    },
+    "e4b3f36a-5599-4a49-a87f-480286327538": {
+      "name": "Daniel Obajtek",
+      "candidacy_ids": [
+        "pl:candidacy:ab3bc169-424e-4448-b5c2-764c6b0bfa55"
+      ],
+      "given_name": "Daniel",
+      "family_name": "Obajtek",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Daniel OBAJTEK"
+    },
+    "56dc9e29-0c86-4ad4-9f5e-059c8ca5e485": {
+      "name": "Bogdan Józef Rzońca",
+      "candidacy_ids": [
+        "pl:candidacy:87e06c75-5142-431f-adac-73bc4b7f855c"
+      ],
+      "given_name": "Bogdan Józef",
+      "family_name": "Rzońca",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Bogdan Józef RZOŃCA"
+    },
+    "44fe45ce-9f9a-4a8c-b8f8-43ed248d2129": {
+      "name": "Adam Sebastian Jarubas",
+      "candidacy_ids": [
+        "pl:candidacy:9ebe4049-d6f2-46d1-8eed-444579b52586"
+      ],
+      "given_name": "Adam Sebastian",
+      "family_name": "Jarubas",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Adam Sebastian JARUBAS"
+    },
+    "483717da-21a8-4a53-b91a-1cc6845a6553": {
+      "name": "Grzegorz Michał Braun",
+      "candidacy_ids": [
+        "pl:candidacy:f7f33521-5788-48cc-a651-147f97c7c3a5"
+      ],
+      "given_name": "Grzegorz Michał",
+      "family_name": "Braun",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Grzegorz Michał BRAUN"
+    },
+    "6d521776-14d9-43e8-951b-f2e2c72f8292": {
+      "name": "Bartłomiej Henryk Sienkiewicz",
+      "candidacy_ids": [
+        "pl:candidacy:cbe640ed-3044-48cd-bebc-65bed5f6f39c"
+      ],
+      "given_name": "Bartłomiej Henryk",
+      "family_name": "Sienkiewicz",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Bartłomiej Henryk SIENKIEWICZ"
+    },
+    "9f2ad3b0-cf75-4a7a-9c9e-c289fbfcf47a": {
+      "name": "Jagna Kinga Marczułajtis-Walczak",
+      "candidacy_ids": [
+        "pl:candidacy:cdd28920-ecf6-4e71-a100-44114852bfb3"
+      ],
+      "given_name": "Jagna Kinga",
+      "family_name": "Marczułajtis-Walczak",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Jagna Kinga MARCZUŁAJTIS-WALCZAK"
+    },
+    "dfe87526-d611-4138-a1f6-66bff3b3bd16": {
+      "name": "Beata Maria Szydło",
+      "candidacy_ids": [
+        "pl:candidacy:fe0eac64-df8b-4529-a296-3c82cb4a758b"
+      ],
+      "given_name": "Beata Maria",
+      "family_name": "Szydło",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Beata Maria SZYDŁO"
+    },
+    "bf90e4dc-ec0d-4710-a381-5236fe15dfd0": {
+      "name": "Arkadiusz Mularczyk",
+      "candidacy_ids": [
+        "pl:candidacy:9a6faa4b-399d-43da-bc83-fac82f4c7af5"
+      ],
+      "given_name": "Arkadiusz",
+      "family_name": "Mularczyk",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Arkadiusz MULARCZYK"
+    },
+    "a3346fc3-2aae-471d-bb05-d6dd671536ef": {
+      "name": "Dominik Tarczyński",
+      "candidacy_ids": [
+        "pl:candidacy:9205eca1-c666-446f-8973-f898b8315a6d"
+      ],
+      "given_name": "Dominik",
+      "family_name": "Tarczyński",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Dominik TARCZYŃSKI"
+    },
+    "35477cc9-e371-477a-9f3b-35ac3fc72374": {
+      "name": "Marcin Sypniewski",
+      "candidacy_ids": [
+        "pl:candidacy:8940a959-f964-4f03-8890-c8da481c3f78"
+      ],
+      "given_name": "Marcin",
+      "family_name": "Sypniewski",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Marcin SYPNIEWSKI"
+    },
+    "f53b772f-27ae-4b9f-b4a7-8ee27db2d4e3": {
+      "name": "Borys Piotr Budka",
+      "candidacy_ids": [
+        "pl:candidacy:732fc7a4-4826-4d54-a62b-f481d09a6692"
+      ],
+      "given_name": "Borys Piotr",
+      "family_name": "Budka",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Borys Piotr BUDKA"
+    },
+    "c63d0754-d514-4161-bbac-99dc931926cb": {
+      "name": "Mirosława Nykiel",
+      "candidacy_ids": [
+        "pl:candidacy:36eab282-fbe7-476a-8a2e-12cb7f427a2a"
+      ],
+      "given_name": "Mirosława",
+      "family_name": "Nykiel",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Mirosława NYKIEL"
+    },
+    "d4757b35-3ede-41eb-8d1f-e9c76d8536a8": {
+      "name": "Łukasz Marcin Kohut",
+      "candidacy_ids": [
+        "pl:candidacy:99c3cd3c-0a10-49b1-bce5-b4ae4d745edb"
+      ],
+      "given_name": "Łukasz Marcin",
+      "family_name": "Kohut",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Łukasz Marcin KOHUT"
+    },
+    "8b280a97-95ca-421a-9a71-91edf14c6658": {
+      "name": "Jadwiga Maria Wiśniewska",
+      "candidacy_ids": [
+        "pl:candidacy:631a4667-c8c6-4ef1-a016-edafc632dd31"
+      ],
+      "given_name": "Jadwiga Maria",
+      "family_name": "Wiśniewska",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Jadwiga Maria WIŚNIEWSKA"
+    },
+    "3a3b5d27-c327-4c52-a9dc-c966dd9a853e": {
+      "name": "Patryk Tomasz Jaki",
+      "candidacy_ids": [
+        "pl:candidacy:1fc3d8fe-4fa1-4fb3-a7cf-d837be3ef8fd"
+      ],
+      "given_name": "Patryk Tomasz",
+      "family_name": "Jaki",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Patryk Tomasz JAKI"
+    },
+    "c2b32853-c0dc-45d5-89e6-5a443adc3de1": {
+      "name": "Stanisław Tyszka",
+      "candidacy_ids": [
+        "pl:candidacy:12f356f5-6372-4617-a7a9-35839a840009"
+      ],
+      "given_name": "Stanisław",
+      "family_name": "Tyszka",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Stanisław TYSZKA"
+    },
+    "eda6dec6-fdd4-40cd-b8ef-3098849fe957": {
+      "name": "Bogdan Andrzej Zdrojewski",
+      "candidacy_ids": [
+        "pl:candidacy:a69a8204-71a9-4880-8b4c-6165cfdb3e51"
+      ],
+      "given_name": "Bogdan Andrzej",
+      "family_name": "Zdrojewski",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Bogdan Andrzej ZDROJEWSKI"
+    },
+    "07fd9f9a-042a-402a-ba12-dbc179ad5cfe": {
+      "name": "Andrzej Buła",
+      "candidacy_ids": [
+        "pl:candidacy:6b43d288-5b53-4f56-ba0b-348c829e2f77"
+      ],
+      "given_name": "Andrzej",
+      "family_name": "Buła",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Andrzej BUŁA"
+    },
+    "8e31f810-7bfe-415f-8daf-40c3327500ef": {
+      "name": "Krzysztof Jan Śmiszek",
+      "candidacy_ids": [
+        "pl:candidacy:d67dca84-3bb0-4a94-8c85-0696d612328c"
+      ],
+      "given_name": "Krzysztof Jan",
+      "family_name": "Śmiszek",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Krzysztof Jan ŚMISZEK"
+    },
+    "0613d87b-7928-4466-8726-3822bfd9fc61": {
+      "name": "Anna Elżbieta Zalewska",
+      "candidacy_ids": [
+        "pl:candidacy:7aa0e76d-8365-4646-b40e-a47b1fd4b734"
+      ],
+      "given_name": "Anna Elżbieta",
+      "family_name": "Zalewska",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Anna Elżbieta ZALEWSKA"
+    },
+    "9adf08be-9587-4299-890c-3a404bb627d5": {
+      "name": "Michał Paweł Dworczyk",
+      "candidacy_ids": [
+        "pl:candidacy:6a9bfd26-9283-445a-bb5d-5df27274191c"
+      ],
+      "given_name": "Michał Paweł",
+      "family_name": "Dworczyk",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Michał Paweł DWORCZYK"
+    },
+    "e1d1f21c-035d-4e6a-9705-5b761b9238ce": {
+      "name": "Bartosz Adam Arłukowicz",
+      "candidacy_ids": [
+        "pl:candidacy:240ef0ef-6d02-4b23-8d7b-092d1bffa7f2"
+      ],
+      "given_name": "Bartosz Adam",
+      "family_name": "Arłukowicz",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Bartosz Adam ARŁUKOWICZ"
+    },
+    "a82fafd8-515d-4610-b907-7eb9f99f0e10": {
+      "name": "Joachim Stanisław Brudziński",
+      "candidacy_ids": [
+        "pl:candidacy:47c686ae-e874-4038-ad21-064eb27a6b7c"
+      ],
+      "given_name": "Joachim Stanisław",
+      "family_name": "Brudziński",
+      "source": "https://pe2024.pkw.gov.pl/pe2024/data/csv/kandydaci_csv.1725470571.zip",
+      "ballot_name": "Joachim Stanisław BRUDZIŃSKI"
+    }
+  }
+}
