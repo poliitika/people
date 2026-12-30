@@ -1,4 +1,6 @@
-# Public parliamentary results in Finland, Latvia and Lithuania
+# Public election results outside Estonia
+
+## National parliaments in Finland, Latvia and Lithuania
 
 On 29–30 December 2026 we checked the sources for [3,322 initial wins](ROADMAP.md#priority-contests) in 22 direct parliamentary elections. Candidacy and outcome are public facts. Open files support 1,900 results in Finland and Latvia. In Lithuania the official decisions, electoral registers and vote tables support 1,122 initial wins. The review below distinguishes those facts from reuse of entire source tables.
 
@@ -44,6 +46,18 @@ We could not confirm open terms for the [CVK archive](https://arhivs.cvk.lv/) or
 The [Seimas checks](LITHUANIA.md#checking-the-winning-entries) cover eight direct elections. We cite the Central Electoral Commission (VRK) for the electoral facts of each initial win. A single seat can require checking two nominations, an original list position, a preference order and two rounds of district voting. Keeping these fields separate lets a reader verify the seat without counting a dual candidacy twice. We omit candidate profile links, electoral system identifiers for people and unrelated information.
 
 The [Lithuanian copyright law](https://www.wipo.int/wipolex/en/legislation/details/21605), Article 5(1)–(2), excludes individual data and official decisions from copyright. Articles 61–63 address database rights separately. [Directive (EU) 2019/1024](https://eur-lex.europa.eu/eli/dir/2019/1024/oj), Articles 1(4), 1(6) and 3, limits the use of public-sector database rights for documents within its scope and preserves data protection obligations. We report the winning entries in our own format and cite the official sources. The HTML reports carry no confirmed Creative Commons licence. The open data catalogue terms apply to the datasets it identifies. This independent compilation has no official status.
+
+## European Parliament in 2024
+
+On 30 December 2026 we checked 134 initial wins in eight countries. The [election notes](https://github.com/poliitika/elections#european-parliament-in-2024) give the official results, relevant rules for standing and reuse terms. These counts are separate from the national parliamentary results above.
+
+[Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) · [Croatia](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) · [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) · [Denmark](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) · [Portugal](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) · [Slovakia](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) · [Slovenia](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) · [Sweden](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md)
+
+We checked each winner against the list, original ballot position and official allocation. We checked for duplicate names within the election and screened for possible overlaps with the existing index, including unlinked results. The new IDs identify one verified appearance each. They carry no dates of birth, personal background or cross-election claims.
+
+Austria and Slovenia publish separate name fields. We used the complete given-name and family-name fields for display. Two Slovenian results include a title, which remains in `ballot_name`. Four Swedish winners have a different spelling in the elected column. We kept the printed form and flagged those results. The Swedish decision’s preference counts and list order independently verify the positions.
+
+Individual preference marks let readers check why someone won ahead of a higher-listed candidate. Czech and Slovak voters could mark two candidates. In Denmark the initial allocation and original positions are verified but individual counts remain open. In Portugal voters chose a closed list. We excluded substitute positions from the winning entries.
 
 ## What readers need to verify a win
 

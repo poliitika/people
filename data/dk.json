@@ -1,0 +1,99 @@
+{
+  "country_code": "dk",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf"
+  ],
+  "people": {
+    "5bec3086-f8a7-49ea-82a7-283a9afd880f": {
+      "name": "Christel Schaldemose",
+      "candidacy_ids": [
+        "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361"
+      ]
+    },
+    "9a862266-d460-4892-96a5-a3f1b7649c94": {
+      "name": "Niels Fuglsang",
+      "candidacy_ids": [
+        "dk:candidacy:1b515b35-4491-4e92-9eed-05106f13e7f9"
+      ]
+    },
+    "04454814-907f-4875-a3c2-1f96d66a06d7": {
+      "name": "Marianne Vind",
+      "candidacy_ids": [
+        "dk:candidacy:373867c8-ac3c-4887-a4c2-2c601291ec9a"
+      ]
+    },
+    "29140f53-3b73-4804-acf9-263a8b868f1e": {
+      "name": "Sigrid Friis",
+      "candidacy_ids": [
+        "dk:candidacy:d36b46f6-4eb7-432f-a186-e2d93ef355b3"
+      ]
+    },
+    "0baaedf6-c84c-4569-9350-22de83827e07": {
+      "name": "Niels Flemming Hansen",
+      "candidacy_ids": [
+        "dk:candidacy:335232a8-95fc-49e0-b8ca-54e044828d3e"
+      ]
+    },
+    "585dac95-249b-4223-8d99-78385262d7cd": {
+      "name": "Kira Marie Peter-Hansen",
+      "candidacy_ids": [
+        "dk:candidacy:9f720121-0d89-4aa6-8f64-877b5ec9617f"
+      ]
+    },
+    "532534db-8793-4d31-b7e8-95b0f5a58049": {
+      "name": "Villy Søvndal",
+      "candidacy_ids": [
+        "dk:candidacy:d03d1d1e-3469-4d89-a956-a5265e7b3147"
+      ]
+    },
+    "c6ea59ee-720a-4fff-9017-ac6142bdc7fc": {
+      "name": "Rasmus Nordqvist",
+      "candidacy_ids": [
+        "dk:candidacy:ab209a48-aa43-4e4d-bf15-b053b68c181a"
+      ]
+    },
+    "e4ba70f1-1749-4334-816d-af871357674a": {
+      "name": "Henrik Dahl",
+      "candidacy_ids": [
+        "dk:candidacy:e0356d66-6c44-4329-870c-6fddc1cce6e0"
+      ]
+    },
+    "ff5b1ab8-32eb-4eef-a544-c9139562e625": {
+      "name": "Stine Bosse",
+      "candidacy_ids": [
+        "dk:candidacy:cd0f8aa7-f3fb-4de4-9606-a63b447cfe2c"
+      ]
+    },
+    "da9270be-2278-436a-8512-7b131ec83586": {
+      "name": "Anders Vistisen",
+      "candidacy_ids": [
+        "dk:candidacy:18552a68-6d1c-4fad-8db4-753f4e36daf1"
+      ]
+    },
+    "85141c3a-eaa3-4ee4-b44f-a4e4ee073f34": {
+      "name": "Morten Løkkegaard",
+      "candidacy_ids": [
+        "dk:candidacy:988ff5bc-9372-4323-8196-1be1589e74c3"
+      ]
+    },
+    "6c19e4e2-5cd2-45c7-bf48-97aeb9f54311": {
+      "name": "Asger Christensen",
+      "candidacy_ids": [
+        "dk:candidacy:f0f2d3c0-beaa-4751-9f7e-d625df44bb64"
+      ]
+    },
+    "ddcd2908-b46e-4508-ba0e-ecd0cb2b5bd4": {
+      "name": "Kristoffer Storm",
+      "candidacy_ids": [
+        "dk:candidacy:345bc2e6-9e02-4c2f-bdd0-329853700427"
+      ]
+    },
+    "05e87817-ba4f-40e9-a8e9-abb182bfc727": {
+      "name": "Per Clausen",
+      "candidacy_ids": [
+        "dk:candidacy:9bfd3939-3550-4604-990d-19d55a58f6a5"
+      ]
+    }
+  }
+}

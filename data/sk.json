@@ -1,0 +1,103 @@
+{
+  "country_code": "sk",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK11.pdf",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK18.pdf",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK19.pdf",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK21.pdf",
+    "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK23.pdf"
+  ],
+  "people": {
+    "da28c920-34dd-46cf-bbe0-4246de4d86fe": {
+      "name": "Milan Uhrík",
+      "candidacy_ids": [
+        "sk:candidacy:859bdbe4-aa68-4aa8-b94a-77f257c7759f"
+      ]
+    },
+    "5c91633c-6bd9-4eaa-87b0-927ed4286010": {
+      "name": "Milan Mazurek",
+      "candidacy_ids": [
+        "sk:candidacy:54840cbb-9373-4a16-8b1f-a0ab9b19dd4d"
+      ]
+    },
+    "1f982318-e13f-4420-a4c0-367ec345a91a": {
+      "name": "Ľuboš Blaha",
+      "candidacy_ids": [
+        "sk:candidacy:6aa5a8d1-6ace-42bb-bcf6-e8268f1ca617"
+      ]
+    },
+    "33244d1d-7f54-4d9d-be0b-9d88719e2310": {
+      "name": "Erik Kaliňák",
+      "candidacy_ids": [
+        "sk:candidacy:d7032cb2-30f8-4430-b639-d9b50398e84b"
+      ]
+    },
+    "94df24ca-6a56-4ece-adad-31df8fcbf66a": {
+      "name": "Monika Beňová",
+      "candidacy_ids": [
+        "sk:candidacy:960966ac-9043-4ae7-acfd-12a09a4e49fd"
+      ]
+    },
+    "14012686-7e3a-4027-a2b0-09a6a63e3a2b": {
+      "name": "Judita Laššáková",
+      "candidacy_ids": [
+        "sk:candidacy:95324ed1-9c70-49cf-8b6b-01029acf3d8e"
+      ]
+    },
+    "83289ad0-463d-4c77-9910-e31d203d8d7c": {
+      "name": "Katarína Roth Neveďalová",
+      "candidacy_ids": [
+        "sk:candidacy:c5b6e7ed-db0b-4d99-a9ca-3cc0d7f90f31"
+      ]
+    },
+    "b011f7e1-a405-43d0-98a4-29c57a33bb9d": {
+      "name": "Miriam Lexmann",
+      "candidacy_ids": [
+        "sk:candidacy:5de6101d-9e4d-4fd3-8805-717a94f830eb"
+      ]
+    },
+    "3459e41d-631f-4aeb-9842-d210bf9b0f82": {
+      "name": "Ľudovít Ódor",
+      "candidacy_ids": [
+        "sk:candidacy:50b67292-2f63-43aa-aa1f-966be923c2e1"
+      ]
+    },
+    "3a9fafa6-def3-48c4-aea8-4c985448bce9": {
+      "name": "Veronika Cifrová Ostrihoňová",
+      "candidacy_ids": [
+        "sk:candidacy:857157d8-8e2e-475f-a59b-c4c49cdbb9bb"
+      ]
+    },
+    "91f5c343-06e9-4788-8b45-ba373de16d04": {
+      "name": "Martin Hojsík",
+      "candidacy_ids": [
+        "sk:candidacy:a569e9b0-db2a-4ac8-bc82-33cc6cb38603"
+      ]
+    },
+    "53b8176d-8e8a-4116-bce1-a063131beaf0": {
+      "name": "Ľubica Karvašová",
+      "candidacy_ids": [
+        "sk:candidacy:52eedf5f-7ab7-4a55-85da-d21ad409fe66"
+      ]
+    },
+    "b7a72a46-64e1-4dcd-bfd0-be6c525dbef2": {
+      "name": "Michal Wiezik",
+      "candidacy_ids": [
+        "sk:candidacy:0cca4386-e77b-4157-b579-a9f3bd65f8b5"
+      ]
+    },
+    "a1c323bd-e163-481c-902b-fe19f7520d9f": {
+      "name": "Lucia Yar",
+      "candidacy_ids": [
+        "sk:candidacy:617e6b94-eecd-4724-8b97-c228379d92e9"
+      ]
+    },
+    "1b824998-122b-44d8-8d07-87740cd2f6e4": {
+      "name": "Branislav Ondruš",
+      "candidacy_ids": [
+        "sk:candidacy:feb4f329-34cf-4930-9956-edb6be79cf6f"
+      ]
+    }
+  }
+}

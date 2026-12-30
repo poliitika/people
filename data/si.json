@@ -1,0 +1,94 @@
+{
+  "country_code": "si",
+  "retrieved_on": "2026-12-30",
+  "sources": [
+    "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
+    "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json"
+  ],
+  "people": {
+    "4e587ced-c716-472e-acea-ba0f774597f9": {
+      "name": "Irena Joveva",
+      "candidacy_ids": [
+        "si:candidacy:e49f5803-d9b1-4e32-bd25-1739f0e7ae00"
+      ],
+      "given_name": "Irena",
+      "family_name": "Joveva",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+    },
+    "62a8b39b-06f9-4149-ae30-cec7d2202f11": {
+      "name": "Marjan Šarec",
+      "candidacy_ids": [
+        "si:candidacy:749df73e-bb43-4278-9dc0-f5a5fb4f0d8b"
+      ],
+      "given_name": "Marjan",
+      "family_name": "Šarec",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+    },
+    "75cf867e-4408-49f8-8311-656537616f41": {
+      "name": "Romana Tomc",
+      "candidacy_ids": [
+        "si:candidacy:4ca4e121-a56e-4984-b6aa-f3df682daa4f"
+      ],
+      "given_name": "Romana",
+      "family_name": "Tomc",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+    },
+    "2ad0f3be-dc37-45f4-8b82-b447bc66825d": {
+      "name": "Zala Tomašič",
+      "candidacy_ids": [
+        "si:candidacy:71b9e3d8-90e0-40a3-a5b3-69e59740d17b"
+      ],
+      "given_name": "Zala",
+      "family_name": "Tomašič",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+    },
+    "e78d5139-1335-4c86-b34c-ebb2ecbb81b6": {
+      "name": "Milan Zver",
+      "candidacy_ids": [
+        "si:candidacy:74f8cfa4-f56b-4b85-b7a3-3c0ba1e6a4f5"
+      ],
+      "given_name": "Milan",
+      "family_name": "Zver",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
+      "ballot_name": "dr. Milan Zver"
+    },
+    "4cd3893b-2be3-4a02-8d60-573312afb046": {
+      "name": "Branko Grims",
+      "candidacy_ids": [
+        "si:candidacy:897d4e77-a255-4d88-b912-749e2a33c827"
+      ],
+      "given_name": "Branko",
+      "family_name": "Grims",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
+      "ballot_name": "mag. Branko Grims"
+    },
+    "50f6400b-e11f-4e48-bcb1-4176c78ae3d9": {
+      "name": "Vladimir Prebilič",
+      "candidacy_ids": [
+        "si:candidacy:fb287b18-9c75-47ce-85f9-c812d136931f"
+      ],
+      "given_name": "Vladimir",
+      "family_name": "Prebilič",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+    },
+    "da071612-a65a-41f7-ba76-33b4e264e13a": {
+      "name": "Matej Tonin",
+      "candidacy_ids": [
+        "si:candidacy:0f213121-d6eb-4d76-8d7b-bbbac5d065ae"
+      ],
+      "given_name": "Matej",
+      "family_name": "Tonin",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+    },
+    "c01de2d5-c3de-4aea-9ab2-3176437775f9": {
+      "name": "Matjaž Nemec",
+      "candidacy_ids": [
+        "si:candidacy:5b9fa9c7-e97a-4e5f-8da6-8847020db250"
+      ],
+      "given_name": "Matjaž",
+      "family_name": "Nemec",
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+    }
+  },
+  "name_pattern": "{given_name} {family_name}"
+}

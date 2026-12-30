@@ -4,7 +4,7 @@ Cover people who voluntarily stood for political office in an election decided d
 
 ## Next steps
 
-1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 30 elections in Estonia, 16 in Finland, 11 in Latvia and eight in Lithuania. The [person index](../README.md#country-files) covers parts of 17 Estonian, eight Finnish, six Latvian and eight Lithuanian elections.
+1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 30 elections in Estonia, 16 in Finland, 11 in Latvia, eight in Lithuania and one [European Parliament election](https://github.com/poliitika/elections#european-parliament-in-2024) in each of eight additional countries. The [person index](../README.md#country-files) covers parts of 17 Estonian, eight Finnish, six Latvian and eight Lithuanian elections, plus the eight additional contests.
 2. **Verify who won.** Match the official initial allocation to individual results. Reconcile seats by district, electoral group and mandate type where applicable. Verify each winner's identity separately. Keep substitutes and later changes in office out of the initial result.
 3. **Cover the remaining candidates.** Work through official ballots by election and district, including independents. Count each verified appearance once. Record missing results and unlinked appearances separately. An absent person link says nothing about the outcome.
 
@@ -21,6 +21,7 @@ Cover people who voluntarily stood for political office in an election decided d
 | [Latvian Saeima, 1993](LATVIA.md#the-1993-election) | 100 | Verified all 23 lists across five constituencies and the 100 elected entries by list. Resolve individual winning districts and multiple wins. |
 | [Latvian Saeima, 1995–2026](LATVIA.md) | 1,000 | Verified 100 initial winners per election. Preserve multiple constituency entries within one candidacy through 2006. Review the 1995 score discrepancies. Keep the 2010 registration counts separate from the published results. |
 | [Lithuanian Seimas, 1996–2024](LITHUANIA.md) | 1,122 | Verified 70 list wins per election. Four districts missed the turnout threshold in 1996 and two results were annulled in 2012. Count the two winners in 1997 and two in 2013 separately. Count a candidate on both ballots once. |
+| [European Parliament, eight additional countries in 2024](PUBLICATION.md#european-parliament-in-2024) | 134 | Every initial winner has a verified link for this election. Check the Danish preference totals and compare the next election in each country before linking repeat candidates. |
 
 The 35 Finnish, Latvian and Lithuanian elections account for 5,422 initial mandates. We checked 5,322 winning entries in 34 elections. For Latvia in 1993 we also verified the 100 entries by list and all five constituency allocations. The election report leaves the individual winning districts open. The Lithuanian repeat contests in 1997–1999 and 2013 are separate.
 

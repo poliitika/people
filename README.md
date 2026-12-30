@@ -10,11 +10,19 @@ This index connects people to their candidacies in public elections. Include eve
 | [Finland](data/fi.json) | 485 | 869 | [Eduskunta winners in 1995–2023](docs/ROADMAP.md#linking-finnish-winners) |
 | [Latvia](data/lv.json) | 310 | 311 | [Saeima winners in 2010–2026](docs/LATVIA.md#identity-checks) |
 | [Lithuania](data/lt.json) | 300 | 300 | [Seimas winners in 1996–2024](docs/LITHUANIA.md#checking-the-winning-entries) |
-| Total | 26,330 | 30,788 | 39 elections |
+| [Austria](data/at.json) | 20 | 20 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) |
+| [Croatia](data/hr.json) | 12 | 12 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) |
+| [Czechia](data/cz.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) |
+| [Denmark](data/dk.json) | 15 | 15 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) |
+| [Portugal](data/pt.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) |
+| [Slovakia](data/sk.json) | 15 | 15 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) |
+| [Slovenia](data/si.json) | 9 | 9 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) |
+| [Sweden](data/se.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md) |
+| Total | 26,464 | 30,922 | 47 elections |
 
-Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 12,343 initial wins. Of these, **8,731 link to 5,899 people**. The other 3,612 retain their ballot names, including 731 [Finnish wins](docs/ROADMAP.md#linking-finnish-winners), 822 [Lithuanian wins](docs/LITHUANIA.md#checking-the-winning-entries), all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 289 [Latvian wins](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
+Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 12,477 initial wins. Of these, **8,865 link to 6,033 people**. The other 3,612 retain their ballot names, including 731 [Finnish wins](docs/ROADMAP.md#linking-finnish-winners), 822 [Lithuanian wins](docs/LITHUANIA.md#checking-the-winning-entries), all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 289 [Latvian wins](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/7f3ed6263bd834c584bae37869cedbfec51ae73c) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/8829f76ecad5805cd60d02b77342bf58953f1c0a) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
@@ -27,13 +35,13 @@ const namesById = new Map(
 );
 ```
 
-The [JSON Schema](people.schema.json) describes all fields. Optional [biographical metadata](docs/DATES.md) carries its own evidence and uncertainty. UUIDs remain linkable personal data. See the [Estonian assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [Finnish, Latvian and Lithuanian sources](docs/PUBLICATION.md).
+The [JSON Schema](people.schema.json) describes all fields. Optional [biographical metadata](docs/DATES.md) carries its own evidence and uncertainty. UUIDs remain linkable personal data. See the [Estonian assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [sources outside Estonia](docs/PUBLICATION.md).
 
 Found an error? [Open an issue](https://github.com/poliitika/people/issues/new) or [submit a pull request](https://github.com/poliitika/people/compare) with the record reference and public source. See the [correction guide](docs/CONTRIBUTING.md).
 
 ## Name formats
 
-`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. Estonia, Finland and Latvia use `{given_name} {family_name}` where both parts are available. The Finnish workbooks for 1995 and 1999 and the Lithuanian registers supply full names that we keep intact. The pattern is descriptive and never overrides an individual's `name`. The Estonian public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
+`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. Austria, Estonia, Finland, Latvia and Slovenia use `{given_name} {family_name}` where both parts are available. The Finnish workbooks for 1995 and 1999 and the Lithuanian registers supply full names that we keep intact. The pattern is descriptive and never overrides an individual's `name`. The Estonian public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
 
 Name parts are optional and may contain several words. Only populate `middle_name` if the source identifies it separately. Never split a full name on spaces. Other countries may put the family name first, use a single name or omit separators.
 
@@ -80,6 +88,10 @@ We selected and reformatted data from the Estonian State Electoral Office’s [e
 We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) results workbooks for 1995 and 1999 and StatFin tables for 2003 and 2007, removed result marks and expanded list labels. We reordered names where the sources gave separate fields. These tables remain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Finland’s Ministry of Justice permits free use of its nomination and election results files. Latvia’s Central Election Commission (CVK) released the 2014, 2018 and 2022 files under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). For 2010, 2011 and 2026 we cite its electoral returns. We could not verify an open licence for the archive tables. See the [source notices](docs/PUBLICATION.md).
 
 Source: Statistics and Research Åland (ÅSUB). We used the [re-election comparisons](docs/ROADMAP.md#earlier-finnish-links) to connect existing results. ÅSUB publishes its own material under [CC BY 4.0](https://www.asub.ax/sv/om-asub/om-asubax/anvandarvillkor-och-hanvisningar). We also cite the City of Helsinki’s election report for repeat wins.
+
+For the 2024 European Parliament results we used the Austrian Federal Electoral Authority, Croatia’s DIP, Český statistický úřad (ČSÚ), Denmark’s Ministry of the Interior and Health, Portugal’s Comissão Nacional de Eleições, Slovakia’s State Commission and Ministry of the Interior, Slovenia’s Državna volilna komisija and Sweden’s Valmyndigheten. We selected and reformatted election facts. See the [country notes and terms](https://github.com/poliitika/elections#european-parliament-in-2024) and [ČSÚ terms](https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the statistical information covered there).
+
+Državno izborno povjerenstvo Republike Hrvatske (DIP) published the [Croatian results](https://www.izbori.hr/site/UserDocsImages/481). We selected the original winners, reformatted the data and verified the results against the registration lists. Sadrži informacije tijela javne vlasti u skladu s [Otvorenom dozvolom](https://narodne-novine.nn.hr/clanci/sluzbeni/2017_07_67_1577.html). See the [attribution and source files](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md).
 
 We use the [Riigikogu open data](https://www.riigikogu.ee/avaandmed/) API for date evidence. We consolidated repeated observations and reduced precision for conflicting evidence. This material and its adaptation remain under [CC BY-SA 3.0 EE](https://creativecommons.org/licenses/by-sa/3.0/ee/). Individual records cite the supporting parliamentary tables and news reports.
 
