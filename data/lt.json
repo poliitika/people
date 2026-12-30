@@ -8,6 +8,32 @@
     "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4135.html",
     "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4136.html",
     "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B10%2B766.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B13%2B769.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B18%2B774.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B23%2B779.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B27%2B783.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B28%2B784.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B3%2B759.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B35%2B791.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B36%2B792.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B47%2B803.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B55%2B811.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B56%2B812.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B57%2B813.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B61%2B817.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B66%2B822.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandapgl.htm-13%2B7%2B763.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/kandpartl.htm-655.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/apgtl.htm-1%2B13.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/apgtl.htm-1%2B14.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/apgtl.htm-1%2B26.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/apgtl.htm-1%2B57.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/apgtl.htm-1%2B6.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/apgtl.htm-1%2B9.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/partr2l.htm-2.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienasSarasas_rorgId-26090.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienasSarasas_rorgId-26096.html",
@@ -2006,6 +2032,195 @@
       "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
       "candidacy_ids": [
         "lt:candidacy:be5b9c71-2d85-4070-a2a9-74a2e05466cb"
+      ]
+    },
+    "9224fa5c-2259-4b96-b1b1-8c56daba4a02": {
+      "name": "Fiodorov Vasilij",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:f736c154-382f-465b-b47d-9834e7209590"
+      ]
+    },
+    "ef22a09c-a1a4-4cfa-9742-caa4fcb4b10a": {
+      "name": "Rimšelis Klemensas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:2fc9f5a9-96ee-4333-9c64-8ea8ca434689"
+      ]
+    },
+    "5833f3e0-e99f-44bf-b717-151d365ee3e1": {
+      "name": "Barakauskas Dailis Alfonsas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:eafaf1c9-1ea1-4b37-9905-9faf00a71d6d"
+      ]
+    },
+    "1ec8ce23-e347-46c7-ad26-6df67de57362": {
+      "name": "Velikonis Virmantas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:a7c98d4a-fb11-4bcf-af5c-ad8e621fc810"
+      ]
+    },
+    "5162c1d1-43f2-4508-83af-fb02473da8cf": {
+      "name": "Nekrašas Visvaldas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:d65c0a00-e053-4541-8857-08d97844b84f"
+      ]
+    },
+    "7ac9d6b7-fd89-4e8b-be62-41b1040159c9": {
+      "name": "Narvilienė Janė",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:785ba949-9bed-4e21-bca7-b23308f5a414"
+      ]
+    },
+    "4d20c552-2f09-40ae-906b-0728f3d0233d": {
+      "name": "Pulokas Alfonsas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:ec387c47-af35-41b9-acd7-2a71ad8bc7fb"
+      ]
+    },
+    "e212a6c0-be7c-4a78-a19b-7d58154ca60f": {
+      "name": "Mincevič Gabriel Jan",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:838b12fd-9065-4da5-b476-3a45864016f5"
+      ]
+    },
+    "b22296ad-69e8-4553-ae40-c834c2791870": {
+      "name": "Poplavski Aleksander",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:779e39ee-429e-48eb-98ad-308a4595e601"
+      ]
+    },
+    "324f2415-b414-4c72-8abf-0bebe44fd269": {
+      "name": "Žalnerauskas Vladas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:0a423513-e20f-4852-a9bc-f3ec5a4fca69"
+      ]
+    },
+    "a61c5446-ab27-4d80-a211-f5d06694fa2a": {
+      "name": "Sakalas Aloyzas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:419cb6bd-859d-4a3d-b393-a5ce12091267"
+      ]
+    },
+    "50f8f600-a06d-4371-ae89-657ae40f1cb9": {
+      "name": "Macaitis Alfonsas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:8f474925-3b7e-4ce5-8a10-ee7c35fc2d39"
+      ]
+    },
+    "e3282205-4072-464f-9758-f20470c9573a": {
+      "name": "Medvedev Nikolaj",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:1e41de4a-bfea-4044-8310-5acdb253349c"
+      ]
+    },
+    "54c761b5-307b-4356-ac56-50e09b102e2f": {
+      "name": "Burbienė Sigita",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:d059f8da-d7d5-42b1-a099-71cd8ff4a6c1"
+      ]
+    },
+    "727aefb8-b9b1-4f65-9d7f-1a4e686d07d6": {
+      "name": "Plokšto Artur",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:a98c3e8a-82ad-4dd9-a013-fb18bb717d52"
+      ]
+    },
+    "295b0efc-4a87-43ba-b63d-2f2aec23101a": {
+      "name": "Popovas Vasilijus",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:9f02b1b2-a48a-4a90-ba3c-2eb867722d17"
+      ]
+    },
+    "7567227c-1c9b-4051-b6ab-9787093c8a5e": {
+      "name": "Velička Domininkas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:3d722a76-6e14-4bf5-be2d-a17832816d54"
+      ]
+    },
+    "d75b7a47-c481-497d-9602-99de92422c2b": {
+      "name": "Kraujelis Jeronimas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:5642eaf6-27c3-4aa9-be58-b531ef3fab77"
+      ]
+    },
+    "762d1aa8-8687-472a-8aad-1c5d1edac62e": {
+      "name": "Tretjakov Valerij",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/20001008/ril.htm-13%2B2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:e9d3ea1b-4b4e-417e-bae4-6b77610795d6"
+      ]
+    },
+    "9e52b9ac-ebca-417c-ba04-4304a8e0cd67": {
+      "name": "Čiupaila Regimantas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
+      "candidacy_ids": [
+        "lt:candidacy:1cc61ac1-3623-4a2c-a5f8-0546747edf59"
+      ]
+    },
+    "050d856e-a3cf-4702-a953-95133689a88a": {
+      "name": "Daubaraitė Sofija",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
+      "candidacy_ids": [
+        "lt:candidacy:8aefe113-befe-4ea0-8875-d089f0b2fd28"
+      ]
+    },
+    "e7ebcd67-74d5-46cc-8462-79aefdcec29f": {
+      "name": "Imbrasienė Gražina",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
+      "candidacy_ids": [
+        "lt:candidacy:bea577a8-1c5a-4690-b382-227426ce60fd"
+      ]
+    },
+    "a5f281f1-f05c-4eb1-8026-be77bbcd62ed": {
+      "name": "Kunevičienė Elvyra Janina",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
+      "candidacy_ids": [
+        "lt:candidacy:d01c74c5-c926-4ad1-87d0-929b5cc164c1"
+      ]
+    },
+    "478904f1-2f84-4250-b712-fe8ed667292d": {
+      "name": "Laurinkus Mečys",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
+      "candidacy_ids": [
+        "lt:candidacy:f947de76-50c0-4189-83cc-683a1fa94ba8"
+      ]
+    },
+    "b1e4aeac-c319-4b50-bcbf-94a857928ac8": {
+      "name": "Palubinskas Feliksas",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
+      "candidacy_ids": [
+        "lt:candidacy:d6da3af8-3e6f-4ee5-a6fd-5ab28e353bdc"
+      ]
+    },
+    "3646936e-2845-48c8-a86b-6b434e906559": {
+      "name": "Petrošienė Elena",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
+      "candidacy_ids": [
+        "lt:candidacy:b12970b6-5815-4e09-9918-a2ffda8589bb"
+      ]
+    },
+    "13765102-4801-48ef-a8f1-dc8036fcad9c": {
+      "name": "Sadeikienė Joana Danguolė",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/n/rinkimai/seim96/rsnl.htm-1.htm",
+      "candidacy_ids": [
+        "lt:candidacy:ff429b49-6523-4b98-a817-65f5d7354db4"
       ]
     }
   }

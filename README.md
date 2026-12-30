@@ -9,12 +9,12 @@ This index connects people to their candidacies in public elections. Include eve
 | [Estonia](data/ee.json) | 25,235 | 29,308 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
 | [Finland](data/fi.json) | 484 | 852 | [Eduskunta winners in 1995–2023](docs/ROADMAP.md#linking-finnish-winners) |
 | [Latvia](data/lv.json) | 200 | 200 | [Saeima winners in 2014, 2018 and 2022](docs/LATVIA.md#identity-checks) |
-| [Lithuania](data/lt.json) | 273 | 273 | [Seimas winners in 2004–2024](docs/LITHUANIA.md#checking-the-winning-entries) |
-| Total | 26,192 | 30,633 | 34 elections |
+| [Lithuania](data/lt.json) | 300 | 300 | [Seimas winners in 1996–2024](docs/LITHUANIA.md#checking-the-winning-entries) |
+| Total | 26,219 | 30,660 | 36 elections |
 
-Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 11,765 initial wins. Of these, **8,576 link to 5,761 people**. The other 3,189 retain their ballot names, including 748 [Finnish wins](docs/ROADMAP.md#linking-finnish-winners), 571 [Lithuanian wins](docs/LITHUANIA.md#checking-the-winning-entries), all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 100 [Latvian wins in 2014 and 2018](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
+Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 12,043 initial wins. Of these, **8,603 link to 5,788 people**. The other 3,440 retain their ballot names, including 748 [Finnish wins](docs/ROADMAP.md#linking-finnish-winners), 822 [Lithuanian wins](docs/LITHUANIA.md#checking-the-winning-entries), all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 100 [Latvian wins in 2014 and 2018](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/d5792c45bea4e54ef84d19600ad4623e815d9a38) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/cb4b104babb648bc7ebdc0061a095dfb607689db) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 

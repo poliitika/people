@@ -1,8 +1,8 @@
 # Public parliamentary results in Finland, Latvia and Lithuania
 
-On 29–30 December 2026 we checked the sources for [3,044 initial wins](ROADMAP.md#priority-contests) in 20 direct parliamentary elections. Candidacy and outcome are public facts. Open files support 1,900 results in Finland and Latvia. In Lithuania the official decisions, electoral registers and vote tables support 844 initial wins. The review below distinguishes those facts from reuse of entire source tables.
+On 29–30 December 2026 we checked the sources for [3,322 initial wins](ROADMAP.md#priority-contests) in 22 direct parliamentary elections. Candidacy and outcome are public facts. Open files support 1,900 results in Finland and Latvia. In Lithuania the official decisions, electoral registers and vote tables support 1,122 initial wins. The review below distinguishes those facts from reuse of entire source tables.
 
-The [public results](https://github.com/poliitika/candidacies) cover 2,744 wins. The [person index](../README.md#country-files) links 1,325 of them to 957 people. The other 1,419 results retain their ballot names. A person may win more than once.
+The [public results](https://github.com/poliitika/candidacies) cover 3,022 wins. The [person index](../README.md#country-files) links 1,352 of them to 984 people. The other 1,670 results retain their ballot names. A person may win more than once.
 
 | Election | Wins | Source for an individual result |
 | --- | ---: | --- |
@@ -12,7 +12,7 @@ The [public results](https://github.com/poliitika/candidacies) cover 2,744 wins.
 | Latvia 2018, 2022 | 200 | The election commission (CVK) provides list results and elected candidates under CC0. |
 | Latvia 2014 | 100 | Reproduce the winning ranks from the CC0 results XML and the constituency seat counts. Use the elected return to check the outcome. |
 | Latvia 2010, 2011, 2026 | 300 | The CVK archive gives the results. Check terms for bulk reuse of these tables separately from the official gazette. |
-| Lithuania 2004–2024 | 844 | VRK registrations and initial elected returns, with each ballot checked separately. |
+| Lithuania 1996–2024 | 1,122 | VRK registrations and initial elected returns, with each ballot checked separately. |
 
 ## Finland
 
@@ -41,7 +41,7 @@ We could not confirm open terms for the [CVK archive](https://arhivs.cvk.lv/) or
 
 ## Lithuania
 
-The [Seimas checks](LITHUANIA.md#checking-the-winning-entries) cover six direct elections. We cite the Central Electoral Commission (VRK) for the electoral facts of each initial win. A single seat can require checking two nominations, an original list position, a preference order and two rounds of district voting. Keeping these fields separate lets a reader verify the seat without counting a dual candidacy twice. We omit candidate profile links, electoral system identifiers for people and unrelated information.
+The [Seimas checks](LITHUANIA.md#checking-the-winning-entries) cover eight direct elections. We cite the Central Electoral Commission (VRK) for the electoral facts of each initial win. A single seat can require checking two nominations, an original list position, a preference order and two rounds of district voting. Keeping these fields separate lets a reader verify the seat without counting a dual candidacy twice. We omit candidate profile links, electoral system identifiers for people and unrelated information.
 
 The [Lithuanian copyright law](https://www.wipo.int/wipolex/en/legislation/details/21605), Article 5(1)–(2), excludes individual data and official decisions from copyright. Articles 61–63 address database rights separately. [Directive (EU) 2019/1024](https://eur-lex.europa.eu/eli/dir/2019/1024/oj), Articles 1(4), 1(6) and 3, limits the use of public-sector database rights for documents within its scope and preserves data protection obligations. We report the winning entries in our own format and cite the official sources. The HTML reports carry no confirmed Creative Commons licence. The open data catalogue terms apply to the datasets it identifies. This independent compilation has no official status.
 
