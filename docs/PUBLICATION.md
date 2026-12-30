@@ -2,7 +2,7 @@
 
 On 29–30 December 2026 we checked the sources for [3,322 initial wins](ROADMAP.md#priority-contests) in 22 direct parliamentary elections. Candidacy and outcome are public facts. Open files support 1,900 results in Finland and Latvia. In Lithuania the official decisions, electoral registers and vote tables support 1,122 initial wins. The review below distinguishes those facts from reuse of entire source tables.
 
-The [public results](https://github.com/poliitika/candidacies) cover 3,022 wins. The [person index](../README.md#country-files) links 1,352 of them to 984 people. The other 1,670 results retain their ballot names. A person may win more than once.
+The [public results](https://github.com/poliitika/candidacies) cover 3,322 wins. The [person index](../README.md#country-files) links 1,480 of them to 1,095 people. The other 1,842 results retain their ballot names. A person may win more than once.
 
 | Election | Wins | Source for an individual result |
 | --- | ---: | --- |
@@ -11,7 +11,7 @@ The [public results](https://github.com/poliitika/candidacies) cover 3,022 wins.
 | Finland 2011, 2015, 2019, 2023 | 800 | Ministry of Justice nomination and inspection files. The Ministry permits free use. |
 | Latvia 2018, 2022 | 200 | The election commission (CVK) provides list results and elected candidates under CC0. |
 | Latvia 2014 | 100 | Reproduce the winning ranks from the CC0 results XML and the constituency seat counts. Use the elected return to check the outcome. |
-| Latvia 2010, 2011, 2026 | 300 | The CVK archive gives the results. Check terms for bulk reuse of these tables separately from the official gazette. |
+| Latvia 2010, 2011, 2026 | 300 | The CVK archive gives the results. We verified the seat assignments and original ballot positions separately. |
 | Lithuania 1996–2024 | 1,122 | VRK registrations and initial elected returns, with each ballot checked separately. |
 
 ## Finland
@@ -35,7 +35,7 @@ The [Election Act](https://www.finlex.fi/fi/lainsaadanto/1998/714) requires sign
 
 Section 11 of the Saeima Election Law required signed agreement to stand in each of the six elections. Compare the [2010](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=02.10.2010#p11) and [2026](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=03.10.2026#p11) texts. The [CVK catalogue](https://data.gov.lv/dati/organization/cvk) lists [2014](https://data.gov.lv/dati/dataset/2014-gada-12-saeimas-velesanu-rezultati-un-veletaju-aktivitate), [2018](https://data.gov.lv/dati/dataset/13-saeimas-velesanas) and [2022](https://data.gov.lv/dati/dataset/14-saeimas-velesanas-sv2022) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The [2014 calculation](LATVIA.md#the-2014-election) matters because the file contains no usable winner flag.
 
-For [2010](LATVIA.md#the-2010-election), [2011](LATVIA.md#the-2011-election) and [2026](LATVIA.md#the-2026-election), the CVK returns independently identify the winners. The current review also cites decisions in *Latvijas Vēstnesis*. The [gazette](https://www.vestnesis.lv/atkalizmantosana) requires users to agree on reuse of its material in writing and specify the intended product or service. Citing a decision to check a result obtained from CVK is a separate use. See [section 18](https://likumi.lv/ta/id/249322-oficialo-publikaciju-un-tiesiskas-informacijas-likums#p18) and the [Freedom of Information Law, sections 11¹ and 17](https://likumi.lv/ta/id/50601-informacijas-atklatibas-likums#p11_1).
+For [2010](LATVIA.md#the-2010-election), [2011](LATVIA.md#the-2011-election) and [2026](LATVIA.md#the-2026-election), the CVK returns independently identify the winners. For these 300 wins we checked the ranking, allocation and original position in the CVK returns. We recorded the electoral facts of each winning entry and omitted the source tables, ranking scores and biographical fields. We also checked decisions and ballot positions in *Latvijas Vēstnesis*. The [gazette](https://www.vestnesis.lv/atkalizmantosana) requires users to agree on reuse of its material in writing and specify the intended product or service. Citing a decision to check a result obtained from CVK is a separate use. See [section 18](https://likumi.lv/ta/id/249322-oficialo-publikaciju-un-tiesiskas-informacijas-likums#p18) and the [Freedom of Information Law, sections 11¹ and 17](https://likumi.lv/ta/id/50601-informacijas-atklatibas-likums#p11_1).
 
 We could not confirm open terms for the [CVK archive](https://arhivs.cvk.lv/) or find equivalent CC0 datasets for these three elections. The 2011 open package covers a referendum. The [Copyright Law](https://likumi.lv/ta/id/5138-autortiesibu-likums#p6) excludes official decisions under section 6 and addresses substantial or repeated database extraction separately in sections 57–59.
 
@@ -59,7 +59,7 @@ Where a nomination reveals political opinions, [Article 9(2)(e)](https://publica
 
 The separate purpose of the person index is to distinguish individual winners from seats won. Counting one person for every result overcounts repeat winners. Merging matching names can assign someone else's nomination to a candidate. The same legitimate interest in checking electoral outcomes extends to identifying repeat wins when the electoral record supports the connection.
 
-In [Finland](ROADMAP.md#linking-finnish-winners), 233 people have more than one linked win. The Ministry’s explicit comparisons with previous results let readers check the links without a birth date. In [Latvia](LATVIA.md#identity-checks), the 2018 and 2022 candidate files give birth years. We retain the year to distinguish namesakes and check the candidate against the correct ballot. A matching name and year alone leave identity across elections unresolved.
+In [Finland](ROADMAP.md#linking-finnish-winners), 241 people have more than one linked win. The Ministry’s comparisons and the [Åland and Helsinki reports](ROADMAP.md#earlier-finnish-links) let readers check the links without a birth date. In [Latvia](LATVIA.md#identity-checks), the 2018 and 2022 candidate files give birth years. We retain the year to distinguish namesakes and check the candidate against the correct ballot. A matching name and year alone leave identity across elections unresolved. For the one linked pair, a separate election report explicitly confirms re-election.
 
 Public links make it easier to combine historical nominations or mistake a past result for a current affiliation. The index limits these links to verified elections, preserves the dated evidence and omits uncertain matches. It includes no other offices, membership records or national identifiers. Recheck the underlying results if an earlier link changes. A disputed match can affect several elections.
 

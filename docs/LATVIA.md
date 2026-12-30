@@ -52,22 +52,37 @@ This evidence establishes one candidacy per winner in this contest. It does not 
 
 ## The 2026 election
 
-We checked [all 100 initial winners](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-3-october-2026-election) against the 1,428 ballot entries and the official decision. For 56 winners the final rank differed from the original position. The full spellings agreed within each list and constituency. These returns do not separate given names from surnames. Keep the full ballot name intact.
+We checked [all 100 initial winners](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-3-october-2026-election) against the 1,428 ballot entries and the official decision. For 56 winners the final rank differed from the original position. The full spellings agreed within each list and constituency. These returns do not separate given names from surnames. We kept the full ballot name intact and checked it against the separately published name fields.
 
 ## Identity checks
 
-The [Latvian index](../data/lv.json) links 27 winners from 2014, 73 from 2018 and all 100 from 2022. Each ID identifies one winning entry in one election.
+The [Latvian index](../data/lv.json) links 311 of the 600 original winning entries to 310 people. The other 289 retain their ballot spellings.
 
-In [2014](#the-2014-election) we matched the ballot table to district results using `KandID` and checked the original list position, both name fields, list and constituency against the winning entry. Each winning name was unique among 1,156 candidates. The XML supplies no birth year. We checked for possible duplicates against all 200 later wins, including unlinked results. Both name fields repeated together for 47 winners. For 26 others at least one field recurred. We kept these 73 results unlinked. A shared field alone does not establish a match.
+| Election | Initial wins | Linked wins | Awaiting a link |
+| --- | ---: | ---: | ---: |
+| 2010 | 100 | 30 | 70 |
+| 2011 | 100 | 18 | 82 |
+| 2014 | 100 | 35 | 65 |
+| 2018 | 100 | 73 | 27 |
+| 2022 | 100 | 100 | 0 |
+| 2026 | 100 | 55 | 45 |
+
+On 30 December 2026 we checked the [2010](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-2-october-2010-election), [2011](https://www.vestnesis.lv/laidiens/2011/09/05/nr/139), [2014](https://www.vestnesis.lv/op/2014/179.17) and [2026](https://www.vestnesis.lv/laidiens/2026/09/14/nr/176A) ballot publications against the election returns. The original position, list, constituency and name identify each winning entry. The 2010 and 2011 sources supply whole names. The 2026 publication also identifies the two name fields separately. The two 2010 namesakes had different birth years. Neither was assigned an ID.
+
+To screen new IDs we compared all 600 winning entries, including unlinked ones. We left potential repeat winners unlinked where the same birth year and any name component recurred. We checked normalized spellings ignoring case, punctuation and diacritics. This review added 30 single-election IDs in 2010, 18 in 2011, eight in 2014 and 54 in 2026. We used the published years for verification only. We preserved earlier IDs and made no inference about the other candidacies of those people.
+
+In [2014](#the-2014-election) we matched the ballot table to district results using `KandID` and checked the original list position, both name fields, list and constituency against the winning entry. Each winning name was unique among 1,156 candidates. The XML supplies no birth year. We checked for possible duplicates against all 200 later wins, including unlinked results. Both name fields repeated together for 47 winners. For 26 others at least one field recurred. This first pass linked 27 results. The six-election comparison above identified eight more entries with no matching name component and year.
 
 We matched the [2018 candidate file](https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json) and [2022 candidate file](https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json) to their respective elected files using the result ID, both name fields, constituency, list and original position. All 200 winners matched. Section 11, point 4(a) of the [2018](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=06.10.2018#p11) and [2022](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p11) election law required candidates to supply their birth year. We preserved `YearOfBirth` at year precision for the 173 linked entries in those two elections.
 
-The result IDs apply only within their election. Both name fields together with the year were unique among the 1,461 valid entries in 2018 and separately among the 1,829 in 2022. For 25 earlier wins those three fields matched a 2022 winner. Two more shared one name field and the year. We left these 27 results without a person ID pending independent evidence. The index makes no links between Latvian elections.
+The result IDs apply only within their election. Both name fields together with the year were unique among the 1,461 valid entries in 2018 and separately among the 1,829 in 2022. For 25 earlier wins those three fields matched a 2022 winner. Two more shared one name field and the year. We left these 27 results without a person ID pending independent evidence.
+
+We linked one 2026 result to an existing 2022 ID. The [2022 decision, point 1.5.1](https://www.vestnesis.lv/op/2022/202.2) and the [2026 decision, point 2.2.1](https://www.vestnesis.lv/op/2026/201.5) verify the initial wins. Both ballot name fields and the published year agree. [Latvian Public Media on 3 November 2026](https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-jaunas-un-labi-zinamas-sejas-kas-ir-15-saeimas-deputati.a667748/) explicitly confirms election to the preceding Saeima. A similar entry from 2010 lacks that independent confirmation and remains separate.
 
 ## Reuse and corrections
 
 The [source review](PUBLICATION.md#latvia) distinguishes the three CC0 datasets from the archived returns and the official gazette. A decision can confirm an outcome even when a different source supplies the data.
 
-The 600 winning results from 2010 through 2026 passed the candidacy checks within their respective elections. The [public results](https://github.com/poliitika/candidacies#finland-and-latvia) cover the 300 wins from 2014, 2018 and 2022. The ballot label describes the nomination for that election. It cannot establish party membership.
+The 600 winning results from 2010 through 2026 passed the candidacy checks within their respective elections. The [public results](https://github.com/poliitika/candidacies#finland-and-latvia) cover all six elections. The ballot label describes the nomination for that election. It cannot establish party membership.
 
 [Report a correction](CONTRIBUTING.md) by opening an issue or submitting a pull request. The [publication review](PUBLICATION.md) covers the electoral facts needed for verification, safeguards and retention. We do not rely on the research or journalism exceptions in [sections 31–32 of Latvia’s Personal Data Processing Law](https://likumi.lv/ta/id/300099-fizisko-personu-datu-apstrades-likums#p31).

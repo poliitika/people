@@ -4,6 +4,7 @@
     "https://otos.stat.fi/handle/123456789/17132",
     "https://otos.stat.fi/handle/123456789/17135",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok03_2003_fi.px",
@@ -11,6 +12,7 @@
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok04_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok05_2003_fi.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok05_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2003_fi.px",
@@ -59,7 +61,10 @@
     "https://tulospalvelu.vaalit.fi/EKV-2019/en/ehd_maa.csv",
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip",
-    "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv"
+    "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
+    "https://www.asub.ax/sites/default/files/statistics/riksdagsval11.pdf",
+    "https://www.asub.ax/sites/default/files/statistics/statistik_val_1999_1.pdf",
+    "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
   ],
   "retrieved_on": "2026-12-30",
   "name_pattern": "{given_name} {family_name}",
@@ -167,13 +172,15 @@
         "fi:candidacy:621d3b78-4c4a-44b6-9415-a3dfebfd22ab",
         "fi:candidacy:a94cf799-e088-42ba-88de-8dee718e04da",
         "fi:candidacy:171cb6e9-d3ba-4633-af84-f415dac76711",
-        "fi:candidacy:c3a89bf1-1ee5-49c4-a4ff-fef3299b0f29"
+        "fi:candidacy:c3a89bf1-1ee5-49c4-a4ff-fef3299b0f29",
+        "fi:candidacy:fad17b56-2c28-4f77-a397-60098f7c4e82"
       ],
       "link_sources": {
         "fi:candidacy:621d3b78-4c4a-44b6-9415-a3dfebfd22ab": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:a94cf799-e088-42ba-88de-8dee718e04da": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:171cb6e9-d3ba-4633-af84-f415dac76711": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
-        "fi:candidacy:c3a89bf1-1ee5-49c4-a4ff-fef3299b0f29": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+        "fi:candidacy:c3a89bf1-1ee5-49c4-a4ff-fef3299b0f29": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:fad17b56-2c28-4f77-a397-60098f7c4e82": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
       }
     },
     "f4e207ba-28a0-4e67-9c7d-dd03dafee9cd": {
@@ -194,13 +201,15 @@
         "fi:candidacy:281b11a7-52f7-4077-aa94-aceba6f17e0b",
         "fi:candidacy:26769dbd-7b12-4cf8-ba86-36d457d71f84",
         "fi:candidacy:5fb5eb3d-be32-40c2-986a-3529ed347c88",
-        "fi:candidacy:0d8f27f3-6f08-4d55-b235-c2d11e1e9f96"
+        "fi:candidacy:0d8f27f3-6f08-4d55-b235-c2d11e1e9f96",
+        "fi:candidacy:81a298fe-1ba0-4bcb-b5d1-4af55959199a"
       ],
       "link_sources": {
         "fi:candidacy:281b11a7-52f7-4077-aa94-aceba6f17e0b": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:26769dbd-7b12-4cf8-ba86-36d457d71f84": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:5fb5eb3d-be32-40c2-986a-3529ed347c88": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
-        "fi:candidacy:0d8f27f3-6f08-4d55-b235-c2d11e1e9f96": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+        "fi:candidacy:0d8f27f3-6f08-4d55-b235-c2d11e1e9f96": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:81a298fe-1ba0-4bcb-b5d1-4af55959199a": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
       }
     },
     "6b96edf7-8012-471b-a650-ff7d9e3deab2": {
@@ -329,13 +338,15 @@
         "fi:candidacy:2cd4e8de-ae20-41f2-aeaf-da66cdf1245a",
         "fi:candidacy:7a501f0c-cfb6-48dd-a53c-e5b9b8eed09d",
         "fi:candidacy:64fd9703-daad-492e-a6a2-96109f114f65",
-        "fi:candidacy:7fb0f4a4-6d1f-411f-865b-5297d1b9fc3e"
+        "fi:candidacy:7fb0f4a4-6d1f-411f-865b-5297d1b9fc3e",
+        "fi:candidacy:7f28e460-4225-4dac-aeaa-7e169bdab5d6"
       ],
       "link_sources": {
         "fi:candidacy:2cd4e8de-ae20-41f2-aeaf-da66cdf1245a": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:7a501f0c-cfb6-48dd-a53c-e5b9b8eed09d": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:64fd9703-daad-492e-a6a2-96109f114f65": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
-        "fi:candidacy:7fb0f4a4-6d1f-411f-865b-5297d1b9fc3e": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+        "fi:candidacy:7fb0f4a4-6d1f-411f-865b-5297d1b9fc3e": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:7f28e460-4225-4dac-aeaa-7e169bdab5d6": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
       }
     },
     "5738e6f9-daa5-4b26-9cc3-a58a41cc896d": {
@@ -2759,12 +2770,14 @@
       "candidacy_ids": [
         "fi:candidacy:c735833e-1d65-4c0a-83e4-4672cd958101",
         "fi:candidacy:021d1fbf-fe3e-4d85-aa1d-1a57057419f6",
-        "fi:candidacy:4243cf16-ebbd-41cd-ab41-d3edf5e542c7"
+        "fi:candidacy:4243cf16-ebbd-41cd-ab41-d3edf5e542c7",
+        "fi:candidacy:e65ffba4-b52b-43aa-8778-0c2f21768abb"
       ],
       "link_sources": {
         "fi:candidacy:c735833e-1d65-4c0a-83e4-4672cd958101": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:021d1fbf-fe3e-4d85-aa1d-1a57057419f6": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
-        "fi:candidacy:4243cf16-ebbd-41cd-ab41-d3edf5e542c7": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+        "fi:candidacy:4243cf16-ebbd-41cd-ab41-d3edf5e542c7": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:e65ffba4-b52b-43aa-8778-0c2f21768abb": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
       }
     },
     "9f3089af-0d7b-4b20-b819-e310fc763d01": {
@@ -2775,12 +2788,14 @@
       "candidacy_ids": [
         "fi:candidacy:19ddda48-9e0c-4b41-b98c-fcd1d7b0d1ab",
         "fi:candidacy:79c57128-b69b-4239-9715-f8b510ab1625",
-        "fi:candidacy:bdadc44e-6240-4237-a4c0-eed96b3d50d6"
+        "fi:candidacy:bdadc44e-6240-4237-a4c0-eed96b3d50d6",
+        "fi:candidacy:5bdaede1-e2bb-410f-bde6-f94dbaffcc76"
       ],
       "link_sources": {
         "fi:candidacy:19ddda48-9e0c-4b41-b98c-fcd1d7b0d1ab": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:79c57128-b69b-4239-9715-f8b510ab1625": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
-        "fi:candidacy:bdadc44e-6240-4237-a4c0-eed96b3d50d6": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+        "fi:candidacy:bdadc44e-6240-4237-a4c0-eed96b3d50d6": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:5bdaede1-e2bb-410f-bde6-f94dbaffcc76": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
       }
     },
     "711e1aad-3fb2-40c3-b8ff-09552277c045": {
@@ -2860,12 +2875,14 @@
       "candidacy_ids": [
         "fi:candidacy:2a6cfdec-f267-496c-be97-b401c98dee4f",
         "fi:candidacy:a459b31e-31ca-42d3-9976-d1fa902f5b86",
-        "fi:candidacy:83650013-6d4b-49b4-bace-95cf8dba5781"
+        "fi:candidacy:83650013-6d4b-49b4-bace-95cf8dba5781",
+        "fi:candidacy:6ab384ea-af1a-4cf4-bca0-9eee6f7c54eb"
       ],
       "link_sources": {
         "fi:candidacy:2a6cfdec-f267-496c-be97-b401c98dee4f": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:a459b31e-31ca-42d3-9976-d1fa902f5b86": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
-        "fi:candidacy:83650013-6d4b-49b4-bace-95cf8dba5781": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+        "fi:candidacy:83650013-6d4b-49b4-bace-95cf8dba5781": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:6ab384ea-af1a-4cf4-bca0-9eee6f7c54eb": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
       }
     },
     "d6e93210-2ba4-42c4-bd9a-2d7c17f7283b": {
@@ -3639,11 +3656,13 @@
       "source": "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:127e1b75-b2ed-4913-8b40-0435e8bb4c01",
-        "fi:candidacy:f95bf3d3-f43b-4288-93b4-86de98810f04"
+        "fi:candidacy:f95bf3d3-f43b-4288-93b4-86de98810f04",
+        "fi:candidacy:f8a33c84-38fe-4c18-a1b4-090cecd781f1"
       ],
       "link_sources": {
         "fi:candidacy:127e1b75-b2ed-4913-8b40-0435e8bb4c01": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:f95bf3d3-f43b-4288-93b4-86de98810f04": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+        "fi:candidacy:f95bf3d3-f43b-4288-93b4-86de98810f04": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:f8a33c84-38fe-4c18-a1b4-090cecd781f1": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
       }
     },
     "7022f64e-4bfd-479a-97c9-8bd327a7857b": {
@@ -3671,11 +3690,13 @@
       "source": "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:45ed5a91-b2f2-4bd1-9ebe-5d5561750cbe",
-        "fi:candidacy:94cb7a57-75bf-406d-ad08-92912428c419"
+        "fi:candidacy:94cb7a57-75bf-406d-ad08-92912428c419",
+        "fi:candidacy:e65dc210-ba02-4ab6-a4b1-1ce51b28dc2b"
       ],
       "link_sources": {
         "fi:candidacy:45ed5a91-b2f2-4bd1-9ebe-5d5561750cbe": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:94cb7a57-75bf-406d-ad08-92912428c419": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+        "fi:candidacy:94cb7a57-75bf-406d-ad08-92912428c419": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:e65dc210-ba02-4ab6-a4b1-1ce51b28dc2b": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
       }
     },
     "638eb185-09a4-4b46-bb0d-3d60505ef156": {
@@ -4664,8 +4685,13 @@
       "family_name": "Sinnemäki",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:cf239b91-3a1b-4847-be6d-6a08cecf6ef5"
-      ]
+        "fi:candidacy:cf239b91-3a1b-4847-be6d-6a08cecf6ef5",
+        "fi:candidacy:249dac2c-8b43-4caa-ac14-19baf948a71a"
+      ],
+      "link_sources": {
+        "fi:candidacy:cf239b91-3a1b-4847-be6d-6a08cecf6ef5": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:249dac2c-8b43-4caa-ac14-19baf948a71a": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+      }
     },
     "d033add9-e7be-4e70-8a75-9fc70187dbff": {
       "name": "Osmo Soininvaara",
@@ -4691,8 +4717,13 @@
       "family_name": "Vapaavuori",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:eb60a6fa-0fdb-4646-b3c4-9ed28be3dbfc"
-      ]
+        "fi:candidacy:eb60a6fa-0fdb-4646-b3c4-9ed28be3dbfc",
+        "fi:candidacy:df087643-cc5c-44f5-80df-85f6ebdf157e"
+      ],
+      "link_sources": {
+        "fi:candidacy:eb60a6fa-0fdb-4646-b3c4-9ed28be3dbfc": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:df087643-cc5c-44f5-80df-85f6ebdf157e": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+      }
     },
     "0e46f451-16a0-4e39-bff1-030ae08647f7": {
       "name": "Rakel Hiltunen",
@@ -4700,8 +4731,13 @@
       "family_name": "Hiltunen",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:791bd7ff-a2f2-4175-8d32-fba720d3b84d"
-      ]
+        "fi:candidacy:791bd7ff-a2f2-4175-8d32-fba720d3b84d",
+        "fi:candidacy:cdeb7124-1da0-4dff-a068-e6cba166b590"
+      ],
+      "link_sources": {
+        "fi:candidacy:791bd7ff-a2f2-4175-8d32-fba720d3b84d": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:cdeb7124-1da0-4dff-a068-e6cba166b590": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+      }
     },
     "47ef265c-13e3-49f1-97b2-f27c3187c34d": {
       "name": "Päivi Lipponen",
@@ -4709,8 +4745,13 @@
       "family_name": "Lipponen",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:a0d061d5-befa-48ee-b3bb-57ab20f82ac7"
-      ]
+        "fi:candidacy:a0d061d5-befa-48ee-b3bb-57ab20f82ac7",
+        "fi:candidacy:ed1edeb7-0dca-410a-891b-c0932025e6aa"
+      ],
+      "link_sources": {
+        "fi:candidacy:a0d061d5-befa-48ee-b3bb-57ab20f82ac7": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:ed1edeb7-0dca-410a-891b-c0932025e6aa": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+      }
     },
     "77a85315-caf1-4d94-b2b7-28c9ad66b045": {
       "name": "Juha Väätäinen",
@@ -4727,8 +4768,13 @@
       "family_name": "Thors",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:8aad1506-1a48-4541-9c29-d2ae05c43938"
-      ]
+        "fi:candidacy:8aad1506-1a48-4541-9c29-d2ae05c43938",
+        "fi:candidacy:4e2c30c5-639b-4a4f-a8d5-a3b8f359d345"
+      ],
+      "link_sources": {
+        "fi:candidacy:8aad1506-1a48-4541-9c29-d2ae05c43938": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:4e2c30c5-639b-4a4f-a8d5-a3b8f359d345": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+      }
     },
     "0e0fc76c-b547-424a-98d8-6a6340433e70": {
       "name": "Mari Kiviniemi",
@@ -4736,8 +4782,13 @@
       "family_name": "Kiviniemi",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:f032ae9e-b7da-40cf-8b1c-13e68df85ecf"
-      ]
+        "fi:candidacy:f032ae9e-b7da-40cf-8b1c-13e68df85ecf",
+        "fi:candidacy:aa0b6f14-cf70-42b6-befd-a41821bd3de3"
+      ],
+      "link_sources": {
+        "fi:candidacy:f032ae9e-b7da-40cf-8b1c-13e68df85ecf": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:aa0b6f14-cf70-42b6-befd-a41821bd3de3": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+      }
     },
     "c63d266b-f61c-44b4-b861-fd48f243e13e": {
       "name": "Tuija Brax",
@@ -4943,8 +4994,13 @@
       "family_name": "Nauclér",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:c628e86b-1f65-4415-b3ea-7d1b1cd60a66"
-      ]
+        "fi:candidacy:c628e86b-1f65-4415-b3ea-7d1b1cd60a66",
+        "fi:candidacy:6b9c8331-d51a-4c52-a533-dbf280548d79"
+      ],
+      "link_sources": {
+        "fi:candidacy:c628e86b-1f65-4415-b3ea-7d1b1cd60a66": "https://www.asub.ax/sites/default/files/statistics/riksdagsval11.pdf",
+        "fi:candidacy:6b9c8331-d51a-4c52-a533-dbf280548d79": "https://www.asub.ax/sites/default/files/statistics/riksdagsval11.pdf"
+      }
     },
     "8a21ba60-b9fb-435a-9489-1b171c66ddc5": {
       "name": "Jouko Skinnari",
@@ -5806,6 +5862,18 @@
       "candidacy_ids": [
         "fi:candidacy:edf4882a-19bf-4aff-8b61-b6d613dd56ba"
       ]
+    },
+    "781eb1f8-2c48-4a36-987f-a28243dc93bf": {
+      "name": "Jansson Gunnar",
+      "source": "https://www.asub.ax/sites/default/files/statistics/statistik_val_1999_1.pdf",
+      "candidacy_ids": [
+        "fi:candidacy:1f2b3ea8-49c5-47e6-a212-46d30bea66b2",
+        "fi:candidacy:c425339e-1cac-45eb-b0c2-ccb6e42fee4f"
+      ],
+      "link_sources": {
+        "fi:candidacy:1f2b3ea8-49c5-47e6-a212-46d30bea66b2": "https://www.asub.ax/sites/default/files/statistics/statistik_val_1999_1.pdf",
+        "fi:candidacy:c425339e-1cac-45eb-b0c2-ccb6e42fee4f": "https://www.asub.ax/sites/default/files/statistics/statistik_val_1999_1.pdf"
+      }
     }
   }
 }

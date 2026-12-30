@@ -22,6 +22,8 @@ All 141 [elected entries](https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2
 
 Of the 141 winners, 121 stood on both ballots, three stood only in a district and 17 only on a list. The two ballot entries share a candidacy ID and the winning tier identifies the seat. Keep district votes by round separate from preference votes and preserve the original list position alongside the final rank.
 
+The 2020 and 2024 registers identify 1,754 and 1,740 candidates respectively. No election-specific candidate reference recurs between those elections. The results and registrations alone do not establish repeat wins.
+
 The VRK catalogue lists three [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) sources. On 30 December 2026 all three interfaces were marked as under development. The catalogue alone does not establish coverage of all 141 initial winners or the terms for separate HTML reports.
 
 - In the [elected members dataset](https://data.gov.lt/datasets/2015/versions/889/resource/13356), [`ar_isrinktas`](https://data.gov.lt/datasets/2015/versions/889/models/Isrinktas/) distinguishes election-day winners from replacements. A current roster may omit initial winners.
