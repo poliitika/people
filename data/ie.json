@@ -1,6 +1,12 @@
 {
   "country_code": "ie",
   "sources": [
+    "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city",
+    "https://corkreturningofficer.com/european-and-local-elections-2019/notice-of-poll-euro-2019",
+    "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city",
+    "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
+    "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+    "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/8320cf89-ddc9-416c-8853-f2bcbf88d28e/download/euros-2019-results.xlsx",
     "https://opendata.housing.gov.ie/dataset/b3e6951c-9435-4290-86ec-1bc5d63277f8/resource/d71d1c52-4e03-49a1-b096-b8c63e8a6be3/download/2024-european-parliament-election-results.pdf"
   ],
   "retrieved_on": "2026-12-30",
@@ -44,8 +50,16 @@
     "23f5716e-dc8c-4c42-b883-f1a2199772fe": {
       "name": "Luke 'Ming' Flanagan",
       "candidacy_ids": [
-        "ie:candidacy:60826e82-4f3b-42aa-84a4-b532d32a41cc"
-      ]
+        "ie:candidacy:60826e82-4f3b-42aa-84a4-b532d32a41cc",
+        "ie:candidacy:46ac5300-189f-4648-996a-ca7d386a158c"
+      ],
+      "link_sources": {
+        "ie:candidacy:60826e82-4f3b-42aa-84a4-b532d32a41cc": "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
+        "ie:candidacy:46ac5300-189f-4648-996a-ca7d386a158c": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/8320cf89-ddc9-416c-8853-f2bcbf88d28e/download/euros-2019-results.xlsx"
+      },
+      "name_history": {
+        "ie:candidacy:46ac5300-189f-4648-996a-ca7d386a158c": "LUKE ‘MING’ FLANAGHAN"
+      }
     },
     "438c6ac0-5944-4a19-9c0f-fb3f3481e1de": {
       "name": "Ciaran Mullooly",
@@ -56,8 +70,16 @@
     "c1b91406-6510-4d3f-9ae0-88ba0ef381df": {
       "name": "Maria Walsh",
       "candidacy_ids": [
-        "ie:candidacy:04ce49d3-864c-4593-a12a-265b222b9917"
-      ]
+        "ie:candidacy:04ce49d3-864c-4593-a12a-265b222b9917",
+        "ie:candidacy:6a714a62-d8ec-4614-9d29-bd2f8b3614e0"
+      ],
+      "link_sources": {
+        "ie:candidacy:04ce49d3-864c-4593-a12a-265b222b9917": "https://galwayreturningofficer.com/european-and-local-elections-2024/2024-european-election-result-midlands-north-west",
+        "ie:candidacy:6a714a62-d8ec-4614-9d29-bd2f8b3614e0": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/8320cf89-ddc9-416c-8853-f2bcbf88d28e/download/euros-2019-results.xlsx"
+      },
+      "name_history": {
+        "ie:candidacy:6a714a62-d8ec-4614-9d29-bd2f8b3614e0": "MARIA WALSH"
+      }
     },
     "2d4db1d7-e863-4e6a-ae5f-d97ab00bea78": {
       "name": "Kathleen Funchion",
@@ -68,14 +90,30 @@
     "a2b27df6-0977-4ce5-96dc-47a6b429fb65": {
       "name": "Billy Kelleher",
       "candidacy_ids": [
-        "ie:candidacy:6dfb665a-9314-479a-aef8-c376c17606f9"
-      ]
+        "ie:candidacy:6dfb665a-9314-479a-aef8-c376c17606f9",
+        "ie:candidacy:aea0b265-4b1c-4193-a4f7-64d5fe49166f"
+      ],
+      "link_sources": {
+        "ie:candidacy:6dfb665a-9314-479a-aef8-c376c17606f9": "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city",
+        "ie:candidacy:aea0b265-4b1c-4193-a4f7-64d5fe49166f": "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city"
+      },
+      "name_history": {
+        "ie:candidacy:aea0b265-4b1c-4193-a4f7-64d5fe49166f": "BILLY KELLEHER"
+      }
     },
     "cb542a18-9060-4bba-af7b-43d4fcb91c6b": {
       "name": "Sean Kelly",
       "candidacy_ids": [
-        "ie:candidacy:f39cd2e9-aa90-4cc4-9d5c-323c36c4c3d5"
-      ]
+        "ie:candidacy:f39cd2e9-aa90-4cc4-9d5c-323c36c4c3d5",
+        "ie:candidacy:6b5a3a09-5ba5-45e0-be42-17462569dd52"
+      ],
+      "link_sources": {
+        "ie:candidacy:f39cd2e9-aa90-4cc4-9d5c-323c36c4c3d5": "https://corkreturningofficer.com/european-and-local-elections-2024/european-election-result-2024-city",
+        "ie:candidacy:6b5a3a09-5ba5-45e0-be42-17462569dd52": "https://corkreturningofficer.com/european-and-local-elections-2019/european-parliament-election-result-2019-city"
+      },
+      "name_history": {
+        "ie:candidacy:6b5a3a09-5ba5-45e0-be42-17462569dd52": "SEÁN KELLY"
+      }
     },
     "938b9123-3e64-4aa3-bbfa-d4c22037858b": {
       "name": "Michael McNamara",
@@ -87,6 +125,69 @@
       "name": "Cynthia Ní Mhurchú",
       "candidacy_ids": [
         "ie:candidacy:4149053c-011b-434c-830b-8db80443cc5c"
+      ]
+    },
+    "1cdcad43-9c65-4e27-af3f-b40f74ca6d8d": {
+      "name": "CIARÁN CUFFE",
+      "given_name": "CIARÁN",
+      "family_name": "CUFFE",
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "candidacy_ids": [
+        "ie:candidacy:6d5dbe9e-8187-47c0-836b-e6cf10a0ef1f"
+      ]
+    },
+    "812ffe74-6dc9-4b0c-b87c-e1b820dd8b54": {
+      "name": "CLARE DALY",
+      "given_name": "CLARE",
+      "family_name": "DALY",
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "candidacy_ids": [
+        "ie:candidacy:00c67fda-6d0f-49b0-9ca1-8cee41db9bc5"
+      ]
+    },
+    "d0d28af8-9374-4a01-8a34-98a161dcdcbf": {
+      "name": "FRANCES FITZGERALD",
+      "given_name": "FRANCES",
+      "family_name": "FITZGERALD",
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "candidacy_ids": [
+        "ie:candidacy:dc27d010-0cca-416d-bf5e-47432750212a"
+      ]
+    },
+    "6a6b1f89-9836-4cfa-afbc-a9a3db6777b7": {
+      "name": "MATT CARTHY",
+      "given_name": "MATT",
+      "family_name": "CARTHY",
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "candidacy_ids": [
+        "ie:candidacy:f33b6c0f-36f6-4ed0-b0f0-70bd171db932"
+      ]
+    },
+    "7e50c4d5-d2c7-45bb-ac11-0ea9bf35739a": {
+      "name": "MAIREAD MCGUINNESS",
+      "given_name": "MAIREAD",
+      "family_name": "MCGUINNESS",
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "candidacy_ids": [
+        "ie:candidacy:04b546c7-f3e6-43e4-ab9a-6187f3fc4dad"
+      ]
+    },
+    "957b7aba-9035-42f2-b67c-6e6cbf399a1b": {
+      "name": "GRACE O’SULLIVAN",
+      "given_name": "GRACE",
+      "family_name": "O’SULLIVAN",
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "candidacy_ids": [
+        "ie:candidacy:3d3a53f5-50c3-473c-a1ee-f74510251048"
+      ]
+    },
+    "b3942bbd-a845-4801-b4e5-114834998757": {
+      "name": "MICK WALLACE",
+      "given_name": "MICK",
+      "family_name": "WALLACE",
+      "source": "https://opendata.housing.gov.ie/dataset/22099b9d-8fb6-4b82-9a57-f09cc8c60f1b/resource/3f497854-9794-40ae-b2ce-07373e207145/download/european-parliament-election-results-2019.pdf",
+      "candidacy_ids": [
+        "ie:candidacy:9cff3911-1cff-4ce8-a908-51847b51b944"
       ]
     }
   }

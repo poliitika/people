@@ -1,7 +1,12 @@
 {
   "country_code": "nl",
   "sources": [
+    "https://brusselsenieuwe.nl/voorkeurstemmen-voor-vrouwelijke-politici-veranderen-definitieve-uitslag/",
+    "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
     "https://data.overheid.nl/sites/default/files/dataset/050597d1-bee3-46e8-bca0-a4a8d0589a2e/resources/EP2024.csv",
+    "https://data.overheid.nl/sites/default/files/dataset/2648b2ac-c254-4e63-9fe3-a3868acd919c/resources/EMLbestandenEP2019.zip",
+    "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+    "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019",
     "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024"
   ],
   "retrieved_on": "2026-12-30",
@@ -10,12 +15,17 @@
     "a699ef8b-46f7-4c5d-93c8-4881b9b81d1d": {
       "name": "Bas Eickhout",
       "candidacy_ids": [
-        "nl:candidacy:e9a76e4d-ab45-4599-92ee-5e2ebddd58f0"
+        "nl:candidacy:e9a76e4d-ab45-4599-92ee-5e2ebddd58f0",
+        "nl:candidacy:b9fda397-acf1-4ad0-a697-969bf9fa899b"
       ],
       "given_name": "Bas",
       "family_name": "Eickhout",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "Eickhout, B. (Bas)"
+      "ballot_name": "Eickhout, B. (Bas)",
+      "link_sources": {
+        "nl:candidacy:e9a76e4d-ab45-4599-92ee-5e2ebddd58f0": "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
+        "nl:candidacy:b9fda397-acf1-4ad0-a697-969bf9fa899b": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "85c80c34-2c41-4e89-84a3-5f3ad1183fe6": {
       "name": "Marit Maij",
@@ -30,32 +40,47 @@
     "47a340dd-b4c9-43c1-a3df-ec2474481a7c": {
       "name": "Kim van Sparrentak",
       "candidacy_ids": [
-        "nl:candidacy:ba64d0f5-3194-4948-841f-71979f7ac379"
+        "nl:candidacy:ba64d0f5-3194-4948-841f-71979f7ac379",
+        "nl:candidacy:e3e70ec0-c745-4650-bea1-c8a65dc4d410"
       ],
       "given_name": "Kim",
       "family_name": "van Sparrentak",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "van Sparrentak, K. (Kim)"
+      "ballot_name": "van Sparrentak, K. (Kim)",
+      "link_sources": {
+        "nl:candidacy:ba64d0f5-3194-4948-841f-71979f7ac379": "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
+        "nl:candidacy:e3e70ec0-c745-4650-bea1-c8a65dc4d410": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "461c9ace-5c58-46a8-840d-5309f9636461": {
       "name": "Mohammed Chahim",
       "candidacy_ids": [
-        "nl:candidacy:733aa863-db68-4264-ad4f-9b8412891df0"
+        "nl:candidacy:733aa863-db68-4264-ad4f-9b8412891df0",
+        "nl:candidacy:1268da65-3cbf-4fbb-b9b4-be5cdb2ba111"
       ],
       "given_name": "Mohammed",
       "family_name": "Chahim",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "Chahim, M. (Mohammed)"
+      "ballot_name": "Chahim, M. (Mohammed)",
+      "link_sources": {
+        "nl:candidacy:733aa863-db68-4264-ad4f-9b8412891df0": "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
+        "nl:candidacy:1268da65-3cbf-4fbb-b9b4-be5cdb2ba111": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "ac4a85bc-8b83-4215-ab94-1a2f22e4be96": {
       "name": "Tineke Strik",
       "candidacy_ids": [
-        "nl:candidacy:cb564abc-6573-4eb4-93f3-59ea42e96fdc"
+        "nl:candidacy:cb564abc-6573-4eb4-93f3-59ea42e96fdc",
+        "nl:candidacy:22d6cf9b-23cc-4236-a043-12942a7140e0"
       ],
       "given_name": "Tineke",
       "family_name": "Strik",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "Strik, M.H.A. (Tineke)"
+      "ballot_name": "Strik, M.H.A. (Tineke)",
+      "link_sources": {
+        "nl:candidacy:cb564abc-6573-4eb4-93f3-59ea42e96fdc": "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
+        "nl:candidacy:22d6cf9b-23cc-4236-a043-12942a7140e0": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "113c68c1-2ff8-4790-afba-f374b3d3355e": {
       "name": "Lara Wolters",
@@ -90,12 +115,17 @@
     "8b1ae61e-a069-44fb-9a1a-faa2ea452e8e": {
       "name": "Malik Azmani",
       "candidacy_ids": [
-        "nl:candidacy:d5a47dcb-e567-4ac4-86ce-75a968f8f78b"
+        "nl:candidacy:d5a47dcb-e567-4ac4-86ce-75a968f8f78b",
+        "nl:candidacy:0db4eeff-6553-4977-9d40-d841c2c64962"
       ],
       "given_name": "Malik",
       "family_name": "Azmani",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "Azmani, M. (Malik)"
+      "ballot_name": "Azmani, M. (Malik)",
+      "link_sources": {
+        "nl:candidacy:d5a47dcb-e567-4ac4-86ce-75a968f8f78b": "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
+        "nl:candidacy:0db4eeff-6553-4977-9d40-d841c2c64962": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "0390341a-56b8-4f31-a41b-307b7606c0e4": {
       "name": "Bart Groothuis",
@@ -130,12 +160,17 @@
     "5bbdc659-b8e4-4654-bf4e-5f387e2c4a96": {
       "name": "Tom Berendsen",
       "candidacy_ids": [
-        "nl:candidacy:542edf4b-b76f-4094-acc4-24aac26b6db8"
+        "nl:candidacy:542edf4b-b76f-4094-acc4-24aac26b6db8",
+        "nl:candidacy:0f2c710e-4a82-4a4b-93a5-744a7a748eb8"
       ],
       "given_name": "Tom",
       "family_name": "Berendsen",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "Berendsen, T.B.W. (Tom)"
+      "ballot_name": "Berendsen, T.B.W. (Tom)",
+      "link_sources": {
+        "nl:candidacy:542edf4b-b76f-4094-acc4-24aac26b6db8": "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
+        "nl:candidacy:0f2c710e-4a82-4a4b-93a5-744a7a748eb8": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "4b69e859-aa6b-451b-b98b-865b11591471": {
       "name": "Ingeborg ter Laak",
@@ -150,12 +185,17 @@
     "f0fda155-a577-455c-a99d-32f7339ac27b": {
       "name": "Jeroen Lenaers",
       "candidacy_ids": [
-        "nl:candidacy:0666c7d3-f5bb-4030-81ce-2a27dfb1d5c2"
+        "nl:candidacy:0666c7d3-f5bb-4030-81ce-2a27dfb1d5c2",
+        "nl:candidacy:c28ba801-2054-4bb6-aaa2-b05f17377e98"
       ],
       "given_name": "Jeroen",
       "family_name": "Lenaers",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "Lenaers, J.J.M. (Jeroen)"
+      "ballot_name": "Lenaers, J.J.M. (Jeroen)",
+      "link_sources": {
+        "nl:candidacy:0666c7d3-f5bb-4030-81ce-2a27dfb1d5c2": "https://brusselsenieuwe.nl/voorkeurstemmen-voor-vrouwelijke-politici-veranderen-definitieve-uitslag/",
+        "nl:candidacy:c28ba801-2054-4bb6-aaa2-b05f17377e98": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "e8144efe-3d90-4acc-80ca-74fe4646b265": {
       "name": "Gerben-Jan Gerbrandij",
@@ -190,12 +230,17 @@
     "9ebe6b00-1273-48b0-80db-0ba38099184b": {
       "name": "Anja Hazekamp",
       "candidacy_ids": [
-        "nl:candidacy:24b06c2b-626f-4aba-aa37-9d9e9300207d"
+        "nl:candidacy:24b06c2b-626f-4aba-aa37-9d9e9300207d",
+        "nl:candidacy:965f02be-e461-4419-945d-5fadaa0cf458"
       ],
       "given_name": "Anja",
       "family_name": "Hazekamp",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "Hazekamp, A.A.H. (Anja)"
+      "ballot_name": "Hazekamp, A.A.H. (Anja)",
+      "link_sources": {
+        "nl:candidacy:24b06c2b-626f-4aba-aa37-9d9e9300207d": "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
+        "nl:candidacy:965f02be-e461-4419-945d-5fadaa0cf458": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "ae38987f-cbe6-4893-a194-abe36fc5e11e": {
       "name": "Sebastiaan Stöteler",
@@ -260,12 +305,17 @@
     "8652496b-0a05-412b-89f1-adeb6f7a7d41": {
       "name": "Bert-Jan Ruissen",
       "candidacy_ids": [
-        "nl:candidacy:ea0bf23c-5701-46f7-8231-506a56a89739"
+        "nl:candidacy:ea0bf23c-5701-46f7-8231-506a56a89739",
+        "nl:candidacy:dc754c29-a5f7-44db-b22c-9242f4c1ecde"
       ],
       "given_name": "Bert-Jan",
       "family_name": "Ruissen",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
-      "ballot_name": "Ruissen, H.J.A. (Bert-Jan)"
+      "ballot_name": "Ruissen, H.J.A. (Bert-Jan)",
+      "link_sources": {
+        "nl:candidacy:ea0bf23c-5701-46f7-8231-506a56a89739": "https://brusselsenieuwe.nl/wie-zijn-de-nederlandse-europarlementariers/",
+        "nl:candidacy:dc754c29-a5f7-44db-b22c-9242f4c1ecde": "https://www.kiesraad.nl/documenten/2019/pvs-ep-2019/pv-uitslag-csb-ep-2019/proces-verbaal-verkiezingsuitslag-europees-parlement-2019"
+      }
     },
     "d069accb-d00f-4fe5-87df-1d28c40e88cf": {
       "name": "Sander Smit",
@@ -316,6 +366,164 @@
       "family_name": "Gotink",
       "source": "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
       "ballot_name": "Gotink, H.G.P. (Dirk)"
+    },
+    "6505e50f-9da2-4c52-a33f-9a4244dbcc01": {
+      "name": "Sophie in 't Veld",
+      "ballot_name": "in 't Veld, S.H. (Sophie)",
+      "given_name": "Sophie",
+      "family_name": "in 't Veld",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:1af1c23a-0ca6-4ed2-9604-86f12154f25c"
+      ]
+    },
+    "688942fd-fbcc-408a-bae1-ac6cbf67f259": {
+      "name": "Samira Rafaela",
+      "ballot_name": "Rafaela, S. (Samira)",
+      "given_name": "Samira",
+      "family_name": "Rafaela",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:5ecc4bbf-9d15-4bb7-876b-8969afc3d221"
+      ]
+    },
+    "526dbd85-b3bb-447e-ada3-b810e579cc24": {
+      "name": "Esther de Lange",
+      "ballot_name": "de Lange, E.M.R. (Esther)",
+      "given_name": "Esther",
+      "family_name": "de Lange",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:4f60fcb7-f46d-47b0-a605-340fe8d369cc"
+      ]
+    },
+    "755e9d61-692d-4b2c-bed8-f3ffb493da59": {
+      "name": "Annie Schreijer-Pierik",
+      "ballot_name": "Schreijer-Pierik, J.M.G. (Annie)",
+      "given_name": "Annie",
+      "family_name": "Schreijer-Pierik",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:b7a3e820-2d66-4df7-8505-f1dbab778c88"
+      ]
+    },
+    "1d0e1f5f-7f9e-49d2-b5d0-de74285ed6d2": {
+      "name": "Caroline Nagtegaal-van Doorn",
+      "ballot_name": "Nagtegaal-van Doorn, C.M.A.W. (Caroline)",
+      "given_name": "Caroline",
+      "family_name": "Nagtegaal-van Doorn",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:86a6f316-8bc5-455b-a86e-14a7ed2d9689"
+      ]
+    },
+    "28ad8da6-0ca0-43a8-989f-cb4e7a3cdc39": {
+      "name": "Jan Huitema",
+      "ballot_name": "Huitema, J. (Jan)",
+      "given_name": "Jan",
+      "family_name": "Huitema",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:cb2b195b-6824-42eb-90af-ceff140edadb"
+      ]
+    },
+    "5c90c3b0-a509-400e-a4c0-0aaa6f350e23": {
+      "name": "Liesje Schreinemacher",
+      "ballot_name": "Schreinemacher, E.N.A.J. (Liesje)",
+      "given_name": "Liesje",
+      "family_name": "Schreinemacher",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:baecbd2f-0e39-4e92-8cc6-c82d8baaf871"
+      ]
+    },
+    "16238292-6d6b-4d58-bed9-756476b43d7a": {
+      "name": "Frans Timmermans",
+      "ballot_name": "Timmermans, F.C.G.M. (Frans)",
+      "given_name": "Frans",
+      "family_name": "Timmermans",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:8a7a57ee-ab80-4d20-b9c0-eda1564095a7"
+      ]
+    },
+    "5f33801c-6536-4028-a565-6b8aa9a70a73": {
+      "name": "Agnes Jongerius",
+      "ballot_name": "Jongerius, A.M. (Agnes)",
+      "given_name": "Agnes",
+      "family_name": "Jongerius",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:87b3c85a-1d20-4bb7-8229-78daebffad35"
+      ]
+    },
+    "83bffe49-9f71-42b5-990d-bfc3e583f5d2": {
+      "name": "Kati Piri",
+      "ballot_name": "Piri, K.P. (Kati)",
+      "given_name": "Kati",
+      "family_name": "Piri",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:3da4b0f1-a13c-45b9-b27d-82fb87aa8bac"
+      ]
+    },
+    "89015346-3e17-4efb-811c-b75099bacf10": {
+      "name": "Paul Tang",
+      "ballot_name": "Tang, P.J.G. (Paul)",
+      "given_name": "Paul",
+      "family_name": "Tang",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:599151b0-f718-49fd-9f75-140bdcf1fd9c"
+      ]
+    },
+    "b45394ca-0e3e-4d70-89c5-5f2f2f3b6a84": {
+      "name": "Vera Tax",
+      "ballot_name": "Tax, V.E.R. (Vera)",
+      "given_name": "Vera",
+      "family_name": "Tax",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:b67c735c-2a03-4165-9acc-ba7972055061"
+      ]
+    },
+    "33ef1cbb-e1bd-4a21-a1b5-384fd2cbc412": {
+      "name": "Peter van Dalen",
+      "ballot_name": "van Dalen, P. (Peter)",
+      "given_name": "Peter",
+      "family_name": "van Dalen",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:c9a0da03-2fd4-43df-a550-166c1d0c114a"
+      ]
+    },
+    "292115f9-bb04-498e-a484-4db98dc038c8": {
+      "name": "Toine Manders",
+      "ballot_name": "Manders, A.J.M. (Toine)",
+      "given_name": "Toine",
+      "family_name": "Manders",
+      "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
+      "candidacy_ids": [
+        "nl:candidacy:15ee7cc5-89dd-46f5-ab83-b331c3629a16"
+      ]
+    },
+    "ea004548-ba36-40f8-ac71-0ee83b24422f": {
+      "name": "Eppink, D.J.",
+      "candidacy_ids": [
+        "nl:candidacy:aec016b2-eff7-496f-bd9b-794069d40a49"
+      ]
+    },
+    "49e6fc9a-7024-472d-a91b-cff32a220e27": {
+      "name": "Baudet, T.H.P.",
+      "candidacy_ids": [
+        "nl:candidacy:7ebec7de-2ec4-42c4-8542-03ff18cbc605"
+      ]
+    },
+    "86c1fca0-7d6b-44c2-9038-76c006cdb470": {
+      "name": "Roos, R.B.S.",
+      "candidacy_ids": [
+        "nl:candidacy:d9d81e95-0f23-465f-813f-a17d81a5a05b"
+      ]
     }
   }
 }

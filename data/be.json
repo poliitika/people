@@ -3,7 +3,12 @@
   "sources": [
     "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L12025_2024.xlsx",
     "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L63023_2024.xlsx",
-    "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx"
+    "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/EU_L92094_2024.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_L12025.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_L63023.xlsx",
+    "https://elections.fgov.be/sites/default/files/inline-files/EU_L92094.xlsx",
+    "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml",
+    "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
@@ -22,14 +27,30 @@
     "7a00f291-f761-403f-b546-128cd4d6e847": {
       "name": "Annemans Gerolf",
       "candidacy_ids": [
-        "be:candidacy:e7efce19-ad3e-413c-befd-71f4d1d5e0d7"
-      ]
+        "be:candidacy:e7efce19-ad3e-413c-befd-71f4d1d5e0d7",
+        "be:candidacy:a26e9ff3-a703-40a6-ba69-8784fa99cd56"
+      ],
+      "link_sources": {
+        "be:candidacy:e7efce19-ad3e-413c-befd-71f4d1d5e0d7": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:a26e9ff3-a703-40a6-ba69-8784fa99cd56": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:a26e9ff3-a703-40a6-ba69-8784fa99cd56": "ANNEMANS Gerolf"
+      }
     },
     "034d4c1f-0411-4d27-89a7-b8014a03147d": {
       "name": "Vautmans Hilde",
       "candidacy_ids": [
-        "be:candidacy:738300e7-d0d5-49e7-a713-ebd7e9e24314"
-      ]
+        "be:candidacy:738300e7-d0d5-49e7-a713-ebd7e9e24314",
+        "be:candidacy:a8077794-8b20-4fb4-9071-decaef736a93"
+      ],
+      "link_sources": {
+        "be:candidacy:738300e7-d0d5-49e7-a713-ebd7e9e24314": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:a8077794-8b20-4fb4-9071-decaef736a93": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:a8077794-8b20-4fb4-9071-decaef736a93": "VAUTMANS Hilde"
+      }
     },
     "424b4b01-2f4a-48fe-90fb-b7fc9b02a665": {
       "name": "Kennes Rudi",
@@ -46,20 +67,44 @@
     "1d25f936-63ea-4b02-a1a8-6a948af4b907": {
       "name": "Van Brempt Kathleen",
       "candidacy_ids": [
-        "be:candidacy:1c047bf4-2c6e-4929-8e78-3dc685e80cb5"
-      ]
+        "be:candidacy:1c047bf4-2c6e-4929-8e78-3dc685e80cb5",
+        "be:candidacy:4219c11a-a06a-4553-ad20-625c63ed33e5"
+      ],
+      "link_sources": {
+        "be:candidacy:1c047bf4-2c6e-4929-8e78-3dc685e80cb5": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:4219c11a-a06a-4553-ad20-625c63ed33e5": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:4219c11a-a06a-4553-ad20-625c63ed33e5": "VAN BREMPT Kathleen"
+      }
     },
     "6ba54c92-a877-4607-b8a2-5bf816d784a5": {
       "name": "Van Overtveldt Johan",
       "candidacy_ids": [
-        "be:candidacy:7b86720f-c929-490e-a56c-e1259706dfca"
-      ]
+        "be:candidacy:7b86720f-c929-490e-a56c-e1259706dfca",
+        "be:candidacy:25ddb5bf-d62a-4e18-8180-056a5fd67186"
+      ],
+      "link_sources": {
+        "be:candidacy:7b86720f-c929-490e-a56c-e1259706dfca": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:25ddb5bf-d62a-4e18-8180-056a5fd67186": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:25ddb5bf-d62a-4e18-8180-056a5fd67186": "VAN OVERTVELDT Johan"
+      }
     },
     "e1e044d2-9610-4ded-a718-747fd125ee2e": {
       "name": "Kanko Assita",
       "candidacy_ids": [
-        "be:candidacy:d06ed153-d7e3-47df-8e1c-32c687c316ec"
-      ]
+        "be:candidacy:d06ed153-d7e3-47df-8e1c-32c687c316ec",
+        "be:candidacy:22a16ac5-fd66-48d3-a730-c394ddadf3bd"
+      ],
+      "link_sources": {
+        "be:candidacy:d06ed153-d7e3-47df-8e1c-32c687c316ec": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:22a16ac5-fd66-48d3-a730-c394ddadf3bd": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:22a16ac5-fd66-48d3-a730-c394ddadf3bd": "KANKO Assita"
+      }
     },
     "f3a3bb91-b42a-4205-8478-87208dfadd8a": {
       "name": "Van Dijck Kris",
@@ -88,8 +133,16 @@
     "913255f9-4565-42fc-970a-ef7db365e8ec": {
       "name": "Arimont Pascal",
       "candidacy_ids": [
-        "be:candidacy:20552b45-2218-4ceb-b096-1d982c257733"
-      ]
+        "be:candidacy:20552b45-2218-4ceb-b096-1d982c257733",
+        "be:candidacy:72f45c45-fd16-43be-a222-4e696ee0d447"
+      ],
+      "link_sources": {
+        "be:candidacy:20552b45-2218-4ceb-b096-1d982c257733": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:72f45c45-fd16-43be-a222-4e696ee0d447": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:72f45c45-fd16-43be-a222-4e696ee0d447": "ARIMONT Pascal"
+      }
     },
     "da223a2a-4691-443c-b501-1986308cbc97": {
       "name": "Wilmès Sophie",
@@ -100,8 +153,16 @@
     "4aca299f-3e04-4676-ad31-1a966afe0533": {
       "name": "Chastel Olivier",
       "candidacy_ids": [
-        "be:candidacy:b5674d1d-9b24-42e3-8f72-6777a0e4b9fe"
-      ]
+        "be:candidacy:b5674d1d-9b24-42e3-8f72-6777a0e4b9fe",
+        "be:candidacy:7c8f5162-27bd-4d61-ac86-0ca7ac9fa73c"
+      ],
+      "link_sources": {
+        "be:candidacy:b5674d1d-9b24-42e3-8f72-6777a0e4b9fe": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:7c8f5162-27bd-4d61-ac86-0ca7ac9fa73c": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:7c8f5162-27bd-4d61-ac86-0ca7ac9fa73c": "CHASTEL Olivier"
+      }
     },
     "5a5be888-6dd8-4911-8dfb-83b344a935a1": {
       "name": "Cassart Benoît",
@@ -130,13 +191,101 @@
     "92c39494-ac13-41f8-8dad-84c916ce5afe": {
       "name": "Botenga Marc",
       "candidacy_ids": [
-        "be:candidacy:342acf92-643b-4191-93a7-6ebc27293732"
-      ]
+        "be:candidacy:342acf92-643b-4191-93a7-6ebc27293732",
+        "be:candidacy:f9d07076-19c4-448b-9729-eda27e4aa9bb"
+      ],
+      "link_sources": {
+        "be:candidacy:342acf92-643b-4191-93a7-6ebc27293732": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:f9d07076-19c4-448b-9729-eda27e4aa9bb": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:f9d07076-19c4-448b-9729-eda27e4aa9bb": "BOTENGA Marc"
+      }
     },
     "0e4c6dda-5576-492f-b4be-c25a59fe8ed2": {
       "name": "Bricmont Saskia",
       "candidacy_ids": [
-        "be:candidacy:09fe20a4-73bf-46c2-bc88-2ec4dd4d467b"
+        "be:candidacy:09fe20a4-73bf-46c2-bc88-2ec4dd4d467b",
+        "be:candidacy:5dcc757a-3e59-4eb3-8661-eef65f8ceb08"
+      ],
+      "link_sources": {
+        "be:candidacy:09fe20a4-73bf-46c2-bc88-2ec4dd4d467b": "https://www.brusselstimes.com/belgium/1087125/meet-the-22-new-and-old-belgian-meps/",
+        "be:candidacy:5dcc757a-3e59-4eb3-8661-eef65f8ceb08": "https://resultatselection.belgium.be/xml/2019_ParlementEurope.xml"
+      },
+      "name_history": {
+        "be:candidacy:5dcc757a-3e59-4eb3-8661-eef65f8ceb08": "BRICMONT Saskia"
+      }
+    },
+    "bc893589-d9db-4f2e-a843-e0ab3de5bfc6": {
+      "name": "VERHOFSTADT Guy",
+      "candidacy_ids": [
+        "be:candidacy:9e46585d-b448-4750-9711-f3220fe34b86"
+      ]
+    },
+    "1093911e-9bbf-4f34-b7c9-8de85431f6f4": {
+      "name": "BOURGEOIS Geert",
+      "candidacy_ids": [
+        "be:candidacy:40af7015-5540-4acd-9658-d471197fd4cd"
+      ]
+    },
+    "bac74052-a69f-4a02-8297-1db328cd0e85": {
+      "name": "VATLET Patsy",
+      "candidacy_ids": [
+        "be:candidacy:e9d16843-8a83-47b6-9ab6-3eb75ede5cc6"
+      ]
+    },
+    "18e8ebf8-16cb-461f-8388-92307dbb50cd": {
+      "name": "DE MAN Filip",
+      "candidacy_ids": [
+        "be:candidacy:d07bdf4f-505d-48d2-a8f8-8e23c106bfa9"
+      ]
+    },
+    "6f0f917e-2fdf-44f7-89e5-c8e593f24b98": {
+      "name": "PEETERS Kris",
+      "candidacy_ids": [
+        "be:candidacy:8d88ed9a-5f2a-415a-9260-68857f1ff99a"
+      ]
+    },
+    "66feb871-fd54-4250-9d3f-ea6ac4fcdaaa": {
+      "name": "FRANSSEN Cindy",
+      "candidacy_ids": [
+        "be:candidacy:dcf7f1a1-3d31-4daa-9e68-e53b4cb2cb29"
+      ]
+    },
+    "c41a66c5-0fdb-4ea1-a2c1-ce85764edf08": {
+      "name": "DE SUTTER Petra",
+      "candidacy_ids": [
+        "be:candidacy:ca9b9f7f-189b-45a7-a6c7-a8b784c4616c"
+      ]
+    },
+    "44984d16-1c99-406c-9953-661b589e9c77": {
+      "name": "LAMBERTS Philippe",
+      "candidacy_ids": [
+        "be:candidacy:c6c8d54b-29bd-4c4a-bd3f-970208f3738b"
+      ]
+    },
+    "834ec931-9982-42f2-85c5-b65f4036e768": {
+      "name": "LUTGEN Benoît",
+      "candidacy_ids": [
+        "be:candidacy:cbb82d38-a402-4710-bca2-3a72f047c83b"
+      ]
+    },
+    "2460275b-f39a-4485-b4b6-63fece08224c": {
+      "name": "RIES Frédérique",
+      "candidacy_ids": [
+        "be:candidacy:f92362e3-74cb-43c4-b8bf-7869e355b9d6"
+      ]
+    },
+    "09b6cd81-c324-4d6d-8301-2adbaad3e144": {
+      "name": "MAGNETTE Paul",
+      "candidacy_ids": [
+        "be:candidacy:e5a779cb-17af-4f2d-8740-ca491098c3ef"
+      ]
+    },
+    "0202d431-ef72-4463-8522-07f9bb56d06c": {
+      "name": "ARENA Maria",
+      "candidacy_ids": [
+        "be:candidacy:3a160b53-7d87-40c6-aacc-f9f38f1326f6"
       ]
     }
   }
