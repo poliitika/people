@@ -2,7 +2,7 @@
 
 ## The 1993 election
 
-The [national return](https://github.com/poliitika/elections/blob/main/docs/LV.md#5th-saeima-1993) assigns 100 seats to eight of the 23 lists. The election law required written consent and allowed the same candidate to stand in several constituencies under one list name. The [19 June 1993 returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-5-and-6-june-1993) identify 100 elected entries by list and give all 115 constituency vote and seat counts. We reproduced the allocation across the five constituencies. The elected table does not specify which district each winner represented. Check the original ballots, personal scores and decisions resolving multiple wins. Residence cannot establish where someone won.
+The [national return](https://github.com/poliitika/elections/blob/main/docs/LV.md#5th-saeima-1993) assigns 100 seats to eight of the 23 lists. The election law required written consent and allowed the same candidate to stand in several constituencies under one list name. The [19 June 1993 returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-5-and-6-june-1993) identify 100 elected entries by list and give all 115 constituency vote and seat counts. We reproduced the allocation across the five constituencies and confirmed all 23 list numbers against the [official draw](https://www.vestnesis.lv/ta/id/235797). The elected table does not specify which district each winner represented. Check the original ballots, personal scores and decisions resolving multiple wins. Residence cannot establish where someone won.
 
 ## The 1995 election
 
@@ -84,6 +84,15 @@ We linked one 2026 result to an existing 2022 ID. The [2022 decision, point 1.5.
 We compared the nine initial European Parliament winners with all 600 Saeima wins. Five names had no recurring name component and birth year together. We checked the [2024 registrations](https://www.vestnesis.lv/laidiens/2024/05/20/nr/96) against the published years for the older and later ballots, including [2011](https://www.vestnesis.lv/ta/id/235387), [2014](https://www.vestnesis.lv/op/2014/180.16) and lists [5](https://www.vestnesis.lv/op/2026/176A.5) and [8](https://www.vestnesis.lv/op/2026/176A.8) in 2026. For two 2022 winners the names and years agreed. The [Saeima on 25 July 2024](https://www.saeima.lv/lv/aktualitates/33747-saeima-apstiprina-deputata-mandatu-jurgim-klotinam-un-ilzei-stobovai/) explicitly confirms both deputies’ election to the European Parliament. Two other winning names recurred in 2018 or in 2010 and 2011. Those results await independent election evidence.
 
 The two repeat links use the 2022 CVK register and the Saeima comparison. We checked the corresponding 2024 nominations in Gazette items [5](https://www.vestnesis.lv/op/2024/96.5) and [6](https://www.vestnesis.lv/op/2024/96.6). With five new IDs, seven of the nine European results link to the index. Together the two election series cover 318 linked wins by 315 people.
+
+### Two unresolved comparisons
+
+The [2024 electoral decision](https://www.vestnesis.lv/op/2024/117.3) confirms the EP winners on lists [9](https://www.vestnesis.lv/op/2024/96.11) and [15](https://www.vestnesis.lv/op/2024/96.17). We checked two possible links against earlier returns.
+
+* EP list 9, position 2. The [2018 Rīga list 10 results](https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b49d0819-df72-42c8-ab4c-5d2ff5ffad90/download/candidate-list-results-nr-10.json) and [elected return](https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json) confirm position 2. The [first sitting](https://www.saeima.lv/lv/sasaukumi/13-saeima/stenogrammas/latvijas-republikas-13-saeimas-rudens-sesijas-pirma-sede-2018-gada-6-novembri/) and [mandate proceedings of 11 June 2020](https://www.saeima.lv/lv/sasaukumi/13-saeima/stenogrammas/latvijas-republikas-13-saeimas-pavasara-sesijas-divdesmit-ceturta-attalinata-arkartas-sede-2020-gada-11-junija/) confirm the Saeima mandate. Neither confirms the 2024 election of that earlier winner.
+* EP list 15, position 1. The [2010 decision](https://www.vestnesis.lv/ta/id/219792) and [2011 decision](https://www.vestnesis.lv/ta/id/237206) each confirm an initial win in Vidzeme. The [2010 list 2](https://www.vestnesis.lv/ta/id/215643) and [2011 list 1](https://www.vestnesis.lv/ta/id/235382) both give the first position. The [Saeima proceedings of 5 June 2014](https://www.saeima.lv/lv/sasaukumi/11-saeima/stenogrammas/latvijas-republikas-11-saeimas-pavasara-sesijas-septita-sede-2014-gada-5-junija/) refer to the end of the 2011 mandate. They do not connect it to either other election.
+
+A recurring ballot name and year are insufficient to establish the connection. We found no electoral comparison explicitly confirming either repeat candidacy.
 
 ## Reuse and corrections
 

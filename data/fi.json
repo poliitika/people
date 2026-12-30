@@ -27,6 +27,7 @@
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2007_fi.px",
+    "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
     "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
     "https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls",
     "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
@@ -54,6 +55,7 @@
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/varsinaissuomenvaalipiiri.html",
+    "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
     "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
@@ -62,6 +64,9 @@
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.csv.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.xml.zip",
+    "https://tulospalvelu.vaalit.fi/KV-2021/kv-2021_ehd_maa.csv.zip",
     "https://www.asub.ax/sites/default/files/statistics/riksdagsval11.pdf",
     "https://www.asub.ax/sites/default/files/statistics/statistik_val_1999_1.pdf",
     "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
@@ -160,8 +165,13 @@
       "family_name": "Salla",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:7a0eb3ed-b740-41a7-8ab0-c620f233c6e8",
         "fi:candidacy:e48605fa-0948-4e00-aef7-c3cf6ab2b106"
-      ]
+      ],
+      "link_sources": {
+        "fi:candidacy:7a0eb3ed-b740-41a7-8ab0-c620f233c6e8": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
+        "fi:candidacy:e48605fa-0948-4e00-aef7-c3cf6ab2b106": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip"
+      }
     },
     "04adb96c-3044-4dfd-9d65-23d9890ae30b": {
       "name": "Sari Sarkomaa",
@@ -369,10 +379,12 @@
       "family_name": "Ohisalo",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:5a41024c-4dcd-4767-9dde-141616fb675e",
         "fi:candidacy:0ff4bf0a-b3d9-4090-9bb7-5860f9a2c6ef",
         "fi:candidacy:d7a796b6-0975-42c0-b89a-b03603f618fb"
       ],
       "link_sources": {
+        "fi:candidacy:5a41024c-4dcd-4767-9dde-141616fb675e": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:0ff4bf0a-b3d9-4090-9bb7-5860f9a2c6ef": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:d7a796b6-0975-42c0-b89a-b03603f618fb": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip"
       }
@@ -495,7 +507,20 @@
       "family_name": "Toveri",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:9d9c36a1-c581-42a7-927b-59c9f47b504d",
         "fi:candidacy:b4c37bca-2980-4234-aafb-d8f4a2f294ba"
+      ],
+      "link_sources": {
+        "fi:candidacy:9d9c36a1-c581-42a7-927b-59c9f47b504d": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
+        "fi:candidacy:b4c37bca-2980-4234-aafb-d8f4a2f294ba": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip"
+      },
+      "flags": [
+        {
+          "field": "link_sources",
+          "checked_on": "2026-12-30",
+          "comment": "Item 2.3 names the elected MP and the substitute. It gives Helsinki for the substitute. The 2023 election return places both on the same list in Uusimaa, district 02.",
+          "source": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf"
+        }
       ]
     },
     "c041fb32-ef1c-4097-9155-cb848db0bccb": {
@@ -518,10 +543,12 @@
       "family_name": "Saramo",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:f30786e1-9bb4-481a-9639-275f26911edd",
         "fi:candidacy:917fd6c2-d700-4ea0-b493-55a4949c8f7d",
         "fi:candidacy:0e5f18d5-d909-46d4-bdbc-bc0bd62faeb6"
       ],
       "link_sources": {
+        "fi:candidacy:f30786e1-9bb4-481a-9639-275f26911edd": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:917fd6c2-d700-4ea0-b493-55a4949c8f7d": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:0e5f18d5-d909-46d4-bdbc-bc0bd62faeb6": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip"
       }
@@ -597,11 +624,13 @@
       "family_name": "Guzenina",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:555120fc-a482-4d5a-8148-f65457f81e4b",
         "fi:candidacy:3e907644-4b50-4d99-baa9-ab83657d6d7e",
         "fi:candidacy:43f33af5-84cc-469b-9ca6-03212c190621",
         "fi:candidacy:db321feb-85e4-48c6-b11e-301a28595c33"
       ],
       "link_sources": {
+        "fi:candidacy:555120fc-a482-4d5a-8148-f65457f81e4b": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:3e907644-4b50-4d99-baa9-ab83657d6d7e": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:43f33af5-84cc-469b-9ca6-03212c190621": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:db321feb-85e4-48c6-b11e-301a28595c33": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip"
@@ -871,11 +900,13 @@
       "family_name": "Andersson",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:31e6d63e-a08d-407a-ae3f-bd7b72293939",
         "fi:candidacy:2686d6ca-9380-42ee-be98-5513b5e11284",
         "fi:candidacy:e9207109-147a-474f-961a-1bc2d24eae02",
         "fi:candidacy:79cf27f4-4d69-4738-946f-6d723c1f7189"
       ],
       "link_sources": {
+        "fi:candidacy:31e6d63e-a08d-407a-ae3f-bd7b72293939": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:2686d6ca-9380-42ee-be98-5513b5e11284": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:e9207109-147a-474f-961a-1bc2d24eae02": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:79cf27f4-4d69-4738-946f-6d723c1f7189": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip"
@@ -2090,12 +2121,14 @@
       "family_name": "Henriksson",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:1cfd732a-7d01-49eb-827e-5c16306eda6b",
         "fi:candidacy:34f7f9e0-d7aa-4859-838b-e17cda6e9c08",
         "fi:candidacy:52f6a160-e403-492f-84a1-648f789471ef",
         "fi:candidacy:6efc1532-b2d4-4769-a4e0-38d32ebb1b3e",
         "fi:candidacy:7f67642e-d3ed-4dea-8efc-0e5ccdc22918"
       ],
       "link_sources": {
+        "fi:candidacy:1cfd732a-7d01-49eb-827e-5c16306eda6b": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:34f7f9e0-d7aa-4859-838b-e17cda6e9c08": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:52f6a160-e403-492f-84a1-648f789471ef": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:6efc1532-b2d4-4769-a4e0-38d32ebb1b3e": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
@@ -2544,10 +2577,12 @@
       "family_name": "Kyllönen",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:38d4f56e-9801-442a-bd7b-7c4043119fc4",
         "fi:candidacy:decb168a-932b-4672-ab51-e440e600a76d",
         "fi:candidacy:995bd821-72ce-47dc-b721-8524b6c70520"
       ],
       "link_sources": {
+        "fi:candidacy:38d4f56e-9801-442a-bd7b-7c4043119fc4": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:decb168a-932b-4672-ab51-e440e600a76d": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:995bd821-72ce-47dc-b721-8524b6c70520": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip"
       }
@@ -2606,10 +2641,12 @@
       "family_name": "Tynkkynen",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:a5edbf62-04e6-491e-8437-36a68c918a24",
         "fi:candidacy:d20b56b1-38e7-4afd-a74a-207d29f4e316",
         "fi:candidacy:246085c0-3814-430d-8aab-365f28d9421c"
       ],
       "link_sources": {
+        "fi:candidacy:a5edbf62-04e6-491e-8437-36a68c918a24": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:d20b56b1-38e7-4afd-a74a-207d29f4e316": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:246085c0-3814-430d-8aab-365f28d9421c": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip"
       }
@@ -2718,11 +2755,13 @@
       "family_name": "Kulmuni",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:ca1d90be-b31f-4110-af7d-c1a19fc4f2a5",
         "fi:candidacy:f9792b60-e388-4326-ac30-30214e8a958a",
         "fi:candidacy:428e0d13-c232-4ecc-a202-16d0d10182b4",
         "fi:candidacy:4c618583-cf12-4fed-95dc-89ffffbffe6f"
       ],
       "link_sources": {
+        "fi:candidacy:ca1d90be-b31f-4110-af7d-c1a19fc4f2a5": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:f9792b60-e388-4326-ac30-30214e8a958a": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:428e0d13-c232-4ecc-a202-16d0d10182b4": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:4c618583-cf12-4fed-95dc-89ffffbffe6f": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip"
@@ -3987,10 +4026,12 @@
       "family_name": "Niinistö",
       "source": "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:02a81e72-0838-4549-926f-baccdf78c292",
         "fi:candidacy:e18962bc-4a3f-453b-b975-ebe0ec120285",
         "fi:candidacy:d07c2b4b-a62c-489e-96b2-083d307d4360"
       ],
       "link_sources": {
+        "fi:candidacy:02a81e72-0838-4549-926f-baccdf78c292": "https://tulospalvelu.vaalit.fi/KV-2021/kv-2021_ehd_maa.csv.zip",
         "fi:candidacy:e18962bc-4a3f-453b-b975-ebe0ec120285": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:d07c2b4b-a62c-489e-96b2-083d307d4360": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
       }
@@ -4320,10 +4361,12 @@
       "family_name": "Katainen",
       "source": "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:339924c6-e01c-4727-99ae-bd56621b7e24",
         "fi:candidacy:4a35b5ab-0765-4c5c-95e3-62e37f8db756",
         "fi:candidacy:e78d0e26-121a-4698-a98a-47226f76e274"
       ],
       "link_sources": {
+        "fi:candidacy:339924c6-e01c-4727-99ae-bd56621b7e24": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.csv.zip",
         "fi:candidacy:4a35b5ab-0765-4c5c-95e3-62e37f8db756": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:e78d0e26-121a-4698-a98a-47226f76e274": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
       }
@@ -5242,8 +5285,13 @@
       "family_name": "Virkkunen",
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
+        "fi:candidacy:f8a2c2ee-5dd8-49d6-a8f3-a2685c397b8f",
         "fi:candidacy:ed5786c3-8aea-4ad4-81de-8e08d2207d2b"
-      ]
+      ],
+      "link_sources": {
+        "fi:candidacy:f8a2c2ee-5dd8-49d6-a8f3-a2685c397b8f": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.csv.zip",
+        "fi:candidacy:ed5786c3-8aea-4ad4-81de-8e08d2207d2b": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+      }
     },
     "711d6c9a-6f4d-4036-bee8-349298acfed3": {
       "name": "Eila Tiainen",
