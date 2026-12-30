@@ -4,7 +4,10 @@
     "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
     "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
     "https://www.um.edu.mt/__data/assets/excel_doc/0020/402590/MEPdetailedcounts2019.xlsx",
-    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
@@ -41,22 +44,26 @@
       "name": "David Casa",
       "candidacy_ids": [
         "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a",
-        "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636"
+        "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636",
+        "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883"
       ],
       "link_sources": {
         "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a": "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
-        "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
+        "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
+        "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "067f17b7-e317-4646-a14e-2540df99805a": {
       "name": "Roberta Metsola",
       "candidacy_ids": [
         "mt:candidacy:54091e96-8ec0-4002-b738-29bca5aa8886",
-        "mt:candidacy:742263d2-5ca0-47f5-a2a2-0d5344b0a39e"
+        "mt:candidacy:742263d2-5ca0-47f5-a2a2-0d5344b0a39e",
+        "mt:candidacy:0d408874-c30f-4d6c-ae8c-725cec2d0547"
       ],
       "link_sources": {
         "mt:candidacy:54091e96-8ec0-4002-b738-29bca5aa8886": "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
-        "mt:candidacy:742263d2-5ca0-47f5-a2a2-0d5344b0a39e": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
+        "mt:candidacy:742263d2-5ca0-47f5-a2a2-0d5344b0a39e": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
+        "mt:candidacy:0d408874-c30f-4d6c-ae8c-725cec2d0547": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "7b105834-6423-4b20-a98f-9aec1f082f03": {
@@ -68,13 +75,35 @@
     "9ddcc8c7-5d2c-47eb-86c4-3b918edb1e59": {
       "name": "Miriam Dalli",
       "candidacy_ids": [
-        "mt:candidacy:3cc379dc-f5e5-4a74-9a67-000f3bc0dba0"
-      ]
+        "mt:candidacy:3cc379dc-f5e5-4a74-9a67-000f3bc0dba0",
+        "mt:candidacy:928697e7-21fa-4a7b-a791-740e6c7c8fe4"
+      ],
+      "link_sources": {
+        "mt:candidacy:3cc379dc-f5e5-4a74-9a67-000f3bc0dba0": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "mt:candidacy:928697e7-21fa-4a7b-a791-740e6c7c8fe4": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "9d692331-95a6-46fd-b9e7-7bbc4c70302f": {
       "name": "Alfred Sant",
       "candidacy_ids": [
-        "mt:candidacy:1153b852-de22-4cb3-9383-6d25aaf12f88"
+        "mt:candidacy:1153b852-de22-4cb3-9383-6d25aaf12f88",
+        "mt:candidacy:5f28b19b-4bad-413f-a261-b1511c112c4c"
+      ],
+      "link_sources": {
+        "mt:candidacy:1153b852-de22-4cb3-9383-6d25aaf12f88": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "mt:candidacy:5f28b19b-4bad-413f-a261-b1511c112c4c": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
+    },
+    "a6e68c72-c4cb-49f5-8e1e-24f1bd363088": {
+      "name": "Marlene Mizzi",
+      "candidacy_ids": [
+        "mt:candidacy:b1f8f119-ba3d-4003-9797-2e2b6eb18159"
+      ]
+    },
+    "143a2634-783f-4578-8ce2-2301c75b9d48": {
+      "name": "Therese Comodini Cachia",
+      "candidacy_ids": [
+        "mt:candidacy:db706301-517f-45de-bc17-8dba7fba7211"
       ]
     }
   }

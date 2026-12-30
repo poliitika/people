@@ -6,7 +6,11 @@
     "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
     "https://vijesti.hrt.hr/eu/evo-tko-ide-u-europski-parlament-8-starih-i-4-nova-zastupnika-11599152",
     "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
-    "https://vijesti.hrt.hr/eu/sdp-predstavio-koalicijsku-listu-za-izbore-za-europski-parlament-11530603"
+    "https://vijesti.hrt.hr/eu/sdp-predstavio-koalicijsku-listu-za-izbore-za-europski-parlament-11530603",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2014/kandidatura/k_14_000_0000.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.europarl.europa.eu/meps/en/directory/10"
   ],
   "people": {
     "a2fdc90a-9460-4a1c-aa64-5d4bff080db4": {
@@ -30,8 +34,13 @@
     "35b489a3-02ec-4430-98cb-05d71cfe139a": {
       "name": "DAVOR IVO STIER",
       "candidacy_ids": [
-        "hr:candidacy:bbd5f2b6-33d8-43eb-9d5f-4d3e86e5aac8"
-      ]
+        "hr:candidacy:bbd5f2b6-33d8-43eb-9d5f-4d3e86e5aac8",
+        "hr:candidacy:43a4c056-d68c-4d69-b9f7-9d5afa0f7615"
+      ],
+      "link_sources": {
+        "hr:candidacy:bbd5f2b6-33d8-43eb-9d5f-4d3e86e5aac8": "https://www.europarl.europa.eu/meps/en/directory/10",
+        "hr:candidacy:43a4c056-d68c-4d69-b9f7-9d5afa0f7615": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "fbb127d7-db63-4aee-945c-089b749abf4a": {
       "name": "KARLO RESSLER",
@@ -71,11 +80,13 @@
       "name": "BILJANA BORZAN",
       "candidacy_ids": [
         "hr:candidacy:68fd37e1-ef68-4af6-9923-3ac63b8d6c7b",
-        "hr:candidacy:5b520c0f-3115-4629-b5b7-ce5541007a23"
+        "hr:candidacy:5b520c0f-3115-4629-b5b7-ce5541007a23",
+        "hr:candidacy:242abaee-1696-4652-a5b7-03bc704a9fca"
       ],
       "link_sources": {
         "hr:candidacy:68fd37e1-ef68-4af6-9923-3ac63b8d6c7b": "https://vijesti.hrt.hr/eu/evo-tko-ide-u-europski-parlament-8-starih-i-4-nova-zastupnika-11599152",
-        "hr:candidacy:5b520c0f-3115-4629-b5b7-ce5541007a23": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+        "hr:candidacy:5b520c0f-3115-4629-b5b7-ce5541007a23": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
+        "hr:candidacy:242abaee-1696-4652-a5b7-03bc704a9fca": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "787909df-3055-49a8-a1e0-f2a6f4a61571": {
@@ -99,18 +110,25 @@
       "name": "TONINO PICULA",
       "candidacy_ids": [
         "hr:candidacy:3409db3e-a3f0-481b-b3f6-6b12b3406e2b",
-        "hr:candidacy:6590b00a-18be-497c-8ea6-46d49b5b4906"
+        "hr:candidacy:6590b00a-18be-497c-8ea6-46d49b5b4906",
+        "hr:candidacy:288de1da-f37f-48ac-a5f2-f90e076fe912"
       ],
       "link_sources": {
         "hr:candidacy:3409db3e-a3f0-481b-b3f6-6b12b3406e2b": "https://vijesti.hrt.hr/eu/sdp-predstavio-koalicijsku-listu-za-izbore-za-europski-parlament-11530603",
-        "hr:candidacy:6590b00a-18be-497c-8ea6-46d49b5b4906": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+        "hr:candidacy:6590b00a-18be-497c-8ea6-46d49b5b4906": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
+        "hr:candidacy:288de1da-f37f-48ac-a5f2-f90e076fe912": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "d00d73c4-6a6f-4183-9dfe-62183319aef3": {
       "name": "RUŽA TOMAŠIĆ",
       "candidacy_ids": [
-        "hr:candidacy:9339af06-29ab-41d3-9812-15b7c3e3ba5b"
-      ]
+        "hr:candidacy:9339af06-29ab-41d3-9812-15b7c3e3ba5b",
+        "hr:candidacy:4f32e62a-f56f-49da-9c6a-87c56fbccc0e"
+      ],
+      "link_sources": {
+        "hr:candidacy:9339af06-29ab-41d3-9812-15b7c3e3ba5b": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "hr:candidacy:4f32e62a-f56f-49da-9c6a-87c56fbccc0e": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "f4853e01-36af-40f6-98d4-049ba71d64b7": {
       "name": "TOMISLAV SOKOL",
@@ -134,6 +152,36 @@
       "name": "IVAN VILIBOR SINČIĆ",
       "candidacy_ids": [
         "hr:candidacy:05b30b9c-ea12-40c0-93a5-1feca1c9d814"
+      ]
+    },
+    "5e79ae64-1aff-4d23-8447-9425a186baa5": {
+      "name": "MARIJANA PETIR",
+      "candidacy_ids": [
+        "hr:candidacy:9da0ec6b-b925-4c48-a75c-4b8ca18fc3b9"
+      ]
+    },
+    "378fc8fd-9fa1-485d-a380-a7e61737d578": {
+      "name": "IVANA MALETIĆ",
+      "candidacy_ids": [
+        "hr:candidacy:3ea7df07-e62e-41ae-9e7a-6292066f7e98"
+      ]
+    },
+    "ac88a973-8c3d-4879-9e5e-6e3bb6e7a743": {
+      "name": "NEVEN MIMICA",
+      "candidacy_ids": [
+        "hr:candidacy:f8262abb-c81e-4587-9d3d-791af6e2c1a3"
+      ]
+    },
+    "4a786c8b-6320-4c3b-ba51-d3421df487dc": {
+      "name": "JOZO RADOŠ",
+      "candidacy_ids": [
+        "hr:candidacy:a5d0f985-51a2-47cd-9c05-6dfee1ed89ce"
+      ]
+    },
+    "fe429fed-956d-42ce-a32b-e40cf9a614c4": {
+      "name": "MIRELA HOLY",
+      "candidacy_ids": [
+        "hr:candidacy:1c523eda-2b1e-4840-962f-0e597fad86b8"
       ]
     }
   }
