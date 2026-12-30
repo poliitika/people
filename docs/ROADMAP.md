@@ -4,7 +4,7 @@ Cover people who voluntarily stood for political office in an election decided d
 
 ## Next steps
 
-1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 130 elections in 27 countries. The [person index](../README.md#country-files) covers parts of 104 elections. The [candidacy dataset](https://github.com/poliitika/candidacies) also covers Estonia’s 2017 council elections.
+1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 134 elections in 27 countries. The [person index](../README.md#country-files) covers parts of 108 elections. The [candidacy dataset](https://github.com/poliitika/candidacies) also covers Estonia’s 2017 council elections.
 2. **Verify who won.** Match the official initial allocation to individual results. Reconcile seats by district, electoral group and mandate type where applicable. Verify each winner's identity separately. Keep substitutes and later changes in office out of the initial result.
 3. **Cover the remaining candidates.** Work through official ballots by election and district, including independents. Count each verified appearance once. Record missing results and unlinked appearances separately. An absent person link says nothing about the outcome.
 
@@ -21,11 +21,11 @@ Cover people who voluntarily stood for political office in an election decided d
 | [Latvian Saeima, 1993](LATVIA.md#the-1993-election) | 100 | Verified all 23 lists across five constituencies and the 100 elected entries by list. Resolve individual winning districts and multiple wins. |
 | [Latvian Saeima, 1995–2026](LATVIA.md) | 1,000 | Verified 100 initial winners per election. Preserve multiple constituency entries within one candidacy through 2006. Review the 1995 score discrepancies. Keep the 2010 registration counts separate from the published results. |
 | [Lithuanian Seimas, 1996–2024](LITHUANIA.md) | 1,122 | Verified 70 list wins per election. Four districts missed the turnout threshold in 1996 and two results were annulled in 2012. Count the two winners in 1997 and two in 2013 separately. Count a candidate on both ballots once. |
-| [European Parliament outside Estonia in 2014](PUBLICATION.md#european-parliament-in-2014) | 261 | 254 linked wins. Check two Croatian, two Finnish and three Latvian results against independent electoral evidence. |
+| [European Parliament outside Estonia in 2014](PUBLICATION.md#european-parliament-in-2014) | 327 | 319 linked wins. Check two Croatian, two Finnish, three Latvian and one Dutch result against independent electoral evidence. |
 | [European Parliament outside Estonia in 2019](PUBLICATION.md#european-parliament-in-2019) | 649 | 637 linked wins. Check the 12 remaining results against independent electoral evidence. Eight are in Lithuania, two in Finland and one each in Croatia and Spain. |
 | [European Parliament outside Estonia in 2024](PUBLICATION.md#european-parliament-in-2024) | 617 | 607 linked wins. Check two Finnish, seven Lithuanian and one Latvian winner against earlier elections. Check Danish preference totals separately. |
 
-The [2014 European Parliament inventory](https://github.com/poliitika/elections/blob/main/docs/EP-2014.md) covers all 28 countries and 751 seats. Including Estonia, we verified 267 winners in 15 countries and linked 260.
+The [2014 European Parliament inventory](https://github.com/poliitika/elections/blob/main/docs/EP-2014.md) covers all 28 countries and 751 seats. Including Estonia, we verified 333 winners in 19 countries and linked 325.
 
 The [2019 European Parliament inventory](https://github.com/poliitika/elections/blob/main/docs/EP-2019.md) covers all 28 countries and 751 seats. Including Estonia, we verified 655 initial winners in 27 countries and linked 643. Germany accounts for the remaining 96 seats. Review the 2014 national returns and nominations next. Leave Germany until last. Exclude the 27 additional seats that took effect in 2020.
 

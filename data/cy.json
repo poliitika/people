@@ -5,6 +5,9 @@
     "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
     "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
     "https://www.data.gov.cy/sites/default/files/Book2.csv",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.sigmalive.com/euroekloges/euroelectionnews/129586/euroekloges-kypros-oi-stavroi-protimisis-stis-kalpes",
     "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou"
   ],
   "retrieved_on": "2026-12-30",
@@ -53,14 +56,17 @@
       "name": "ΚΩΣΤΑΣ ΜΑΥΡΙΔΗΣ",
       "candidacy_ids": [
         "cy:candidacy:5130f0ca-bf82-460c-8604-9062c1aca62a",
-        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9"
+        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9",
+        "cy:candidacy:e8a2e75a-87b9-453d-a017-841914414611"
       ],
       "link_sources": {
         "cy:candidacy:5130f0ca-bf82-460c-8604-9062c1aca62a": "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou",
-        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
+        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/",
+        "cy:candidacy:e8a2e75a-87b9-453d-a017-841914414611": "https://www.europarl.europa.eu/meps/en/directory/8"
       },
       "name_history": {
-        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9": "ΜΑΥΡΙΔΗΣ ΚΩΣΤΑΣ"
+        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9": "ΜΑΥΡΙΔΗΣ ΚΩΣΤΑΣ",
+        "cy:candidacy:e8a2e75a-87b9-453d-a017-841914414611": "Μαυρίδης Κώστας"
       }
     },
     "fe732877-4a16-4f16-a17f-39d250588097": {
@@ -84,7 +90,39 @@
     "8ac60fa7-4ec3-43fa-ac18-cad704656c84": {
       "name": "ΠΑΠΑΔΑΚΗΣ ΔΗΜΗΤΡΗΣ",
       "candidacy_ids": [
-        "cy:candidacy:a0e08e80-ccc1-4322-8392-5eac1856e21a"
+        "cy:candidacy:a0e08e80-ccc1-4322-8392-5eac1856e21a",
+        "cy:candidacy:2a1a2eeb-856c-49b1-95cd-502592a0a1e3"
+      ],
+      "link_sources": {
+        "cy:candidacy:a0e08e80-ccc1-4322-8392-5eac1856e21a": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "cy:candidacy:2a1a2eeb-856c-49b1-95cd-502592a0a1e3": "https://www.europarl.europa.eu/meps/en/directory/8"
+      },
+      "name_history": {
+        "cy:candidacy:2a1a2eeb-856c-49b1-95cd-502592a0a1e3": "Παπαδάκης Δημήτρης"
+      }
+    },
+    "e1599076-7bbc-4202-975f-01212c708ca7": {
+      "name": "Θεοχάρου Ελένη",
+      "candidacy_ids": [
+        "cy:candidacy:79a8a1a5-1dbe-4a51-9e74-fcbd8a438ced"
+      ]
+    },
+    "476f9290-3f41-4043-83b2-4daeee6e16ee": {
+      "name": "Στυλιανίδης Χρήστος",
+      "candidacy_ids": [
+        "cy:candidacy:e1dd7b40-59bf-4f08-9371-d1fb84382ec0"
+      ]
+    },
+    "d56d1105-2fe6-4730-b3ad-86dae19abda8": {
+      "name": "Χατζηγεωργίου Τάκης",
+      "candidacy_ids": [
+        "cy:candidacy:ce76b900-850f-427f-8b51-382140a7d3e0"
+      ]
+    },
+    "b013a51d-02cf-43d6-849e-648c80e786f8": {
+      "name": "Συλικιώτης Νεοκλής",
+      "candidacy_ids": [
+        "cy:candidacy:485babdb-e652-4235-964d-f76b6aa12bbb"
       ]
     }
   }

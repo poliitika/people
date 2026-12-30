@@ -5,18 +5,24 @@
     "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/Media/638495482227986457/Partier%20og%20kandidater%20ved%20Europa-Parlamentsvalget%20s%C3%B8ndag%20den%209.%20juni%202024.pdf",
     "https://cdn2.gopublic.dk/indenrigssundhedsminvalg/media/18392/fortegnelse-over-opstillede-kandidatlister-partier-og-opstillede-kandidater-til-europa-parlamentsvalget-2019.pdf",
     "https://www.altinget.dk/artikel/her-er-danmarks-15-nyvalgte-eu-parlamentarikere",
-    "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+    "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
+    "https://www.valg.im.dk/media/18569/fortegnelse-over-opstillede-kandidatlister-og-kandidater-ep-valget-2014.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.europarl.europa.eu/meps/en/directory/10"
   ],
   "people": {
     "5bec3086-f8a7-49ea-82a7-283a9afd880f": {
       "name": "Christel Schaldemose",
       "candidacy_ids": [
         "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361",
-        "dk:candidacy:2391f91f-1480-48eb-87a6-674fb7320b03"
+        "dk:candidacy:2391f91f-1480-48eb-87a6-674fb7320b03",
+        "dk:candidacy:cbc09bac-c5d8-4a83-939a-9c18422a9dd0"
       ],
       "link_sources": {
         "dk:candidacy:b6ec463a-0b40-4143-95e9-4b3e66c41361": "https://www.altinget.dk/artikel/her-er-danmarks-15-nyvalgte-eu-parlamentarikere",
-        "dk:candidacy:2391f91f-1480-48eb-87a6-674fb7320b03": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig"
+        "dk:candidacy:2391f91f-1480-48eb-87a6-674fb7320b03": "https://www.valg.im.dk/nyhedsarkiv/2019/maj/europa-parlamentsvalget-den-26-maj-2019-saadan-fordelte-stemmerne-sig",
+        "dk:candidacy:cbc09bac-c5d8-4a83-939a-9c18422a9dd0": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     },
     "9a862266-d460-4892-96a5-a3f1b7649c94": {
@@ -81,8 +87,16 @@
     "da9270be-2278-436a-8512-7b131ec83586": {
       "name": "Anders Vistisen",
       "candidacy_ids": [
-        "dk:candidacy:18552a68-6d1c-4fad-8db4-753f4e36daf1"
-      ]
+        "dk:candidacy:18552a68-6d1c-4fad-8db4-753f4e36daf1",
+        "dk:candidacy:3efdaa9a-fed7-48f4-894e-65834e1c8535"
+      ],
+      "link_sources": {
+        "dk:candidacy:18552a68-6d1c-4fad-8db4-753f4e36daf1": "https://www.europarl.europa.eu/meps/en/directory/10",
+        "dk:candidacy:3efdaa9a-fed7-48f4-894e-65834e1c8535": "https://www.europarl.europa.eu/meps/en/directory/8"
+      },
+      "name_history": {
+        "dk:candidacy:3efdaa9a-fed7-48f4-894e-65834e1c8535": "Anders Primdahl Vistisen"
+      }
     },
     "85141c3a-eaa3-4ee4-b44f-a4e4ee073f34": {
       "name": "Morten Løkkegaard",
@@ -121,14 +135,24 @@
     "36e28e3c-7ee8-4a81-8820-1dac28d6b057": {
       "name": "Jeppe Kofod",
       "candidacy_ids": [
-        "dk:candidacy:7b7a3724-8586-4718-8536-fff7e4f2a70e"
-      ]
+        "dk:candidacy:7b7a3724-8586-4718-8536-fff7e4f2a70e",
+        "dk:candidacy:ca6e59c3-79e4-4dd7-976a-a1b5507bff39"
+      ],
+      "link_sources": {
+        "dk:candidacy:7b7a3724-8586-4718-8536-fff7e4f2a70e": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "dk:candidacy:ca6e59c3-79e4-4dd7-976a-a1b5507bff39": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "ea9fa7b2-4d84-4e5f-a8ce-39f00ff0aa1c": {
       "name": "Morten Helveg Petersen",
       "candidacy_ids": [
-        "dk:candidacy:6a009a4e-e1da-4d74-bb2d-6dc7f10821c1"
-      ]
+        "dk:candidacy:6a009a4e-e1da-4d74-bb2d-6dc7f10821c1",
+        "dk:candidacy:2b6d3a71-749a-49f9-9fd9-aa7acf665649"
+      ],
+      "link_sources": {
+        "dk:candidacy:6a009a4e-e1da-4d74-bb2d-6dc7f10821c1": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "dk:candidacy:2b6d3a71-749a-49f9-9fd9-aa7acf665649": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "7f2c16ce-9ec6-47f9-a9fd-918bb07f65b3": {
       "name": "Karen Melchior",
@@ -145,8 +169,13 @@
     "0e089551-2db3-4e82-97dc-4cd5203be3fc": {
       "name": "Margrete Auken",
       "candidacy_ids": [
-        "dk:candidacy:9c2d03f0-04c2-4cb7-bebc-4875c394bcee"
-      ]
+        "dk:candidacy:9c2d03f0-04c2-4cb7-bebc-4875c394bcee",
+        "dk:candidacy:2c746b33-268f-4ea3-9c5c-7d6dbc863f70"
+      ],
+      "link_sources": {
+        "dk:candidacy:9c2d03f0-04c2-4cb7-bebc-4875c394bcee": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "dk:candidacy:2c746b33-268f-4ea3-9c5c-7d6dbc863f70": "https://www.europarl.europa.eu/meps/en/directory/8"
+      }
     },
     "625d8400-cc11-4d00-bfbd-9933ea0e3277": {
       "name": "Karsten Hønge",
@@ -170,6 +199,54 @@
       "name": "Nikolaj Villumsen",
       "candidacy_ids": [
         "dk:candidacy:f8db1af2-438d-4d45-8afd-1fe1975bd7ad"
+      ]
+    },
+    "5e765428-61aa-411d-a755-f40a49e9354c": {
+      "name": "Ole Christensen",
+      "candidacy_ids": [
+        "dk:candidacy:86b42b2b-3dbe-48d4-82ed-667ae74af6fb"
+      ]
+    },
+    "fc0ba0a3-6a38-4dbe-9eff-c97b46229924": {
+      "name": "Bendt Bendtsen",
+      "candidacy_ids": [
+        "dk:candidacy:80194535-6b67-4a18-bd9f-075b5697a219"
+      ]
+    },
+    "6adbe15c-2cfb-4491-8c8d-46127034f4e7": {
+      "name": "Rina Ronja Kari",
+      "candidacy_ids": [
+        "dk:candidacy:1bcf760e-d255-46e2-bfac-997edcce70a7"
+      ]
+    },
+    "ce1c5fec-d84e-469d-8727-688c694b03ef": {
+      "name": "Morten Messerschmidt",
+      "candidacy_ids": [
+        "dk:candidacy:f466d33b-6adf-4410-8b79-7fb176dbab86"
+      ]
+    },
+    "05a4b0c6-3606-4d8f-ae6d-a365c2338fde": {
+      "name": "Rikke Karlsson",
+      "candidacy_ids": [
+        "dk:candidacy:12a97272-c513-4ce6-b8e2-7ddc1c9a2540"
+      ]
+    },
+    "093c3af0-75df-4297-b021-f4e657cb842e": {
+      "name": "Jørn Dohrmann",
+      "candidacy_ids": [
+        "dk:candidacy:1cc6ef67-dd62-49c9-adab-d0df018fafda"
+      ]
+    },
+    "0d7acd43-919d-4d70-a16a-6e7ecee40969": {
+      "name": "Ulla Tørnæs",
+      "candidacy_ids": [
+        "dk:candidacy:7800dff4-19d8-49f6-82ce-c24eaf0c642d"
+      ]
+    },
+    "5274c9fe-62e0-4f3e-befd-c5c1b26b0ed5": {
+      "name": "Jens Rohde",
+      "candidacy_ids": [
+        "dk:candidacy:fb32243c-25b1-4d1e-951e-07825fef807a"
       ]
     }
   }
