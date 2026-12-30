@@ -7,10 +7,13 @@ This index connects people to their candidacies in public elections. Include eve
 | Country | Person IDs | Linked candidacies | Coverage |
 | --- | ---: | ---: | --- |
 | [Estonia](data/ee.json) | 25,235 | 29,308 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
+| [Finland](data/fi.json) | 418 | 786 | [Eduskunta winners in 2011, 2015, 2019 and 2023](docs/ROADMAP.md#linking-finnish-winners) |
+| [Latvia](data/lv.json) | 173 | 173 | [Saeima winners in 2018 and 2022](docs/LATVIA.md#identity-checks) |
+| Total | 25,826 | 30,267 | 23 elections |
 
-Coverage is partial. Of the [9,021 initial mandates](docs/COVERAGE.md#linked-records) in the candidacy data, 7,251 link to 4,804 distinct people. That covers 874 of 909 [Riigikogu mandates](docs/COVERAGE.md#parliamentary-results), all 31 [European Parliament mandates](docs/COVERAGE.md#european-parliament-20042019) and 6,346 of 8,081 [municipal council mandates](docs/COVERAGE.md#municipal-councils-in-2017). All 1,729 wins in 2017 still need independent identity evidence. Country refers to the election and makes no citizenship claim.
+Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 10,121 initial wins. Of these, **8,210 link to 5,395 people**. The other 1,911 retain their ballot names, including all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and all 100 [Latvian wins in 2014](docs/LATVIA.md#the-2014-election). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the verified Estonian snapshot. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/d490a373b846c572410f460aadb45b99d847fe02) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/be2104b76573a8b7b98f95157ff63561892eea5a) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
@@ -29,7 +32,7 @@ Found an error? [Open an issue](https://github.com/poliitika/people/issues/new) 
 
 ## Name formats
 
-`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. For Estonia it is `{given_name} {family_name}`. It is not executable code and never overrides an individual's `name`. The public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
+`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. All three country files use `{given_name} {family_name}`. The pattern is descriptive and never overrides an individual's `name`. The Estonian public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
 
 Name parts are optional and may contain several words. Only populate `middle_name` if the source identifies it separately. Never split a full name on spaces. Other countries may put the family name first, use a single name or omit separators.
 
@@ -37,7 +40,7 @@ Optional `other_names` entries contain `type`, `name` and an evidence URL `sourc
 
 ## Name history
 
-For each [linked person](docs/COVERAGE.md#linked-records), the latest verified ballot supplies the display name. Each [candidacy](https://github.com/poliitika/candidacies) must point back to the person. For multiple links, `link_sources` maps each ID to [independent evidence](docs/COVERAGE.md#cross-election-evidence).
+For each linked person, the latest verified ballot supplies the display name. Each [candidacy](https://github.com/poliitika/candidacies) must point back to the person. For multiple links, `link_sources` maps each candidacy ID to supporting evidence. Read these sources together. See the checks for [Estonia](docs/COVERAGE.md#cross-election-evidence) and [Finland](docs/ROADMAP.md#linking-finnish-winners).
 
 `candidacy_ids` is ordered by election date, newest first. Optional `name_history` maps earlier candidacy IDs to spellings that differ from the latest exact ballot name (`ballot_name` or, if absent, `name`). This preserves a return to a previous spelling without inventing legal change dates. The linked candidacy supplies the source and its election supplies the date. The histories preserve capitalization and [documented surname variants](docs/COVERAGE.md#cross-election-evidence). Historical records without sourced name components keep the full name only.
 
@@ -72,6 +75,8 @@ done
 The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this repository, including the selection and arrangement of data where protected. It does not restrict reuse of public-domain facts or change the terms of third-party material. See `sources` in each country file for the original sources.
 
 We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
+
+Finland’s Ministry of Justice permits free use of its nomination and election results files. Latvia’s Central Election Commission (CVK) released the candidate and results files under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices](docs/PUBLICATION.md).
 
 We use the [Riigikogu open data](https://www.riigikogu.ee/avaandmed/) API for date evidence. We consolidated repeated observations and reduced precision for conflicting evidence. This material and its adaptation remain under [CC BY-SA 3.0 EE](https://creativecommons.org/licenses/by-sa/3.0/ee/). Individual records cite the supporting parliamentary tables and news reports.
 

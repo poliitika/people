@@ -2,6 +2,8 @@
 
 On 29 December 2026 we checked the sources for [1,400 initial wins](ROADMAP.md#priority-contests) in ten direct parliamentary elections. Each candidacy and its outcome are public facts. **Open files support 1,100 results.** For the other 300 we verified the outcomes but could not confirm equivalent terms for reusing the archive tables in bulk. A person may win more than once.
 
+The [public result files](https://github.com/poliitika/candidacies#finland-and-latvia) cover the 1,100 wins supported by open data. The [person index](../README.md#country-files) links 959 of them to 591 people. The remaining 141 results give the ballot spelling and the evidence for the win.
+
 | Election | Wins | Source for an individual result |
 | --- | ---: | --- |
 | Finland 2011, 2015, 2019, 2023 | 800 | Ministry of Justice nomination and inspection files. The Ministry permits free use. |
@@ -39,6 +41,14 @@ We apply the same [electoral scope](CONTRIBUTING.md#who-qualifies) as in [Estoni
 - **Balance.** Deliberately standing for election and winning a public mandate favour named verification. A dated result limits the risk of treating a past nomination as a current affiliation. Public Git history also makes errors easier to copy and harder to recall. This assessment supports the current result for each seat. It does not establish a need for a permanent history of changes or links across elections. Omit uncertain links and unrelated details.
 
 Where a nomination reveals political opinions, [Article 9(2)(e)](https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1#art_9) concerns only what the candidate deliberately made public. Signed agreement to stand on a public ballot supports that assessment for the specific nomination. The election authority establishes the result. We do not rely on implied consent to reuse or infer membership or beliefs. See [C‑446/21, paragraphs 77–83](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0446) and the [European Data Protection Board election statement, note 1](https://www.edpb.europa.eu/system/files/documents/files/file1/edpb-2019-03-13-statement-on-elections_en.pdf#page=2).
+
+## Verifying repeat winners
+
+The separate purpose of the person index is to distinguish individual winners from seats won. Counting one person for every result overcounts repeat winners. Merging matching names can assign someone else's nomination to a candidate. The same legitimate interest in checking electoral outcomes extends to identifying repeat wins when the electoral record supports the connection.
+
+In [Finland](ROADMAP.md#linking-finnish-winners), 233 people have more than one linked win. The Ministry’s explicit comparisons with previous results let readers check the links without a birth date. In [Latvia](LATVIA.md#identity-checks), the candidate files give birth years. We retain the year to distinguish namesakes and check the candidate against the correct ballot. A matching name and year alone leave identity across elections unresolved.
+
+Public links make it easier to combine historical nominations or mistake a past result for a current affiliation. The index limits these links to verified elections, preserves the dated evidence and omits uncertain matches. It includes no other offices, membership records or national identifiers. Recheck the underlying results if an earlier link changes. A disputed match can affect several elections.
 
 ## Corrections and retention
 

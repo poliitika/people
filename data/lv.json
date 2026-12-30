@@ -1,0 +1,1930 @@
+{
+  "country_code": "lv",
+  "sources": [
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/52ba836a-1113-409b-917c-e65c28a87a09/download/candidate-list-results-nr-15.json",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/6af04b45-b4a6-4532-8944-7e8fcd6bb2af/download/candidate-list-results-nr-11.json",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/6f1372df-ed07-4933-8046-0908bb3da1b1/download/candidate-list-results-nr-3.json",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d7562c6f-bb9c-41d0-8bf9-86b4adacd786/download/candidate-list-results-nr-8.json",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/dfac57de-7f64-418d-baa4-af353d120ec5/download/candidate-list-results-nr-18.json",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/f6325cde-09ef-4fdc-8e4f-2f3e98e7be0f/download/candidate-list-results-nr-12.json",
+    "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/fca2c6e1-179d-4b7f-bcca-e4f1958d072e/download/candidate-list-results-nr-1.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/2cd366e6-4974-46f6-b279-e831b2280760/download/candidate-list-results-nr-15.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/4e079eef-2623-4272-92f5-864aff93850a/download/candidate-list-results-nr-9.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5db89089-89b1-42de-b81e-d5dd1dd56652/download/candidate-list-results-nr-13.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/8c8e62fa-5cf2-4eca-bbe3-1adeb3b69768/download/candidate-list-results-nr-2.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b451a81a-e242-4533-81e1-73cd440548b4/download/candidate-list-results-nr-16.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/b49d0819-df72-42c8-ab4c-5d2ff5ffad90/download/candidate-list-results-nr-10.json",
+    "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/da0ec54a-1624-4e3f-b941-f0ecb71b5d69/download/candidate-list-results-nr-4.json"
+  ],
+  "retrieved_on": "2026-12-30",
+  "name_pattern": "{given_name} {family_name}",
+  "people": {
+    "1d222cd8-e7f9-4782-a017-0bf5f496bebc": {
+      "name": "Hosams Abu Meri",
+      "given_name": "Hosams",
+      "family_name": "Abu Meri",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1974",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a5047d8f-830f-4c6e-a6b5-d6f81191a1ba"
+      ]
+    },
+    "b2ac0822-9c91-4c6a-b474-eb33e0cbd68e": {
+      "name": "Arvils Ašeradens",
+      "given_name": "Arvils",
+      "family_name": "Ašeradens",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1962",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a442292c-5a72-4a99-a0f1-60b1daab4c4d"
+      ]
+    },
+    "d3314227-f24b-4700-9fab-eef3f89a502b": {
+      "name": "Uldis Augulis",
+      "given_name": "Uldis",
+      "family_name": "Augulis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1972",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:954ab2c9-7f3e-4105-89d2-433cb835589c"
+      ]
+    },
+    "f4cc3077-0ece-4032-98ff-5c2d2aca942d": {
+      "name": "Skaidrīte Ābrama",
+      "given_name": "Skaidrīte",
+      "family_name": "Ābrama",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1956",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:b33f01be-df89-43fa-a85c-3c87da3ea17c"
+      ]
+    },
+    "667a7bbf-c34d-4df2-a2b2-91563a20d236": {
+      "name": "Česlavs Batņa",
+      "given_name": "Česlavs",
+      "family_name": "Batņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1979",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:9c5c5a55-f292-402a-bc7c-2ca2334e655f"
+      ]
+    },
+    "556e9c99-66d0-4597-9b5d-2f5b540dbf48": {
+      "name": "Raimonds Bergmanis",
+      "given_name": "Raimonds",
+      "family_name": "Bergmanis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1966",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f1132700-444e-4f14-aba7-b462a011ae5d"
+      ]
+    },
+    "b547e934-5197-45a2-890f-4b503ba9f679": {
+      "name": "Inga Bērziņa",
+      "given_name": "Inga",
+      "family_name": "Bērziņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1963",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a95c59f8-2302-4545-b5f5-0e8294b6cb77"
+      ]
+    },
+    "1e78eb49-d3cf-4da7-9da4-a6cf9660f632": {
+      "name": "Andris Bērziņš",
+      "given_name": "Andris",
+      "family_name": "Bērziņš",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1955",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:7be52b20-02b1-4024-9c3c-f348b298fa48"
+      ]
+    },
+    "04cdd6c4-7067-45ee-83b8-3e8a41bc5ec3": {
+      "name": "Anita Brakovska",
+      "given_name": "Anita",
+      "family_name": "Brakovska",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1961",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:12f6c612-4086-46ac-a473-24df8228291b"
+      ]
+    },
+    "7d6892f8-5e92-4a51-b0ac-9d39b11e21d2": {
+      "name": "Augusts Brigmanis",
+      "given_name": "Augusts",
+      "family_name": "Brigmanis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1952",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e5547469-ae96-4008-81e5-db0f4c7fe182"
+      ]
+    },
+    "ef413b17-2ff5-4f81-a1b6-45a82a0ada1a": {
+      "name": "Kaspars Briškens",
+      "given_name": "Kaspars",
+      "family_name": "Briškens",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1982",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:9394b585-ad55-4495-b551-f1fa363bc9f7"
+      ]
+    },
+    "be171d51-90d5-4d8c-9c9d-d1b151df75eb": {
+      "name": "Oļegs Burovs",
+      "given_name": "Oļegs",
+      "family_name": "Burovs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1960",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:585f3e12-d5b6-4c3f-855e-030662713641"
+      ]
+    },
+    "ecdfbbb6-ff90-4296-8b4f-4fdadcf472ee": {
+      "name": "Artūrs Butāns",
+      "given_name": "Artūrs",
+      "family_name": "Butāns",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1992",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:8a80bc6d-fc87-4b3b-9845-11007a422022"
+      ]
+    },
+    "e9b2715e-a846-48e8-a373-fad68a390313": {
+      "name": "Andrejs Ceļapīters",
+      "given_name": "Andrejs",
+      "family_name": "Ceļapīters",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1964",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:70d1425e-a615-43b7-96e9-335a33bc6846"
+      ]
+    },
+    "2e59d617-c640-4314-be05-2981d2f6c5ef": {
+      "name": "Edmunds Cepurītis",
+      "given_name": "Edmunds",
+      "family_name": "Cepurītis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1991",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e794a819-359f-421b-b1e8-42358a35c3e7"
+      ]
+    },
+    "4dbcfe75-8b7d-452a-a2e1-1b6a0fed076f": {
+      "name": "Anda Čakša",
+      "given_name": "Anda",
+      "family_name": "Čakša",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1974",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:68fe96ae-e95d-4cdc-9a77-003ae0b31295"
+      ]
+    },
+    "aa9b11e1-a156-4c0c-a93d-0607008af7c5": {
+      "name": "Raimonds Čudars",
+      "given_name": "Raimonds",
+      "family_name": "Čudars",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1974",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:4a2f9599-6dd6-4a2d-89d9-583ec41ec854"
+      ]
+    },
+    "5eb90fcf-91f9-4689-83ef-00a08e29d4fd": {
+      "name": "Svetlana Čulkova",
+      "given_name": "Svetlana",
+      "family_name": "Čulkova",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1989",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:62d9b0cb-7c4d-4e12-81fc-ec74279a3711"
+      ]
+    },
+    "80170a89-93a9-4149-80d6-64ce9a29bc1f": {
+      "name": "Mārtiņš Daģis",
+      "given_name": "Mārtiņš",
+      "family_name": "Daģis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1976",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:d8da840c-be12-47d0-bf7d-b5b63a2f0038"
+      ]
+    },
+    "2b89ec16-4d31-498e-89fd-357ba942367b": {
+      "name": "Gundars Daudze",
+      "given_name": "Gundars",
+      "family_name": "Daudze",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1965",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:d88ea0d1-322c-4122-8700-8b7046caf365"
+      ]
+    },
+    "4c2168de-b763-4ed6-8b87-925973f720cf": {
+      "name": "Dāvis Mārtiņš Daugavietis",
+      "given_name": "Dāvis Mārtiņš",
+      "family_name": "Daugavietis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1996",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:c71acee4-c986-415b-886e-fada16c983af"
+      ]
+    },
+    "d2174b5c-fbe2-4f48-924e-e245fcd5b8a9": {
+      "name": "Atis Deksnis",
+      "given_name": "Atis",
+      "family_name": "Deksnis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1973",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a32f08be-4806-4d62-ab72-f0a77af69296"
+      ]
+    },
+    "d98a9d03-f706-456c-b804-9a33f678f059": {
+      "name": "Jānis Dombrava",
+      "given_name": "Jānis",
+      "family_name": "Dombrava",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1988",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:d3ab7d02-2579-41dd-87fb-7a7e82ce514f"
+      ]
+    },
+    "4560e9e5-38a1-466a-970c-a4c92ced86ce": {
+      "name": "Raivis Dzintars",
+      "given_name": "Raivis",
+      "family_name": "Dzintars",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1982",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:26a18bfc-1050-466e-8aac-dec85a4557f3"
+      ]
+    },
+    "887528da-a915-439d-aa2c-e1e0ec370c12": {
+      "name": "Mārtiņš Felss",
+      "given_name": "Mārtiņš",
+      "family_name": "Felss",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1984",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:8871f912-b503-4e91-a326-1ef941872c84"
+      ]
+    },
+    "1c65422b-cf14-46ae-939e-7a45e3acb11d": {
+      "name": "Jānis Grasbergs",
+      "given_name": "Jānis",
+      "family_name": "Grasbergs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1986",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:df0cecdd-a45a-47e6-b3d6-8198c6176111"
+      ]
+    },
+    "4d5a85c0-6b47-4b97-a0c4-60116a702392": {
+      "name": "Glorija Grevcova",
+      "given_name": "Glorija",
+      "family_name": "Grevcova",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1988",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:daa8fb45-4728-4372-b75c-22af0200dd89"
+      ]
+    },
+    "a4178382-b866-42a1-826a-d8b9778b9284": {
+      "name": "Ilze Indriksone",
+      "given_name": "Ilze",
+      "family_name": "Indriksone",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1974",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e6ec04d7-ae42-446a-aea5-4049b1b52309"
+      ]
+    },
+    "0a450c6d-43a4-4ebb-884a-0def77d4594d": {
+      "name": "Iļja Ivanovs",
+      "given_name": "Iļja",
+      "family_name": "Ivanovs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1999",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a8a29e88-e8b6-4f02-b37b-0b5e895b43a9"
+      ]
+    },
+    "d18143d7-4a76-4dfe-91f2-6f877dba4a13": {
+      "name": "Juris Jakovins",
+      "given_name": "Juris",
+      "family_name": "Jakovins",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1961",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:bdff895e-aff0-4b94-9ef4-46ff096dbecf"
+      ]
+    },
+    "4fadb6e5-c0e8-4fbc-bf1f-197b43232468": {
+      "name": "Mārcis Jencītis",
+      "given_name": "Mārcis",
+      "family_name": "Jencītis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:7b887b04-af21-431a-8fa1-e0030a8c663c"
+      ]
+    },
+    "d034ac37-c593-4bab-88d1-4b7d5937ecdc": {
+      "name": "Andrejs Judins",
+      "given_name": "Andrejs",
+      "family_name": "Judins",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:d233e484-1166-4808-bb4c-93b10f0300db"
+      ]
+    },
+    "945ec5a3-4946-4ac9-9eb2-09e367a90d0c": {
+      "name": "Igors Judins",
+      "given_name": "Igors",
+      "family_name": "Judins",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1978",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:486da988-d5e9-471a-88d7-a1939c21ab3d"
+      ]
+    },
+    "9794e30c-e567-4cf2-95df-8987711f7bd6": {
+      "name": "Inese Kalniņa",
+      "given_name": "Inese",
+      "family_name": "Kalniņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1967",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e742c700-4a2a-406b-ace6-4d208626e5c3"
+      ]
+    },
+    "a3ad84a7-c1c4-4b26-beb7-26dc28f55cf9": {
+      "name": "Irma Kalniņa",
+      "given_name": "Irma",
+      "family_name": "Kalniņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1950",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:cfcf8f8b-fb4a-41b9-b31a-2f3dff154ab6"
+      ]
+    },
+    "8b858b56-6e5d-4c2b-b8b4-02f80cb4b9d7": {
+      "name": "Zanda Kalniņa-Lukaševica",
+      "given_name": "Zanda",
+      "family_name": "Kalniņa-Lukaševica",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1978",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:dfedbed8-2e90-4724-818a-03ba84aed23e"
+      ]
+    },
+    "3b87c564-ddf7-43c1-8c14-dd0476105371": {
+      "name": "Arturs Krišjānis Kariņš",
+      "given_name": "Arturs Krišjānis",
+      "family_name": "Kariņš",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1964",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:829a76f9-72ba-46ca-aced-fd2da4bb1553"
+      ]
+    },
+    "7b4ab3e6-041b-4973-8e43-597cca53c420": {
+      "name": "Aleksandrs Kiršteins",
+      "given_name": "Aleksandrs",
+      "family_name": "Kiršteins",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1948",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:41626b22-3162-4fd4-8231-32759b031ce8"
+      ]
+    },
+    "b255604e-5001-4e24-9c7a-73538bb8210e": {
+      "name": "Jefimijs Klementjevs",
+      "given_name": "Jefimijs",
+      "family_name": "Klementjevs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1963",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:162e7025-317e-4830-83dc-40ae6cf7df94"
+      ]
+    },
+    "e9d3e060-9938-4d98-bc9b-e9f871cea5fa": {
+      "name": "Līga Kļaviņa",
+      "given_name": "Līga",
+      "family_name": "Kļaviņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1968",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:cfa5f589-9143-4635-a217-4b149edf5e13"
+      ]
+    },
+    "f3b2424b-67bb-4004-83fe-66eca0a3f138": {
+      "name": "Rihards Kols",
+      "given_name": "Rihards",
+      "family_name": "Kols",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1984",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:2dc8f619-1cbe-406b-9ffe-4a4d479357b5"
+      ]
+    },
+    "8ee48c96-a252-477e-b876-83030157860c": {
+      "name": "Dmitrijs Kovaļenko",
+      "given_name": "Dmitrijs",
+      "family_name": "Kovaļenko",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1978",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:832ffe95-0756-4669-a626-8f2c29eb31a8"
+      ]
+    },
+    "27e099a9-eb95-4fe8-9eba-7a5d4e19ea54": {
+      "name": "Līga Kozlovska",
+      "given_name": "Līga",
+      "family_name": "Kozlovska",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1957",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:9885aba9-18db-40f4-9213-7cafeb23fc07"
+      ]
+    },
+    "0b5c3ada-db51-468d-a6f5-0bd61fd62649": {
+      "name": "Rihards Kozlovskis",
+      "given_name": "Rihards",
+      "family_name": "Kozlovskis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1969",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:d8a604f5-2f27-42e8-8428-3aae3db08aac"
+      ]
+    },
+    "8e641508-7da9-4f40-a300-8b96bed6ddcb": {
+      "name": "Agnese Krasta",
+      "given_name": "Agnese",
+      "family_name": "Krasta",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1986",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f278b61c-501c-4b84-81d0-2feb4a9f288f"
+      ]
+    },
+    "9484d6c8-7296-493c-b1ce-a097e9c2fa96": {
+      "name": "Armands Krauze",
+      "given_name": "Armands",
+      "family_name": "Krauze",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:4aced554-771d-409a-bb09-846db3414721"
+      ]
+    },
+    "4be7a2e6-ac5e-44bf-a91e-08a9ef791eac": {
+      "name": "Kristaps Krištopans",
+      "given_name": "Kristaps",
+      "family_name": "Krištopans",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1983",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:d80b8497-6e26-4e33-810d-0b0d1fd9c318"
+      ]
+    },
+    "6ae9b2fa-ddc6-406a-95e8-45cac1a3983b": {
+      "name": "Vilis Krištopans",
+      "given_name": "Vilis",
+      "family_name": "Krištopans",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1954",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f2af2f94-1cd6-49a2-a0fa-7d1e4a6d001e"
+      ]
+    },
+    "3212bc2d-e184-4dcc-83ca-b64592711271": {
+      "name": "Māris Kučinskis",
+      "given_name": "Māris",
+      "family_name": "Kučinskis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1961",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:0c30d9b0-cebb-45f4-84e3-891502539fab"
+      ]
+    },
+    "54228960-075f-4e1d-a659-5844b7fbd128": {
+      "name": "Andris Kulbergs",
+      "given_name": "Andris",
+      "family_name": "Kulbergs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1979",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:946f553b-3aad-4d2a-93c8-8af9b5329418"
+      ]
+    },
+    "03cc0bb7-8ed4-4e67-a8db-17456104491b": {
+      "name": "Gunārs Kūtris",
+      "given_name": "Gunārs",
+      "family_name": "Kūtris",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1960",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:217e8833-55a0-4bea-87e1-0be4be35c5f9"
+      ]
+    },
+    "750cc8f0-67f4-4108-b670-9017e311ee19": {
+      "name": "Ainars Latkovskis",
+      "given_name": "Ainars",
+      "family_name": "Latkovskis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1967",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:ef527530-0e8c-498f-ad49-92488ad52257"
+      ]
+    },
+    "c3421d36-6d3e-4140-bc1c-0a5ddc61654c": {
+      "name": "Linda Liepiņa",
+      "given_name": "Linda",
+      "family_name": "Liepiņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1974",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:b961dbd7-cf6f-47e5-b5f0-7bdfc1979087"
+      ]
+    },
+    "09dbb0cb-3635-4da7-bc4d-c3b65ff58aec": {
+      "name": "Lauris Lizbovskis",
+      "given_name": "Lauris",
+      "family_name": "Lizbovskis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1973",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:2cc32bb6-2ad0-4d87-8039-90ca7c435803"
+      ]
+    },
+    "f3a4ff1f-f66e-4b74-8a8b-7dc381e5875b": {
+      "name": "Inese Lībiņa-Egnere",
+      "given_name": "Inese",
+      "family_name": "Lībiņa-Egnere",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1977",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:8756b2c3-b0f1-4845-a37e-3ce60c3d1df5"
+      ]
+    },
+    "bc81fb00-7010-41f1-81df-d0660dfd8d06": {
+      "name": "Ingmārs Līdaka",
+      "given_name": "Ingmārs",
+      "family_name": "Līdaka",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1966",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:2ca4006e-ee3a-4e29-aad1-53436c0da429"
+      ]
+    },
+    "b72ce734-a28c-4ee4-8cee-0c08582feb87": {
+      "name": "Nataļja Marčenko-Jodko",
+      "given_name": "Nataļja",
+      "family_name": "Marčenko-Jodko",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1978",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f7d91d7f-69c9-4853-8fb6-f06c2774910b"
+      ]
+    },
+    "a1088992-3fbc-46cb-b419-df418a0ff718": {
+      "name": "Linda Matisone",
+      "given_name": "Linda",
+      "family_name": "Matisone",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1976",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:585e4467-3551-4e77-8d30-3a6c6d60ef0e"
+      ]
+    },
+    "c31e6f07-c236-4a0e-9252-9049602c74cb": {
+      "name": "Kaspars Melnis",
+      "given_name": "Kaspars",
+      "family_name": "Melnis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1989",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:5f5b915a-cb5b-4318-ba2a-786b5164fb6d"
+      ]
+    },
+    "c4940c81-5860-4b08-9612-2388a8909e4c": {
+      "name": "Daiga Mieriņa",
+      "given_name": "Daiga",
+      "family_name": "Mieriņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1969",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:d21388cd-5b43-44ba-bf3d-36cc3b6f4872"
+      ]
+    },
+    "4295fb3f-fe2d-44a2-9135-bd8220d6fae5": {
+      "name": "Uģis Mitrevics",
+      "given_name": "Uģis",
+      "family_name": "Mitrevics",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1967",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:83a5d5d4-c212-411d-8324-ddc928db8f48"
+      ]
+    },
+    "6297277c-a1f3-4e3d-ae05-51e0eebf55cd": {
+      "name": "Ināra Mūrniece",
+      "given_name": "Ināra",
+      "family_name": "Mūrniece",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e594257f-8831-4045-8126-9b43ccea6b81"
+      ]
+    },
+    "7fde179a-126d-4a53-b2d6-daa8daef4cfa": {
+      "name": "Antoņina Ņenaševa",
+      "given_name": "Antoņina",
+      "family_name": "Ņenaševa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1988",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:cf73a45f-f35a-4996-b463-e7607081b922"
+      ]
+    },
+    "0d76f381-39e5-41e1-9ba0-a7e5c9ac3aee": {
+      "name": "Jānis Patmalnieks",
+      "given_name": "Jānis",
+      "family_name": "Patmalnieks",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1980",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e9863816-b217-4a63-9ed2-2c5ef68166ed"
+      ]
+    },
+    "778fd71a-fb42-446c-a58e-cc37410ba2f7": {
+      "name": "Ramona Petraviča",
+      "given_name": "Ramona",
+      "family_name": "Petraviča",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1967",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:22566962-474e-4a5c-b26f-e65614ef5de6"
+      ]
+    },
+    "211c314b-cdd2-4046-9840-3cfd8686bcff": {
+      "name": "Viktorija Pleškāne",
+      "given_name": "Viktorija",
+      "family_name": "Pleškāne",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1975",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e137c29a-26cb-446a-9a52-fefaf78be6eb"
+      ]
+    },
+    "b30f0b41-1ba3-43e0-aa3e-d770297c50c6": {
+      "name": "Viktors Pučka",
+      "given_name": "Viktors",
+      "family_name": "Pučka",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1974",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f1618fb1-83be-4423-83e0-dbc8aad085cc"
+      ]
+    },
+    "241f6f41-f104-4fd3-8779-45c3e8fcb391": {
+      "name": "Nauris Puntulis",
+      "given_name": "Nauris",
+      "family_name": "Puntulis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1961",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:cc595d08-10cf-4ce7-af5e-2ce29b06cf1e"
+      ]
+    },
+    "b4bb36d7-6925-4c3e-ad6a-678076f04596": {
+      "name": "Igors Rajevs",
+      "given_name": "Igors",
+      "family_name": "Rajevs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1965",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:83d6caea-7267-4fa3-a14d-c61e6679489e"
+      ]
+    },
+    "db773570-7267-467c-8526-51f3087abe08": {
+      "name": "Anna Rancāne",
+      "given_name": "Anna",
+      "family_name": "Rancāne",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1959",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:28b5f53d-cd79-4f00-a199-b42f886995a2"
+      ]
+    },
+    "3f9a124e-796c-42ba-90a3-eb70225f4889": {
+      "name": "Leila Rasima",
+      "given_name": "Leila",
+      "family_name": "Rasima",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1987",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:5bfe563a-d740-4ffa-a10f-26b9efc14a77"
+      ]
+    },
+    "7acb0fe1-1b50-445a-8546-835985efe14e": {
+      "name": "Edgars Rinkēvičs",
+      "given_name": "Edgars",
+      "family_name": "Rinkēvičs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1973",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:563a52e3-31d7-4c32-b161-d44472f81f1f"
+      ]
+    },
+    "9a7676ab-f367-4db5-8107-b37761b82416": {
+      "name": "Harijs Rokpelnis",
+      "given_name": "Harijs",
+      "family_name": "Rokpelnis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1987",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:c57afd4a-31fa-427d-bb75-60802693e67a"
+      ]
+    },
+    "af21a03a-176a-482a-94c5-3589e38947f4": {
+      "name": "Aleksejs Rosļikovs",
+      "given_name": "Aleksejs",
+      "family_name": "Rosļikovs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1984",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:bcb1ab03-bf02-4d0d-9583-8f7fbcf3196f"
+      ]
+    },
+    "c3ff6736-bfa0-4dc1-a821-3d485ff97ce9": {
+      "name": "Uģis Rotbergs",
+      "given_name": "Uģis",
+      "family_name": "Rotbergs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1961",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:87611c53-40f1-4eba-b863-7e9c80e555f1"
+      ]
+    },
+    "242af95b-7228-4264-8439-ff546e9f415e": {
+      "name": "Evika Siliņa",
+      "given_name": "Evika",
+      "family_name": "Siliņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1975",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:69e29337-38d3-44fc-a50f-f353d9501359"
+      ]
+    },
+    "258aa49d-334c-4b58-a275-3bf3b66025a4": {
+      "name": "Jana Simanovska",
+      "given_name": "Jana",
+      "family_name": "Simanovska",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1971",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a6d5e7c0-0c22-4e4d-a91d-dcb4ad6ba4f6"
+      ]
+    },
+    "dc0a1e7d-88fa-4006-9bb7-c5362dd5b8c9": {
+      "name": "Jānis Skrastiņš",
+      "given_name": "Jānis",
+      "family_name": "Skrastiņš",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:32987883-07cc-4045-9af4-ca00ad61c5fa"
+      ]
+    },
+    "99df8d56-64ef-40d2-9880-924f06778e10": {
+      "name": "Zane Skujiņa",
+      "given_name": "Zane",
+      "family_name": "Skujiņa",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1993",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:ea016995-c3c9-44d2-81b0-b63c8b57fea5"
+      ]
+    },
+    "4bf0c010-5460-4aa3-82d6-167076ceb2b3": {
+      "name": "Edvards Smiltēns",
+      "given_name": "Edvards",
+      "family_name": "Smiltēns",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1984",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:8760a5cd-d6b2-4a01-b9c0-04a8369d9211"
+      ]
+    },
+    "d8788416-3b17-4f4d-bfb5-5842e1908bd0": {
+      "name": "Māris Sprindžuks",
+      "given_name": "Māris",
+      "family_name": "Sprindžuks",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1971",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e112b431-606a-483d-bdca-0426eff7578f"
+      ]
+    },
+    "9a330065-ffb7-4996-ad08-c252c2cf9274": {
+      "name": "Andris Sprūds",
+      "given_name": "Andris",
+      "family_name": "Sprūds",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1971",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f537dd35-001d-413e-8c38-93cbde7767eb"
+      ]
+    },
+    "fb712b3f-87da-4f4f-87cb-65f72a155dc2": {
+      "name": "Ainārs Šlesers",
+      "given_name": "Ainārs",
+      "family_name": "Šlesers",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:1d62818e-2424-43ae-92a5-7eedef2e921c"
+      ]
+    },
+    "15e35e79-0279-4e80-a031-16bd886b8841": {
+      "name": "Ričards Šlesers",
+      "given_name": "Ričards",
+      "family_name": "Šlesers",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1997",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:d84e1d98-e6cf-4e3b-b441-cba915138c7e"
+      ]
+    },
+    "7b0e48db-beca-4a55-91d5-1163327c5c74": {
+      "name": "Didzis Šmits",
+      "given_name": "Didzis",
+      "family_name": "Šmits",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1975",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:4109c28e-dccc-4eaf-b6ba-bae8cb8e3b9c"
+      ]
+    },
+    "9afdbbfe-d242-4902-907b-5842bbf68139": {
+      "name": "Edvīns Šnore",
+      "given_name": "Edvīns",
+      "family_name": "Šnore",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1974",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f57b85be-cc1c-4de1-b7cf-1c8173e2ab6e"
+      ]
+    },
+    "e2ea7277-d4b6-4818-aa9f-a2d47f19cebd": {
+      "name": "Andris Šuvajevs",
+      "given_name": "Andris",
+      "family_name": "Šuvajevs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1991",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f0a7477f-dc30-4f56-bbfe-61d5cbcc00c9"
+      ]
+    },
+    "c7556f7c-5ede-4c8b-8bc5-a70a79b87438": {
+      "name": "Atis Švinka",
+      "given_name": "Atis",
+      "family_name": "Švinka",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1973",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:3e1db359-f6cb-4e2c-aece-33f82b5bc95e"
+      ]
+    },
+    "65cbc3ec-70d1-4bfa-9c60-724670b0c2b1": {
+      "name": "Edgars Tavars",
+      "given_name": "Edgars",
+      "family_name": "Tavars",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1982",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:ce518661-64e2-455e-91a3-0d19a2ee8896"
+      ]
+    },
+    "f37289e5-bbdb-4276-923f-96b0bfd4061b": {
+      "name": "Edmunds Teirumnieks",
+      "given_name": "Edmunds",
+      "family_name": "Teirumnieks",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1977",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:21b31145-1449-421b-be4f-2195d7279a71"
+      ]
+    },
+    "7df0bb6c-228c-4d11-a829-9d173567c471": {
+      "name": "Nadežda Tretjakova",
+      "given_name": "Nadežda",
+      "family_name": "Tretjakova",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1976",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:6f0557d0-cf17-441b-a30d-3b6e398863da"
+      ]
+    },
+    "61300893-3b1d-4866-8064-7dffe1feef61": {
+      "name": "Viktors Valainis",
+      "given_name": "Viktors",
+      "family_name": "Valainis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1986",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:2f99ce6b-bec3-4583-8806-ee419937da8a"
+      ]
+    },
+    "8d9b4d0c-1d2c-48c0-bbd8-17c1931e10ff": {
+      "name": "Andrejs Vilks",
+      "given_name": "Andrejs",
+      "family_name": "Vilks",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1954",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:58a385e0-3b86-48e1-8664-69e6f5ba7078"
+      ]
+    },
+    "04fa3367-351c-484f-812d-381e45b0d7a2": {
+      "name": "Juris Viļums",
+      "given_name": "Juris",
+      "family_name": "Viļums",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1982",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:3a995748-4843-42e0-82a9-60dce0b026ff"
+      ]
+    },
+    "bd748313-5bf7-4680-a9a0-5ecd927c118b": {
+      "name": "Jānis Vitenbergs",
+      "given_name": "Jānis",
+      "family_name": "Vitenbergs",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1985",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:5d85dc64-a522-45eb-a497-96a5f1b9e382"
+      ]
+    },
+    "b7bb8d14-f246-4d77-9167-f3e69b42f064": {
+      "name": "Aiva Vīksna",
+      "given_name": "Aiva",
+      "family_name": "Vīksna",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1967",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:28093ffc-86b3-4828-8a6f-9905b41e49f2"
+      ]
+    },
+    "3f4ccdad-26d6-455b-9bda-69322178d972": {
+      "name": "Jānis Vucāns",
+      "given_name": "Jānis",
+      "family_name": "Vucāns",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1956",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:1f9735c4-eadb-4b6e-ba5c-7629d5c30f23"
+      ]
+    },
+    "2a01eb09-a6c1-4edc-87b5-5674e1e78ebb": {
+      "name": "Agita Zariņa-Stūre",
+      "given_name": "Agita",
+      "family_name": "Zariņa-Stūre",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1971",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:c6ed6142-45bb-4491-95b4-cf6d8bad1069"
+      ]
+    },
+    "45469131-514d-4bb7-94f9-9dd3f0778161": {
+      "name": "Edgars Zelderis",
+      "given_name": "Edgars",
+      "family_name": "Zelderis",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1983",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:224dd864-67d1-4853-bb24-672cb63e48a6"
+      ]
+    },
+    "822af8a9-6608-447f-8277-a9ff1c221919": {
+      "name": "Edmunds Zivtiņš",
+      "given_name": "Edmunds",
+      "family_name": "Zivtiņš",
+      "source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json",
+      "birth_date": "1969",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f29653f2-fd6d-4e60-a2f2-8bbdb18a0cea"
+      ]
+    },
+    "7e0e5fdb-ec86-4953-be64-b4ca5260e849": {
+      "name": "Krišjānis Feldmans",
+      "given_name": "Krišjānis",
+      "family_name": "Feldmans",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1985",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:cf295046-3c3b-465c-a021-dc26fd6b3293"
+      ]
+    },
+    "38ab0980-16fa-47c5-bcdd-a2e36a0ccc49": {
+      "name": "Sandis Riekstiņš",
+      "given_name": "Sandis",
+      "family_name": "Riekstiņš",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1979",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:c6499ac3-f86e-44f9-8521-c18ef8fde31f"
+      ]
+    },
+    "e7b47cc2-bfe6-412a-b079-d7b664ca17c3": {
+      "name": "Juta Strīķe",
+      "given_name": "Juta",
+      "family_name": "Strīķe",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:37f2027b-d416-4609-a977-a140930590ed"
+      ]
+    },
+    "72df710b-b439-427b-90b7-22cda373fb3f": {
+      "name": "Gatis Eglītis",
+      "given_name": "Gatis",
+      "family_name": "Eglītis",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1978",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:345a4fe9-ad53-4b17-b5ea-8e2608437d4b"
+      ]
+    },
+    "e4cb011a-e579-4eb8-8fc6-b8d400884870": {
+      "name": "Tālis Linkaits",
+      "given_name": "Tālis",
+      "family_name": "Linkaits",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:41311a7e-0066-4c83-bdd7-6f5d2cfc845c"
+      ]
+    },
+    "b009fcfa-5fd6-4119-bd1c-4fc571f09b37": {
+      "name": "Linda Ozola",
+      "given_name": "Linda",
+      "family_name": "Ozola",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1979",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:423b4495-dc58-4673-b082-55d0ae7c8cf1"
+      ]
+    },
+    "f30398a0-5444-4919-ba44-9561c794aae9": {
+      "name": "Reinis Znotiņš",
+      "given_name": "Reinis",
+      "family_name": "Znotiņš",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1992",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f50e4bf0-1d20-42eb-a0e7-8d0e2f52958b"
+      ]
+    },
+    "8bbe73db-c570-495b-8596-902179a2fd23": {
+      "name": "Ilga Šuplinska",
+      "given_name": "Ilga",
+      "family_name": "Šuplinska",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:aaa613a6-93d7-4ecc-8ec1-1b17751066aa"
+      ]
+    },
+    "223e3369-ca28-4460-9950-d3da5a4796ba": {
+      "name": "Juris Rancāns",
+      "given_name": "Juris",
+      "family_name": "Rancāns",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1977",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:ecb6bdd1-8c3d-426e-9f85-0725ed3932cc"
+      ]
+    },
+    "5c9d7972-bb45-4f85-b953-849a978af201": {
+      "name": "Jānis Bordāns",
+      "given_name": "Jānis",
+      "family_name": "Bordāns",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1967",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:38917d80-4ec3-4c87-9fa9-ac9dcb76386d"
+      ]
+    },
+    "b46720dc-8d05-4d3c-9ab9-013de8a03bf4": {
+      "name": "Evita Zālīte-Grosa",
+      "given_name": "Evita",
+      "family_name": "Zālīte-Grosa",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1969",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:0fa7b908-f764-476b-8866-4b1a0eaf8256"
+      ]
+    },
+    "cacd1c43-04a3-433c-9ecf-1b75db8bfec4": {
+      "name": "Dagmāra Beitnere-Le Galla",
+      "given_name": "Dagmāra",
+      "family_name": "Beitnere-Le Galla",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1955",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:8724c017-54ed-4b8f-a382-0ba3cbc95f75"
+      ]
+    },
+    "705bb321-a694-42be-9cb0-d094a706a8e3": {
+      "name": "Anita Muižniece",
+      "given_name": "Anita",
+      "family_name": "Muižniece",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1987",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:8cc4fd84-b1ce-4013-985a-06113da45da0"
+      ]
+    },
+    "bca79114-f848-449b-a361-cfd9ce4dcbbe": {
+      "name": "Normunds Žunna",
+      "given_name": "Normunds",
+      "family_name": "Žunna",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1962",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:56abb2e0-958c-4bbe-92e6-edef3cb55685"
+      ]
+    },
+    "4a51b305-52f3-490b-ba1f-e60be0898db6": {
+      "name": "Juris Jurašs",
+      "given_name": "Juris",
+      "family_name": "Jurašs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1975",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:be5c02c7-6303-4fdf-8e27-4bfc21e535c2"
+      ]
+    },
+    "8801c588-8794-4a22-b91c-8382f538e67f": {
+      "name": "Uldis Budriķis",
+      "given_name": "Uldis",
+      "family_name": "Budriķis",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1991",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:c883e3a4-6a12-451b-82d0-8808eea77ba7"
+      ]
+    },
+    "5e8a6f17-01e2-4569-9f4e-4c88b5eb5a19": {
+      "name": "Inguna Rībena",
+      "given_name": "Inguna",
+      "family_name": "Rībena",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1956",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:fc101a5b-6122-4038-82e0-2dbe953190d0"
+      ]
+    },
+    "e86a6298-2cdd-45e8-8ace-11ee4b30ccac": {
+      "name": "Dace Melbārde",
+      "given_name": "Dace",
+      "family_name": "Melbārde",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1971",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:18cd72eb-cfa1-42ab-9129-757b8271eafe"
+      ]
+    },
+    "e96da0d4-e2ed-41ab-b567-8f41f5ab6455": {
+      "name": "Ritvars Jansons",
+      "given_name": "Ritvars",
+      "family_name": "Jansons",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1968",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:12a83fdc-e488-47c7-82b6-bb57da36d2ba"
+      ]
+    },
+    "8e294319-8112-43cb-bc68-b823bb9fee0b": {
+      "name": "Romāns Naudiņš",
+      "given_name": "Romāns",
+      "family_name": "Naudiņš",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1980",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:ba08eff8-c0fa-4198-88fa-c64abd849c3d"
+      ]
+    },
+    "d621835f-4a70-42da-be2d-6c2a543fcefd": {
+      "name": "Janīna Kursīte-Pakule",
+      "given_name": "Janīna",
+      "family_name": "Kursīte-Pakule",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1952",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:765749fc-b462-4a40-9f34-b4fa2b612cdb"
+      ]
+    },
+    "7eb990ad-8ddf-4c73-9772-b225a55fa9db": {
+      "name": "Ivars Zariņš",
+      "given_name": "Ivars",
+      "family_name": "Zariņš",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1969",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:64b542cc-d4f6-4c85-9dd9-15ffee78cfd6"
+      ]
+    },
+    "c8808923-7777-40c8-88da-7aab8dbf7c65": {
+      "name": "Vitālijs Orlovs",
+      "given_name": "Vitālijs",
+      "family_name": "Orlovs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1964",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:93da1d84-cbd9-4c8c-b987-b2482f11fcb6"
+      ]
+    },
+    "39e38e21-654c-41d4-b6bb-8404f5324c49": {
+      "name": "Vjačeslavs Dombrovskis",
+      "given_name": "Vjačeslavs",
+      "family_name": "Dombrovskis",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1977",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:4ce0d74a-657f-445f-9cc3-fdbe6d0e05cd"
+      ]
+    },
+    "355ddc04-335d-456f-a23f-08701dace816": {
+      "name": "Andrejs Klementjevs",
+      "given_name": "Andrejs",
+      "family_name": "Klementjevs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1973",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f4c1402f-8cf1-4874-a8f9-b5a84f93b531"
+      ]
+    },
+    "434f22f2-d268-4c63-abdc-51e68e00712d": {
+      "name": "Jānis Urbanovičs",
+      "given_name": "Jānis",
+      "family_name": "Urbanovičs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1959",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:54fb0767-2a2a-4266-ac0b-0520e5dcc212"
+      ]
+    },
+    "d198f80f-c171-469e-9264-78fc2787fd5e": {
+      "name": "Regīna Ločmele-Luņova",
+      "given_name": "Regīna",
+      "family_name": "Ločmele-Luņova",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1966",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:86cf667f-325a-413f-bdd8-6aa348cdca60"
+      ]
+    },
+    "3c7cce72-1548-4080-9b0a-eaba7d90fdaa": {
+      "name": "Jūlija Stepaņenko",
+      "given_name": "Jūlija",
+      "family_name": "Stepaņenko",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1977",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:b8bad262-4c48-485e-80a5-1aa3e9b7affa"
+      ]
+    },
+    "3eb01936-a4e8-491d-87f2-63ee77733006": {
+      "name": "Boriss Cilevičs",
+      "given_name": "Boriss",
+      "family_name": "Cilevičs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1956",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e2def9f1-26e7-4889-8947-e4b7fbd03f52"
+      ]
+    },
+    "ce061697-b87d-4ca5-b03c-ec904b12d900": {
+      "name": "Ivans Klementjevs",
+      "given_name": "Ivans",
+      "family_name": "Klementjevs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1960",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:71c786fb-a0e0-4ddd-9358-a800776c7a8b"
+      ]
+    },
+    "5321b58d-e37b-46c2-8c67-dc881bd7c05a": {
+      "name": "Igors Pimenovs",
+      "given_name": "Igors",
+      "family_name": "Pimenovs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1953",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:8f720bce-2687-4698-951e-079e035513a3"
+      ]
+    },
+    "25ac9e6f-2e14-49af-9cf1-6f159adedf54": {
+      "name": "Artūrs Rubiks",
+      "given_name": "Artūrs",
+      "family_name": "Rubiks",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:b3f99f62-53c7-4268-a4aa-0bd8dfecb010"
+      ]
+    },
+    "6c195b29-9418-47f8-881e-222056164725": {
+      "name": "Ļubova Švecova",
+      "given_name": "Ļubova",
+      "family_name": "Švecova",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:aafa6076-1619-4c7a-a0e4-d7431d82ec8a"
+      ]
+    },
+    "1ea087cb-0999-4184-944f-7f131ac83f23": {
+      "name": "Nikolajs Kabanovs",
+      "given_name": "Nikolajs",
+      "family_name": "Kabanovs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:1b7eaf90-00e0-4b63-9c56-277f8a97da3e"
+      ]
+    },
+    "923d37cf-3f9a-44cc-b44f-5b1d9c6b33dd": {
+      "name": "Inga Goldberga",
+      "given_name": "Inga",
+      "family_name": "Goldberga",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1966",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:b0f0d811-4ac5-425d-a87f-3d99c6aa1050"
+      ]
+    },
+    "8ad49e6f-f3ef-4ed6-ad53-2e0cd63cf13b": {
+      "name": "Ivans Ribakovs",
+      "given_name": "Ivans",
+      "family_name": "Ribakovs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1960",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:7fdd99cf-e28b-40b9-afda-5f4981c71823"
+      ]
+    },
+    "580049a8-2d0a-46e4-8362-7b2a88d8f41b": {
+      "name": "Jānis Krišāns",
+      "given_name": "Jānis",
+      "family_name": "Krišāns",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1960",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:c26b7c88-2f8d-4cde-96e5-4ba1fc4bc673"
+      ]
+    },
+    "e27f387d-ed6f-4aed-b59b-b9b023722ceb": {
+      "name": "Vladimirs Nikonovs",
+      "given_name": "Vladimirs",
+      "family_name": "Nikonovs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1955",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:c8583592-cfe6-498c-8321-607286186d20"
+      ]
+    },
+    "5f35b7b4-8a9f-4740-b617-e232f265179a": {
+      "name": "Jānis Tutins",
+      "given_name": "Jānis",
+      "family_name": "Tutins",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1966",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:ebd6a2c3-5231-4ed0-a118-b60c32c59a6b"
+      ]
+    },
+    "e0a13412-3251-4a35-961a-bbaeb8635695": {
+      "name": "Sergejs Dolgopolovs",
+      "given_name": "Sergejs",
+      "family_name": "Dolgopolovs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1941",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:00c77cb1-f9ad-4667-b57c-8226849719ad"
+      ]
+    },
+    "08c5c913-4340-4f76-80e3-c661296a19fc": {
+      "name": "Evija Papule",
+      "given_name": "Evija",
+      "family_name": "Papule",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1964",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a13b31d1-e6c5-446e-b5b8-8ad4525be7e1"
+      ]
+    },
+    "c24105bd-ca97-4e26-adae-27060add0b24": {
+      "name": "Valērijs Agešins",
+      "given_name": "Valērijs",
+      "family_name": "Agešins",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1972",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:429943c9-4812-41e1-9c4f-ba210c8f6907"
+      ]
+    },
+    "26199bbb-fb8d-426c-b5d8-5479208763e9": {
+      "name": "Artūrs Toms Plešs",
+      "given_name": "Artūrs Toms",
+      "family_name": "Plešs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1992",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f3d21458-6423-4b7d-9d9f-f8970d695161"
+      ]
+    },
+    "f9f745cb-13be-479e-b865-b4f4cd2a036d": {
+      "name": "Ilmārs Dūrītis",
+      "given_name": "Ilmārs",
+      "family_name": "Dūrītis",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1976",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:1310c855-f48f-41e6-9850-beb9feeb1ffd"
+      ]
+    },
+    "ebe8ce8c-b364-41a3-95f9-21c7ba47fbf9": {
+      "name": "Daniels Pavļuts",
+      "given_name": "Daniels",
+      "family_name": "Pavļuts",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1976",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:dbcb9d43-8c4e-4e56-a408-33ef443a9846"
+      ]
+    },
+    "d67610c6-16dd-40d1-8c22-d1ee24280b7a": {
+      "name": "Mārtiņš Staķis",
+      "given_name": "Mārtiņš",
+      "family_name": "Staķis",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1979",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:70c92184-8ea8-4858-9970-b58a13ca14bc"
+      ]
+    },
+    "4deb5786-cd51-4303-9551-c3cc83141033": {
+      "name": "Vita Anda Tērauda",
+      "given_name": "Vita Anda",
+      "family_name": "Tērauda",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1962",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:cd1a0f22-d3a8-48a7-8adb-376ca580b734"
+      ]
+    },
+    "6fa681c8-1409-4a12-8007-eb49c467d9e7": {
+      "name": "Inese Voika",
+      "given_name": "Inese",
+      "family_name": "Voika",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:bcc39cd4-499f-492f-9c0d-794e1210efe7"
+      ]
+    },
+    "b1399e04-6eb2-435c-abea-4baa5002c66f": {
+      "name": "Marija Golubeva",
+      "given_name": "Marija",
+      "family_name": "Golubeva",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1973",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:ed38eb04-0448-4c8f-b794-18b1644648c1"
+      ]
+    },
+    "1e9e3373-7129-4422-aeca-53d9bf5839ef": {
+      "name": "Mārtiņš Bondars",
+      "given_name": "Mārtiņš",
+      "family_name": "Bondars",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1971",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:4b873a5b-b231-473e-82fb-cdcd2c68ccde"
+      ]
+    },
+    "b4cf8baa-6582-4945-b058-126ef81f995e": {
+      "name": "Artis Pabriks",
+      "given_name": "Artis",
+      "family_name": "Pabriks",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1966",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:df1149b4-6859-4af2-9d84-dbed589800c5"
+      ]
+    },
+    "189e7797-3c85-493e-867d-674b26056f7b": {
+      "name": "Andris Skride",
+      "given_name": "Andris",
+      "family_name": "Skride",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1982",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:510c5cf3-8917-4358-bf9d-486a99df7e08"
+      ]
+    },
+    "c7a45382-7362-4542-9df0-6b177a381572": {
+      "name": "Inese Ikstena",
+      "given_name": "Inese",
+      "family_name": "Ikstena",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1968",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:539d4941-3ade-4e41-9757-5d8524aa3fba"
+      ]
+    },
+    "5306960e-564c-4442-a5f2-65b6f6eeab01": {
+      "name": "Dace Rukšāne-Ščipčinska",
+      "given_name": "Dace",
+      "family_name": "Rukšāne-Ščipčinska",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1969",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f7a3f9ed-3278-44ee-a979-ee34205e3c90"
+      ]
+    },
+    "ec4aa7c3-df6f-466c-aef4-e43727ca026a": {
+      "name": "Juris Pūce",
+      "given_name": "Juris",
+      "family_name": "Pūce",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1980",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:4e7cca22-82b8-4a5a-b7a8-3ac37c104162"
+      ]
+    },
+    "898136f9-94a1-44df-a841-654c6a9eb142": {
+      "name": "Jānis Reirs",
+      "given_name": "Jānis",
+      "family_name": "Reirs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1961",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a1b51e82-64fe-489e-aed0-ee6720f46a1f"
+      ]
+    },
+    "4927041e-9e95-41d0-810f-9abc8905cb5d": {
+      "name": "Ojārs Ēriks Kalniņš",
+      "given_name": "Ojārs Ēriks",
+      "family_name": "Kalniņš",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1949",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:7da39b9c-0293-41fd-9f52-ad9173ce4b7b"
+      ]
+    },
+    "5a3380d0-ad83-49e3-94c3-f611ff6a5b66": {
+      "name": "Aldis Adamovičs",
+      "given_name": "Aldis",
+      "family_name": "Adamovičs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1970",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:8af5334b-4f0c-46c6-9cba-6937dd503ebc"
+      ]
+    },
+    "621e9046-28cc-4ef2-b179-75af541ce798": {
+      "name": "Kaspars Ģirģens",
+      "given_name": "Kaspars",
+      "family_name": "Ģirģens",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1985",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:bd33cac7-9c42-4d3d-81ac-f94c74f39bf7"
+      ]
+    },
+    "50bbbb35-f826-4df8-9cee-4deb4efdaf8f": {
+      "name": "Ralfs Nemiro",
+      "given_name": "Ralfs",
+      "family_name": "Nemiro",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1981",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:822f87a8-79b6-480f-9436-3e466c1f88cc"
+      ]
+    },
+    "f2da3230-f053-4746-b4b9-858d6dbb78a7": {
+      "name": "Artuss Kaimiņš",
+      "given_name": "Artuss",
+      "family_name": "Kaimiņš",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1980",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:98620096-2903-4bf1-ac3d-5de66a2d2a6d"
+      ]
+    },
+    "ccae19a6-1c93-433c-984d-47621def0126": {
+      "name": "Aldis Gobzems",
+      "given_name": "Aldis",
+      "family_name": "Gobzems",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1978",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a3c942a2-e4de-4ab3-b648-89ff8adb253e"
+      ]
+    },
+    "12ce75e2-347b-4ab1-8b4a-793ae6969170": {
+      "name": "Ivars Puga",
+      "given_name": "Ivars",
+      "family_name": "Puga",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1960",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:b931fa0b-a8de-4a9e-8e8b-83a634f41a44"
+      ]
+    },
+    "167c0119-2cf7-43ce-8b3c-9c614e0a7dd5": {
+      "name": "Iveta Benhena-Bēkena",
+      "given_name": "Iveta",
+      "family_name": "Benhena-Bēkena",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1986",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:9c25a88d-c606-4ee6-a55b-c741bfc771ca"
+      ]
+    },
+    "fc1d91b3-ddc4-42b9-9391-cdd328ed2a33": {
+      "name": "Janīna Kursīte",
+      "given_name": "Janīna",
+      "family_name": "Kursīte",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1964",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:3afc28f1-ef0d-45cb-9100-67e5499c947f"
+      ]
+    },
+    "e3d5b673-7cd1-4e4f-bd8b-188b2ad8e6e2": {
+      "name": "Aldis Blumbergs",
+      "given_name": "Aldis",
+      "family_name": "Blumbergs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1969",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a7477e09-cc57-4c40-8351-4184fa0fad6c"
+      ]
+    },
+    "e41c8d73-d588-455a-a6d6-ec10329ab1a8": {
+      "name": "Karina Sprūde",
+      "given_name": "Karina",
+      "family_name": "Sprūde",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1988",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f89b82ab-034d-4e36-baaa-becb9c1516a0"
+      ]
+    },
+    "b629daf1-7634-48ff-84fb-a4f5acb7b94a": {
+      "name": "Ieva Krapāne",
+      "given_name": "Ieva",
+      "family_name": "Krapāne",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1981",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:c61b4660-8b08-4726-8c75-0f042abd24b8"
+      ]
+    },
+    "e447e1e5-0d6d-4ece-b608-f8c12fa7e993": {
+      "name": "Atis Zakatistovs",
+      "given_name": "Atis",
+      "family_name": "Zakatistovs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1968",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:a98ef1f8-d079-4dc6-b14a-f264a599d93e"
+      ]
+    },
+    "d6d60eed-9f26-41d4-8ad1-f6b3ceaed462": {
+      "name": "Ēriks Pucens",
+      "given_name": "Ēriks",
+      "family_name": "Pucens",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1986",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:71a85dfb-4d42-440f-a466-b00c0dcb4be7"
+      ]
+    },
+    "6b9a4f49-b2e8-4d5c-931a-f7ec89b1199c": {
+      "name": "Dana Reizniece-Ozola",
+      "given_name": "Dana",
+      "family_name": "Reizniece-Ozola",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1981",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:e86bd89d-2d57-49ea-984e-74966bdec4ca"
+      ]
+    },
+    "679970c4-02d2-418e-bfb1-8c9994c804da": {
+      "name": "Jānis Dūklavs",
+      "given_name": "Jānis",
+      "family_name": "Dūklavs",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1952",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:f84df938-4703-45df-82bc-f7b85b52c992"
+      ]
+    },
+    "0d868d31-2574-45e0-9096-2237422e8190": {
+      "name": "Janīna Jalinska",
+      "given_name": "Janīna",
+      "family_name": "Jalinska",
+      "source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/5c7e6b4a-b732-468d-8237-5461a8ef9bf8/download/electedcandidates.json",
+      "birth_date": "1958",
+      "birth_date_source": "https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json",
+      "candidacy_ids": [
+        "lv:candidacy:046e65bf-2c70-430d-a007-9aed41981acf"
+      ]
+    }
+  }
+}

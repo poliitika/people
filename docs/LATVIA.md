@@ -36,7 +36,7 @@ The XML has `Statuss` equal to `Nav info` for all 1,156 results. We reproduced t
 
 ## The 2018 election
 
-The [CVK results](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-6-october-2018-election) matched all 1,461 registered candidacies on 16 lists in five constituencies. All 100 initial winners matched the elected file by result ID, constituency, list, original position and both name fields. Final ranks differed from original positions for 54 winners. Numbers restart on each constituency list. Under [sections 10–11](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=06.10.2018#p10) candidates had to agree in writing to stand and could appear on only one list in one constituency. The 100 results passed the candidacy checks without person links.
+The [CVK results](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-6-october-2018-election) matched all 1,461 registered candidacies on 16 lists in five constituencies. All 100 initial winners matched the elected file by result ID, constituency, list, original position and both name fields. Final ranks differed from original positions for 54 winners. Numbers restart on each constituency list. Under [sections 10–11](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=06.10.2018#p10) candidates had to agree in writing to stand and could appear on only one list in one constituency.
 
 ## The 2022 election
 
@@ -44,7 +44,7 @@ On 29 December 2026 we checked all 100 initial winners of the direct election on
 
 ### How to verify a winning entry
 
-1. In the [CVK open data](https://data.gov.lv/dati/dataset/14-saeimas-velesanas-sv2022), use the constituency section of the corresponding `candidate-list-results-nr-*.json` file. Locate the original position (`Number`) on that list in that constituency. The 100 winners have only 19 distinct numbers. The final rank (`PlaceNumber`) can differ from the original position.
+1. In the [CVK open data](https://data.gov.lv/dati/dataset/14-saeimas-velesanas-sv2022), use the constituency section of the corresponding `candidate-list-results-nr-*.json` file. For Rīga two sections share a name. Select the constituency where `Department.Id` equals `Region.Id`. Locate the original position (`Number`) on the list. The 100 winners have only 19 distinct numbers. The final rank (`PlaceNumber`) differs from the original position for 62 winners.
 2. Compare the national summary and the [elected file](https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/0cdfc497-baa6-425d-adb1-104e77cf9188/download/electedcandidates.json). We checked the election result ID, list, constituency, original position, rank, positive and negative marks, score and elected status. We used the result ID only during verification.
 3. Check the [district lists](https://arhivs.cvk.lv/lv/14-saeimas-kandidatu-saraksti/) and the [elected returns](https://arhivs.cvk.lv/lv/14-saeima-ieveletie-deputati/). The combination of constituency, list, both mark counts and score located exactly one elected entry in every case. The archived full spelling agreed with the explicit `Name` and `Surname` fields for all 100 winners. Preserve both fields intact, including spaces and diacritics.
 
@@ -54,10 +54,16 @@ This evidence establishes one candidacy per winner in this contest. It does not 
 
 We checked [all 100 initial winners](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-the-3-october-2026-election) against the 1,428 ballot entries and the official decision. For 56 winners the final rank differed from the original position. The full spellings agreed within each list and constituency. These returns do not separate given names from surnames. Keep the full ballot name intact.
 
+## Identity checks
+
+The [Latvian index](../data/lv.json) links all 100 winning entries from 2022 and 73 from 2018. We matched the [2018 candidate file](https://data.gov.lv/dati/dataset/cb8d1838-4edc-465c-865c-0f6574f74029/resource/91ff6a32-e723-4066-8473-424b1af3e274/download/candidates.json) and [2022 candidate file](https://data.gov.lv/dati/dataset/b89db791-7f89-4969-87ac-0700b2f541a0/resource/d525f4c7-83d0-4f9e-878a-2cda08a29ae0/download/candidates.json) to their respective elected files using the result ID, both name fields, constituency, list and original position. All 200 winners matched. Section 11, point 4(a) of the [2018](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=06.10.2018#p11) and [2022](https://likumi.lv/ta/id/35261-saeimas-velesanu-likums?version_date=01.10.2022#p11) election law required candidates to supply their birth year. We preserved `YearOfBirth` at year precision for the linked entries.
+
+The result IDs apply only within their election. Both name fields together with the year were unique among the 1,461 valid entries in 2018 and separately among the 1,829 in 2022. For 25 earlier wins those three fields matched a 2022 winner. Two more shared one name field and the year. We left these 27 results without a person ID pending independent evidence. All 100 results from 2014 still need identity checks. The index makes no links between Latvian elections.
+
 ## Reuse and corrections
 
 The [source review](PUBLICATION.md#latvia) distinguishes the three CC0 datasets from the archived returns and the official gazette. A decision can confirm an outcome even when a different source supplies the data.
 
-The 600 winning results from 2010 through 2026 passed the candidacy checks within their respective elections. Only the 2022 group has reciprocal person links under private review. No cross-election links have been established. The ballot label describes a nomination. It cannot establish party membership. An agreement to stand and an open licence do not by themselves authorize a public identity index.
+The 600 winning results from 2010 through 2026 passed the candidacy checks within their respective elections. The [public results](https://github.com/poliitika/candidacies#finland-and-latvia) cover the 300 wins from 2014, 2018 and 2022. The ballot label describes the nomination for that election. It cannot establish party membership.
 
 [Report a correction](CONTRIBUTING.md) by opening an issue or submitting a pull request. The [publication review](PUBLICATION.md) covers the electoral facts needed for verification, safeguards and retention. We do not rely on the research or journalism exceptions in [sections 31–32 of Latvia’s Personal Data Processing Law](https://likumi.lv/ta/id/300099-fizisko-personu-datu-apstrades-likums#p31).

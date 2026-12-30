@@ -6,6 +6,14 @@ On 29 December 2026 we checked the [initial allocation](https://github.com/polii
 
 All 141 [elected entries](https://pre-prod.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html) matched registration and results within election 1544. We checked the VRK candidate reference, ballot name, district or list and original list position where applicable. These reports come from the same authority and do not establish identity across elections. Of the 53 list winners who also stood in a district, 23 reached the runoff. Their district results cannot count as additional seats.
 
+Of the 141 winners, 121 stood on both ballots, three stood only in a district and 17 only on a list. A single candidacy needs room for both ballot entries, a separate outcome for each and the basis for one initial seat. Keep district votes by round separate from preference votes and preserve the original list position alongside the final rank.
+
+The VRK catalogue lists three [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) sources. On 30 December 2026 all three interfaces were marked as under development. The catalogue alone does not establish coverage of all 141 initial winners or the terms for separate HTML reports.
+
+- In the [elected members dataset](https://data.gov.lt/datasets/2015/versions/889/resource/13356), [`ar_isrinktas`](https://data.gov.lt/datasets/2015/versions/889/models/Isrinktas/) distinguishes election-day winners from replacements. A current roster may omit initial winners.
+- The [preference votes dataset](https://data.gov.lt/datasets/2013/resource/13354) separates the [original and final list positions](https://data.gov.lt/datasets/2013/versions/1638/models/PirmumoBalsas/). Verify the scope of `kandidato_id` separately from `rink_kandidato_id`.
+- The [vote returns](https://data.gov.lt/datasets/2012/versions/988/resource/13353) include [fields for round, district and votes](https://data.gov.lt/datasets/2012/versions/988/models/BalsavimoRezultatai/). Check them against the certified returns before linking the ballots.
+
 ## The 2020 election
 
 Of [1,754 candidates](https://github.com/poliitika/elections/blob/main/docs/LT.md#lithuania-2020-seimas-election), 728 stood on both ballots, including 125 of the 141 initial winners. We checked the list rankings after excluding district winners. Two pairs of ranks and two nomination labels differed between sources. These discrepancies affected only unsuccessful candidates. The verified 70 list, three first-round and 68 runoff wins counted each person once.

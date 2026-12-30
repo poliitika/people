@@ -6,4 +6,4 @@ Read optional `birth_date` and `death_date` as strings. Each requires its own HT
 
 Optional `birth_date_qualifier` and `death_date_qualifier` distinguish `approximate` (around that date) from `probable` (likely but uncertain). Omit the qualifier when the source states the value without qualification. A known year needs no qualifier just because the day is unknown.
 
-See [Estonia](COVERAGE.md#birth-and-death-dates) for current evidence. Preserve the supported common precision when sources conflict, explain the difference in `flags` and omit unsupported values. Missing death evidence leaves vital status unknown. Never infer vital status or a date from last activity.
+See [Estonia](COVERAGE.md#birth-and-death-dates) and [Latvia](LATVIA.md#identity-checks) for current evidence. Preserve the supported common precision when sources conflict, explain the difference in `flags` and omit unsupported values. Missing death evidence leaves vital status unknown. Never infer vital status or a date from last activity.
