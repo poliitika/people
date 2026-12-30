@@ -2,6 +2,8 @@
   "country_code": "si",
   "retrieved_on": "2026-12-30",
   "sources": [
+    "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json",
+    "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
     "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
     "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json"
   ],
@@ -88,6 +90,46 @@
       "given_name": "Matjaž",
       "family_name": "Nemec",
       "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+    },
+    "c67b47c3-9228-41fd-ba5b-32c79e2d7682": {
+      "name": "Klemen Grošelj",
+      "candidacy_ids": [
+        "si:candidacy:0fff65db-71fc-4c2d-a80e-49cba4df8389"
+      ],
+      "given_name": "Klemen",
+      "family_name": "Grošelj",
+      "ballot_name": "KLEMEN GROŠELJ",
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json"
+    },
+    "dd64b56e-78e7-4dae-9cc4-353566e08c0e": {
+      "name": "Ljudmila Novak",
+      "candidacy_ids": [
+        "si:candidacy:3500c084-32a0-48a5-9e82-c0e0a31d27cd"
+      ],
+      "given_name": "Ljudmila",
+      "family_name": "Novak",
+      "ballot_name": "LJUDMILA NOVAK",
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json"
+    },
+    "20614dac-8cf1-4764-b7d7-12e23d1f5899": {
+      "name": "Franc Bogovič",
+      "candidacy_ids": [
+        "si:candidacy:57f58565-3184-48ab-bf7e-38bbc57529ff"
+      ],
+      "given_name": "Franc",
+      "family_name": "Bogovič",
+      "ballot_name": "FRANC BOGOVIČ",
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json"
+    },
+    "cadde21f-66f4-463a-a3e8-f81f67e3d2c7": {
+      "name": "Tanja Fajon",
+      "candidacy_ids": [
+        "si:candidacy:7baf945b-b6ca-4643-9928-acfd0a3d7515"
+      ],
+      "given_name": "Tanja",
+      "family_name": "Fajon",
+      "ballot_name": "TANJA FAJON",
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json"
     }
   },
   "name_pattern": "{given_name} {family_name}"

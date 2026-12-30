@@ -2,7 +2,10 @@
   "country_code": "pt",
   "retrieved_on": "2026-12-30",
   "sources": [
-    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf"
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf",
+    "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/lista_candidatos/2024_pe_listas_de_candidatos.pdf",
+    "https://www.eleicoes.mai.gov.pt/europeias2019/candidatos.html",
+    "https://www.rtp.pt/noticias/politica/eleicoes-europeias-quem-sao-os-21-eurodeputados-portugueses-eleitos_n1578316"
   ],
   "people": {
     "9f5ef49d-56b2-4585-9938-4a4f92635b46": {
@@ -80,8 +83,13 @@
     "7e1d1474-ac91-4868-9fb5-07f5b7c52998": {
       "name": "Ana Lídia Fernandes Oliveira Pereira",
       "candidacy_ids": [
-        "pt:candidacy:933c8af2-fdad-489b-9396-16672475526b"
-      ]
+        "pt:candidacy:933c8af2-fdad-489b-9396-16672475526b",
+        "pt:candidacy:db77b9b2-58f1-4e63-86de-aa47037cd42b"
+      ],
+      "link_sources": {
+        "pt:candidacy:933c8af2-fdad-489b-9396-16672475526b": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_pe/docs_geral/2024_pe_mapa_oficial_resultados_dr.pdf",
+        "pt:candidacy:db77b9b2-58f1-4e63-86de-aa47037cd42b": "https://www.rtp.pt/noticias/politica/eleicoes-europeias-quem-sao-os-21-eurodeputados-portugueses-eleitos_n1578316"
+      }
     },
     "940b0be0-99aa-4b08-ac85-955afd368309": {
       "name": "Sérgio Humberto Pereira da Silva",
@@ -129,6 +137,126 @@
       "name": "João Guilherme Ramos Rosa de Oliveira",
       "candidacy_ids": [
         "pt:candidacy:7b994b6a-557f-487d-88fd-43cbb74a8dac"
+      ]
+    },
+    "fb784415-09de-40ef-84be-9305fd42ceb9": {
+      "name": "Jorge Francisco Alves Vicente de Sousa Guerreiro",
+      "candidacy_ids": [
+        "pt:candidacy:4e0d9442-7f6a-4dda-8f52-7021fc07ad7d"
+      ]
+    },
+    "d99aa6be-8e81-4253-a36d-103179b3690d": {
+      "name": "Pedro Manuel Dias de Jesus Marques",
+      "candidacy_ids": [
+        "pt:candidacy:ca9238f2-aea0-4e32-820e-fbf488797e5f"
+      ]
+    },
+    "dc1a9666-d4ca-4b83-8966-1b80e7c7cf57": {
+      "name": "Maria Manuel de Lemos Leitão Marques",
+      "candidacy_ids": [
+        "pt:candidacy:a887d4e3-b591-40df-992a-9a554f41c070"
+      ]
+    },
+    "db3e3b32-a8c8-4601-99e7-53cee544dba5": {
+      "name": "Manuel Pedro Cunha da Silva Pereira",
+      "candidacy_ids": [
+        "pt:candidacy:55b89987-51f0-411a-8a6a-75c9289a9edd"
+      ]
+    },
+    "1ed49969-548b-4c22-8dfc-b44490d01f61": {
+      "name": "Maria Margarida Ferreira Marques",
+      "candidacy_ids": [
+        "pt:candidacy:51f8455d-e064-4ef3-b833-9ccefa41d6ce"
+      ]
+    },
+    "89843f02-311f-4a5e-9277-7019872f5e59": {
+      "name": "André Jorge Dionísio Bradford",
+      "candidacy_ids": [
+        "pt:candidacy:cbf33d74-89a4-4bf1-a821-46a0a9343c32"
+      ]
+    },
+    "ae6aeb9e-7373-486b-855b-c4148d1517d5": {
+      "name": "Sara Alexandra Rodrigues Cerdas",
+      "candidacy_ids": [
+        "pt:candidacy:9b7d4e52-269f-400a-ade6-fb47680208ff"
+      ]
+    },
+    "e63643a1-31d8-4a83-8643-9f1d26715888": {
+      "name": "José Carlos das Dores Zorrinho",
+      "candidacy_ids": [
+        "pt:candidacy:c6471413-7ee2-4aed-8a74-cc8cbf8955b3"
+      ]
+    },
+    "5d3109d7-d279-4389-b8a9-853079ca6c1d": {
+      "name": "Maria Isabel Coelho Santos",
+      "candidacy_ids": [
+        "pt:candidacy:d1dd1638-66b3-41c2-879a-02ab3587c39b"
+      ]
+    },
+    "05f5bd4a-ef54-4b42-825b-a4e7f2a3304f": {
+      "name": "Manuel Francisco Pizarro de Sampaio e Castro",
+      "candidacy_ids": [
+        "pt:candidacy:c1be8cc8-b8d5-4c83-b5b5-476eb36d41dc"
+      ]
+    },
+    "2db1fa2e-23ed-40fd-8223-afdef70d43e1": {
+      "name": "Paulo Artur dos Santos Castro de Campos Rangel",
+      "candidacy_ids": [
+        "pt:candidacy:16bbc7d3-859d-412a-bfd0-fd68a6696b30"
+      ]
+    },
+    "cbf60071-a80e-4e48-9e07-ac83c4a1111b": {
+      "name": "José Manuel Ferreira Fernandes",
+      "candidacy_ids": [
+        "pt:candidacy:5a91c8cd-ee48-43a2-a17b-d887efef04e0"
+      ]
+    },
+    "a92dab55-7e6a-4fb9-bb6b-e54d52f6d120": {
+      "name": "Maria da Graça Martins da Silva Carvalho",
+      "candidacy_ids": [
+        "pt:candidacy:5fb131a4-9b17-4d59-aa30-abf109c742a5"
+      ]
+    },
+    "e00fac87-915b-4afe-a0a1-391017d1cb7d": {
+      "name": "Álvaro dos Santos Amaro",
+      "candidacy_ids": [
+        "pt:candidacy:a62e5e47-4e26-4552-a698-ee493d6d03c9"
+      ]
+    },
+    "d36e4e58-0ffb-4993-b691-34e75bc2de35": {
+      "name": "Cláudia Sofia Gomes Monteiro de Aguiar",
+      "candidacy_ids": [
+        "pt:candidacy:ce5345ef-fc7d-4029-b196-8e27eaaf5f6f"
+      ]
+    },
+    "480c2e85-86bd-4ea7-bb4d-d7f4dc1f8736": {
+      "name": "Marisa Isabel dos Santos Matias",
+      "candidacy_ids": [
+        "pt:candidacy:fcede976-9524-440a-be35-a845b756d9d9"
+      ]
+    },
+    "3db05475-6cae-41f6-903a-596789f94ff0": {
+      "name": "José Guilherme Figueiredo Nobre de Gusmão",
+      "candidacy_ids": [
+        "pt:candidacy:1d26b4fa-9feb-4a78-9366-63f69c0cbafa"
+      ]
+    },
+    "72778f8a-79a3-41bf-8e50-46079a440531": {
+      "name": "João Nuno Lacerda Teixeira de Melo",
+      "candidacy_ids": [
+        "pt:candidacy:2bc25d54-51a4-48f7-914c-fa849597b086"
+      ]
+    },
+    "ae1ffa0f-c4af-4cf7-a179-e40a7347ed0b": {
+      "name": "João Manuel Peixoto Ferreira",
+      "candidacy_ids": [
+        "pt:candidacy:739fa92a-6921-40f3-93ff-6ce32a5d4847"
+      ]
+    },
+    "5226f45e-389d-4b08-a7ee-9b3b9345563b": {
+      "name": "Sandra Maria de Brito Pereira",
+      "candidacy_ids": [
+        "pt:candidacy:89680a4a-6d1c-4675-bceb-a9298b0eaaed"
       ]
     }
   }

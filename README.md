@@ -15,7 +15,7 @@ This index connects people to their candidacies in public elections. Include eve
 | [Bulgaria](data/bg.json) | 17 | 17 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/BG-EP-2024.md) |
 | [Croatia](data/hr.json) | 12 | 12 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/HR-EP-2024.md) |
 | [Cyprus](data/cy.json) | 6 | 6 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/CY-EP-2024.md) |
-| [Czechia](data/cz.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) |
+| [Czechia](data/cz.json) | 31 | 41 | European Parliament winners in [2019](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2019.md) and [2024](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2024.md) |
 | [Denmark](data/dk.json) | 15 | 15 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/DK-EP-2024.md) |
 | [France](data/fr.json) | 81 | 81 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/FR-EP-2024.md) |
 | [Greece](data/gr.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/GR-EP-2024.md) |
@@ -26,17 +26,17 @@ This index connects people to their candidacies in public elections. Include eve
 | [Malta](data/mt.json) | 6 | 6 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/MT-EP-2024.md) |
 | [Netherlands](data/nl.json) | 31 | 31 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2024.md) |
 | [Poland](data/pl.json) | 53 | 53 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2024.md) |
-| [Portugal](data/pt.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) |
+| [Portugal](data/pt.json) | 41 | 42 | European Parliament winners in [2019](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2019.md) and [2024](https://github.com/poliitika/elections/blob/main/docs/PT-EP-2024.md) |
 | [Romania](data/ro.json) | 33 | 33 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/RO-EP-2024.md) |
 | [Slovakia](data/sk.json) | 15 | 15 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SK-EP-2024.md) |
-| [Slovenia](data/si.json) | 9 | 9 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) |
+| [Slovenia](data/si.json) | 13 | 13 | European Parliament winners in [2019](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2019.md) and [2024](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) |
 | [Spain](data/es.json) | 61 | 61 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2024.md) |
 | [Sweden](data/se.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md) |
-| Total | 26,961 | 31,649 | 69 elections |
+| Total | 26,995 | 31,694 | 72 elections |
 
-Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 13,019 initial wins. Of these, **9,592 link to 6,530 people**. The other 3,427 retain their ballot names, including five [European Parliament wins in 2014](docs/PUBLICATION.md#european-parliament-in-2014), 18 [European Parliament wins in 2019](docs/PUBLICATION.md#european-parliament-in-2019), 13 [European Parliament wins in 2024](docs/PUBLICATION.md#european-parliament-in-2024), 1,770 [Estonian wins](docs/COVERAGE.md) and parliamentary wins in [Finland](docs/ROADMAP.md#linking-finnish-winners) (512), [Latvia](docs/LATVIA.md#identity-checks) (287) and [Lithuania](docs/LITHUANIA.md#checking-the-winning-entries) (822). Country refers to the election and makes no citizenship claim.
+Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 13,069 initial wins. Of these, **9,637 link to 6,564 people**. The other 3,432 retain their ballot names, including five [European Parliament wins in 2014](docs/PUBLICATION.md#european-parliament-in-2014), 23 [European Parliament wins in 2019](docs/PUBLICATION.md#european-parliament-in-2019), 13 [European Parliament wins in 2024](docs/PUBLICATION.md#european-parliament-in-2024), 1,770 [Estonian wins](docs/COVERAGE.md) and parliamentary wins in [Finland](docs/ROADMAP.md#linking-finnish-winners) (512), [Latvia](docs/LATVIA.md#identity-checks) (287) and [Lithuania](docs/LITHUANIA.md#checking-the-winning-entries) (822). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/041c8238396c32856aa9a50973d4a6e16a78ae03) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/147b0d8c8dacee194c9e2a05acfd8f87ea349e8f) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
