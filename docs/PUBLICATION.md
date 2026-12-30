@@ -2,7 +2,7 @@
 
 On 29 December 2026 we checked the sources for [1,400 initial wins](ROADMAP.md#priority-contests) in ten direct parliamentary elections. Each candidacy and its outcome are public facts. **Open files support 1,100 results.** For the other 300 we verified the outcomes but could not confirm equivalent terms for reusing the archive tables in bulk. A person may win more than once.
 
-The [public result files](https://github.com/poliitika/candidacies#finland-and-latvia) cover the 1,100 wins supported by open data. The [person index](../README.md#country-files) links 959 of them to 591 people. The remaining 141 results give the ballot spelling and the evidence for the win.
+The [public result files](https://github.com/poliitika/candidacies#finland-and-latvia) cover the 1,100 wins supported by open data. The [person index](../README.md#country-files) links 986 of them to 618 people. The remaining 114 results give the ballot spelling and the evidence for the win.
 
 | Election | Wins | Source for an individual result |
 | --- | ---: | --- |
@@ -46,7 +46,7 @@ Where a nomination reveals political opinions, [Article 9(2)(e)](https://publica
 
 The separate purpose of the person index is to distinguish individual winners from seats won. Counting one person for every result overcounts repeat winners. Merging matching names can assign someone else's nomination to a candidate. The same legitimate interest in checking electoral outcomes extends to identifying repeat wins when the electoral record supports the connection.
 
-In [Finland](ROADMAP.md#linking-finnish-winners), 233 people have more than one linked win. The Ministry’s explicit comparisons with previous results let readers check the links without a birth date. In [Latvia](LATVIA.md#identity-checks), the candidate files give birth years. We retain the year to distinguish namesakes and check the candidate against the correct ballot. A matching name and year alone leave identity across elections unresolved.
+In [Finland](ROADMAP.md#linking-finnish-winners), 233 people have more than one linked win. The Ministry’s explicit comparisons with previous results let readers check the links without a birth date. In [Latvia](LATVIA.md#identity-checks), the 2018 and 2022 candidate files give birth years. We retain the year to distinguish namesakes and check the candidate against the correct ballot. A matching name and year alone leave identity across elections unresolved.
 
 Public links make it easier to combine historical nominations or mistake a past result for a current affiliation. The index limits these links to verified elections, preserves the dated evidence and omits uncertain matches. It includes no other offices, membership records or national identifiers. Recheck the underlying results if an earlier link changes. A disputed match can affect several elections.
 
