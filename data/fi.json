@@ -17,7 +17,9 @@
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok06_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok07_2007_fi.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok08_2007_fi.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok09_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok10_2007_fi.px",
@@ -27,6 +29,7 @@
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok12_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok13_2007_fi.px",
+    "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2007_fi.px",
@@ -37,10 +40,13 @@
     "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/ahvenanmaanmaakunnanvaalipiiri.html",
+    "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/etelasavonvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/hameenvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/helsinginvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/keskisuomenvaalipiiri.html",
+    "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/kymenvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/lapinvaalipiiri.html",
+    "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pirkanmaanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pohjoiskarjalanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pohjoissavonvaalipiiri.html",
@@ -48,12 +54,16 @@
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/vaasanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/varsinaissuomenvaalipiiri.html",
+    "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/etelasavonvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html",
+    "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html",
+    "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/keskisuomenvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/lapinvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoiskarjalanvaalipiiri.html",
+    "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoissavonvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/satakunnanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html",
     "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html",
@@ -191,14 +201,16 @@
         "fi:candidacy:a94cf799-e088-42ba-88de-8dee718e04da",
         "fi:candidacy:171cb6e9-d3ba-4633-af84-f415dac76711",
         "fi:candidacy:c3a89bf1-1ee5-49c4-a4ff-fef3299b0f29",
-        "fi:candidacy:fad17b56-2c28-4f77-a397-60098f7c4e82"
+        "fi:candidacy:fad17b56-2c28-4f77-a397-60098f7c4e82",
+        "fi:candidacy:9647fb51-9ebd-47a7-a23b-244de241889f"
       ],
       "link_sources": {
         "fi:candidacy:621d3b78-4c4a-44b6-9415-a3dfebfd22ab": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:a94cf799-e088-42ba-88de-8dee718e04da": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:171cb6e9-d3ba-4633-af84-f415dac76711": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:c3a89bf1-1ee5-49c4-a4ff-fef3299b0f29": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:fad17b56-2c28-4f77-a397-60098f7c4e82": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+        "fi:candidacy:fad17b56-2c28-4f77-a397-60098f7c4e82": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:9647fb51-9ebd-47a7-a23b-244de241889f": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html"
       }
     },
     "f4e207ba-28a0-4e67-9c7d-dd03dafee9cd": {
@@ -220,14 +232,16 @@
         "fi:candidacy:26769dbd-7b12-4cf8-ba86-36d457d71f84",
         "fi:candidacy:5fb5eb3d-be32-40c2-986a-3529ed347c88",
         "fi:candidacy:0d8f27f3-6f08-4d55-b235-c2d11e1e9f96",
-        "fi:candidacy:81a298fe-1ba0-4bcb-b5d1-4af55959199a"
+        "fi:candidacy:81a298fe-1ba0-4bcb-b5d1-4af55959199a",
+        "fi:candidacy:bea0298b-aad0-4c52-b51e-981c217944c1"
       ],
       "link_sources": {
         "fi:candidacy:281b11a7-52f7-4077-aa94-aceba6f17e0b": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:26769dbd-7b12-4cf8-ba86-36d457d71f84": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:5fb5eb3d-be32-40c2-986a-3529ed347c88": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:0d8f27f3-6f08-4d55-b235-c2d11e1e9f96": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:81a298fe-1ba0-4bcb-b5d1-4af55959199a": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+        "fi:candidacy:81a298fe-1ba0-4bcb-b5d1-4af55959199a": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:bea0298b-aad0-4c52-b51e-981c217944c1": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html"
       }
     },
     "6b96edf7-8012-471b-a650-ff7d9e3deab2": {
@@ -843,14 +857,16 @@
         "fi:candidacy:c340b3f5-5e46-4775-8290-b66b76f7da27",
         "fi:candidacy:a2cf7e03-c328-429c-b14f-2249f0db62da",
         "fi:candidacy:3e838747-03bf-429f-b342-8703660e779b",
-        "fi:candidacy:4fa1df0a-fe57-4e27-aaa7-24da8b72b708"
+        "fi:candidacy:4fa1df0a-fe57-4e27-aaa7-24da8b72b708",
+        "fi:candidacy:8e1f92f7-f56f-4883-a25f-2e32d0513841"
       ],
       "link_sources": {
         "fi:candidacy:08193214-03ff-46cc-ac1a-5a31e915616c": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:c340b3f5-5e46-4775-8290-b66b76f7da27": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:a2cf7e03-c328-429c-b14f-2249f0db62da": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:3e838747-03bf-429f-b342-8703660e779b": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:4fa1df0a-fe57-4e27-aaa7-24da8b72b708": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:4fa1df0a-fe57-4e27-aaa7-24da8b72b708": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:8e1f92f7-f56f-4883-a25f-2e32d0513841": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
       }
     },
     "63a7f377-2815-4d7c-a8b6-aeea2e7e6ec5": {
@@ -1269,14 +1285,16 @@
         "fi:candidacy:3224f165-5c38-4089-897d-e70ec94961cf",
         "fi:candidacy:0925e243-a126-4a7a-89cf-0caca69da6d0",
         "fi:candidacy:f36ee1ed-4da9-4850-830c-cc4e2a11c685",
-        "fi:candidacy:3af8e9b3-94c5-41ac-b143-061308734010"
+        "fi:candidacy:3af8e9b3-94c5-41ac-b143-061308734010",
+        "fi:candidacy:6c2d44dd-c50f-44b9-9f9f-83c2039ef8fd"
       ],
       "link_sources": {
         "fi:candidacy:8df5557d-b342-41f3-8c7c-4fe228f8a132": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:3224f165-5c38-4089-897d-e70ec94961cf": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:0925e243-a126-4a7a-89cf-0caca69da6d0": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:f36ee1ed-4da9-4850-830c-cc4e2a11c685": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:3af8e9b3-94c5-41ac-b143-061308734010": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:3af8e9b3-94c5-41ac-b143-061308734010": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:6c2d44dd-c50f-44b9-9f9f-83c2039ef8fd": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
       }
     },
     "08b6b292-888f-413d-b04e-58f762a07af1": {
@@ -1446,14 +1464,16 @@
         "fi:candidacy:9254ccbd-0560-4790-91cc-6a635a572a82",
         "fi:candidacy:b0dd33cb-b718-40cf-89d5-f42c4e8cfe4e",
         "fi:candidacy:3e1816b5-9560-46c7-8d9a-866d251dbd5e",
-        "fi:candidacy:852255bf-c29a-4766-810b-3dfc41083b74"
+        "fi:candidacy:852255bf-c29a-4766-810b-3dfc41083b74",
+        "fi:candidacy:0ad14208-7836-47a7-a62f-1c9172f0257a"
       ],
       "link_sources": {
         "fi:candidacy:6c5a0d92-0a88-4e4d-949c-c2e26ee82b08": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:9254ccbd-0560-4790-91cc-6a635a572a82": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:b0dd33cb-b718-40cf-89d5-f42c4e8cfe4e": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:3e1816b5-9560-46c7-8d9a-866d251dbd5e": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:852255bf-c29a-4766-810b-3dfc41083b74": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:852255bf-c29a-4766-810b-3dfc41083b74": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:0ad14208-7836-47a7-a62f-1c9172f0257a": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
       }
     },
     "7fcca6d5-4fba-4327-bddc-81a86b1c6bdb": {
@@ -1548,14 +1568,16 @@
         "fi:candidacy:cd42add0-62bd-4b37-96be-eebb6c663202",
         "fi:candidacy:3abe30c0-9643-4e61-abbe-a1dca459918a",
         "fi:candidacy:16caf8ad-24a0-4440-a27d-e0da1277d123",
-        "fi:candidacy:71fb8ac3-792b-4a83-84d0-e369af7118df"
+        "fi:candidacy:71fb8ac3-792b-4a83-84d0-e369af7118df",
+        "fi:candidacy:ee6243f3-7042-46e8-85f1-5f14e78d28d1"
       ],
       "link_sources": {
         "fi:candidacy:45daa8fa-97b1-4c6e-86f1-0a06d1da56f7": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:cd42add0-62bd-4b37-96be-eebb6c663202": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:3abe30c0-9643-4e61-abbe-a1dca459918a": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:16caf8ad-24a0-4440-a27d-e0da1277d123": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:71fb8ac3-792b-4a83-84d0-e369af7118df": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:71fb8ac3-792b-4a83-84d0-e369af7118df": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:ee6243f3-7042-46e8-85f1-5f14e78d28d1": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
       }
     },
     "288c7a71-b0e9-49ef-990b-e1f9b37242ee": {
@@ -1632,14 +1654,16 @@
         "fi:candidacy:42766133-e75b-4cc4-b892-a23d6353cc38",
         "fi:candidacy:fb228286-68c6-4ffe-aa73-eeb93fe61e84",
         "fi:candidacy:7a8a7db9-b394-42b0-a68e-a77e91878cf6",
-        "fi:candidacy:94cad8ca-caa8-4f73-b55f-f18c47d1ce11"
+        "fi:candidacy:94cad8ca-caa8-4f73-b55f-f18c47d1ce11",
+        "fi:candidacy:9ff0a7ca-0d27-46de-bf2c-7c5ac9188df6"
       ],
       "link_sources": {
         "fi:candidacy:bbb6cc03-a134-4bf6-8830-5165a67cd089": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:42766133-e75b-4cc4-b892-a23d6353cc38": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:fb228286-68c6-4ffe-aa73-eeb93fe61e84": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:7a8a7db9-b394-42b0-a68e-a77e91878cf6": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:94cad8ca-caa8-4f73-b55f-f18c47d1ce11": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:94cad8ca-caa8-4f73-b55f-f18c47d1ce11": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:9ff0a7ca-0d27-46de-bf2c-7c5ac9188df6": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
       }
     },
     "c1ceb2de-5fe0-404c-93ef-98e89727dff9": {
@@ -2032,13 +2056,15 @@
         "fi:candidacy:7a7e8fdc-ec9d-40d5-8f23-1fb299daf115",
         "fi:candidacy:fa271433-65ec-41ed-b459-4bd4a7677272",
         "fi:candidacy:36ef109f-b16d-4773-8531-fb3bbfa1034f",
-        "fi:candidacy:3ba74a88-dac7-46f5-823a-446cca6f481e"
+        "fi:candidacy:3ba74a88-dac7-46f5-823a-446cca6f481e",
+        "fi:candidacy:5a8097e7-47bc-4418-b066-61397ccf8bc5"
       ],
       "link_sources": {
         "fi:candidacy:7a7e8fdc-ec9d-40d5-8f23-1fb299daf115": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:fa271433-65ec-41ed-b459-4bd4a7677272": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:36ef109f-b16d-4773-8531-fb3bbfa1034f": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:3ba74a88-dac7-46f5-823a-446cca6f481e": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:3ba74a88-dac7-46f5-823a-446cca6f481e": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:5a8097e7-47bc-4418-b066-61397ccf8bc5": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoissavonvaalipiiri.html"
       }
     },
     "3fd3d214-13ff-4c09-8ddf-4b7290a1e225": {
@@ -2250,14 +2276,16 @@
         "fi:candidacy:b95cd700-5af0-456c-b1de-93526a328d5c",
         "fi:candidacy:9bbe9ea2-ec31-461e-8a22-4b69cd0fe072",
         "fi:candidacy:7fbf3ae0-72a9-4bc8-8a0a-fa427529addf",
-        "fi:candidacy:926fbc6b-2cb3-40d3-a2d4-ae81303adfd5"
+        "fi:candidacy:926fbc6b-2cb3-40d3-a2d4-ae81303adfd5",
+        "fi:candidacy:bc977829-99d1-461e-9909-319ef538da05"
       ],
       "link_sources": {
         "fi:candidacy:4efaaafa-889b-4a87-989b-81a66cb6888a": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:b95cd700-5af0-456c-b1de-93526a328d5c": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:9bbe9ea2-ec31-461e-8a22-4b69cd0fe072": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:7fbf3ae0-72a9-4bc8-8a0a-fa427529addf": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:926fbc6b-2cb3-40d3-a2d4-ae81303adfd5": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:926fbc6b-2cb3-40d3-a2d4-ae81303adfd5": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:bc977829-99d1-461e-9909-319ef538da05": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
       }
     },
     "7b367092-0b4b-4554-a89a-b0370a355957": {
@@ -2297,14 +2325,16 @@
         "fi:candidacy:48e50228-a53b-4ef2-ab1f-7f83fa0a07fa",
         "fi:candidacy:5c872704-ab2c-4085-8db4-596027fa5c68",
         "fi:candidacy:ec71251c-e70a-4369-94a8-9b13bf7116f9",
-        "fi:candidacy:804e7de2-902a-4938-8778-776db96501db"
+        "fi:candidacy:804e7de2-902a-4938-8778-776db96501db",
+        "fi:candidacy:72a94cfd-30ce-416a-9cd6-24fcbb9e1792"
       ],
       "link_sources": {
         "fi:candidacy:0c570b7e-b769-415d-992a-d26af264ce51": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:48e50228-a53b-4ef2-ab1f-7f83fa0a07fa": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:5c872704-ab2c-4085-8db4-596027fa5c68": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:ec71251c-e70a-4369-94a8-9b13bf7116f9": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:804e7de2-902a-4938-8778-776db96501db": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:804e7de2-902a-4938-8778-776db96501db": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:72a94cfd-30ce-416a-9cd6-24fcbb9e1792": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
       }
     },
     "3aa99cf0-0c55-4ae9-92c0-417566665157": {
@@ -2974,13 +3004,15 @@
         "fi:candidacy:2a6cfdec-f267-496c-be97-b401c98dee4f",
         "fi:candidacy:a459b31e-31ca-42d3-9976-d1fa902f5b86",
         "fi:candidacy:83650013-6d4b-49b4-bace-95cf8dba5781",
-        "fi:candidacy:6ab384ea-af1a-4cf4-bca0-9eee6f7c54eb"
+        "fi:candidacy:6ab384ea-af1a-4cf4-bca0-9eee6f7c54eb",
+        "fi:candidacy:96c0b690-8c80-4dc7-95c6-f5982fca81b8"
       ],
       "link_sources": {
         "fi:candidacy:2a6cfdec-f267-496c-be97-b401c98dee4f": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:a459b31e-31ca-42d3-9976-d1fa902f5b86": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:83650013-6d4b-49b4-bace-95cf8dba5781": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:6ab384ea-af1a-4cf4-bca0-9eee6f7c54eb": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+        "fi:candidacy:6ab384ea-af1a-4cf4-bca0-9eee6f7c54eb": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:96c0b690-8c80-4dc7-95c6-f5982fca81b8": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html"
       }
     },
     "d6e93210-2ba4-42c4-bd9a-2d7c17f7283b": {
@@ -3174,13 +3206,15 @@
         "fi:candidacy:e45322d5-be6e-4297-88c3-08429dfab9f4",
         "fi:candidacy:9ea0b72e-859d-441c-a493-e587daaeccc6",
         "fi:candidacy:a45c98b5-7267-42dc-92e9-b7633e4e037e",
-        "fi:candidacy:bf1a002a-9c1b-4c38-927c-7feffeab7607"
+        "fi:candidacy:bf1a002a-9c1b-4c38-927c-7feffeab7607",
+        "fi:candidacy:20b30016-0ec5-4d91-8bd2-52c5e7293f19"
       ],
       "link_sources": {
         "fi:candidacy:e45322d5-be6e-4297-88c3-08429dfab9f4": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:9ea0b72e-859d-441c-a493-e587daaeccc6": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:a45c98b5-7267-42dc-92e9-b7633e4e037e": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:bf1a002a-9c1b-4c38-927c-7feffeab7607": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:bf1a002a-9c1b-4c38-927c-7feffeab7607": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:20b30016-0ec5-4d91-8bd2-52c5e7293f19": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/varsinaissuomenvaalipiiri.html"
       }
     },
     "4edb8ae3-53b1-4a0f-9cc8-696989a4256f": {
@@ -3317,13 +3351,15 @@
         "fi:candidacy:89ad69ed-b6ac-434d-a146-c66a9d68a38a",
         "fi:candidacy:955598ae-440c-4026-b01d-c0c31374a07f",
         "fi:candidacy:5fa85867-b195-44e0-a8b8-fa45ecdf974d",
-        "fi:candidacy:57e6b262-de14-424a-92dc-3fd33831ff73"
+        "fi:candidacy:57e6b262-de14-424a-92dc-3fd33831ff73",
+        "fi:candidacy:95d9bcfd-be49-4630-a307-f64006c4129a"
       ],
       "link_sources": {
         "fi:candidacy:89ad69ed-b6ac-434d-a146-c66a9d68a38a": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:955598ae-440c-4026-b01d-c0c31374a07f": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:5fa85867-b195-44e0-a8b8-fa45ecdf974d": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:57e6b262-de14-424a-92dc-3fd33831ff73": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:57e6b262-de14-424a-92dc-3fd33831ff73": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:95d9bcfd-be49-4630-a307-f64006c4129a": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
       }
     },
     "b1b8ffa2-e980-4c90-9ac7-cd680c3c619a": {
@@ -3397,13 +3433,15 @@
         "fi:candidacy:e8a5aefb-7602-452e-8b74-64b31f08e25f",
         "fi:candidacy:48e54dfa-3c3b-4f25-9ac3-0557919d7c52",
         "fi:candidacy:e7adc253-2d41-4aac-a1cf-04cbd0d68207",
-        "fi:candidacy:88ca660a-11cc-4d51-bf31-3ddbd8f66a99"
+        "fi:candidacy:88ca660a-11cc-4d51-bf31-3ddbd8f66a99",
+        "fi:candidacy:bcabcc75-5a5d-4bde-bdee-758597867e9c"
       ],
       "link_sources": {
         "fi:candidacy:e8a5aefb-7602-452e-8b74-64b31f08e25f": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:48e54dfa-3c3b-4f25-9ac3-0557919d7c52": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:e7adc253-2d41-4aac-a1cf-04cbd0d68207": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:88ca660a-11cc-4d51-bf31-3ddbd8f66a99": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:88ca660a-11cc-4d51-bf31-3ddbd8f66a99": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:bcabcc75-5a5d-4bde-bdee-758597867e9c": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html"
       }
     },
     "d97645f1-c905-49f2-a8d8-8b89cc1e03b6": {
@@ -3433,13 +3471,15 @@
         "fi:candidacy:632ab2b6-0e79-4502-8026-5a877b4b5115",
         "fi:candidacy:0d9077d5-71cb-4b2a-923a-5c8597b36dcc",
         "fi:candidacy:72c868a3-fe25-4302-92f9-096c3b41e670",
-        "fi:candidacy:cea44087-42f7-4297-8752-6e590f99f950"
+        "fi:candidacy:cea44087-42f7-4297-8752-6e590f99f950",
+        "fi:candidacy:1998bff5-5c44-4b93-9eca-69242f4f1684"
       ],
       "link_sources": {
         "fi:candidacy:632ab2b6-0e79-4502-8026-5a877b4b5115": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:0d9077d5-71cb-4b2a-923a-5c8597b36dcc": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:72c868a3-fe25-4302-92f9-096c3b41e670": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:cea44087-42f7-4297-8752-6e590f99f950": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:cea44087-42f7-4297-8752-6e590f99f950": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:1998bff5-5c44-4b93-9eca-69242f4f1684": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/etelasavonvaalipiiri.html"
       }
     },
     "8b08839c-917c-4427-8aed-415bffe55534": {
@@ -3570,13 +3610,15 @@
         "fi:candidacy:a021288d-9d20-405b-956f-e8f96fbd3297",
         "fi:candidacy:d18e2dc7-5cdd-4fe2-a3e4-50539546b1fb",
         "fi:candidacy:c50cc72d-c216-4ca7-b68c-dfe6b0dc03f5",
-        "fi:candidacy:c27bb69a-4a8d-40e8-9660-cc6009bd0237"
+        "fi:candidacy:c27bb69a-4a8d-40e8-9660-cc6009bd0237",
+        "fi:candidacy:0a9e197d-a75a-4d9c-b2d1-3898c8b2e4ef"
       ],
       "link_sources": {
         "fi:candidacy:a021288d-9d20-405b-956f-e8f96fbd3297": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:d18e2dc7-5cdd-4fe2-a3e4-50539546b1fb": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:c50cc72d-c216-4ca7-b68c-dfe6b0dc03f5": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:c27bb69a-4a8d-40e8-9660-cc6009bd0237": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:c27bb69a-4a8d-40e8-9660-cc6009bd0237": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:0a9e197d-a75a-4d9c-b2d1-3898c8b2e4ef": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
       }
     },
     "7cf9f9c5-0ddb-4f43-817b-259a6ae492b0": {
@@ -3700,13 +3742,15 @@
         "fi:candidacy:9354e179-e7d5-4851-9c3d-7c70dd78e788",
         "fi:candidacy:8f1891b3-3fd8-4c1d-85ea-0ee039870894",
         "fi:candidacy:5456cfe9-6437-41f4-a67e-4142a5b5f8f4",
-        "fi:candidacy:bb1301e9-52fc-4a61-9fa8-258d1aa839e5"
+        "fi:candidacy:bb1301e9-52fc-4a61-9fa8-258d1aa839e5",
+        "fi:candidacy:46f5ea75-1709-48f4-93bb-7c3e8c87df4a"
       ],
       "link_sources": {
         "fi:candidacy:9354e179-e7d5-4851-9c3d-7c70dd78e788": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:8f1891b3-3fd8-4c1d-85ea-0ee039870894": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:5456cfe9-6437-41f4-a67e-4142a5b5f8f4": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:bb1301e9-52fc-4a61-9fa8-258d1aa839e5": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:bb1301e9-52fc-4a61-9fa8-258d1aa839e5": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:46f5ea75-1709-48f4-93bb-7c3e8c87df4a": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
       }
     },
     "37145997-7c8c-4722-aaea-148ab4b23aec": {
@@ -3743,13 +3787,15 @@
         "fi:candidacy:f8b41320-99ad-4fc7-92de-50a267148249",
         "fi:candidacy:3d2d88c9-0024-45be-9c22-4dee5dc38e5f",
         "fi:candidacy:bd285fcf-371a-4993-b555-644cbeffde74",
-        "fi:candidacy:e6aac81b-e096-4fc4-9ae8-348c3058b465"
+        "fi:candidacy:e6aac81b-e096-4fc4-9ae8-348c3058b465",
+        "fi:candidacy:2c13993f-6397-4856-a633-683b9b9fb56f"
       ],
       "link_sources": {
         "fi:candidacy:f8b41320-99ad-4fc7-92de-50a267148249": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:3d2d88c9-0024-45be-9c22-4dee5dc38e5f": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
         "fi:candidacy:bd285fcf-371a-4993-b555-644cbeffde74": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:e6aac81b-e096-4fc4-9ae8-348c3058b465": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:e6aac81b-e096-4fc4-9ae8-348c3058b465": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:2c13993f-6397-4856-a633-683b9b9fb56f": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/lapinvaalipiiri.html"
       }
     },
     "b343c69f-4234-4eeb-8561-727a6eb9e205": {
@@ -3987,12 +4033,14 @@
       "candidacy_ids": [
         "fi:candidacy:2beba1bb-709f-4706-b3eb-be41cb88d474",
         "fi:candidacy:726e603b-32ba-4f8f-b50f-dbf372adca67",
-        "fi:candidacy:7338b4c0-7894-440b-9e3e-e71cb7307788"
+        "fi:candidacy:7338b4c0-7894-440b-9e3e-e71cb7307788",
+        "fi:candidacy:8585eee9-ddd0-4843-b0b3-d92c863cd993"
       ],
       "link_sources": {
         "fi:candidacy:2beba1bb-709f-4706-b3eb-be41cb88d474": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:726e603b-32ba-4f8f-b50f-dbf372adca67": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:7338b4c0-7894-440b-9e3e-e71cb7307788": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:7338b4c0-7894-440b-9e3e-e71cb7307788": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:8585eee9-ddd0-4843-b0b3-d92c863cd993": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
       }
     },
     "a9751108-a2cb-44eb-aac2-2da6f1810317": {
@@ -4167,12 +4215,14 @@
       "candidacy_ids": [
         "fi:candidacy:9326f9c3-250a-4a6a-9f17-20a8d5029554",
         "fi:candidacy:93533ec4-31a3-46b4-a41e-48a10eefc506",
-        "fi:candidacy:2f09d6aa-278c-4a6b-be5a-05fb902c2775"
+        "fi:candidacy:2f09d6aa-278c-4a6b-be5a-05fb902c2775",
+        "fi:candidacy:adfa8903-7a4d-4034-ad54-ed5a764431be"
       ],
       "link_sources": {
         "fi:candidacy:9326f9c3-250a-4a6a-9f17-20a8d5029554": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:93533ec4-31a3-46b4-a41e-48a10eefc506": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:2f09d6aa-278c-4a6b-be5a-05fb902c2775": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:2f09d6aa-278c-4a6b-be5a-05fb902c2775": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:adfa8903-7a4d-4034-ad54-ed5a764431be": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/varsinaissuomenvaalipiiri.html"
       }
     },
     "287b5716-2798-45ed-b738-952154490256": {
@@ -4206,12 +4256,14 @@
       "candidacy_ids": [
         "fi:candidacy:401c69c8-021e-47ba-a325-1570f41e1f86",
         "fi:candidacy:bcef1d49-66c8-4953-8de0-bf82dd6f8378",
-        "fi:candidacy:4d3a3b88-f7aa-4add-a839-af227b89093c"
+        "fi:candidacy:4d3a3b88-f7aa-4add-a839-af227b89093c",
+        "fi:candidacy:2644b79c-c2c3-462c-9961-4e5f01fd7e56"
       ],
       "link_sources": {
         "fi:candidacy:401c69c8-021e-47ba-a325-1570f41e1f86": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:bcef1d49-66c8-4953-8de0-bf82dd6f8378": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:4d3a3b88-f7aa-4add-a839-af227b89093c": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:4d3a3b88-f7aa-4add-a839-af227b89093c": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:2644b79c-c2c3-462c-9961-4e5f01fd7e56": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/satakunnanvaalipiiri.html"
       }
     },
     "f1d70c3c-9754-4c52-998b-4bf4a401ee26": {
@@ -4261,12 +4313,14 @@
       "candidacy_ids": [
         "fi:candidacy:0349089c-cc9c-4bee-9d45-717431889caf",
         "fi:candidacy:3c4c9822-7070-41df-9dde-7fc4c8733b67",
-        "fi:candidacy:a59b11e7-7903-4d90-b5b8-746a50d71cbc"
+        "fi:candidacy:a59b11e7-7903-4d90-b5b8-746a50d71cbc",
+        "fi:candidacy:31ad7b95-a2a7-40de-a279-dcbf97680d20"
       ],
       "link_sources": {
         "fi:candidacy:0349089c-cc9c-4bee-9d45-717431889caf": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:3c4c9822-7070-41df-9dde-7fc4c8733b67": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:a59b11e7-7903-4d90-b5b8-746a50d71cbc": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:a59b11e7-7903-4d90-b5b8-746a50d71cbc": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:31ad7b95-a2a7-40de-a279-dcbf97680d20": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
       }
     },
     "4a4aa3b7-c288-4dbd-9b59-e55e9d401ed0": {
@@ -4286,12 +4340,14 @@
       "candidacy_ids": [
         "fi:candidacy:1a1f6822-51b6-4dcf-a182-c2348f7864ed",
         "fi:candidacy:704254a2-a62e-432f-aa7e-d697947772f3",
-        "fi:candidacy:ebc3a801-3cde-4ec6-b82a-1d53150fd096"
+        "fi:candidacy:ebc3a801-3cde-4ec6-b82a-1d53150fd096",
+        "fi:candidacy:6a289486-fe92-417f-8c6e-29f8dd3a5c09"
       ],
       "link_sources": {
         "fi:candidacy:1a1f6822-51b6-4dcf-a182-c2348f7864ed": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:704254a2-a62e-432f-aa7e-d697947772f3": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:ebc3a801-3cde-4ec6-b82a-1d53150fd096": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:ebc3a801-3cde-4ec6-b82a-1d53150fd096": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:6a289486-fe92-417f-8c6e-29f8dd3a5c09": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
       }
     },
     "4c2084a7-b1ce-4156-a7fe-c5cb47292c36": {
@@ -4382,12 +4438,14 @@
       "candidacy_ids": [
         "fi:candidacy:47b85a39-4fe0-4bda-b8cf-569f50fb6469",
         "fi:candidacy:4fa046f6-addb-4c7d-8455-8adc689b5730",
-        "fi:candidacy:973e78e3-c959-4f4e-b806-471d52adc52c"
+        "fi:candidacy:973e78e3-c959-4f4e-b806-471d52adc52c",
+        "fi:candidacy:ccda8820-5090-4f49-852c-06b36b4a223e"
       ],
       "link_sources": {
         "fi:candidacy:47b85a39-4fe0-4bda-b8cf-569f50fb6469": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:4fa046f6-addb-4c7d-8455-8adc689b5730": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:973e78e3-c959-4f4e-b806-471d52adc52c": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:973e78e3-c959-4f4e-b806-471d52adc52c": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:ccda8820-5090-4f49-852c-06b36b4a223e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html"
       }
     },
     "e64a0c1d-fae3-4101-9e99-21c557224a39": {
@@ -4538,12 +4596,14 @@
       "candidacy_ids": [
         "fi:candidacy:c281c63d-1d76-4a13-8185-73a66b9b18c6",
         "fi:candidacy:ef07ea1b-c2f2-458b-be9a-82542a4a4ffa",
-        "fi:candidacy:95cde42a-0847-4796-932d-fcd5c3536fdc"
+        "fi:candidacy:95cde42a-0847-4796-932d-fcd5c3536fdc",
+        "fi:candidacy:5f12ef91-2840-430b-af7a-da399f49141a"
       ],
       "link_sources": {
         "fi:candidacy:c281c63d-1d76-4a13-8185-73a66b9b18c6": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:ef07ea1b-c2f2-458b-be9a-82542a4a4ffa": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:95cde42a-0847-4796-932d-fcd5c3536fdc": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:95cde42a-0847-4796-932d-fcd5c3536fdc": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:5f12ef91-2840-430b-af7a-da399f49141a": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoissavonvaalipiiri.html"
       }
     },
     "aa5fd043-107d-4b56-ac42-4246e152a9f5": {
@@ -4678,12 +4738,14 @@
       "candidacy_ids": [
         "fi:candidacy:6f2d43e9-56a0-443e-89a5-81c590a29607",
         "fi:candidacy:8dc732e0-e793-4439-b6ef-29cf44b4a886",
-        "fi:candidacy:ae91351c-539e-4695-9613-9b165fd33cbf"
+        "fi:candidacy:ae91351c-539e-4695-9613-9b165fd33cbf",
+        "fi:candidacy:0e7092b8-64d7-4376-b1bd-bed232c9b115"
       ],
       "link_sources": {
         "fi:candidacy:6f2d43e9-56a0-443e-89a5-81c590a29607": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:8dc732e0-e793-4439-b6ef-29cf44b4a886": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:ae91351c-539e-4695-9613-9b165fd33cbf": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:ae91351c-539e-4695-9613-9b165fd33cbf": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:0e7092b8-64d7-4376-b1bd-bed232c9b115": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/keskisuomenvaalipiiri.html"
       }
     },
     "7de71eb8-1fd4-4b3a-9a89-ec7662c3704f": {
@@ -4694,12 +4756,14 @@
       "candidacy_ids": [
         "fi:candidacy:180306c7-0b0f-4783-8b74-52383cf459f8",
         "fi:candidacy:9724d918-d41e-4d0e-be12-e3c97db3e481",
-        "fi:candidacy:a02d6d5f-3177-44ac-a495-433079bb1068"
+        "fi:candidacy:a02d6d5f-3177-44ac-a495-433079bb1068",
+        "fi:candidacy:4471567d-999e-4712-89c6-3abaf8328d9e"
       ],
       "link_sources": {
         "fi:candidacy:180306c7-0b0f-4783-8b74-52383cf459f8": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:9724d918-d41e-4d0e-be12-e3c97db3e481": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:a02d6d5f-3177-44ac-a495-433079bb1068": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:a02d6d5f-3177-44ac-a495-433079bb1068": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:4471567d-999e-4712-89c6-3abaf8328d9e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/keskisuomenvaalipiiri.html"
       }
     },
     "2c5dcfc3-d696-4d11-a7dc-215242b45488": {
@@ -4719,12 +4783,14 @@
       "candidacy_ids": [
         "fi:candidacy:c9d8308c-268e-4998-ad49-5187f49d2000",
         "fi:candidacy:c7e28589-50ac-44ef-89bc-a63cb1ba61ef",
-        "fi:candidacy:3e95cc19-4c02-40a4-9114-1e77d228e9ae"
+        "fi:candidacy:3e95cc19-4c02-40a4-9114-1e77d228e9ae",
+        "fi:candidacy:8c9f0681-7dc7-4fb8-89e9-2bfad1046267"
       ],
       "link_sources": {
         "fi:candidacy:c9d8308c-268e-4998-ad49-5187f49d2000": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:c7e28589-50ac-44ef-89bc-a63cb1ba61ef": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:3e95cc19-4c02-40a4-9114-1e77d228e9ae": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:3e95cc19-4c02-40a4-9114-1e77d228e9ae": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:8c9f0681-7dc7-4fb8-89e9-2bfad1046267": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/keskisuomenvaalipiiri.html"
       }
     },
     "383e0c4c-3bc0-4678-9d75-0ac30bb86a7a": {
@@ -4801,12 +4867,14 @@
       "candidacy_ids": [
         "fi:candidacy:11b8eeea-c66a-475c-87e4-871a120f72fb",
         "fi:candidacy:0f1d1273-0057-4a93-b512-d117b33935e5",
-        "fi:candidacy:763fc9b2-9c59-407d-831e-105cee8b6f44"
+        "fi:candidacy:763fc9b2-9c59-407d-831e-105cee8b6f44",
+        "fi:candidacy:8b1a5c63-d810-4eb6-a908-5b5a92007916"
       ],
       "link_sources": {
         "fi:candidacy:11b8eeea-c66a-475c-87e4-871a120f72fb": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:0f1d1273-0057-4a93-b512-d117b33935e5": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
-        "fi:candidacy:763fc9b2-9c59-407d-831e-105cee8b6f44": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:763fc9b2-9c59-407d-831e-105cee8b6f44": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:8b1a5c63-d810-4eb6-a908-5b5a92007916": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
       }
     },
     "37fe48b2-d973-4418-aa64-648843947012": {
@@ -4897,11 +4965,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:cf239b91-3a1b-4847-be6d-6a08cecf6ef5",
-        "fi:candidacy:249dac2c-8b43-4caa-ac14-19baf948a71a"
+        "fi:candidacy:249dac2c-8b43-4caa-ac14-19baf948a71a",
+        "fi:candidacy:6169cf34-616d-437c-b0f8-2df5c834b1c4"
       ],
       "link_sources": {
         "fi:candidacy:cf239b91-3a1b-4847-be6d-6a08cecf6ef5": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
-        "fi:candidacy:249dac2c-8b43-4caa-ac14-19baf948a71a": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+        "fi:candidacy:249dac2c-8b43-4caa-ac14-19baf948a71a": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:6169cf34-616d-437c-b0f8-2df5c834b1c4": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html"
       }
     },
     "d033add9-e7be-4e70-8a75-9fc70187dbff": {
@@ -4929,11 +4999,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:eb60a6fa-0fdb-4646-b3c4-9ed28be3dbfc",
-        "fi:candidacy:df087643-cc5c-44f5-80df-85f6ebdf157e"
+        "fi:candidacy:df087643-cc5c-44f5-80df-85f6ebdf157e",
+        "fi:candidacy:287ebabf-122a-4258-9c3f-9478688521a9"
       ],
       "link_sources": {
         "fi:candidacy:eb60a6fa-0fdb-4646-b3c4-9ed28be3dbfc": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
-        "fi:candidacy:df087643-cc5c-44f5-80df-85f6ebdf157e": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+        "fi:candidacy:df087643-cc5c-44f5-80df-85f6ebdf157e": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:287ebabf-122a-4258-9c3f-9478688521a9": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html"
       }
     },
     "0e46f451-16a0-4e39-bff1-030ae08647f7": {
@@ -4943,11 +5015,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:791bd7ff-a2f2-4175-8d32-fba720d3b84d",
-        "fi:candidacy:cdeb7124-1da0-4dff-a068-e6cba166b590"
+        "fi:candidacy:cdeb7124-1da0-4dff-a068-e6cba166b590",
+        "fi:candidacy:8777f35e-4ef7-480b-83c2-476146aa0c1e"
       ],
       "link_sources": {
         "fi:candidacy:791bd7ff-a2f2-4175-8d32-fba720d3b84d": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
-        "fi:candidacy:cdeb7124-1da0-4dff-a068-e6cba166b590": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+        "fi:candidacy:cdeb7124-1da0-4dff-a068-e6cba166b590": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:8777f35e-4ef7-480b-83c2-476146aa0c1e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html"
       }
     },
     "47ef265c-13e3-49f1-97b2-f27c3187c34d": {
@@ -5054,11 +5128,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:91fba9fb-062a-4e11-bbb5-275e47d50f66",
-        "fi:candidacy:0b2a8928-e71b-432c-8508-00516c2f6d2a"
+        "fi:candidacy:0b2a8928-e71b-432c-8508-00516c2f6d2a",
+        "fi:candidacy:bfdccbcd-4404-4c0f-b170-e579571ad6ca"
       ],
       "link_sources": {
         "fi:candidacy:91fba9fb-062a-4e11-bbb5-275e47d50f66": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:0b2a8928-e71b-432c-8508-00516c2f6d2a": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:0b2a8928-e71b-432c-8508-00516c2f6d2a": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:bfdccbcd-4404-4c0f-b170-e579571ad6ca": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
       }
     },
     "e22c504b-003b-406c-888e-6672ad523abc": {
@@ -5082,11 +5158,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:ec1fa35b-d855-4ef3-ac63-3a4e102656a3",
-        "fi:candidacy:317229dd-e8d5-429f-9e8f-d84969da45ee"
+        "fi:candidacy:317229dd-e8d5-429f-9e8f-d84969da45ee",
+        "fi:candidacy:1ebc5981-5fd9-48e5-829f-64f7cf4be261"
       ],
       "link_sources": {
         "fi:candidacy:ec1fa35b-d855-4ef3-ac63-3a4e102656a3": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:317229dd-e8d5-429f-9e8f-d84969da45ee": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:317229dd-e8d5-429f-9e8f-d84969da45ee": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:1ebc5981-5fd9-48e5-829f-64f7cf4be261": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
       }
     },
     "17deca31-56bd-4c0e-83d9-8c8d74ab059d": {
@@ -5192,11 +5270,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:adb41c46-0cbb-4d82-9b73-3908ab58732c",
-        "fi:candidacy:247224b9-9261-4faa-92d6-922c0844eb18"
+        "fi:candidacy:247224b9-9261-4faa-92d6-922c0844eb18",
+        "fi:candidacy:e19097ef-61ee-4cac-bc65-bb2d23b7b6c8"
       ],
       "link_sources": {
         "fi:candidacy:adb41c46-0cbb-4d82-9b73-3908ab58732c": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:247224b9-9261-4faa-92d6-922c0844eb18": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:247224b9-9261-4faa-92d6-922c0844eb18": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:e19097ef-61ee-4cac-bc65-bb2d23b7b6c8": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/varsinaissuomenvaalipiiri.html"
       }
     },
     "dc8ee0e8-08d3-480c-a93f-63d6509fd947": {
@@ -5206,11 +5286,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:4ae77787-c273-496f-8069-529a5102202b",
-        "fi:candidacy:af37cf51-9b30-4398-a78d-5652badd2e1e"
+        "fi:candidacy:af37cf51-9b30-4398-a78d-5652badd2e1e",
+        "fi:candidacy:09043636-a806-4acf-822d-639b99ef7cf1"
       ],
       "link_sources": {
         "fi:candidacy:4ae77787-c273-496f-8069-529a5102202b": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:af37cf51-9b30-4398-a78d-5652badd2e1e": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:af37cf51-9b30-4398-a78d-5652badd2e1e": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:09043636-a806-4acf-822d-639b99ef7cf1": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/varsinaissuomenvaalipiiri.html"
       }
     },
     "e842059e-7ac0-451b-ab11-07f4167d9e1d": {
@@ -5229,11 +5311,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:153b3d4b-0ffb-4a06-b878-1cf86fbe81f6",
-        "fi:candidacy:3dd61a61-ada0-4c02-9b31-97a59c6bcb3d"
+        "fi:candidacy:3dd61a61-ada0-4c02-9b31-97a59c6bcb3d",
+        "fi:candidacy:da0c7ca8-3621-4a1d-93de-db91bea45bbc"
       ],
       "link_sources": {
         "fi:candidacy:153b3d4b-0ffb-4a06-b878-1cf86fbe81f6": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:3dd61a61-ada0-4c02-9b31-97a59c6bcb3d": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:3dd61a61-ada0-4c02-9b31-97a59c6bcb3d": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:da0c7ca8-3621-4a1d-93de-db91bea45bbc": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/satakunnanvaalipiiri.html"
       }
     },
     "ae533e19-428d-45eb-8f64-a39b072a4f3a": {
@@ -5280,11 +5364,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:d3d0d305-65dc-46ff-9821-ed80dae9d1db",
-        "fi:candidacy:fdd8fa5d-75d5-4ee4-b020-4d959c09b9eb"
+        "fi:candidacy:fdd8fa5d-75d5-4ee4-b020-4d959c09b9eb",
+        "fi:candidacy:3cfc1fe6-6b27-41cb-a00b-64b6f7136191"
       ],
       "link_sources": {
         "fi:candidacy:d3d0d305-65dc-46ff-9821-ed80dae9d1db": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:fdd8fa5d-75d5-4ee4-b020-4d959c09b9eb": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:fdd8fa5d-75d5-4ee4-b020-4d959c09b9eb": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:3cfc1fe6-6b27-41cb-a00b-64b6f7136191": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
       }
     },
     "66a3388f-2264-4327-b3ff-3ec493271693": {
@@ -5312,11 +5398,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:94a46638-4bc8-4316-8217-63e3c4d5a132",
-        "fi:candidacy:c23db657-4f63-431d-9ff4-49d783e207be"
+        "fi:candidacy:c23db657-4f63-431d-9ff4-49d783e207be",
+        "fi:candidacy:1fed67b5-0d45-49f1-8584-3a4daace67e0"
       ],
       "link_sources": {
         "fi:candidacy:94a46638-4bc8-4316-8217-63e3c4d5a132": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:c23db657-4f63-431d-9ff4-49d783e207be": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:c23db657-4f63-431d-9ff4-49d783e207be": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:1fed67b5-0d45-49f1-8584-3a4daace67e0": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
       }
     },
     "2471f504-4c77-4cb0-a319-26439d5f775c": {
@@ -5326,11 +5414,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:19622c47-7a94-41e8-b46d-3a56e9514d6d",
-        "fi:candidacy:85acb28e-0a29-421a-9155-fb8841e8ddab"
+        "fi:candidacy:85acb28e-0a29-421a-9155-fb8841e8ddab",
+        "fi:candidacy:8706fe9e-9df0-4174-a7d7-1ab285569bcf"
       ],
       "link_sources": {
         "fi:candidacy:19622c47-7a94-41e8-b46d-3a56e9514d6d": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:85acb28e-0a29-421a-9155-fb8841e8ddab": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:85acb28e-0a29-421a-9155-fb8841e8ddab": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:8706fe9e-9df0-4174-a7d7-1ab285569bcf": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
       }
     },
     "29056f7f-653f-4273-8973-bcdf1b052452": {
@@ -5363,11 +5453,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:9b6b0629-5d28-4c3c-ac8a-173cedbe688e",
-        "fi:candidacy:963b780b-0c09-447d-90bd-0c32e97041a6"
+        "fi:candidacy:963b780b-0c09-447d-90bd-0c32e97041a6",
+        "fi:candidacy:dfccb745-171a-422f-8ca2-9e12ec42d9bb"
       ],
       "link_sources": {
         "fi:candidacy:9b6b0629-5d28-4c3c-ac8a-173cedbe688e": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:963b780b-0c09-447d-90bd-0c32e97041a6": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:963b780b-0c09-447d-90bd-0c32e97041a6": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:dfccb745-171a-422f-8ca2-9e12ec42d9bb": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
       }
     },
     "3f2aecae-55a5-42bd-a76d-60c0f3cdd2ba": {
@@ -5418,11 +5510,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:8d766421-bfd2-4318-86b8-1d7d1807f14d",
-        "fi:candidacy:caff278c-f606-4aad-b17a-e8cde6f73d5d"
+        "fi:candidacy:caff278c-f606-4aad-b17a-e8cde6f73d5d",
+        "fi:candidacy:131fb899-bea1-4165-ac31-bacf0288b134"
       ],
       "link_sources": {
         "fi:candidacy:8d766421-bfd2-4318-86b8-1d7d1807f14d": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:caff278c-f606-4aad-b17a-e8cde6f73d5d": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:caff278c-f606-4aad-b17a-e8cde6f73d5d": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:131fb899-bea1-4165-ac31-bacf0288b134": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html"
       }
     },
     "d61aee0b-3d51-4ed6-afd0-0174251e6fbd": {
@@ -5455,11 +5549,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:62cb162f-d603-4b14-ad82-312951172e01",
-        "fi:candidacy:045c3262-e090-4920-b1d1-2f94eec364f0"
+        "fi:candidacy:045c3262-e090-4920-b1d1-2f94eec364f0",
+        "fi:candidacy:9777794c-2ad5-407a-9680-7e4cfb4b9270"
       ],
       "link_sources": {
         "fi:candidacy:62cb162f-d603-4b14-ad82-312951172e01": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:045c3262-e090-4920-b1d1-2f94eec364f0": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:045c3262-e090-4920-b1d1-2f94eec364f0": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:9777794c-2ad5-407a-9680-7e4cfb4b9270": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/etelasavonvaalipiiri.html"
       }
     },
     "281a18a3-6bfa-4e24-9d25-128c23b3d42d": {
@@ -5469,11 +5565,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:90470dac-6626-4a7f-a4ec-05010c7031d3",
-        "fi:candidacy:a4a81b9f-6253-4144-be9d-291b4aeec191"
+        "fi:candidacy:a4a81b9f-6253-4144-be9d-291b4aeec191",
+        "fi:candidacy:c37e1ad4-95cf-4a79-8c58-6e622cc81e43"
       ],
       "link_sources": {
         "fi:candidacy:90470dac-6626-4a7f-a4ec-05010c7031d3": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:a4a81b9f-6253-4144-be9d-291b4aeec191": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:a4a81b9f-6253-4144-be9d-291b4aeec191": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:c37e1ad4-95cf-4a79-8c58-6e622cc81e43": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoissavonvaalipiiri.html"
       }
     },
     "f461f099-9877-4854-93a3-626fc728225e": {
@@ -5483,11 +5581,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:fc196236-6ac1-46b7-844a-3cd5318d6ad9",
-        "fi:candidacy:92855a70-5709-400b-9690-eb4b4dddfa60"
+        "fi:candidacy:92855a70-5709-400b-9690-eb4b4dddfa60",
+        "fi:candidacy:a771bee3-0448-40f5-b315-e9c3c89091e5"
       ],
       "link_sources": {
         "fi:candidacy:fc196236-6ac1-46b7-844a-3cd5318d6ad9": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:92855a70-5709-400b-9690-eb4b4dddfa60": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:92855a70-5709-400b-9690-eb4b4dddfa60": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:a771bee3-0448-40f5-b315-e9c3c89091e5": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoissavonvaalipiiri.html"
       }
     },
     "0a41b715-028d-4465-a040-2e08e53d4016": {
@@ -5497,11 +5597,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:116782ee-dc29-44cf-a5fc-49e9f6c03864",
-        "fi:candidacy:f37d04f6-7a9f-4be8-8a2b-c8d4b5bcc97a"
+        "fi:candidacy:f37d04f6-7a9f-4be8-8a2b-c8d4b5bcc97a",
+        "fi:candidacy:842908d2-7e15-43af-bbc3-a3f55db3cd2b"
       ],
       "link_sources": {
         "fi:candidacy:116782ee-dc29-44cf-a5fc-49e9f6c03864": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:f37d04f6-7a9f-4be8-8a2b-c8d4b5bcc97a": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:f37d04f6-7a9f-4be8-8a2b-c8d4b5bcc97a": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:842908d2-7e15-43af-bbc3-a3f55db3cd2b": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoiskarjalanvaalipiiri.html"
       }
     },
     "aea3849c-f2ae-4c88-a3d1-5b9591de0288": {
@@ -5543,11 +5645,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:0dcf1a35-5a74-47fa-8a9f-245cbcc11087",
-        "fi:candidacy:b4d217c7-5910-4ca4-95d9-af38c608d56e"
+        "fi:candidacy:b4d217c7-5910-4ca4-95d9-af38c608d56e",
+        "fi:candidacy:c2514be9-a3ce-4340-a3b8-9fd514218b69"
       ],
       "link_sources": {
         "fi:candidacy:0dcf1a35-5a74-47fa-8a9f-245cbcc11087": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:b4d217c7-5910-4ca4-95d9-af38c608d56e": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:b4d217c7-5910-4ca4-95d9-af38c608d56e": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:c2514be9-a3ce-4340-a3b8-9fd514218b69": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
       }
     },
     "69cabc72-2cc7-46c9-bc1c-af34180a94c8": {
@@ -5618,11 +5722,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:40200be6-9794-4477-b7ff-f37f80ac3b06",
-        "fi:candidacy:1c3cd041-c38d-43ab-86b6-e4f1a27d4f53"
+        "fi:candidacy:1c3cd041-c38d-43ab-86b6-e4f1a27d4f53",
+        "fi:candidacy:46677905-6e8b-4bf1-91ca-b1419f64962a"
       ],
       "link_sources": {
         "fi:candidacy:40200be6-9794-4477-b7ff-f37f80ac3b06": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:1c3cd041-c38d-43ab-86b6-e4f1a27d4f53": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:1c3cd041-c38d-43ab-86b6-e4f1a27d4f53": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:46677905-6e8b-4bf1-91ca-b1419f64962a": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
       }
     },
     "f5094550-9496-4ca8-a032-2dd90d5f944f": {
@@ -5650,11 +5756,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:b8360b56-8f35-4fb4-b514-b89d21ebc3c0",
-        "fi:candidacy:e58a12b6-6416-466e-81b5-07d460a6bdb7"
+        "fi:candidacy:e58a12b6-6416-466e-81b5-07d460a6bdb7",
+        "fi:candidacy:e41b92b2-b351-4c0c-88be-cb150127c541"
       ],
       "link_sources": {
         "fi:candidacy:b8360b56-8f35-4fb4-b514-b89d21ebc3c0": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:e58a12b6-6416-466e-81b5-07d460a6bdb7": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:e58a12b6-6416-466e-81b5-07d460a6bdb7": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:e41b92b2-b351-4c0c-88be-cb150127c541": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
       }
     },
     "00103f7a-2777-46ec-bec4-a636c252be20": {
@@ -5690,8 +5798,13 @@
       "family_name": "Forsius",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:bf8695ab-3c3e-40b9-9514-46570ff2a938"
-      ]
+        "fi:candidacy:bf8695ab-3c3e-40b9-9514-46570ff2a938",
+        "fi:candidacy:38ca2852-561b-49dc-90e5-7cf39318714e"
+      ],
+      "link_sources": {
+        "fi:candidacy:bf8695ab-3c3e-40b9-9514-46570ff2a938": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html",
+        "fi:candidacy:38ca2852-561b-49dc-90e5-7cf39318714e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
+      }
     },
     "ad54e7a9-fe70-4be3-b93f-287c8411a394": {
       "name": "Tommy Taberman",
@@ -5735,8 +5848,13 @@
       "family_name": "Ojansuu",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:43f3d854-74f1-420b-ac42-43e388047804"
-      ]
+        "fi:candidacy:43f3d854-74f1-420b-ac42-43e388047804",
+        "fi:candidacy:c4609d1a-c431-443b-af30-3078924b2e81"
+      ],
+      "link_sources": {
+        "fi:candidacy:43f3d854-74f1-420b-ac42-43e388047804": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/hameenvaalipiiri.html",
+        "fi:candidacy:c4609d1a-c431-443b-af30-3078924b2e81": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
+      }
     },
     "f9544699-cac6-4f1a-a07b-d5747922abf6": {
       "name": "Tero Rönni",
@@ -5744,8 +5862,13 @@
       "family_name": "Rönni",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:78b9f362-d297-4930-ad38-5b4b01048d9b"
-      ]
+        "fi:candidacy:78b9f362-d297-4930-ad38-5b4b01048d9b",
+        "fi:candidacy:2274b928-3437-429f-88fc-848b45e377db"
+      ],
+      "link_sources": {
+        "fi:candidacy:78b9f362-d297-4930-ad38-5b4b01048d9b": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pirkanmaanvaalipiiri.html",
+        "fi:candidacy:2274b928-3437-429f-88fc-848b45e377db": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
+      }
     },
     "3483c579-c76b-43ad-a20f-50e11281171a": {
       "name": "Heikki A. Ollila",
@@ -5753,8 +5876,13 @@
       "family_name": "Ollila",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:2c7b718d-fb1c-4eca-8990-64eee5257583"
-      ]
+        "fi:candidacy:2c7b718d-fb1c-4eca-8990-64eee5257583",
+        "fi:candidacy:9a697d60-98be-4bc3-bf1e-8c949ce4fd78"
+      ],
+      "link_sources": {
+        "fi:candidacy:2c7b718d-fb1c-4eca-8990-64eee5257583": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pirkanmaanvaalipiiri.html",
+        "fi:candidacy:9a697d60-98be-4bc3-bf1e-8c949ce4fd78": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
+      }
     },
     "10171977-224f-4b12-a185-a36005db9ebf": {
       "name": "Marja Tiura",
@@ -5762,8 +5890,13 @@
       "family_name": "Tiura",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:4f38fad9-a1cf-4a02-b628-f30668e9c6c7"
-      ]
+        "fi:candidacy:4f38fad9-a1cf-4a02-b628-f30668e9c6c7",
+        "fi:candidacy:827fd439-4f16-4c8c-9d84-0657f1889bae"
+      ],
+      "link_sources": {
+        "fi:candidacy:4f38fad9-a1cf-4a02-b628-f30668e9c6c7": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pirkanmaanvaalipiiri.html",
+        "fi:candidacy:827fd439-4f16-4c8c-9d84-0657f1889bae": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
+      }
     },
     "3684dea0-20a9-4ca3-8d8b-f2aad93d7217": {
       "name": "Sinikka Hurskainen",
@@ -5771,8 +5904,13 @@
       "family_name": "Hurskainen",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:6f9aab8c-83d2-4739-b15c-2ce3475f9d7f"
-      ]
+        "fi:candidacy:6f9aab8c-83d2-4739-b15c-2ce3475f9d7f",
+        "fi:candidacy:58bab9c4-4fb5-4789-8467-4a9ebb45b51e"
+      ],
+      "link_sources": {
+        "fi:candidacy:6f9aab8c-83d2-4739-b15c-2ce3475f9d7f": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/kymenvaalipiiri.html",
+        "fi:candidacy:58bab9c4-4fb5-4789-8467-4a9ebb45b51e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html"
+      }
     },
     "ab190053-6a39-4b74-9158-e56af88ee706": {
       "name": "Esa Lahtela",
@@ -5780,8 +5918,13 @@
       "family_name": "Lahtela",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoiskarjalanvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:286a31c8-c93c-48fc-8edf-8d8b1a5abd58"
-      ]
+        "fi:candidacy:286a31c8-c93c-48fc-8edf-8d8b1a5abd58",
+        "fi:candidacy:ce43f0e0-d693-4e84-b619-0bd29106c794"
+      ],
+      "link_sources": {
+        "fi:candidacy:286a31c8-c93c-48fc-8edf-8d8b1a5abd58": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pohjoiskarjalanvaalipiiri.html",
+        "fi:candidacy:ce43f0e0-d693-4e84-b619-0bd29106c794": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoiskarjalanvaalipiiri.html"
+      }
     },
     "c4cb0ac4-05f7-401e-9329-663122836351": {
       "name": "Bjarne Kallis",
@@ -5789,8 +5932,13 @@
       "family_name": "Kallis",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:ded88576-cde6-4840-909f-e4a7e2cd120c"
-      ]
+        "fi:candidacy:ded88576-cde6-4840-909f-e4a7e2cd120c",
+        "fi:candidacy:6f4f7500-fc18-485c-bfe6-9c472728eef1"
+      ],
+      "link_sources": {
+        "fi:candidacy:ded88576-cde6-4840-909f-e4a7e2cd120c": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/vaasanvaalipiiri.html",
+        "fi:candidacy:6f4f7500-fc18-485c-bfe6-9c472728eef1": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
+      }
     },
     "272212fa-f17c-4a50-a9d6-966de996423b": {
       "name": "Håkan Nordman",
@@ -5807,8 +5955,13 @@
       "family_name": "Jaakonsaari",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:a561ccff-4e3e-4f70-ab21-3714e8297966"
-      ]
+        "fi:candidacy:a561ccff-4e3e-4f70-ab21-3714e8297966",
+        "fi:candidacy:1b9033eb-3b81-4713-a521-e0d4ebafb1b1"
+      ],
+      "link_sources": {
+        "fi:candidacy:a561ccff-4e3e-4f70-ab21-3714e8297966": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
+        "fi:candidacy:1b9033eb-3b81-4713-a521-e0d4ebafb1b1": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
+      }
     },
     "e7020037-346e-466d-b1b4-a123413f556c": {
       "name": "Kyösti Karjula",
@@ -5816,8 +5969,13 @@
       "family_name": "Karjula",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:6b53b9bd-99ca-4a33-bbb9-17b2d7d3fe41"
-      ]
+        "fi:candidacy:6b53b9bd-99ca-4a33-bbb9-17b2d7d3fe41",
+        "fi:candidacy:ef6b2658-17b6-431b-91d6-cd33585ac03e"
+      ],
+      "link_sources": {
+        "fi:candidacy:6b53b9bd-99ca-4a33-bbb9-17b2d7d3fe41": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
+        "fi:candidacy:ef6b2658-17b6-431b-91d6-cd33585ac03e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
+      }
     },
     "107ba35f-552f-44eb-86d6-fcf307a24a91": {
       "name": "Unto Valpas",
@@ -5825,8 +5983,13 @@
       "family_name": "Valpas",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:f2bad134-d53a-421a-a032-69c7687cc777"
-      ]
+        "fi:candidacy:f2bad134-d53a-421a-a032-69c7687cc777",
+        "fi:candidacy:3f58a26d-d99a-4bef-aed8-b15eaa443592"
+      ],
+      "link_sources": {
+        "fi:candidacy:f2bad134-d53a-421a-a032-69c7687cc777": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
+        "fi:candidacy:3f58a26d-d99a-4bef-aed8-b15eaa443592": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
+      }
     },
     "7bd90e38-61af-446c-be11-7da128394aa7": {
       "name": "Tuulikki Ukkola",
@@ -5843,8 +6006,13 @@
       "family_name": "Manninen",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/lapinvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:01a348d1-c858-4fd6-8134-89ab3c223d65"
-      ]
+        "fi:candidacy:01a348d1-c858-4fd6-8134-89ab3c223d65",
+        "fi:candidacy:433d09ed-1e21-4a9e-8989-7da63bb6774b"
+      ],
+      "link_sources": {
+        "fi:candidacy:01a348d1-c858-4fd6-8134-89ab3c223d65": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/lapinvaalipiiri.html",
+        "fi:candidacy:433d09ed-1e21-4a9e-8989-7da63bb6774b": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/lapinvaalipiiri.html"
+      }
     },
     "a2e8b2dd-18c6-4694-a225-20a575fa59a3": {
       "name": "Esko-Juhani Tennilä",
@@ -5852,8 +6020,13 @@
       "family_name": "Tennilä",
       "source": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/lapinvaalipiiri.html",
       "candidacy_ids": [
-        "fi:candidacy:5bbed1ba-5e63-4c5c-aa60-e828f2c407ba"
-      ]
+        "fi:candidacy:5bbed1ba-5e63-4c5c-aa60-e828f2c407ba",
+        "fi:candidacy:83c5f891-456b-4472-bdf4-271357e7e105"
+      ],
+      "link_sources": {
+        "fi:candidacy:5bbed1ba-5e63-4c5c-aa60-e828f2c407ba": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/lapinvaalipiiri.html",
+        "fi:candidacy:83c5f891-456b-4472-bdf4-271357e7e105": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/lapinvaalipiiri.html"
+      }
     },
     "5c00b7d7-a161-49e8-b33c-ec18166da66b": {
       "name": "Tony (Viikinki) Halme",
@@ -6282,6 +6455,369 @@
       "link_sources": {
         "fi:candidacy:4b9bcd3d-3bdd-4e9b-82f7-e2c6b0b8d92c": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
         "fi:candidacy:161c217e-ef1e-4285-887a-42a2bb8aa322": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip"
+      }
+    },
+    "80e08f63-fbe8-47d8-bd6e-9c3ee60ad988": {
+      "name": "Sirpa Asko-Seljavaara",
+      "candidacy_ids": [
+        "fi:candidacy:ecb5cb41-0571-4147-8718-a621eb964aa2",
+        "fi:candidacy:23a5c9a1-ff5b-4ecf-9bb3-0f810a9620e4"
+      ],
+      "link_sources": {
+        "fi:candidacy:ecb5cb41-0571-4147-8718-a621eb964aa2": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/helsinginvaalipiiri.html",
+        "fi:candidacy:23a5c9a1-ff5b-4ecf-9bb3-0f810a9620e4": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html"
+      }
+    },
+    "a8a65433-5317-496b-9ccc-563bd7855f8c": {
+      "name": "Antti Kalliomäki",
+      "candidacy_ids": [
+        "fi:candidacy:9ba54b03-9e4f-484a-bcc7-3d4454aafc0c",
+        "fi:candidacy:0b443e77-22bc-41b7-9fbe-b4feff94b1ef"
+      ],
+      "link_sources": {
+        "fi:candidacy:9ba54b03-9e4f-484a-bcc7-3d4454aafc0c": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html",
+        "fi:candidacy:0b443e77-22bc-41b7-9fbe-b4feff94b1ef": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
+      }
+    },
+    "2068ac6d-c767-4ff3-8175-77aeba028c09": {
+      "name": "Jaakko Laakso",
+      "candidacy_ids": [
+        "fi:candidacy:3c3dcf94-9f58-4379-b671-3f63fc54042b",
+        "fi:candidacy:dc5b909e-985d-4624-8545-a518d1a2e7a1"
+      ],
+      "link_sources": {
+        "fi:candidacy:3c3dcf94-9f58-4379-b671-3f63fc54042b": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html",
+        "fi:candidacy:dc5b909e-985d-4624-8545-a518d1a2e7a1": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
+      }
+    },
+    "c2710c50-6f9f-4faf-88d1-0ebec0bf2c2d": {
+      "name": "Eero Akaan-Penttilä",
+      "candidacy_ids": [
+        "fi:candidacy:325b5abc-1e77-4a7b-9eeb-e4eb8792baa1",
+        "fi:candidacy:236f1a93-81b1-48fb-96b3-34bd0ce4620e"
+      ],
+      "link_sources": {
+        "fi:candidacy:325b5abc-1e77-4a7b-9eeb-e4eb8792baa1": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html",
+        "fi:candidacy:236f1a93-81b1-48fb-96b3-34bd0ce4620e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
+      }
+    },
+    "18d94e10-5fa2-4f71-ba85-5bd485edf523": {
+      "name": "Marjaana Koskinen",
+      "candidacy_ids": [
+        "fi:candidacy:37ad5390-c851-41f0-a7b1-7cdbc6bc4558",
+        "fi:candidacy:f9810dfd-afea-4896-ab45-7dc3c1ded08b"
+      ],
+      "link_sources": {
+        "fi:candidacy:37ad5390-c851-41f0-a7b1-7cdbc6bc4558": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/varsinaissuomenvaalipiiri.html",
+        "fi:candidacy:f9810dfd-afea-4896-ab45-7dc3c1ded08b": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/varsinaissuomenvaalipiiri.html"
+      }
+    },
+    "9c71bba9-32dd-4fa0-986b-c01c0c5c9ceb": {
+      "name": "Janina Andersson",
+      "candidacy_ids": [
+        "fi:candidacy:7f87bbb8-99d4-4572-91bb-047fb356501e",
+        "fi:candidacy:d42dffe2-e6d3-4a47-902c-c7c4790d1815"
+      ],
+      "link_sources": {
+        "fi:candidacy:7f87bbb8-99d4-4572-91bb-047fb356501e": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/varsinaissuomenvaalipiiri.html",
+        "fi:candidacy:d42dffe2-e6d3-4a47-902c-c7c4790d1815": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/varsinaissuomenvaalipiiri.html"
+      }
+    },
+    "cd036551-bf9d-4be3-b6f2-d5b7df210434": {
+      "name": "Juha Korkeaoja",
+      "candidacy_ids": [
+        "fi:candidacy:15a3d801-2bde-409f-885f-1fbbcd1038ed",
+        "fi:candidacy:34ecba3d-24e2-4339-a699-2fc3c8c769ce"
+      ],
+      "link_sources": {
+        "fi:candidacy:15a3d801-2bde-409f-885f-1fbbcd1038ed": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/satakunnanvaalipiiri.html",
+        "fi:candidacy:34ecba3d-24e2-4339-a699-2fc3c8c769ce": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/satakunnanvaalipiiri.html"
+      }
+    },
+    "35430484-0cd1-42d0-80fc-863b35f2077a": {
+      "name": "Reijo Kallio",
+      "candidacy_ids": [
+        "fi:candidacy:b4e22b4b-6968-4d1c-8ff7-5ece1f0dc674",
+        "fi:candidacy:cfef4e61-cb7f-4667-8844-c3f93440a595"
+      ],
+      "link_sources": {
+        "fi:candidacy:b4e22b4b-6968-4d1c-8ff7-5ece1f0dc674": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/satakunnanvaalipiiri.html",
+        "fi:candidacy:cfef4e61-cb7f-4667-8844-c3f93440a595": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/satakunnanvaalipiiri.html"
+      }
+    },
+    "ca914650-a321-466e-9489-dd1debee2999": {
+      "name": "Veijo Puhjo",
+      "candidacy_ids": [
+        "fi:candidacy:ed4f06f1-0fa9-4334-b2ee-dcc3fc896ca6",
+        "fi:candidacy:e39dbb02-dafe-4ac8-b5ec-4af00bae282a"
+      ],
+      "link_sources": {
+        "fi:candidacy:ed4f06f1-0fa9-4334-b2ee-dcc3fc896ca6": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/satakunnanvaalipiiri.html",
+        "fi:candidacy:e39dbb02-dafe-4ac8-b5ec-4af00bae282a": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/satakunnanvaalipiiri.html"
+      }
+    },
+    "017e7995-8bc2-47cd-92aa-ca3c7f5a149f": {
+      "name": "Matti Kauppila",
+      "candidacy_ids": [
+        "fi:candidacy:44d89d31-535c-46f8-be59-3efdfb240b5b",
+        "fi:candidacy:12826f1a-a688-4d1d-af26-620dbf80b503"
+      ],
+      "link_sources": {
+        "fi:candidacy:44d89d31-535c-46f8-be59-3efdfb240b5b": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/hameenvaalipiiri.html",
+        "fi:candidacy:12826f1a-a688-4d1d-af26-620dbf80b503": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
+      }
+    },
+    "5331e4ae-4042-4be0-a235-6ee60bb90ec0": {
+      "name": "Satu Taiveaho",
+      "candidacy_ids": [
+        "fi:candidacy:f91db349-afaf-4e65-88ee-9cd29343601c",
+        "fi:candidacy:71016b00-87cf-4fc0-8fa8-67e8da092252"
+      ],
+      "link_sources": {
+        "fi:candidacy:f91db349-afaf-4e65-88ee-9cd29343601c": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/hameenvaalipiiri.html",
+        "fi:candidacy:71016b00-87cf-4fc0-8fa8-67e8da092252": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
+      }
+    },
+    "7d09d7ca-5123-4483-b8de-9ddca229d05c": {
+      "name": "Jari Koskinen",
+      "candidacy_ids": [
+        "fi:candidacy:8471d7d5-3d90-4fee-9622-e81ddddd0533",
+        "fi:candidacy:0acf5a81-d1a4-4911-ac67-5f7554927a25"
+      ],
+      "link_sources": {
+        "fi:candidacy:8471d7d5-3d90-4fee-9622-e81ddddd0533": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/hameenvaalipiiri.html",
+        "fi:candidacy:0acf5a81-d1a4-4911-ac67-5f7554927a25": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
+      }
+    },
+    "87863803-0b16-4674-9d79-012cd368c795": {
+      "name": "Tuija Nurmi",
+      "candidacy_ids": [
+        "fi:candidacy:cb67af89-fdbb-4817-b4b3-3bf9e4154a34",
+        "fi:candidacy:8a31c43a-e1d7-442d-a483-2651967369e4"
+      ],
+      "link_sources": {
+        "fi:candidacy:cb67af89-fdbb-4817-b4b3-3bf9e4154a34": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/hameenvaalipiiri.html",
+        "fi:candidacy:8a31c43a-e1d7-442d-a483-2651967369e4": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/hameenvaalipiiri.html"
+      }
+    },
+    "2fe1c2ae-a973-43ec-96a8-ddd8d2abb175": {
+      "name": "Klaus Pentti",
+      "candidacy_ids": [
+        "fi:candidacy:008a803d-79c3-4e68-9735-ac613eac4afa",
+        "fi:candidacy:2705ee3e-b70d-40d9-bfa0-aedc0d2dbe37"
+      ],
+      "link_sources": {
+        "fi:candidacy:008a803d-79c3-4e68-9735-ac613eac4afa": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pirkanmaanvaalipiiri.html",
+        "fi:candidacy:2705ee3e-b70d-40d9-bfa0-aedc0d2dbe37": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
+      }
+    },
+    "4f5cbb0c-f2f3-4c3a-86b2-0e0e953db89d": {
+      "name": "Mikko Kuoppa",
+      "candidacy_ids": [
+        "fi:candidacy:6d6e2ad4-4ba1-47e2-8778-a146ce5aed28",
+        "fi:candidacy:5338aaf8-b5ae-4497-ae9b-eb3f86bee58e"
+      ],
+      "link_sources": {
+        "fi:candidacy:6d6e2ad4-4ba1-47e2-8778-a146ce5aed28": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pirkanmaanvaalipiiri.html",
+        "fi:candidacy:5338aaf8-b5ae-4497-ae9b-eb3f86bee58e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
+      }
+    },
+    "0fb2b29b-9494-4d24-893e-e7acfcd38bcc": {
+      "name": "Minna Sirnö",
+      "candidacy_ids": [
+        "fi:candidacy:85a5c2e0-3b3b-4d00-8388-bbedc8ed8209",
+        "fi:candidacy:d8f82152-8280-46dd-a8f9-d4b685278385"
+      ],
+      "link_sources": {
+        "fi:candidacy:85a5c2e0-3b3b-4d00-8388-bbedc8ed8209": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pirkanmaanvaalipiiri.html",
+        "fi:candidacy:d8f82152-8280-46dd-a8f9-d4b685278385": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
+      }
+    },
+    "3fa03f09-e32e-4c8d-a416-0bd7a953f42a": {
+      "name": "Reijo Paajanen",
+      "candidacy_ids": [
+        "fi:candidacy:1a77db0b-5d1c-41e2-9622-e9b8d9f8509f",
+        "fi:candidacy:d33dbb1e-31f3-463a-b478-fed0bc82de84"
+      ],
+      "link_sources": {
+        "fi:candidacy:1a77db0b-5d1c-41e2-9622-e9b8d9f8509f": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/kymenvaalipiiri.html",
+        "fi:candidacy:d33dbb1e-31f3-463a-b478-fed0bc82de84": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html"
+      }
+    },
+    "151edaf4-5da5-4f94-bf1b-ca8472b5fb96": {
+      "name": "Pentti Tiusanen",
+      "candidacy_ids": [
+        "fi:candidacy:d42d4eb8-27f6-4d39-87a1-33828d8db000",
+        "fi:candidacy:9fb53060-5ee6-4103-ba98-aa39c3f1b9e7"
+      ],
+      "link_sources": {
+        "fi:candidacy:d42d4eb8-27f6-4d39-87a1-33828d8db000": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/kymenvaalipiiri.html",
+        "fi:candidacy:9fb53060-5ee6-4103-ba98-aa39c3f1b9e7": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html"
+      }
+    },
+    "d04727bc-fb90-40c2-a6f9-92940a74a627": {
+      "name": "Valto Koski",
+      "candidacy_ids": [
+        "fi:candidacy:2ac520b7-d07b-436e-8d40-103e15b9ba68",
+        "fi:candidacy:e79b3d94-bb8c-47d6-a715-fff8ab6ba070"
+      ],
+      "link_sources": {
+        "fi:candidacy:2ac520b7-d07b-436e-8d40-103e15b9ba68": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/kymenvaalipiiri.html",
+        "fi:candidacy:e79b3d94-bb8c-47d6-a715-fff8ab6ba070": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/kymenvaalipiiri.html"
+      }
+    },
+    "0cad0db4-a52a-4dd6-9e37-623f59d7ce7c": {
+      "name": "Olli Nepponen",
+      "candidacy_ids": [
+        "fi:candidacy:a8f38bc3-0c14-4c82-90f5-6dc7c5d8f2a0",
+        "fi:candidacy:bee66a18-01cc-4a3c-a5c5-36d72b780e9b"
+      ],
+      "link_sources": {
+        "fi:candidacy:a8f38bc3-0c14-4c82-90f5-6dc7c5d8f2a0": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/etelasavonvaalipiiri.html",
+        "fi:candidacy:bee66a18-01cc-4a3c-a5c5-36d72b780e9b": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/etelasavonvaalipiiri.html"
+      }
+    },
+    "1e181fd8-5578-4cd1-87b5-873223b91628": {
+      "name": "Kari Kärkkäinen",
+      "candidacy_ids": [
+        "fi:candidacy:8b693571-fb10-48d6-9e46-cabf5d0823ea",
+        "fi:candidacy:12592d91-9217-4d5e-8f2f-73bdf39dfb95"
+      ],
+      "link_sources": {
+        "fi:candidacy:8b693571-fb10-48d6-9e46-cabf5d0823ea": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pohjoissavonvaalipiiri.html",
+        "fi:candidacy:12592d91-9217-4d5e-8f2f-73bdf39dfb95": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoissavonvaalipiiri.html"
+      }
+    },
+    "56ce5004-1e6d-4242-a800-6cdcf062dc42": {
+      "name": "Lauri Kähkönen",
+      "candidacy_ids": [
+        "fi:candidacy:5215100c-c8a1-47fe-80aa-0dbe1068defa",
+        "fi:candidacy:3726f9d5-bb2a-4bb7-a21b-f8bdc364dd98"
+      ],
+      "link_sources": {
+        "fi:candidacy:5215100c-c8a1-47fe-80aa-0dbe1068defa": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/pohjoiskarjalanvaalipiiri.html",
+        "fi:candidacy:3726f9d5-bb2a-4bb7-a21b-f8bdc364dd98": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pohjoiskarjalanvaalipiiri.html"
+      }
+    },
+    "16f3c2e4-0ab1-4bfe-9d2a-b633b43371f0": {
+      "name": "Raimo Vistbacka",
+      "candidacy_ids": [
+        "fi:candidacy:be45a539-ef6c-4d2c-9e1b-5816ddae873f",
+        "fi:candidacy:c597e7e8-9252-41fb-a2bc-ce9e47258c4e"
+      ],
+      "link_sources": {
+        "fi:candidacy:be45a539-ef6c-4d2c-9e1b-5816ddae873f": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/vaasanvaalipiiri.html",
+        "fi:candidacy:c597e7e8-9252-41fb-a2bc-ce9e47258c4e": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
+      }
+    },
+    "33dba945-51ec-4855-8af3-6d95af653dea": {
+      "name": "Esko Ahonen",
+      "candidacy_ids": [
+        "fi:candidacy:07592726-ddda-474d-9919-5a650697fef3",
+        "fi:candidacy:25ff18a2-6460-4c28-a280-0c1c4c6c9849"
+      ],
+      "link_sources": {
+        "fi:candidacy:07592726-ddda-474d-9919-5a650697fef3": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/vaasanvaalipiiri.html",
+        "fi:candidacy:25ff18a2-6460-4c28-a280-0c1c4c6c9849": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
+      }
+    },
+    "550c49fd-9e29-4dac-a367-1e8fcedc3a50": {
+      "name": "Susanna Haapoja",
+      "candidacy_ids": [
+        "fi:candidacy:6d9e8223-19f1-4077-8a1b-8b13239f0968",
+        "fi:candidacy:250199cd-cca4-43f8-b70a-45197b0743c5"
+      ],
+      "link_sources": {
+        "fi:candidacy:6d9e8223-19f1-4077-8a1b-8b13239f0968": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/vaasanvaalipiiri.html",
+        "fi:candidacy:250199cd-cca4-43f8-b70a-45197b0743c5": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
+      }
+    },
+    "62447e9b-8bd1-40b4-a69f-e6a3fa305978": {
+      "name": "Petri Salo",
+      "candidacy_ids": [
+        "fi:candidacy:c5f585db-bcc4-4ec3-b521-29c4f6087b0c",
+        "fi:candidacy:db494810-c345-4a38-b82b-435317d35bf0"
+      ],
+      "link_sources": {
+        "fi:candidacy:c5f585db-bcc4-4ec3-b521-29c4f6087b0c": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/vaasanvaalipiiri.html",
+        "fi:candidacy:db494810-c345-4a38-b82b-435317d35bf0": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/vaasanvaalipiiri.html"
+      }
+    },
+    "8ad81744-9de9-4634-89d0-fbf54d5bf56d": {
+      "name": "Reijo Laitinen",
+      "candidacy_ids": [
+        "fi:candidacy:491b236f-54e4-41b1-a206-164a1b440958",
+        "fi:candidacy:be2ee1b9-7c59-49ce-936d-ba9bd288ef11"
+      ],
+      "link_sources": {
+        "fi:candidacy:491b236f-54e4-41b1-a206-164a1b440958": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/keskisuomenvaalipiiri.html",
+        "fi:candidacy:be2ee1b9-7c59-49ce-936d-ba9bd288ef11": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/keskisuomenvaalipiiri.html"
+      }
+    },
+    "856a3434-10c8-40e8-aac1-a994a669c228": {
+      "name": "Lauri Oinonen",
+      "candidacy_ids": [
+        "fi:candidacy:cc5830fa-e406-42e2-8899-65400acc4e10",
+        "fi:candidacy:1e3cdb0c-2edc-4c15-9e8b-f8902faaf9c9"
+      ],
+      "link_sources": {
+        "fi:candidacy:cc5830fa-e406-42e2-8899-65400acc4e10": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/keskisuomenvaalipiiri.html",
+        "fi:candidacy:1e3cdb0c-2edc-4c15-9e8b-f8902faaf9c9": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/keskisuomenvaalipiiri.html"
+      }
+    },
+    "c85bcce4-deb5-4818-ab55-cf47a6c5babb": {
+      "name": "Tuomo Hänninen",
+      "candidacy_ids": [
+        "fi:candidacy:3524c740-7784-427a-8340-b1585bb89681",
+        "fi:candidacy:9a798382-c044-4027-817f-21f95ca8ad7d"
+      ],
+      "link_sources": {
+        "fi:candidacy:3524c740-7784-427a-8340-b1585bb89681": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
+        "fi:candidacy:9a798382-c044-4027-817f-21f95ca8ad7d": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
+      }
+    },
+    "bf4ac85e-9adc-4ca7-9e35-f5d4f22ff2a8": {
+      "name": "Pekka Vilkuna",
+      "candidacy_ids": [
+        "fi:candidacy:f8179ed8-33e6-461e-824d-56c827f182bd",
+        "fi:candidacy:5bb74c59-5ebc-4b8f-8822-f5ba8008edb2"
+      ],
+      "link_sources": {
+        "fi:candidacy:f8179ed8-33e6-461e-824d-56c827f182bd": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
+        "fi:candidacy:5bb74c59-5ebc-4b8f-8822-f5ba8008edb2": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
+      }
+    },
+    "fc2f1def-4560-4295-9a44-55833dbbed52": {
+      "name": "Suvi Lindén",
+      "candidacy_ids": [
+        "fi:candidacy:d93aa810-9459-4bdf-bb13-9fd262108a23",
+        "fi:candidacy:f279e070-c7e3-41a8-b9f0-7b5b504a930b"
+      ],
+      "link_sources": {
+        "fi:candidacy:d93aa810-9459-4bdf-bb13-9fd262108a23": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
+        "fi:candidacy:f279e070-c7e3-41a8-b9f0-7b5b504a930b": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
+      }
+    },
+    "83243890-15cc-4990-8f89-5a049de1e5e4": {
+      "name": "Erkki Pulliainen",
+      "candidacy_ids": [
+        "fi:candidacy:23857488-cec5-44c7-a3b4-5e57ee60c130",
+        "fi:candidacy:97b804ab-fb35-4aee-8077-66348f159fc8"
+      ],
+      "link_sources": {
+        "fi:candidacy:23857488-cec5-44c7-a3b4-5e57ee60c130": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
+        "fi:candidacy:97b804ab-fb35-4aee-8077-66348f159fc8": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
+      }
+    },
+    "133a9542-13da-4806-84f4-8b02d40de313": {
+      "name": "Matti Ahde",
+      "candidacy_ids": [
+        "fi:candidacy:e388ce04-038c-458d-a711-234927d49ae5",
+        "fi:candidacy:0dd7eab1-bb52-4ec9-bb36-9667b1d85847"
+      ],
+      "link_sources": {
+        "fi:candidacy:e388ce04-038c-458d-a711-234927d49ae5": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/oulunvaalipiiri.html",
+        "fi:candidacy:0dd7eab1-bb52-4ec9-bb36-9667b1d85847": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/oulunvaalipiiri.html"
       }
     }
   }

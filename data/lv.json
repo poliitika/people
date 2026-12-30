@@ -41,6 +41,7 @@
     "https://data.gov.lv/dati/dataset/da829174-dea8-4c5e-8b17-91dc84df14ba/resource/03809e72-bfc4-407b-a1aa-913e367564cb/download/allresults-20240614105815_fixed_all_departments.json",
     "https://nra.lv/latvija/459768-kurs-no-deputatiem-ep-velesanas-bijis-nemiletakais-sabiedribas-vidu-un-sanemis-visvairak-svitrojumu.htm",
     "https://nra.lv/latvija/459780-darbs-ep-varetu-but-diezgan-saspringts-ijabs-pauz-satraukumu-par-to-kas-notiek-eiropa.htm",
+    "https://nra.lv/neatkariga/politika/459883-jaunas-vienotibas-eiroparlamentariesi-jau-tagad-zina-ko-velas-darit-eiropa.htm",
     "https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm",
     "https://nra.lv/politika/459775-zile-gandarits-ka-isti-zdanokas-mantinieki-netika-ieveleti-ep.htm",
     "https://tv3.lv/zinas/latvija/politika/dombrovska-paliksana-eirokomisara-amata-silinas-rokas/",
@@ -3179,11 +3180,18 @@
     "54d43227-fa84-43dc-9067-0255d21a3ac5": {
       "name": "Sandra Kalniete",
       "candidacy_ids": [
-        "lv:candidacy:eb02e62b-9a4a-4d9f-ba6a-2be32de73d4d"
+        "lv:candidacy:eb02e62b-9a4a-4d9f-ba6a-2be32de73d4d",
+        "lv:candidacy:e9c55dfc-c34b-46ec-a997-9eb77bf393d2",
+        "lv:candidacy:85321885-0e30-4a01-90fb-31d216f5442b"
       ],
       "given_name": "Sandra",
       "family_name": "Kalniete",
-      "source": "https://www.vestnesis.lv/op/2024/96.17"
+      "source": "https://www.vestnesis.lv/op/2024/96.17",
+      "link_sources": {
+        "lv:candidacy:eb02e62b-9a4a-4d9f-ba6a-2be32de73d4d": "https://www.vestnesis.lv/op/2024/96.17",
+        "lv:candidacy:e9c55dfc-c34b-46ec-a997-9eb77bf393d2": "https://nra.lv/neatkariga/politika/459883-jaunas-vienotibas-eiroparlamentariesi-jau-tagad-zina-ko-velas-darit-eiropa.htm",
+        "lv:candidacy:85321885-0e30-4a01-90fb-31d216f5442b": "https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm"
+      }
     },
     "8ffd156f-5109-4765-877c-7a5e30c8a3bd": {
       "name": "Andris Ameriks",
