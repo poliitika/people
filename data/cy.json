@@ -1,0 +1,46 @@
+{
+  "country_code": "cy",
+  "sources": [
+    "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
+    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide"
+  ],
+  "retrieved_on": "2026-12-30",
+  "people": {
+    "2644d526-0993-4858-ad0f-e7567dff4672": {
+      "name": "ΛΟΥΚΑΣ ΦΟΥΡΛΑΣ",
+      "candidacy_ids": [
+        "cy:candidacy:b8bbfcae-d920-4c53-ac6e-282941e30f2f"
+      ]
+    },
+    "325b9311-f40f-4b11-8598-877542954cbd": {
+      "name": "ΜΙΧΑΛΗΣ ΧΑΤΖΗΠΑΝΤΕΛΑ",
+      "candidacy_ids": [
+        "cy:candidacy:87378303-2090-4134-bc4a-eeb06cccc076"
+      ]
+    },
+    "e5da572d-dd4d-4032-aa15-d83b741a6c3e": {
+      "name": "ΓΙΩΡΓΟΣ ΓΕΩΡΓΙΟΥ",
+      "candidacy_ids": [
+        "cy:candidacy:7a3d9e66-3cf2-4f9e-80b6-cd77cb36f4d3"
+      ]
+    },
+    "d9a2b288-a1f1-457c-b875-ad7e497e2033": {
+      "name": "ΓΕΑΔΗΣ ΓΕΑΔΗ",
+      "candidacy_ids": [
+        "cy:candidacy:9341c724-7e4b-4fff-a1af-b0fbc444593e"
+      ]
+    },
+    "3a67dc24-9446-4c9d-82a4-5691a7c09257": {
+      "name": "ΚΩΣΤΑΣ ΜΑΥΡΙΔΗΣ",
+      "candidacy_ids": [
+        "cy:candidacy:5130f0ca-bf82-460c-8604-9062c1aca62a"
+      ]
+    },
+    "fe732877-4a16-4f16-a17f-39d250588097": {
+      "name": "ΦΕΙΔΙΑΣ ΠΑΝΑΓΙΩΤΟΥ",
+      "candidacy_ids": [
+        "cy:candidacy:a2b84c67-884f-4b4b-b2bc-2f05867ac118"
+      ]
+    }
+  }
+}

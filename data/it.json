@@ -1,0 +1,770 @@
+{
+  "country_code": "it",
+  "sources": [
+    "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
+  ],
+  "retrieved_on": "2026-12-30",
+  "people": {
+    "474a53a9-9c41-4c86-b7e8-2c0d6c585add": {
+      "name": "Carlo FIDANZA",
+      "ballot_name": "FIDANZA Carlo",
+      "given_name": "Carlo",
+      "family_name": "FIDANZA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:558efa2f-b0a2-41ac-9925-4aa2d1daeca8"
+      ]
+    },
+    "9de6fe86-3b7e-460f-86a7-434701f543d4": {
+      "name": "Mario MANTOVANI",
+      "ballot_name": "MANTOVANI Mario",
+      "given_name": "Mario",
+      "family_name": "MANTOVANI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:cb3c45a9-e060-4beb-b3bf-4c8c5e9de700"
+      ]
+    },
+    "ed302821-5dfa-46f8-874d-731298662eea": {
+      "name": "Giovanni CROSETTO",
+      "ballot_name": "CROSETTO Giovanni",
+      "given_name": "Giovanni",
+      "family_name": "CROSETTO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:f8f49bdb-e2a0-4839-aca8-166a5e1b4750"
+      ]
+    },
+    "36942a94-f19a-4a48-8739-0c8c526d444f": {
+      "name": "Lara MAGONI",
+      "ballot_name": "MAGONI Lara",
+      "given_name": "Lara",
+      "family_name": "MAGONI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:f96937b3-82c4-439b-af9b-b7e76387439a"
+      ]
+    },
+    "0de3a236-bdc8-4504-aa28-1d85fd592704": {
+      "name": "Pietro FIOCCHI",
+      "ballot_name": "FIOCCHI Pietro",
+      "given_name": "Pietro",
+      "family_name": "FIOCCHI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:a891c84b-8e2c-47b2-a78b-11a942bbe2a0"
+      ]
+    },
+    "4663255d-7ca9-4ea7-8d54-d50bfbe14d5f": {
+      "name": "Mariateresa VIVALDINI",
+      "ballot_name": "VIVALDINI Mariateresa",
+      "given_name": "Mariateresa",
+      "family_name": "VIVALDINI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:14cb33bc-0411-4936-85d2-02db278fab2a"
+      ]
+    },
+    "cde837d9-5042-4246-b60e-1060f3b1b1d4": {
+      "name": "Paolo INSELVINI",
+      "ballot_name": "INSELVINI Paolo",
+      "given_name": "Paolo",
+      "family_name": "INSELVINI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:9db62438-c109-49f9-8cfc-60d85bd20b71"
+      ]
+    },
+    "cb9e2a1b-04d3-4cc1-945c-dbb707e66304": {
+      "name": "Elena DONAZZAN",
+      "ballot_name": "DONAZZAN Elena",
+      "given_name": "Elena",
+      "family_name": "DONAZZAN",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:f7a957e9-ee75-4a7d-b787-352adbb90b3d"
+      ]
+    },
+    "58d7745b-9597-4afc-a592-6ce5293e192e": {
+      "name": "Stefano CAVEDAGNA",
+      "ballot_name": "CAVEDAGNA Stefano",
+      "given_name": "Stefano",
+      "family_name": "CAVEDAGNA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:5f1af0ce-ff4c-418c-898b-6ef75b332f8b"
+      ]
+    },
+    "f1fddf0a-ac88-4dde-9ba8-5eee44c1a156": {
+      "name": "Sergio Antonio BERLATO",
+      "ballot_name": "BERLATO Sergio Antonio",
+      "given_name": "Sergio Antonio",
+      "family_name": "BERLATO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:bdcce1de-d403-45d1-83b6-d4a786372b55"
+      ]
+    },
+    "742aa738-028f-4cab-b171-8c469761089c": {
+      "name": "Alessandro CIRIANI",
+      "ballot_name": "CIRIANI Alessandro",
+      "given_name": "Alessandro",
+      "family_name": "CIRIANI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:6b6ccc94-b378-4aa6-8533-f3bd1cb64fa0"
+      ]
+    },
+    "b6a1514c-3a4e-46ff-9551-cb5e25fcb95c": {
+      "name": "Daniele POLATO",
+      "ballot_name": "POLATO Daniele",
+      "given_name": "Daniele",
+      "family_name": "POLATO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:e9e8fe4d-a63b-4ae9-9ad4-ece220f0c794"
+      ]
+    },
+    "b794c66a-d67f-4761-b6ab-16fcb0bdb361": {
+      "name": "Nicola PROCACCINI",
+      "ballot_name": "PROCACCINI Nicola",
+      "given_name": "Nicola",
+      "family_name": "PROCACCINI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:7a6266b7-dcec-4c1d-a1d5-a8d59bf44b21"
+      ]
+    },
+    "1ec2c166-a6b5-4369-9dd9-d95fff736d6d": {
+      "name": "Marco SQUARTA",
+      "ballot_name": "SQUARTA Marco",
+      "given_name": "Marco",
+      "family_name": "SQUARTA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:3b13e461-d6e3-4956-b226-dc3a9aeeeabc"
+      ]
+    },
+    "2264ad0a-6d15-4fba-a29e-f52193aa53f1": {
+      "name": "Carlo CICCIOLI",
+      "ballot_name": "CICCIOLI Carlo",
+      "given_name": "Carlo",
+      "family_name": "CICCIOLI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:a3d11b70-4bac-4fa7-ba43-4d82a415a52c"
+      ]
+    },
+    "eb30ff04-b9f6-4c8d-80a4-d5501603b004": {
+      "name": "Antonella SBERNA",
+      "ballot_name": "SBERNA Antonella",
+      "given_name": "Antonella",
+      "family_name": "SBERNA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:8877d538-1cf4-44d5-86ec-d9b8ac571f05"
+      ]
+    },
+    "1a5e80be-42fb-4c05-8e16-65fc777bc37e": {
+      "name": "Francesco TORSELLI",
+      "ballot_name": "TORSELLI Francesco",
+      "given_name": "Francesco",
+      "family_name": "TORSELLI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:8cd64739-07bd-4f00-b856-3003726cd4bc"
+      ]
+    },
+    "f5d5c8b4-01fd-41f8-9372-7dd980f0b919": {
+      "name": "Alberico GAMBINO",
+      "ballot_name": "GAMBINO Alberico",
+      "given_name": "Alberico",
+      "family_name": "GAMBINO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:3553a99a-d6ea-4b05-aab3-913db3103458"
+      ]
+    },
+    "2eed3298-b154-48d5-aa38-ef27b4b54332": {
+      "name": "Francesco VENTOLA",
+      "ballot_name": "VENTOLA Francesco",
+      "given_name": "Francesco",
+      "family_name": "VENTOLA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:a1fb413d-161b-4be9-beb5-f6ba8541fa31"
+      ]
+    },
+    "c475185c-81e4-4c2b-97e1-71a74cf3eeb6": {
+      "name": "Denis Domenico NESCI",
+      "ballot_name": "NESCI Denis Domenico",
+      "given_name": "Denis Domenico",
+      "family_name": "NESCI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:d2544683-7ecb-4d58-a76e-90e8d46ab1ed"
+      ]
+    },
+    "57614655-a7fa-4a8f-b115-42caec0f32e4": {
+      "name": "Michele PICARO",
+      "ballot_name": "PICARO Michele",
+      "given_name": "Michele",
+      "family_name": "PICARO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:d0299e5a-4a6e-4df9-97ab-6b202ff564ec"
+      ]
+    },
+    "d4e43c1e-a7da-448e-a91f-2b5208b2676f": {
+      "name": "Chiara Maria GEMMA",
+      "ballot_name": "GEMMA Chiara Maria",
+      "given_name": "Chiara Maria",
+      "family_name": "GEMMA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:0ae5768b-19da-4706-8c3e-e0a23c52a418"
+      ]
+    },
+    "293d9ffc-1ddf-4732-b985-dff225944006": {
+      "name": "Giuseppe MILAZZO",
+      "ballot_name": "MILAZZO Giuseppe",
+      "given_name": "Giuseppe",
+      "family_name": "MILAZZO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:a06f740e-a7e7-486a-83e5-081d627016cf"
+      ]
+    },
+    "417dd4eb-2e8a-42b5-a840-c8e4241902fe": {
+      "name": "Ruggero Benedetto Italo RAZZA",
+      "ballot_name": "RAZZA Ruggero Benedetto Italo",
+      "given_name": "Ruggero Benedetto Italo",
+      "family_name": "RAZZA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:40bb225b-6505-4d8f-a6ab-1c023b3c4151"
+      ]
+    },
+    "dacb1cf9-6693-4142-8700-076e80df50ca": {
+      "name": "Cecilia Maria STRADA",
+      "ballot_name": "STRADA Cecilia Maria",
+      "given_name": "Cecilia Maria",
+      "family_name": "STRADA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:0592c6f0-11ca-40ed-934a-06cb98aeb48a"
+      ]
+    },
+    "2b9b7eb7-3fde-4e39-a1a4-4b4177b01292": {
+      "name": "Giorgio GORI",
+      "ballot_name": "GORI Giorgio",
+      "given_name": "Giorgio",
+      "family_name": "GORI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:984a5664-540b-49c8-bd2a-5632d5fb6eac"
+      ]
+    },
+    "086bbfdd-b04e-4779-9f57-4d98ac63a32b": {
+      "name": "Irene TINAGLI",
+      "ballot_name": "TINAGLI Irene",
+      "given_name": "Irene",
+      "family_name": "TINAGLI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:cf779700-48bb-4524-be86-151081fd1d47"
+      ]
+    },
+    "d5248928-9e6f-472e-b670-61881a42f704": {
+      "name": "Brando Maria BENIFEI",
+      "ballot_name": "BENIFEI Brando Maria",
+      "given_name": "Brando Maria",
+      "family_name": "BENIFEI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:59be6758-6319-40c8-8b2d-a5b91f70b052"
+      ]
+    },
+    "c2b4509f-4222-454a-a5c7-136b6d0c9c0e": {
+      "name": "Pierfrancesco MARAN",
+      "ballot_name": "MARAN Pierfrancesco",
+      "given_name": "Pierfrancesco",
+      "family_name": "MARAN",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:7d616d00-b531-461f-a282-6d4399204d79"
+      ]
+    },
+    "3ff10158-8ab2-4462-b32b-11d09a30bf44": {
+      "name": "Stefano BONACCINI",
+      "ballot_name": "BONACCINI Stefano",
+      "given_name": "Stefano",
+      "family_name": "BONACCINI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:a1e8b40e-d997-47e6-adc6-b4e851efbc74"
+      ]
+    },
+    "7760a3af-8eb5-4dfa-8798-acf480173136": {
+      "name": "Alessandro ZAN",
+      "ballot_name": "ZAN Alessandro",
+      "given_name": "Alessandro",
+      "family_name": "ZAN",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:71d63d9f-e40c-4f9c-a13d-ac9b29cc2ff7"
+      ]
+    },
+    "f170d640-8955-428a-b8e9-ed9a87db0084": {
+      "name": "Alessandra MORETTI",
+      "ballot_name": "MORETTI Alessandra",
+      "given_name": "Alessandra",
+      "family_name": "MORETTI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:027d54b7-08db-4789-8de4-b0e1522b51e1"
+      ]
+    },
+    "eceb30e4-786e-44c4-9976-bbc71d58ca50": {
+      "name": "Elisabetta GUALMINI",
+      "ballot_name": "GUALMINI Elisabetta",
+      "given_name": "Elisabetta",
+      "family_name": "GUALMINI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:9a45a394-e8ef-47ef-956c-20988f3a8cdf"
+      ]
+    },
+    "f7cdc007-b1e3-40ec-b5d4-b9aecf59ff92": {
+      "name": "Annalisa CORRADO",
+      "ballot_name": "CORRADO Annalisa",
+      "given_name": "Annalisa",
+      "family_name": "CORRADO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:ca90f96f-98f7-45bf-8e55-c272e24a7be4"
+      ]
+    },
+    "9fcc1e98-49b4-4124-8f14-8be0b91f7272": {
+      "name": "Nicola ZINGARETTI",
+      "ballot_name": "ZINGARETTI Nicola",
+      "given_name": "Nicola",
+      "family_name": "ZINGARETTI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:1fa81b9d-ac88-4424-ba64-ecfd4c72dfdf"
+      ]
+    },
+    "5eb98f35-fae3-4350-974f-15bd0d276e7c": {
+      "name": "Dario NARDELLA",
+      "ballot_name": "NARDELLA Dario",
+      "given_name": "Dario",
+      "family_name": "NARDELLA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:a733ae4a-a848-45d9-82a3-a61805f8d8e9"
+      ]
+    },
+    "8e0a4ac8-2cf2-4569-9eb5-d9802869a8e6": {
+      "name": "Matteo RICCI",
+      "ballot_name": "RICCI Matteo",
+      "given_name": "Matteo",
+      "family_name": "RICCI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:175b6d0d-a524-47ff-90ef-18cc2ef3ba35"
+      ]
+    },
+    "ef6dd728-0eda-42d4-be91-13b616f6eaad": {
+      "name": "Camilla LAURETI",
+      "ballot_name": "LAURETI Camilla",
+      "given_name": "Camilla",
+      "family_name": "LAURETI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:01313c8a-2b87-4c7e-8905-96484904520a"
+      ]
+    },
+    "f756025e-cddd-4876-94fc-4ec3a5cc025c": {
+      "name": "Marco TARQUINIO",
+      "ballot_name": "TARQUINIO Marco",
+      "given_name": "Marco",
+      "family_name": "TARQUINIO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:172cb43f-a9f2-483b-95c6-8d28753fe9db"
+      ]
+    },
+    "0b594987-3007-4e25-970f-98527d377873": {
+      "name": "Antonio DECARO",
+      "ballot_name": "DECARO Antonio",
+      "given_name": "Antonio",
+      "family_name": "DECARO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:2385cd17-6f8c-49dc-b9d7-4da53a21d645"
+      ]
+    },
+    "4ed975f1-252c-4490-b149-045aaf0b0a37": {
+      "name": "Lucia ANNUNZIATA",
+      "ballot_name": "ANNUNZIATA Lucia",
+      "given_name": "Lucia",
+      "family_name": "ANNUNZIATA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:89b5571a-f576-44a8-a947-638a584ec125"
+      ]
+    },
+    "270aafdb-8bd9-434d-89a4-68151c65e654": {
+      "name": "Raffaele TOPO",
+      "ballot_name": "TOPO Raffaele",
+      "given_name": "Raffaele",
+      "family_name": "TOPO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:cfca1af0-98e1-4432-ae2b-ee28c8fce4db"
+      ]
+    },
+    "906336ad-dc88-4af2-86ee-4d5aebbcbe74": {
+      "name": "Giuseppina PICIERNO",
+      "ballot_name": "PICIERNO Giuseppina",
+      "given_name": "Giuseppina",
+      "family_name": "PICIERNO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:e7730c8f-b845-427f-9c9d-f506f28a271b"
+      ]
+    },
+    "33db8172-e2e7-477b-80e2-9b09e7d2a240": {
+      "name": "Alessandro RUOTOLO",
+      "ballot_name": "RUOTOLO Alessandro",
+      "given_name": "Alessandro",
+      "family_name": "RUOTOLO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:e037c39a-924f-42ae-acd1-cbd614bb65d7"
+      ]
+    },
+    "8aa03d6c-0d1d-4fa5-8d5d-c7f755a42548": {
+      "name": "Giuseppe LUPO",
+      "ballot_name": "LUPO Giuseppe",
+      "given_name": "Giuseppe",
+      "family_name": "LUPO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:25793c1f-d512-43a4-80fe-1342c136d4a5"
+      ]
+    },
+    "864b2a4b-a8db-48f3-8f66-a7dd1bbde8aa": {
+      "name": "Letizia Maria BRICHETTO ARNABOLDI",
+      "ballot_name": "BRICHETTO ARNABOLDI Letizia Maria",
+      "given_name": "Letizia Maria",
+      "family_name": "BRICHETTO ARNABOLDI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:8943a1af-75df-4f50-a64e-3f1d8cc821ea"
+      ]
+    },
+    "05e51c04-2eef-4401-b12e-7a147ed67570": {
+      "name": "Massimiliano SALINI",
+      "ballot_name": "SALINI Massimiliano",
+      "given_name": "Massimiliano",
+      "family_name": "SALINI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:c1caa99a-43a4-4ab2-be59-605927091418"
+      ]
+    },
+    "26a1f496-94aa-4b0d-b73e-3fd9c07dfaac": {
+      "name": "Herbert DORFAMANN",
+      "ballot_name": "DORFAMANN Herbert",
+      "given_name": "Herbert",
+      "family_name": "DORFAMANN",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:85d6894d-ebc8-46ca-aed5-d45ba75edfa7"
+      ]
+    },
+    "4a7e3693-8c7d-4249-98ac-4d9bda7595fd": {
+      "name": "Flavio TOSI",
+      "ballot_name": "TOSI Flavio",
+      "given_name": "Flavio",
+      "family_name": "TOSI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:e80e148f-1e2b-4060-bf4d-188d6ef2b3ac"
+      ]
+    },
+    "5ba51820-501b-4355-bd7a-35ea738d2e51": {
+      "name": "Salvatore DE MEO",
+      "ballot_name": "DE MEO Salvatore",
+      "given_name": "Salvatore",
+      "family_name": "DE MEO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:7cab52f0-4eb7-40d9-8007-503795d85d14"
+      ]
+    },
+    "9e9b1aaa-35b8-4928-a7b8-c8a92f787a45": {
+      "name": "Fulvio MARTUSCIELLO",
+      "ballot_name": "MARTUSCIELLO Fulvio",
+      "given_name": "Fulvio",
+      "family_name": "MARTUSCIELLO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:cc904b31-1756-4732-9aa5-f23d71550835"
+      ]
+    },
+    "7355b5ce-3ab2-4879-9b34-38b56e49223f": {
+      "name": "Giuseppina PRINCI",
+      "ballot_name": "PRINCI Giuseppina",
+      "given_name": "Giuseppina",
+      "family_name": "PRINCI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:bf9383a5-f1e9-416e-a18f-aaa7adad6e68"
+      ]
+    },
+    "e5a1b98e-8718-4d75-89ab-72cc848a19b9": {
+      "name": "Marco FALCONE",
+      "ballot_name": "FALCONE Marco",
+      "given_name": "Marco",
+      "family_name": "FALCONE",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:57f4960b-9156-4f4c-99d8-1eceec7863ad"
+      ]
+    },
+    "10bb9d61-6748-4e09-be63-ad7eb551ea4b": {
+      "name": "Caterina CHINNICI",
+      "ballot_name": "CHINNICI Caterina",
+      "given_name": "Caterina",
+      "family_name": "CHINNICI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:a946df06-283f-4e47-a886-bae6de6087a3"
+      ]
+    },
+    "56e2cb7f-dc3f-4126-9d38-177792097380": {
+      "name": "Gaetano PEDULLÀ",
+      "ballot_name": "PEDULLÀ Gaetano",
+      "given_name": "Gaetano",
+      "family_name": "PEDULLÀ",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:58eb493d-a4c5-4be0-82f8-facb825276d5"
+      ]
+    },
+    "7fec7566-237a-47cf-bd52-3c6f83b04e2e": {
+      "name": "Carolina MORACE",
+      "ballot_name": "MORACE Carolina",
+      "given_name": "Carolina",
+      "family_name": "MORACE",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:21c259d7-a7f9-4d61-99af-20f3f723bedb"
+      ]
+    },
+    "d66e9455-d53e-4840-8039-9151cb265992": {
+      "name": "Dario TAMBURRANO",
+      "ballot_name": "TAMBURRANO Dario",
+      "given_name": "Dario",
+      "family_name": "TAMBURRANO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:b0fb96f4-7c38-4189-93b8-1bc739f139f4"
+      ]
+    },
+    "d982199c-b8ed-440b-882e-fc3af814d951": {
+      "name": "Pasquale TRIDICO",
+      "ballot_name": "TRIDICO Pasquale",
+      "given_name": "Pasquale",
+      "family_name": "TRIDICO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:b0b6ca15-ad91-4b69-b12c-b614559ee053"
+      ]
+    },
+    "1bbe9765-8296-43af-9278-a688a15bab83": {
+      "name": "Valentina PALMISANO",
+      "ballot_name": "PALMISANO Valentina",
+      "given_name": "Valentina",
+      "family_name": "PALMISANO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:c8122ad5-ffb1-4495-b49c-9d4dc674c860"
+      ]
+    },
+    "4b4b1afe-daf1-4afc-852c-6b55b2126361": {
+      "name": "Mario FURORE",
+      "ballot_name": "FURORE Mario",
+      "given_name": "Mario",
+      "family_name": "FURORE",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:63c13534-e874-4208-a731-44e5db6cbea7"
+      ]
+    },
+    "88c656c4-1796-41d3-8df3-aa232d48ca17": {
+      "name": "Danilo DELLA VALLE",
+      "ballot_name": "DELLA VALLE Danilo",
+      "given_name": "Danilo",
+      "family_name": "DELLA VALLE",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:160dab23-8365-44d1-bae4-1854874fd229"
+      ]
+    },
+    "61258a2e-07e7-4935-a1b7-f22cd6bad2bf": {
+      "name": "Giuseppe ANTOCI",
+      "ballot_name": "ANTOCI Giuseppe",
+      "given_name": "Giuseppe",
+      "family_name": "ANTOCI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:0335eb93-f3f2-42fa-8d7c-7c4600d27492"
+      ]
+    },
+    "23be474f-1d5b-4190-bd82-e492edb2d8aa": {
+      "name": "Roberto VANNACCI",
+      "ballot_name": "VANNACCI Roberto",
+      "given_name": "Roberto",
+      "family_name": "VANNACCI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:44395f66-4a07-4ed0-9116-157a4ac0579d"
+      ]
+    },
+    "458f1d0d-6822-454a-ae99-99e2075e7046": {
+      "name": "Silvia Serafina SARDONE",
+      "ballot_name": "SARDONE Silvia Serafina",
+      "given_name": "Silvia Serafina",
+      "family_name": "SARDONE",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:41dd03b1-60e3-4a2c-b8a3-677ef6e0ad9c"
+      ]
+    },
+    "80a726c1-7fb2-43fa-a342-0fe7118290e1": {
+      "name": "Isabella TOVAGLIERI",
+      "ballot_name": "TOVAGLIERI Isabella",
+      "given_name": "Isabella",
+      "family_name": "TOVAGLIERI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:03ed2b7f-6794-4b5f-b2d2-a098c84da1a4"
+      ]
+    },
+    "cb71450d-ed0a-4035-a220-cf2fb96d5484": {
+      "name": "Anna Maria CISINT",
+      "ballot_name": "CISINT Anna Maria",
+      "given_name": "Anna Maria",
+      "family_name": "CISINT",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:d6f7f0e9-4d7b-4246-88ec-8c9411b836e5"
+      ]
+    },
+    "8ec74d1e-0809-467a-91f8-ec1019487fe7": {
+      "name": "Paolo BORCHIA",
+      "ballot_name": "BORCHIA Paolo",
+      "given_name": "Paolo",
+      "family_name": "BORCHIA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:3410d1a4-61b0-43e2-a4d7-78026c3f9a5c"
+      ]
+    },
+    "e53b8bf5-bf4f-4cb4-8c97-a5a486f66f20": {
+      "name": "Susanna CECCARDI",
+      "ballot_name": "CECCARDI Susanna",
+      "given_name": "Susanna",
+      "family_name": "CECCARDI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:52f55970-ea33-4852-98fe-31f1778d9605"
+      ]
+    },
+    "d15ccfbc-6693-4f82-97cf-d012d08ee8ed": {
+      "name": "Aldo PATRICIELLO",
+      "ballot_name": "PATRICIELLO Aldo",
+      "given_name": "Aldo",
+      "family_name": "PATRICIELLO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:74012d81-0c46-4166-ad93-d173a3742d29"
+      ]
+    },
+    "8a098421-984b-492e-b44e-bde31eb0405b": {
+      "name": "Raffaele STANCANELLI",
+      "ballot_name": "STANCANELLI Raffaele",
+      "given_name": "Raffaele",
+      "family_name": "STANCANELLI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:4bd8b740-92cc-4995-9400-1bb9111856ab"
+      ]
+    },
+    "4444a477-6c21-4358-adba-0a849d85b66e": {
+      "name": "Ilaria SALIS",
+      "ballot_name": "SALIS Ilaria",
+      "given_name": "Ilaria",
+      "family_name": "SALIS",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:d006b0c6-7e5e-4b3b-ab0f-a921d42c01e6"
+      ]
+    },
+    "e9005154-a1c7-4111-b5cc-44e249bdd034": {
+      "name": "Benedetta SCUDERI",
+      "ballot_name": "SCUDERI Benedetta",
+      "given_name": "Benedetta",
+      "family_name": "SCUDERI",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:95522223-d7ac-44a0-a618-3da004f2d682"
+      ]
+    },
+    "fa7858ef-68b9-4c33-94c2-b65baf92bb46": {
+      "name": "Cristina GUARDA",
+      "ballot_name": "GUARDA Cristina",
+      "given_name": "Cristina",
+      "family_name": "GUARDA",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:928edd19-a92d-4e0d-9298-eb5df32db0c9"
+      ]
+    },
+    "999d6482-88de-424a-af35-406dadecdafa": {
+      "name": "Ignazio Roberto Maria MARINO",
+      "ballot_name": "MARINO Ignazio Roberto Maria",
+      "given_name": "Ignazio Roberto Maria",
+      "family_name": "MARINO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:1fac7d3c-b4ba-4874-a236-eb97f5858338"
+      ]
+    },
+    "3e3ed5c7-1bb8-49f2-9899-78e7848b8ac2": {
+      "name": "Domenico LUCANO",
+      "ballot_name": "LUCANO Domenico",
+      "given_name": "Domenico",
+      "family_name": "LUCANO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:4a4a99f6-5be0-4701-82ff-0ba451c39574"
+      ]
+    },
+    "875539b2-bc16-419f-9b44-94c7b50bd373": {
+      "name": "Leoluca ORLANDO",
+      "ballot_name": "ORLANDO Leoluca",
+      "given_name": "Leoluca",
+      "family_name": "ORLANDO",
+      "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
+      "candidacy_ids": [
+        "it:candidacy:07414114-bf6f-4cba-9b02-783f0f47d38a"
+      ]
+    }
+  },
+  "name_pattern": "{given_name} {family_name}"
+}
