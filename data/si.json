@@ -5,17 +5,28 @@
     "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json",
     "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
     "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
-    "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json"
+    "https://dvk-rs.si/arhivi/ep2024/data/kandidati_rezultati.json",
+    "https://n1info.si/novice/slovenija/svoboda-dolocila-zgolj-sedem-kandidatov-kdo-bo-na-listi-za-evropske-volitve/",
+    "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv",
+    "https://n1info.si/novice/slovenija/v-sds-dolocili-listo-za-evropske-volitve-na-njej-tudi-presenecenja/"
   ],
   "people": {
     "4e587ced-c716-472e-acea-ba0f774597f9": {
       "name": "Irena Joveva",
       "candidacy_ids": [
-        "si:candidacy:e49f5803-d9b1-4e32-bd25-1739f0e7ae00"
+        "si:candidacy:e49f5803-d9b1-4e32-bd25-1739f0e7ae00",
+        "si:candidacy:3e58cdcd-5c3a-4d18-a218-fc5ef5943f9a"
       ],
       "given_name": "Irena",
       "family_name": "Joveva",
-      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
+      "link_sources": {
+        "si:candidacy:e49f5803-d9b1-4e32-bd25-1739f0e7ae00": "https://n1info.si/novice/slovenija/svoboda-dolocila-zgolj-sedem-kandidatov-kdo-bo-na-listi-za-evropske-volitve/",
+        "si:candidacy:3e58cdcd-5c3a-4d18-a218-fc5ef5943f9a": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+      },
+      "name_history": {
+        "si:candidacy:3e58cdcd-5c3a-4d18-a218-fc5ef5943f9a": "IRENA JOVEVA"
+      }
     },
     "62a8b39b-06f9-4149-ae30-cec7d2202f11": {
       "name": "Marjan Šarec",
@@ -29,11 +40,19 @@
     "75cf867e-4408-49f8-8311-656537616f41": {
       "name": "Romana Tomc",
       "candidacy_ids": [
-        "si:candidacy:4ca4e121-a56e-4984-b6aa-f3df682daa4f"
+        "si:candidacy:4ca4e121-a56e-4984-b6aa-f3df682daa4f",
+        "si:candidacy:6e355d81-6b51-474a-b966-3be92d161494"
       ],
       "given_name": "Romana",
       "family_name": "Tomc",
-      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json"
+      "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
+      "link_sources": {
+        "si:candidacy:4ca4e121-a56e-4984-b6aa-f3df682daa4f": "https://n1info.si/novice/slovenija/v-sds-dolocili-listo-za-evropske-volitve-na-njej-tudi-presenecenja/",
+        "si:candidacy:6e355d81-6b51-474a-b966-3be92d161494": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+      },
+      "name_history": {
+        "si:candidacy:6e355d81-6b51-474a-b966-3be92d161494": "ROMANA TOMC"
+      }
     },
     "2ad0f3be-dc37-45f4-8b82-b447bc66825d": {
       "name": "Zala Tomašič",
@@ -47,12 +66,20 @@
     "e78d5139-1335-4c86-b34c-ebb2ecbb81b6": {
       "name": "Milan Zver",
       "candidacy_ids": [
-        "si:candidacy:74f8cfa4-f56b-4b85-b7a3-3c0ba1e6a4f5"
+        "si:candidacy:74f8cfa4-f56b-4b85-b7a3-3c0ba1e6a4f5",
+        "si:candidacy:5bf1358e-8232-40e6-a08e-aba9321a3a98"
       ],
       "given_name": "Milan",
       "family_name": "Zver",
       "source": "https://dvk-rs.si/arhivi/ep2024/data/kandidati.json",
-      "ballot_name": "dr. Milan Zver"
+      "ballot_name": "dr. Milan Zver",
+      "link_sources": {
+        "si:candidacy:74f8cfa4-f56b-4b85-b7a3-3c0ba1e6a4f5": "https://n1info.si/novice/slovenija/v-sds-dolocili-listo-za-evropske-volitve-na-njej-tudi-presenecenja/",
+        "si:candidacy:5bf1358e-8232-40e6-a08e-aba9321a3a98": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv"
+      },
+      "name_history": {
+        "si:candidacy:5bf1358e-8232-40e6-a08e-aba9321a3a98": "MILAN ZVER"
+      }
     },
     "4cd3893b-2be3-4a02-8d60-573312afb046": {
       "name": "Branko Grims",

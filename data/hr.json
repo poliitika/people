@@ -3,7 +3,10 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://www.izbori.hr/arhiva-izbora/data/euparlament/2024/rezultati/1/r_14_00_0000_000.json",
-    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json"
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/rezultati/1/r_14_00_0000_000.json",
+    "https://vijesti.hrt.hr/eu/evo-tko-ide-u-europski-parlament-8-starih-i-4-nova-zastupnika-11599152",
+    "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf",
+    "https://vijesti.hrt.hr/eu/sdp-predstavio-koalicijsku-listu-za-izbore-za-europski-parlament-11530603"
   ],
   "people": {
     "a2fdc90a-9460-4a1c-aa64-5d4bff080db4": {
@@ -33,8 +36,13 @@
     "fbb127d7-db63-4aee-945c-089b749abf4a": {
       "name": "KARLO RESSLER",
       "candidacy_ids": [
-        "hr:candidacy:6cebba67-efa0-471a-9a31-3386669e9ee5"
-      ]
+        "hr:candidacy:6cebba67-efa0-471a-9a31-3386669e9ee5",
+        "hr:candidacy:999220b4-2f0f-489b-afdd-85df5b14c4d3"
+      ],
+      "link_sources": {
+        "hr:candidacy:6cebba67-efa0-471a-9a31-3386669e9ee5": "https://vijesti.hrt.hr/eu/evo-tko-ide-u-europski-parlament-8-starih-i-4-nova-zastupnika-11599152",
+        "hr:candidacy:999220b4-2f0f-489b-afdd-85df5b14c4d3": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+      }
     },
     "1991a8b9-638f-42b2-bccc-ba1e88f37f3a": {
       "name": "NIKOLINA BRNJAC",
@@ -45,8 +53,13 @@
     "160353d5-aa67-4a06-b8ae-e89960f2f41f": {
       "name": "ŽELJANA ZOVKO",
       "candidacy_ids": [
-        "hr:candidacy:a3d8d866-3da6-4f27-a6df-241903bf318f"
-      ]
+        "hr:candidacy:a3d8d866-3da6-4f27-a6df-241903bf318f",
+        "hr:candidacy:b12f2102-3662-4232-8f00-9158f955b6fe"
+      ],
+      "link_sources": {
+        "hr:candidacy:a3d8d866-3da6-4f27-a6df-241903bf318f": "https://vijesti.hrt.hr/eu/evo-tko-ide-u-europski-parlament-8-starih-i-4-nova-zastupnika-11599152",
+        "hr:candidacy:b12f2102-3662-4232-8f00-9158f955b6fe": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+      }
     },
     "c21550fe-ff7d-497e-9146-546cfa9fc741": {
       "name": "IVANA KEKIN",
@@ -57,14 +70,24 @@
     "04dc43ec-c8c9-44a3-9f1b-8ba89461f212": {
       "name": "BILJANA BORZAN",
       "candidacy_ids": [
-        "hr:candidacy:68fd37e1-ef68-4af6-9923-3ac63b8d6c7b"
-      ]
+        "hr:candidacy:68fd37e1-ef68-4af6-9923-3ac63b8d6c7b",
+        "hr:candidacy:5b520c0f-3115-4629-b5b7-ce5541007a23"
+      ],
+      "link_sources": {
+        "hr:candidacy:68fd37e1-ef68-4af6-9923-3ac63b8d6c7b": "https://vijesti.hrt.hr/eu/evo-tko-ide-u-europski-parlament-8-starih-i-4-nova-zastupnika-11599152",
+        "hr:candidacy:5b520c0f-3115-4629-b5b7-ce5541007a23": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+      }
     },
     "787909df-3055-49a8-a1e0-f2a6f4a61571": {
       "name": "PREDRAG FRED MATIĆ",
       "candidacy_ids": [
-        "hr:candidacy:e7f61531-d46a-459a-a542-b92d040bb318"
-      ]
+        "hr:candidacy:e7f61531-d46a-459a-a542-b92d040bb318",
+        "hr:candidacy:dfce53cb-1d9a-4cf8-9728-d7d393eee4d1"
+      ],
+      "link_sources": {
+        "hr:candidacy:e7f61531-d46a-459a-a542-b92d040bb318": "https://vijesti.hrt.hr/eu/evo-tko-ide-u-europski-parlament-8-starih-i-4-nova-zastupnika-11599152",
+        "hr:candidacy:dfce53cb-1d9a-4cf8-9728-d7d393eee4d1": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+      }
     },
     "a93b288a-25c1-44c4-86e5-7236224cb234": {
       "name": "ROMANA JERKOVIĆ KRALJIĆ",
@@ -75,8 +98,13 @@
     "46d7b118-3b63-44fe-9711-438caa52dea4": {
       "name": "TONINO PICULA",
       "candidacy_ids": [
-        "hr:candidacy:3409db3e-a3f0-481b-b3f6-6b12b3406e2b"
-      ]
+        "hr:candidacy:3409db3e-a3f0-481b-b3f6-6b12b3406e2b",
+        "hr:candidacy:6590b00a-18be-497c-8ea6-46d49b5b4906"
+      ],
+      "link_sources": {
+        "hr:candidacy:3409db3e-a3f0-481b-b3f6-6b12b3406e2b": "https://vijesti.hrt.hr/eu/sdp-predstavio-koalicijsku-listu-za-izbore-za-europski-parlament-11530603",
+        "hr:candidacy:6590b00a-18be-497c-8ea6-46d49b5b4906": "https://www.izbori.hr/arhiva-izbora/data/euparlament/2019/izabrani/i_14_000_0000.pdf"
+      }
     },
     "d00d73c4-6a6f-4183-9dfe-62183319aef3": {
       "name": "RUŽA TOMAŠIĆ",

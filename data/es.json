@@ -4,7 +4,9 @@
   "sources": [
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9687",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6475",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-6984",
+    "https://www.eltime.es/politica/48908-mato-pp-y-lopez-aguilar-psoe-repiten-como-eurodiputados-canarios.html",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
   ],
   "people": {
     "c4ed200d-8cea-4c40-b28e-28daff4c204a": {
@@ -232,8 +234,13 @@
     "fd19f989-82de-43a0-9c36-dbea6b700198": {
       "name": "Juan Fernando López Aguilar",
       "candidacy_ids": [
-        "es:candidacy:a31674b8-9388-4b83-9781-c5c587a7230d"
-      ]
+        "es:candidacy:a31674b8-9388-4b83-9781-c5c587a7230d",
+        "es:candidacy:21b0f29f-8d32-49b6-9e19-8bc9da14dba0"
+      ],
+      "link_sources": {
+        "es:candidacy:a31674b8-9388-4b83-9781-c5c587a7230d": "https://www.eltime.es/politica/48908-mato-pp-y-lopez-aguilar-psoe-repiten-como-eurodiputados-canarios.html",
+        "es:candidacy:21b0f29f-8d32-49b6-9e19-8bc9da14dba0": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8953"
+      }
     },
     "b73bbe97-6897-4ce2-bae4-2929ff3ee79f": {
       "name": "Diego Solier Fernández",

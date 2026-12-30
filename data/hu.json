@@ -3,38 +3,65 @@
   "retrieved_on": "2026-12-30",
   "sources": [
     "https://vtr.valasztas.hu/ep2024/data/06091753/ver/euListakEsJeloltek.json",
-    "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json"
+    "https://portal-data.valasztas.hu/ep2019/data/06091752/ver/euListakEsJeloltek.json",
+    "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
+    "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
   ],
   "people": {
     "ad9aa7fa-a5b3-4fb6-a47f-110d3f09e37c": {
       "name": "DOBREV KLÁRA",
       "candidacy_ids": [
-        "hu:candidacy:aaa35799-b776-448a-86bd-b07eebb2e281"
-      ]
+        "hu:candidacy:aaa35799-b776-448a-86bd-b07eebb2e281",
+        "hu:candidacy:f3d63d1e-54cd-450a-a199-99ab2bd3e616"
+      ],
+      "link_sources": {
+        "hu:candidacy:aaa35799-b776-448a-86bd-b07eebb2e281": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
+        "hu:candidacy:f3d63d1e-54cd-450a-a199-99ab2bd3e616": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+      }
     },
     "19595772-63eb-4c44-88ce-b526ccf53a86": {
       "name": "MOLNÁR CSABA",
       "candidacy_ids": [
-        "hu:candidacy:a9a95e48-960c-4a76-9c88-9b6cbe05fc13"
-      ]
+        "hu:candidacy:a9a95e48-960c-4a76-9c88-9b6cbe05fc13",
+        "hu:candidacy:3e105610-053e-4434-a0c6-508ddbbcdf8f"
+      ],
+      "link_sources": {
+        "hu:candidacy:a9a95e48-960c-4a76-9c88-9b6cbe05fc13": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
+        "hu:candidacy:3e105610-053e-4434-a0c6-508ddbbcdf8f": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+      }
     },
     "b7167f12-00bd-4f05-9b22-d3272da8dbf7": {
       "name": "DEUTSCH TAMÁS",
       "candidacy_ids": [
-        "hu:candidacy:77e02ec6-153b-4c1b-acd6-5f5af9e78d62"
-      ]
+        "hu:candidacy:77e02ec6-153b-4c1b-acd6-5f5af9e78d62",
+        "hu:candidacy:8c5e942d-4b59-4222-933c-69e4071cb771"
+      ],
+      "link_sources": {
+        "hu:candidacy:77e02ec6-153b-4c1b-acd6-5f5af9e78d62": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
+        "hu:candidacy:8c5e942d-4b59-4222-933c-69e4071cb771": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+      }
     },
     "f4fa72c3-2775-4c67-a4fd-918f4ef0a8e6": {
       "name": "GÁL KINGA",
       "candidacy_ids": [
-        "hu:candidacy:4a2f64aa-6008-453d-9ee2-a551f0aefc15"
-      ]
+        "hu:candidacy:4a2f64aa-6008-453d-9ee2-a551f0aefc15",
+        "hu:candidacy:256ad0e2-5591-4848-af76-16cdd8c75519"
+      ],
+      "link_sources": {
+        "hu:candidacy:4a2f64aa-6008-453d-9ee2-a551f0aefc15": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
+        "hu:candidacy:256ad0e2-5591-4848-af76-16cdd8c75519": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+      }
     },
     "a2ee19c5-bb84-41ce-9c4b-f883731e6e78": {
       "name": "GYÜRK ANDRÁS",
       "candidacy_ids": [
-        "hu:candidacy:4e0d4ffd-3ac6-4102-a8b6-6d2c7187215f"
-      ]
+        "hu:candidacy:4e0d4ffd-3ac6-4102-a8b6-6d2c7187215f",
+        "hu:candidacy:cdd6b5fd-c642-4687-9570-9d66dc463437"
+      ],
+      "link_sources": {
+        "hu:candidacy:4e0d4ffd-3ac6-4102-a8b6-6d2c7187215f": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
+        "hu:candidacy:cdd6b5fd-c642-4687-9570-9d66dc463437": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+      }
     },
     "8361f43a-ca41-448b-8eed-5ae78c2ac216": {
       "name": "GYŐRFFY BALÁZS",
@@ -45,8 +72,13 @@
     "6f2b240e-931a-4c44-bbae-ffa457081b77": {
       "name": "HÖLVÉNYI GYÖRGY",
       "candidacy_ids": [
-        "hu:candidacy:0380f5d5-d4a8-4f6e-82e3-778b763919e4"
-      ]
+        "hu:candidacy:0380f5d5-d4a8-4f6e-82e3-778b763919e4",
+        "hu:candidacy:32420c2b-76e7-48e4-908e-779a34db8cb0"
+      ],
+      "link_sources": {
+        "hu:candidacy:0380f5d5-d4a8-4f6e-82e3-778b763919e4": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
+        "hu:candidacy:32420c2b-76e7-48e4-908e-779a34db8cb0": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+      }
     },
     "7e7772e2-d381-4fa4-9c6d-32a7340d3e68": {
       "name": "SZEKERES PÁL",
@@ -69,8 +101,13 @@
     "a3cc1fce-ffd9-475b-8bb1-7caa40c23db0": {
       "name": "GYŐRI ENIKŐ",
       "candidacy_ids": [
-        "hu:candidacy:99e4ac66-01ef-4128-90b0-cc9df5252f09"
-      ]
+        "hu:candidacy:99e4ac66-01ef-4128-90b0-cc9df5252f09",
+        "hu:candidacy:8cab001c-0cb9-42c0-a946-5954ce4d78c5"
+      ],
+      "link_sources": {
+        "hu:candidacy:99e4ac66-01ef-4128-90b0-cc9df5252f09": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
+        "hu:candidacy:8cab001c-0cb9-42c0-a946-5954ce4d78c5": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json"
+      }
     },
     "adf7abfb-187f-43d1-8307-f318019ab261": {
       "name": "LÁSZLÓ ANDRÁS",
