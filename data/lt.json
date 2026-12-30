@@ -1,0 +1,2012 @@
+{
+  "country_code": "lt",
+  "sources": [
+    "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3433.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3451.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4132.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4135.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4136.html",
+    "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienasSarasas_rorgId-26090.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienasSarasas_rorgId-26096.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18728.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18732.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18734.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18742.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18762.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18774.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18780.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18782.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18790.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18802.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18808.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18810.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18816.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18824.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18826.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18950.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18954.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18960.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18966.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18970.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18972.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18976.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18984.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/rnk426/kandidatai/lrsKandidataiVienmandateje_rpgId-18990.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/rnk1424/kandidatai/SeiKandidataiApygardose.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/rnk1424/kandidatai/lrsKandidataiSarasas_rorgId-30636.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/SeiKandidataiApygardose.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34644.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34656.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34666.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34668.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34686.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/rnk1870/kandidatai/lrsKandidataiSarasas_rorgId-34898.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1605.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1610.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1612.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1613.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1623.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1629.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1631.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1640.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1654.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1657.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1659.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/apg_kand_l_1672.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/kand_part_l_1868.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/kandidatai/kand_part_l_1874.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6853/KandidataiApygardos6853.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6855/KandidataiApygardos6855.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6866/KandidataiApygardos6866.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6872/KandidataiApygardos6872.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6881/KandidataiApygardos6881.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6882/KandidataiApygardos6882.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6894/KandidataiApygardos6894.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6896/KandidataiApygardos6896.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6897/KandidataiApygardos6897.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6905/KandidataiApygardos6905.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/400_lt/Apygardos/Apygarda6918/KandidataiApygardos6918.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7209/KandidataiApygardos7209.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7210/KandidataiApygardos7210.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7211/KandidataiApygardos7211.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7218/KandidataiApygardos7218.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7221/KandidataiApygardos7221.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7223/KandidataiApygardos7223.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7224/KandidataiApygardos7224.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7230/KandidataiApygardos7230.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7231/KandidataiApygardos7231.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7237/KandidataiApygardos7237.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7241/KandidataiApygardos7241.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7245/KandidataiApygardos7245.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7246/KandidataiApygardos7246.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7250/KandidataiApygardos7250.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7253/KandidataiApygardos7253.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7260/KandidataiApygardos7260.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7267/KandidataiApygardos7267.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7270/KandidataiApygardos7270.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7273/KandidataiApygardos7273.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7275/KandidataiApygardos7275.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7279/KandidataiApygardos7279.html",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/416_lt/Apygardos/Apygarda7280/KandidataiApygardos7280.html"
+  ],
+  "retrieved_on": "2026-12-30",
+  "people": {
+    "3d2ae94c-0b5b-4464-b39c-d0853045dec4": {
+      "name": "Virgilijus ALEKNA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:4563e8c4-df0f-4d87-98c7-e1d908cc10d9"
+      ]
+    },
+    "d1dbd346-0887-420a-838a-cf9aa9a5c3d0": {
+      "name": "Vaida ALEKNAVIČIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:016f2fdd-d0a9-4c56-8d46-533d3ed9d378"
+      ]
+    },
+    "8ec3a83e-406f-4066-b7fa-ea8abbf1a3d9": {
+      "name": "Arvydas ANUŠAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:a68e66b7-9caf-4614-8853-bf11c6e05b08"
+      ]
+    },
+    "f9955f49-165c-4920-bac6-2766ccb267de": {
+      "name": "Laura ASADAUSKAITĖ-ZADNEPROVSKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:390d224d-97e2-48ee-9bbe-86148efd9440"
+      ]
+    },
+    "8c944884-9a71-4969-9437-941c928b6414": {
+      "name": "Dalia ASANAVIČIŪTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:de6cf100-7f05-46fa-93dc-9a9243c8ef98"
+      ]
+    },
+    "aedcf7a5-f8fe-4bbd-ad1e-209553374d6d": {
+      "name": "Audronius AŽUBALIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:79899064-5da4-4264-9e99-f32b55dd2a29"
+      ]
+    },
+    "fbf2adf6-e4b3-4e19-87ad-105f83fc7f77": {
+      "name": "Valius ĄŽUOLAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:4e868e94-e55a-45b6-a755-bd4f644c7a3a"
+      ]
+    },
+    "9dc6f08d-6f4d-4a52-bc5f-8199b69170bf": {
+      "name": "Andrius BAGDONAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:ac53d0ce-2500-4265-a186-4d5c3edd7df1"
+      ]
+    },
+    "69d97d4e-dd7d-412b-9f73-e1e53ff1598a": {
+      "name": "Zigmantas BALČYTIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:53f0bbd6-80c4-4687-8817-087694c50069"
+      ]
+    },
+    "a35ac265-6ecf-4f23-ac69-5d17e39e3b05": {
+      "name": "Giedrė BALČYTYTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f3e63596-d9f3-4e61-bb61-e074921d7ffd"
+      ]
+    },
+    "2e3edb3b-a0d0-4a0d-a8ad-3f82ddb23cd4": {
+      "name": "Linas BALSYS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:88d0c448-8d26-490a-8252-abd8cbe76a15"
+      ]
+    },
+    "1cf1910e-8fc0-420c-aae5-05bcce3c0eb1": {
+      "name": "Ruslanas BARANOVAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:93b38067-9384-4133-8544-3ee692b4eac2"
+      ]
+    },
+    "43321f8e-f334-4c7b-9c76-cd4fe7c95b80": {
+      "name": "Tadas BARAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0505ab12-943d-4c12-81dc-13d7b32a01cf"
+      ]
+    },
+    "3adb0f51-e1d5-4e97-a47a-94ba94f489dc": {
+      "name": "Rima BAŠKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5769d2bb-cabb-4831-9a93-20aa79759dde"
+      ]
+    },
+    "65dfdcc1-1416-429c-b965-599128225c19": {
+      "name": "Kęstutis BILIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:58d80b1d-29f9-4e69-a859-5557bdf6024a"
+      ]
+    },
+    "76c42fa7-d468-4af2-9b07-860f3fe40c3d": {
+      "name": "Agnė BILOTAITĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0ed4ae3f-8ee4-4e3e-959f-02b2228cfd7b"
+      ]
+    },
+    "9f5d458f-84e1-4f19-bf2b-c8cc07e57d8c": {
+      "name": "Šarūnas BIRUTIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:4c954409-429c-4f42-b97c-15be11a4ab1f"
+      ]
+    },
+    "323988fd-6931-4dc8-8126-422e118ead8b": {
+      "name": "Vilija BLINKEVIČIŪTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:fb4ec41c-52a1-4f90-b88d-0d5b117cac96"
+      ]
+    },
+    "40b03641-6c1b-4a49-8d27-1276edfb105a": {
+      "name": "Dainoras BRADAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c18af9e7-c39d-4aff-a571-c18ea9bdb073"
+      ]
+    },
+    "c47312df-230f-4d17-8c35-5901d9bf68c0": {
+      "name": "Ingrida BRAZIULIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:baf7cd2e-5832-4c49-8d3c-bae1ce7fa189"
+      ]
+    },
+    "4eefe99e-ceaa-4bf7-af7e-429d7d729200": {
+      "name": "Saulius BUCEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f8abeddf-9a77-451d-88db-d3f55274d26a"
+      ]
+    },
+    "bedba7a7-2710-42ae-86c6-19c301122d3b": {
+      "name": "Rasa BUDBERGYTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:00c09f8b-199c-4a35-b9af-b8035c3283b8"
+      ]
+    },
+    "7570ee1c-5a86-47ba-a7dd-cd98fd400da5": {
+      "name": "Andrius BUSILA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6bff0d8d-2b68-48e4-a8d0-75796132e460"
+      ]
+    },
+    "5458335b-7fee-415e-bb56-0bc5477cc07b": {
+      "name": "Algirdas BUTKEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:574672d7-bc71-4845-8847-9bfc9c9c43ff"
+      ]
+    },
+    "ed78d64d-07cf-4724-9b8c-10f174a4646e": {
+      "name": "Saulius ČAPLINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:63aab53e-36fc-4f98-98a9-24ad63cdcaf7"
+      ]
+    },
+    "229c04d7-2566-405f-ba3c-9f11902d73cf": {
+      "name": "Viktorija ČMILYTĖ-NIELSEN",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:a9aaa7ff-1ba5-4ed6-8b2a-2639caffd98f"
+      ]
+    },
+    "d5f0e7e0-08ee-4869-9653-f6eb9a98c9b9": {
+      "name": "Petras DARGIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:d91edff3-3a43-4dd2-86d7-3f88bb9a6468"
+      ]
+    },
+    "c5c16333-a446-4278-b0c8-37942fa4cc4a": {
+      "name": "Tomas DOMARKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:54b02374-2209-49bc-92c6-d69842271987"
+      ]
+    },
+    "1cd4c922-bbc6-48de-9c9d-92ccc29bbaa3": {
+      "name": "Giedrius DRUKTEINIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:b356cb46-dc0d-454f-a9a2-3ce838e2cba0"
+      ]
+    },
+    "aaeab38a-0f00-4dde-afc5-f06f1a1f27e3": {
+      "name": "Arūnas DUDĖNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f1af0ee5-f2a7-40dc-831d-74b0e576a3ec"
+      ]
+    },
+    "423f4103-684c-46d9-a4cf-504394a620ad": {
+      "name": "Viktoras FIODOROVAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f3ae182c-29f2-402c-9267-62465c5a2f02"
+      ]
+    },
+    "c5aa79cb-e1ce-4bca-ba1f-0d826fc3458d": {
+      "name": "Vitalijus GAILIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:cf5b799b-7392-469c-a8c1-267c341e611e"
+      ]
+    },
+    "ae2ab088-f454-4936-8839-ed507479b5b7": {
+      "name": "Dainius GAIŽAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e2039e07-7fd4-40f8-88d0-0a7db37a7b64"
+      ]
+    },
+    "0ce62438-6ff1-4792-a7e6-09212a1f9bb9": {
+      "name": "Aidas GEDVILAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:fe69ff8d-a852-4f99-a4ab-a424217b1640"
+      ]
+    },
+    "a5fd85b5-eaf0-46a1-b015-65e028ca0e73": {
+      "name": "Martynas GEDVILAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:07a87433-a55d-4f86-92c3-824bde2c8366"
+      ]
+    },
+    "c4c2c97a-f6fd-4265-8705-dd680d934cb9": {
+      "name": "Aistė GEDVILIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9ab4d1ae-9ea3-4bc6-a25e-fd71f001b177"
+      ]
+    },
+    "d6fd8a0a-6d17-48bc-809c-78016537c934": {
+      "name": "Ilona GELAŽNIKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:88670fa0-0d0b-40d4-a7fa-d9326cf18a00"
+      ]
+    },
+    "c5f6cbab-b5f3-4693-87ac-7d1829001e7a": {
+      "name": "Eugenijus GENTVILAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:d289794d-5f74-44b3-875b-cf07308120b2"
+      ]
+    },
+    "b011697d-3c39-4735-aff7-840369ae77ce": {
+      "name": "Simonas GENTVILAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5348c4e6-5b8d-4d76-b948-268df6a5e5cd"
+      ]
+    },
+    "b3d95292-8555-4f4a-bd70-7d6a5409ef64": {
+      "name": "Ligita GIRSKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c2fc74e3-861e-4a27-96ce-422d4add8590"
+      ]
+    },
+    "9c706ba9-a7f9-42a5-b799-8db04b049612": {
+      "name": "Domas GRIŠKEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6ba4f3c7-6eb5-40f3-ab8f-a16d6d83ef7e"
+      ]
+    },
+    "0986f431-8e02-41ca-b40c-daf9109b6740": {
+      "name": "Vytautas GRUBLIAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:06443833-5704-4d36-a90d-d3ba881a4b97"
+      ]
+    },
+    "2ae6c524-58f2-4546-9c73-84393088fe5a": {
+      "name": "Darius JAKAVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c340e3bf-1be8-45d5-9b78-0cd790474310"
+      ]
+    },
+    "00f55a79-21a9-477e-b5e0-0f027cad1628": {
+      "name": "Agnė JAKAVIČIUTĖ-MILIAUSKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5470bc8b-15fe-4bb0-85d4-d5f5d1694d79"
+      ]
+    },
+    "1a525729-fe26-4735-aced-7856b3161e75": {
+      "name": "Roma JANUŠONIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f6d54a14-f0ef-496f-ac49-cc7cf13ad6a4"
+      ]
+    },
+    "40f8d90a-b7ce-4d32-91ad-d53318175b70": {
+      "name": "Giedrimas JEGLINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9b7b6a50-8d8e-496b-b0c0-c4800347ad6a"
+      ]
+    },
+    "a293410c-109b-4470-a3ca-3ceddeb083d4": {
+      "name": "Linas JONAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:999b81aa-b66f-46fc-b4c7-ef4ecbddc25f"
+      ]
+    },
+    "abe1da32-c4cf-4560-aa40-bd9977757227": {
+      "name": "Vytautas JUCIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0e0e38a4-72e6-4270-b599-3bcce2625980"
+      ]
+    },
+    "98462175-5c91-4a96-a7c9-bc00bff7b1d4": {
+      "name": "Ričardas JUŠKA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:bb57d44c-b446-4829-b489-33e365aed4fb"
+      ]
+    },
+    "a12671fb-d193-49e4-b7de-54f55b86f4e7": {
+      "name": "Simonas KAIRYS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f960fddc-fcd0-4008-89df-753868290b57"
+      ]
+    },
+    "dff86f0b-e773-4cb2-8554-f8771fc84512": {
+      "name": "Laurynas KASČIŪNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:33913669-0aaa-48c8-93a5-8788e000e700"
+      ]
+    },
+    "d5a132ce-f1bb-451a-ae4d-71cc28bd1fcf": {
+      "name": "Martynas KATELYNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9d1ac1f9-5385-47fd-a985-e522c0ee51ba"
+      ]
+    },
+    "e31a68e9-7dc1-4591-b842-0c58358711f0": {
+      "name": "Robertas KAUNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:a74a3623-1002-4ed4-8cf9-418dbea95996"
+      ]
+    },
+    "ef7345e4-317e-4f54-8b2a-22883a9af1f9": {
+      "name": "Liutauras KAZLAVICKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c108d6a2-e1cc-4045-a4fc-0e4d92fe96ed"
+      ]
+    },
+    "98958f96-e2cd-41e1-b7ac-7283d09de7ba": {
+      "name": "Vytautas KERNAGIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0faa7dcc-9c05-4641-b361-0e7143d9c44e"
+      ]
+    },
+    "fb1ad6ff-7783-40ee-bfb4-415dbdefc778": {
+      "name": "Eimantas KIRKUTIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9bbb9e9a-2869-42ed-8859-23fd9b4bce1d"
+      ]
+    },
+    "780accdb-64d8-4282-8bb9-e7c218f5222c": {
+      "name": "Indrė KIŽIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0c4dff70-9ba1-4360-9945-2d6f31e5a629"
+      ]
+    },
+    "a9e6b93b-81e4-42d1-808d-c9bc44fed395": {
+      "name": "Dainius KREIVYS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:da596b15-f9ab-46cb-b894-733d27858485"
+      ]
+    },
+    "b1513f5b-ff78-443e-986e-3799c583263d": {
+      "name": "Linas KUKURAITIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:063ab313-2cf5-4d24-b543-b5d533bc9ce1"
+      ]
+    },
+    "21b13138-2dc0-440a-822a-1cd9616fcdb2": {
+      "name": "Raimondas KUODIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:092aaac8-d43d-4358-9574-582ce270af0a"
+      ]
+    },
+    "18942fd6-d10a-4297-b7d6-45775e359863": {
+      "name": "Paulė KUZMICKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:a95518c9-9471-45d3-b5bd-a848de32f40d"
+      ]
+    },
+    "5dbbc363-1ddc-4f77-aaa2-b95bbb23120c": {
+      "name": "Gabrielius LANDSBERGIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:36cfc982-f81d-4520-9713-72f9971b4cde"
+      ]
+    },
+    "90212c88-6c90-4c9b-ab8b-bb828fce15e5": {
+      "name": "Orinta LEIPUTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:452f7240-db5b-4af7-8568-057fd2dc5647"
+      ]
+    },
+    "39b2579a-0446-471f-b194-b8e8947fe02e": {
+      "name": "Arminas LYDEKA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:3e7e6a43-0034-432d-86ff-74807e72fc58"
+      ]
+    },
+    "2ea72850-4545-4ec0-baa5-485d1772732c": {
+      "name": "Mindaugas LINGĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:cce848cc-4fa4-431a-884d-f5a40d8ea73a"
+      ]
+    },
+    "d283fee0-09c9-44a7-945c-64d8d1d173f0": {
+      "name": "Saulius LUŠČIKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e9edf1c8-1513-423a-88eb-ced7ac322263"
+      ]
+    },
+    "db837d4c-cc43-402a-ad7e-bfb0ec42ba95": {
+      "name": "Matas MALDEIKIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6f6a8395-8c6a-45a4-9cae-3f8022ac35bc"
+      ]
+    },
+    "27cf5338-3f04-47a5-8fbc-8dcd4fa453c1": {
+      "name": "Tomas MARTINAITIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:7fefa813-7f6a-40e0-b641-3454d72316ec"
+      ]
+    },
+    "09e38e5a-071b-4064-a708-fca1dfd56de9": {
+      "name": "Kęstutis MAŽEIKA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:fd5bae72-b98e-4587-8f66-2bdd6f7fc98e"
+      ]
+    },
+    "2d5f12ca-5bd6-4f73-9ff0-2d6be7d1b2eb": {
+      "name": "Liudas MAŽYLIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:14927135-d69a-45a9-bb36-bd4ed3cc1b06"
+      ]
+    },
+    "e96f173e-e354-42fc-8b2e-730353ade70a": {
+      "name": "Alvydas MOCKUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9edaa91d-e597-4911-9040-703fdc9ddc8c"
+      ]
+    },
+    "b9c5fb39-0c29-4a0d-995b-0d5f25b44893": {
+      "name": "Radvilė MORKŪNAITĖ-MIKULĖNIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6df276c0-f132-4b80-8508-b8b45c7f0417"
+      ]
+    },
+    "05c27367-f9b3-4dc2-9809-b5c9c767bcab": {
+      "name": "Remigijus MOTUZAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5c363034-3abc-494a-ab82-dbe36b154b59"
+      ]
+    },
+    "efd72b32-fdd6-4715-b458-966a2b4ea6fa": {
+      "name": "Jaroslav NARKEVIČ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:d5e82bf1-bf6b-42b3-9695-8d9d56b11570"
+      ]
+    },
+    "8cc24a2f-5076-4c2d-9e92-930b2d0ea092": {
+      "name": "Antanas NEDZINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:00ebca09-b2ed-4b2b-83de-819a980afda5"
+      ]
+    },
+    "ddf550eb-d629-41e8-b27f-46f2f5bd3872": {
+      "name": "Karolis NEIMANTAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9a061bdf-9846-4ae2-a3cb-8e16d61d0a5d"
+      ]
+    },
+    "2d12a447-40cc-4972-926d-5931417068da": {
+      "name": "Aušrinė NORKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:721e65a6-49e8-43d4-af43-94445a0a4839"
+      ]
+    },
+    "b4dc6543-a80c-4955-8c58-60da727ffb69": {
+      "name": "Juozas OLEKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:234232b1-10e5-4e6f-b08d-941a001a8eb8"
+      ]
+    },
+    "2c7b1e9c-48d4-49f8-8fe2-07adc87b5a80": {
+      "name": "Česlav OLŠEVSKI",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:ec4990ff-ed2b-4709-9f55-d8a50a07ff77"
+      ]
+    },
+    "39a6707e-c7dd-40f2-9a7d-2e6d779dbf57": {
+      "name": "Gintautas PALUCKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:4233bb7d-f7e1-4610-8982-c7fe8818d911"
+      ]
+    },
+    "ebc30569-a2ce-4d05-8338-c4978a83e25c": {
+      "name": "Žygimantas PAVILIONIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:b7e727d1-a0c0-42a0-aa6a-3928a4e9117a"
+      ]
+    },
+    "f489fb7a-cc68-4523-9d29-9962bcd945af": {
+      "name": "Daiva PETKEVIČIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:bc328ab2-309f-4dba-b991-b76b989f5b26"
+      ]
+    },
+    "d84575dd-fa0d-434b-80d5-3f658a4e0adc": {
+      "name": "Modesta PETRAUSKAITĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:bd53f714-93fc-47fb-accb-85106df44da2"
+      ]
+    },
+    "c4d54692-b3d0-420d-a421-fa4aab5ab024": {
+      "name": "Audrius PETROŠIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:36a5998a-0c13-48ea-a796-5e0319dc0190"
+      ]
+    },
+    "9d4ec0cc-8c5d-4c32-bdb5-ed23da19d034": {
+      "name": "Arvydas POCIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c6dcd509-6ada-4040-a8ed-425eca3a4b48"
+      ]
+    },
+    "d6ea2bbe-ba57-4ec6-b99b-6e7a406e3e9c": {
+      "name": "Karolis PODOLSKIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:03feae93-f920-4cb2-b6d5-6096ce245b51"
+      ]
+    },
+    "638509a4-86d7-4d96-baf3-a6076edd71c7": {
+      "name": "Raminta POPOVIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:3f8ba6d7-4498-44e5-9136-8a2de2499465"
+      ]
+    },
+    "2299572b-cb63-4588-b113-e94d888f5582": {
+      "name": "Mantas POŠKUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:d7872b79-e4b8-4b7d-8627-95af8b2eb77e"
+      ]
+    },
+    "589a26c3-a93b-4c42-aed6-52d534dbc6ae": {
+      "name": "Tadas PRAJARA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5049669a-f928-4e30-822d-d353d3cd3806"
+      ]
+    },
+    "70bf7e4f-def3-4ca0-afab-6d7acad99e8f": {
+      "name": "Viktoras PRANCKIETIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9268e0cd-a92a-4bc9-8337-f9f5c391c888"
+      ]
+    },
+    "e26bdf7d-9eef-4ae9-b526-10561d326976": {
+      "name": "Robert PUCHOVIČ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:7fd0cd88-656f-43ea-94f1-6cf3a459e3e3"
+      ]
+    },
+    "56bb516d-88eb-47e8-8b10-3a336edf7a85": {
+      "name": "Algimantas RADVILA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:4df94686-eb5b-49b8-9210-4d1fe23b4602"
+      ]
+    },
+    "3a1a29b1-ddd1-443d-b8a2-2c9ef7b473ac": {
+      "name": "Audrius RADVILAVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f94fe78d-ac63-49ff-82d8-4ecba131a8a0"
+      ]
+    },
+    "697095d6-f1ad-43be-a75f-aff8deb7a9cb": {
+      "name": "Valdas RAKUTIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0df4c9a7-b527-4018-8bd9-5651632f9817"
+      ]
+    },
+    "fca634c9-bcec-46e8-af21-e7ea2938c497": {
+      "name": "Jurgis RAZMA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c0c0ad9c-5dfd-4880-9969-9f66e630e641"
+      ]
+    },
+    "5370256e-bbef-4731-a885-870ba55d5db9": {
+      "name": "Darius RAZMISLEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:7657d7fa-743d-4d0a-be88-1d93d68b9eca"
+      ]
+    },
+    "fb9df751-e78c-4569-acdd-dd8a6beec3ea": {
+      "name": "Jekaterina ROJAKA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:1cd18fb2-535b-4031-8f9e-d8cf38aed1fb"
+      ]
+    },
+    "4aa9bd0a-41e0-463c-b4c0-db10d51eaa08": {
+      "name": "Bronis ROPĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:2c6b0b3c-75fb-477f-a1d1-95b10c7e1d19"
+      ]
+    },
+    "6aa34993-dfab-4e31-b0d8-3ede1dcaf20d": {
+      "name": "Edita RUDELIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5156b274-7941-4d6f-aa83-0366eb1640e6"
+      ]
+    },
+    "7c5c6698-1541-48f8-84cf-469bea76c8db": {
+      "name": "Inga RUGINIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:213f8e81-54f7-4966-9c5c-4c0b70343030"
+      ]
+    },
+    "b455736d-3ded-4edc-80cc-593d8f71b6c4": {
+      "name": "Julius SABATAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:1d967c69-ee29-45fe-a3e8-17075fea51e1"
+      ]
+    },
+    "05025f25-6a30-4127-a4c5-d231fb1ca20f": {
+      "name": "Eugenijus SABUTIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:b235f72e-a6cd-4bf0-b50f-16bd237873b5"
+      ]
+    },
+    "faa5b02e-eee5-4ca4-b09e-5fd3bc2aa9d0": {
+      "name": "Tadas SADAUSKIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6f0e89f4-ad7d-458d-9e30-6cc1a9e7b991"
+      ]
+    },
+    "38b846bf-477f-4983-988c-35d4fcab11f8": {
+      "name": "Lukas SAVICKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:47bd1bad-0256-48fd-9ad2-5e5b038fade5"
+      ]
+    },
+    "ce8e0820-3789-4a52-a54e-21037be3cb22": {
+      "name": "Vytautas SINICA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:ae5de87d-baa1-4746-ab57-6ff95c6dec3b"
+      ]
+    },
+    "1ba7f715-1158-4c5e-8df0-0fc4b6af9e69": {
+      "name": "Rimantas SINKEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:90857b8b-42a1-4a1c-a7ee-40c109de1769"
+      ]
+    },
+    "2255a130-1707-4e34-956b-1963732767c3": {
+      "name": "Virginijus SINKEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:48b8b1f6-82a1-4cbd-b5f3-556010213ef8"
+      ]
+    },
+    "2107aab8-26b7-42be-995f-64f3d6847076": {
+      "name": "Algirdas SYSAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6b403b39-7dcf-46af-8297-ed74744831ff"
+      ]
+    },
+    "6a65d3cc-e539-439f-abd6-2c4851483cd1": {
+      "name": "Gintarė SKAISTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:3dd04b2c-e29b-4973-afbc-bf3ee7bd5cae"
+      ]
+    },
+    "c8c6e306-5128-4791-89f9-3e0be83ad9f9": {
+      "name": "Matas SKAMARAKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:23307d51-722f-4546-8b29-645809c71989"
+      ]
+    },
+    "e02a99e2-0304-4fe0-8ffb-0bf91e42fc25": {
+      "name": "Artūras SKARDŽIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9919de00-4d99-4931-a997-14e5643c1086"
+      ]
+    },
+    "53f422b3-db5d-4313-9847-d27a3c25ed22": {
+      "name": "Saulius SKVERNELIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e4859936-e04c-4520-84df-dcb6a00cc04b"
+      ]
+    },
+    "6a060443-be40-4149-ad6d-9fb7d693c6e5": {
+      "name": "Kazys STARKEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e87338ec-dd61-4d0b-8b87-185127ed6e2e"
+      ]
+    },
+    "63be05d7-fe33-42ac-b49c-213450d5b3fa": {
+      "name": "Dovilė ŠAKALIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f8c30b14-0c40-45cb-8fdc-4ed3ecbef82b"
+      ]
+    },
+    "a84fb243-52a1-4991-9d94-7921cd4f2299": {
+      "name": "Laurynas ŠEDVYDIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5c94cb7b-7d4c-4bb8-8192-bae080948fe9"
+      ]
+    },
+    "d67de164-1444-4db9-94aa-793e35563fda": {
+      "name": "Vitalijus ŠERŠNIOVAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:7b90f2d7-0adf-41c1-be61-8f5840cbfe4e"
+      ]
+    },
+    "dceadfaf-af16-4864-8bcd-038d9b603471": {
+      "name": "Ingrida ŠIMONYTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:3af8d44f-d7b1-4df7-b02f-3e3751700250"
+      ]
+    },
+    "895f9a18-9d1b-4b2c-9d68-314791b4cd99": {
+      "name": "Agnė ŠIRINSKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:87ac739c-b249-4b77-8eb3-ac325b4ce9f3"
+      ]
+    },
+    "b7665f4f-b61d-47b5-afa5-bc2e8b78c617": {
+      "name": "Jurgita ŠUKEVIČIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:19ce9b5f-b614-4efe-aa88-e72b6f568c16"
+      ]
+    },
+    "b95b3271-acdb-409f-bc47-c82850b69e46": {
+      "name": "Šarūnas ŠUKEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:552564c5-de66-4d4b-8dd7-72c715bbfb2a"
+      ]
+    },
+    "6ff2d960-35cc-45df-b081-01e4b2c1d657": {
+      "name": "Raimondas ŠUKYS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:20fb0a28-e53a-4f11-950e-739da5f65865"
+      ]
+    },
+    "a3dfaea3-5dbe-4a86-8ab3-0fc34b02c7c1": {
+      "name": "Lina ŠUKYTĖ-KORSAKĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c98d2b49-63aa-4236-b326-9b16dca21764"
+      ]
+    },
+    "f6f94394-7782-4b7b-87df-3d6a0c619081": {
+      "name": "Jevgenij ŠUKLIN",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5561d402-0fc6-4f29-bcba-ef11fd665134"
+      ]
+    },
+    "af13b6d1-5f79-40db-a5e4-3134f6a1c700": {
+      "name": "Rita TAMAŠUNIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:3c635379-d02c-4593-a043-54949f51c891"
+      ]
+    },
+    "2b99abc5-974e-46bf-ae48-88fa77363cac": {
+      "name": "Tomas TOMILINAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e157b851-57a9-45d9-822c-2abe8b6702f2"
+      ]
+    },
+    "856df792-dc32-47dc-8809-18732e159ca1": {
+      "name": "Violeta TURAUSKAITĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0cf58e66-0790-4845-bb58-1c6ad66f630a"
+      ]
+    },
+    "a6adc611-51e2-4208-add2-0792bf3262c2": {
+      "name": "Daiva ULBINAITĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:1c544f88-07a9-4de5-b486-05d961581dae"
+      ]
+    },
+    "ec365d14-6253-4137-b552-03e76141882d": {
+      "name": "Linas URMANAVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:87f59468-16a4-4fca-8356-2c13d743be54"
+      ]
+    },
+    "8eb30018-05ff-465d-9f66-0a1db204b7da": {
+      "name": "Lilija VAITIEKŪNIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:d34468ea-ab11-47c3-b0c7-adad90eff505"
+      ]
+    },
+    "de765ccf-4aa0-4b18-9db2-78abc4f97cc4": {
+      "name": "Arūnas VALINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e9f0e909-f3c6-4c44-a50f-1ccd155acbdf"
+      ]
+    },
+    "8e195e0c-2472-4b06-8012-0806d6d3cae1": {
+      "name": "Dainius VARNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:d2da6f67-2674-4491-80c8-451e591003ab"
+      ]
+    },
+    "1a1717d2-078c-4c8e-988c-d4268074a693": {
+      "name": "Ignas VĖGĖLĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5ca6506f-bd72-4785-9b13-f819228effff"
+      ]
+    },
+    "24f5331d-dff2-4d0e-9a59-27aa6d02f997": {
+      "name": "Aurelijus VERYGA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:cc090f57-7e07-413e-b561-c8ac22801789"
+      ]
+    },
+    "d7d0a499-c199-4954-9233-45d9075352ef": {
+      "name": "Birutė VĖSAITĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:ee4feddf-f93a-4627-93a3-17f3276ff06d"
+      ]
+    },
+    "73f06223-4e32-4e94-9b44-b53fadf27067": {
+      "name": "Kęstutis VILKAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:577de651-1e0a-480a-9d45-4e126b5534e7"
+      ]
+    },
+    "29f9c109-7194-467d-86d3-5e6706c48213": {
+      "name": "Ramūnas VYŽINTAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:b36f469d-0285-4409-bcf2-f7f3ef96ad59"
+      ]
+    },
+    "bb9cdee6-d22c-401d-8481-8021ec2db3af": {
+      "name": "Jūratė ZAILSKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:864dc424-ef7b-4a35-95f7-16556914e578"
+      ]
+    },
+    "dccfeb09-a8de-408e-b288-aa2b3f4201cb": {
+      "name": "Emanuelis ZINGERIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c00fcf41-6efb-43d1-b895-50a17147396b"
+      ]
+    },
+    "493a0542-d712-44d6-9060-93c5f461537f": {
+      "name": "Artūras ZUOKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:097c5e0e-5522-4345-8e88-680e1078a6b1"
+      ]
+    },
+    "0615246b-0090-4cca-8e36-312f1862d1e7": {
+      "name": "Daiva ŽEBELIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:149ad55a-17e6-40a2-ba53-9b9fb1680867"
+      ]
+    },
+    "4c20980d-6518-4809-a110-e9a138e33d72": {
+      "name": "Remigijus ŽEMAITAITIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1544/2/2148/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e1fdee51-3221-4f53-81e1-901b358bd9d7"
+      ]
+    },
+    "563712e1-52bd-40c9-8912-b4d4450f2ca8": {
+      "name": "Kasparas ADOMAITIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:88e7e8bb-118f-484f-bbee-073d6e3977aa"
+      ]
+    },
+    "af513b45-4e9b-45dd-9b17-0c269c3321a7": {
+      "name": "Laima Liucija ANDRIKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0b1c7ffe-a3fd-40a1-a3a9-3bd0927d2f24"
+      ]
+    },
+    "8c0725e8-d74e-4be4-a89c-1d48551d5750": {
+      "name": "Kristijonas BARTOŠEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:7232da03-5b2c-44b8-b12a-0b27d5198d6e"
+      ]
+    },
+    "25f880a0-15dc-4aea-8559-184008f4344e": {
+      "name": "Valentinas BUKAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:083db150-88bd-4a8e-937b-54f2bbe4f90c"
+      ]
+    },
+    "cea23a1f-f93e-4e4e-b197-3358537b5341": {
+      "name": "Guoda BUROKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:a95f8fa4-7856-4c09-afee-0feb6bf69f2b"
+      ]
+    },
+    "31fd1d9d-afe5-470a-8e7a-a229e0bbcba5": {
+      "name": "Morgana DANIELĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5a7783f1-94a9-40b9-84ff-e006460c478d"
+      ]
+    },
+    "a5fcc370-3a2b-4eb9-a05b-ba52ce33351b": {
+      "name": "Evelina DOBROVOLSKA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:78b5dde2-b435-447a-a457-d7113d1f483a"
+      ]
+    },
+    "9c4280f4-ac73-4753-bbf5-39dd1ecff30d": {
+      "name": "Justas DŽIUGELIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:35542ed7-6a48-45cd-ae97-22e64be7b9de"
+      ]
+    },
+    "10c23d4c-0062-4bee-b64d-0075e102b776": {
+      "name": "Jonas GUDAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:8b296920-85ee-433f-9eee-8ea0708526c2"
+      ]
+    },
+    "611cc485-e610-447f-a3e0-a285075b9b97": {
+      "name": "Irena HAASE",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:133e1006-8447-414c-becf-37e9d656b466"
+      ]
+    },
+    "16996e24-948b-44a0-bd2d-294e43eb1ccc": {
+      "name": "Jonas JARUTIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c8da1ceb-fced-41c7-8842-a59c20515d5f"
+      ]
+    },
+    "cf75cc66-f88b-4cc5-8c48-3a9a99383d16": {
+      "name": "Sergejus JOVAIŠA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e2c44ecc-c879-4cfe-aab6-dd239d71d4fb"
+      ]
+    },
+    "00995b53-ab13-4819-ad9f-9e191d06e292": {
+      "name": "Vigilijus JUKNA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:b0dc8564-408a-4f3a-a666-b41e26b91365"
+      ]
+    },
+    "f06c9246-e353-42df-ad51-2d280a5aac75": {
+      "name": "Ieva KAČINSKAITĖ-URBONIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:1a9149cc-d782-4509-8063-40a36114509c"
+      ]
+    },
+    "09fe7cc4-0064-4720-b366-89ee33424941": {
+      "name": "Vidmantas KANOPA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:532ec8a3-1710-4a39-86e1-ef1cc1eb9a5c"
+      ]
+    },
+    "38f593be-0e71-495b-87b4-1692ba49ab98": {
+      "name": "Deividas LABANAVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:a2564a4b-0b9f-432e-9937-3c934978ece5"
+      ]
+    },
+    "2a0f6fb0-a33a-4032-9385-c23877126197": {
+      "name": "Silva LENGVINIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:1465b56c-d337-4a24-b7ec-e8813d026f12"
+      ]
+    },
+    "3c32dffe-2eab-4b87-a8e8-8106cd7cccd5": {
+      "name": "Raimundas LOPATA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:0f1c4e53-8d58-4aea-b663-7808d36603e2"
+      ]
+    },
+    "b5f7c7c1-9663-4efd-975c-1c1c46f910e9": {
+      "name": "Mykolas MAJAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:49b6e5ca-f817-435d-828a-7af20dba832b"
+      ]
+    },
+    "1819cd1b-a375-4dc9-82fc-c3aef7e6fed5": {
+      "name": "Bronislovas MATELIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f9ca9318-541b-4036-8ba8-f90b75243451"
+      ]
+    },
+    "a3bdacee-6aad-496e-bfa0-07dc6eacc207": {
+      "name": "Marius MATIJOŠAITIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:d5ae3367-14d8-4b06-846e-d6d3ac2bcd23"
+      ]
+    },
+    "abdccb75-fed9-4c76-ab18-676b94f859df": {
+      "name": "Rūta MILIŪTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:8a183624-6dfd-45ee-b7fc-38348029592e"
+      ]
+    },
+    "b046c962-24d1-47bf-83ab-89e1ec79670f": {
+      "name": "Laima MOGENIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:253b9633-f01c-47dc-9a52-02a15e236ddf"
+      ]
+    },
+    "8356ce7d-8c5b-47c4-b5ff-ad438ec6d780": {
+      "name": "Laima NAGIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:59026e8b-7da5-4634-a322-99e5f8735437"
+      ]
+    },
+    "7cf3d22f-0a03-422c-ba05-4256780965bc": {
+      "name": "Monika NAVICKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:82f52dd2-f2b5-44ba-a435-6d016dbc2808"
+      ]
+    },
+    "fe36ec1e-a931-4472-98a6-6ad906f31e2d": {
+      "name": "Monika OŠMIANSKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:1626b89a-e6a0-426d-bed2-513593e3a793"
+      ]
+    },
+    "21f1389a-efb8-4019-afa2-8b850fcc17ed": {
+      "name": "Ieva PAKARKLYTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:832bf323-9aa3-41f0-aa3d-d14c31fecd33"
+      ]
+    },
+    "b69d4dbd-68a3-4c45-b25a-be9a30dd3044": {
+      "name": "Beata PETKEVIČ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:66c154c1-d139-46b2-b62f-a529ad883084"
+      ]
+    },
+    "865261cb-a955-4ce0-bcf0-24504b8d6e5a": {
+      "name": "Jonas PINSKUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9bb1553f-3dff-4a69-ac5d-334e65a26ae4"
+      ]
+    },
+    "734160f7-a075-45a1-9ac3-f2af54b44c49": {
+      "name": "Liuda POCIŪNIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f92837f3-bdfa-4bdb-a865-8d06404ad663"
+      ]
+    },
+    "db4a5545-5b6d-4843-8a03-a566534339a7": {
+      "name": "Edmundas PUPINIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:b8dd155d-8d88-4168-b8e5-78b6d436b784"
+      ]
+    },
+    "79401463-f26d-45bf-9a5c-fbe7e3e2897a": {
+      "name": "Paulius SAUDARGAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:510d8471-689e-46a8-ba49-d4a0eb162067"
+      ]
+    },
+    "f5cb5a4b-182b-47fa-82d2-77561fbcc683": {
+      "name": "Zenonas STREIKUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:e9b6e5a4-a288-405f-8737-a826e1a592bd"
+      ]
+    },
+    "7eadc929-de26-4730-98d9-54c93c5178e5": {
+      "name": "Algis STRELČIŪNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6f78d624-2c44-492f-b31a-6da90d556a79"
+      ]
+    },
+    "9f6166dc-3945-4800-ab1c-11a2fe21e688": {
+      "name": "Rimantė ŠALAŠEVIČIŪTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:389cbe36-71c7-4c9f-912a-53f3bc61235c"
+      ]
+    },
+    "e035dc4a-11dd-485c-8d18-a428bb3eaefe": {
+      "name": "Stasys ŠEDBARAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:34656e53-4370-4505-b409-7ab7917ac452"
+      ]
+    },
+    "19d5ec24-25cf-47fb-a00a-802b71805278": {
+      "name": "Stasys TUMĖNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:17c1917f-9309-43fa-8bce-22d25b3a8f53"
+      ]
+    },
+    "9c045b21-f3fe-46e8-bd0d-4079360bc134": {
+      "name": "Justinas URBANAVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6929bdee-43bf-468c-a525-70286771f086"
+      ]
+    },
+    "40221c40-34c6-47a5-a459-3dc625f1a3c7": {
+      "name": "Romualdas VAITKUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:a8bee068-c1e8-4888-a27f-9b3404bf3ebd"
+      ]
+    },
+    "269fc15b-ed98-453e-9c03-51841d835172": {
+      "name": "Valdemaras VALKIŪNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:6866f320-6630-4cc7-814e-e5722f7f15e6"
+      ]
+    },
+    "c6a9301b-a398-4bcb-a46f-e45aa381b1af": {
+      "name": "Jonas VARKALYS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1104/2/1744/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:57c1566e-ccce-4a31-b782-8c35f13f6df2"
+      ]
+    },
+    "e30a8829-508b-4445-97ff-83e64f4c5683": {
+      "name": "Vida AČIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:4208fe88-46ed-4f63-b78a-2169e37c0444"
+      ]
+    },
+    "888394f0-db3c-4c0b-aedf-151a94b1e2ad": {
+      "name": "Rimas ANDRIKIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:67ddcc4e-96e9-4b7f-b45d-1bccfd3483a4"
+      ]
+    },
+    "4c4c02ae-be91-4203-8407-dea92c600ca1": {
+      "name": "Aurimas GAIDŽIŪNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:8e175ca4-7fe9-4604-8e31-8e3dc5332d63"
+      ]
+    },
+    "8a8985bf-4807-4ca8-8115-24c3841bc755": {
+      "name": "Zbignev JEDINSKIJ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5da71560-1d3d-4ad1-93ef-f10913e51bb1"
+      ]
+    },
+    "7726413e-6181-44af-8060-a40c9a238825": {
+      "name": "Greta KILDIŠIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f7b1d039-d000-481b-981e-8d7d92865781"
+      ]
+    },
+    "52780233-acb6-4564-a375-d2a46cea8115": {
+      "name": "Gediminas KIRKILAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5b3c529d-1aa4-4cae-991e-8d9faecbad94"
+      ]
+    },
+    "0710f5be-cfc0-45d1-ac49-74c636ba5a0d": {
+      "name": "Vanda KRAVČIONOK",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5eab297c-4c77-4222-8d39-ebaa57eeb3ff"
+      ]
+    },
+    "5b90cedb-26fa-4540-a32b-ac1e831aecf5": {
+      "name": "Asta KUBILIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5df5fc54-ac1c-43ba-8f21-660ba2d1331f"
+      ]
+    },
+    "401b620a-31da-46a1-b389-c5b16ac53858": {
+      "name": "Michal MACKEVIČ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:fa720615-ab5c-4f3b-86d7-d5cab57ace61"
+      ]
+    },
+    "34f3947f-e09a-4d19-90b0-238a0cc7d7fc": {
+      "name": "Aušra MALDEIKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:859e48ec-1211-4ac9-991b-af081a571dbd"
+      ]
+    },
+    "885823f1-c7fe-4ca1-a168-2fef81dfa01a": {
+      "name": "Bronius MARKAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:186843b0-07ba-4dbe-9458-f7b533c4a032"
+      ]
+    },
+    "6f671226-8408-4bc4-a2b6-9d4d199d7e0b": {
+      "name": "Laimutė MATKEVIČIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:efff89c9-6da4-4c91-9b49-8ce1698419da"
+      ]
+    },
+    "387bf8ce-c254-4055-8faa-74d53db1e98e": {
+      "name": "Aušra PAPIRTIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:3693919c-b51a-4158-bea4-49f30949c180"
+      ]
+    },
+    "b2224142-b3d0-4820-8ca6-a9da291138f8": {
+      "name": "Naglis PUTEIKIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:b3656a63-1a9a-406a-86b0-f0b286e6f9ca"
+      ]
+    },
+    "8b4734ed-8e3d-484d-9e38-7c29fe5b29e3": {
+      "name": "Irina ROZOVA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:13dbd6d7-ecd7-4b15-8690-f566699400fd"
+      ]
+    },
+    "12e3997e-a7d7-4242-b9de-b1ca907b9dc4": {
+      "name": "Valerijus SIMULIK",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:71a0fa40-709d-4aca-9649-a9769faca635"
+      ]
+    },
+    "9d75d37e-5b22-49f5-8f13-a61047cb0880": {
+      "name": "Lauras STACEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:dbd114cb-d974-412e-8f8a-e0b8ea6e363f"
+      ]
+    },
+    "42089aae-5a2c-470c-a55d-7d305326ac85": {
+      "name": "Andriejus STANČIKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:7437a83e-f2a5-4f22-aff1-c683c665bf3c"
+      ]
+    },
+    "e761fd77-9ea1-4936-a48e-37afdbbec5f3": {
+      "name": "Levutė STANIUVIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:c882453f-58be-4123-aaa9-8f07638d13c7"
+      ]
+    },
+    "4b07812d-805f-4b54-b421-f178d375f9d7": {
+      "name": "Gintaras STEPONAVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:26784c88-12c0-4596-a893-f5c321fd6f3e"
+      ]
+    },
+    "6bdc8ee2-003e-4a4e-b32b-3063c872d529": {
+      "name": "Audrys ŠIMAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:5230100a-f7c7-48b5-b807-4b21c1fcf0e4"
+      ]
+    },
+    "2ec49aee-3c94-4318-8506-38f31801e3cc": {
+      "name": "Leonard TALMONT",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:22892ede-2979-4170-978f-8aed16b0b3fc"
+      ]
+    },
+    "a16b9aa5-7ce7-4587-a3b0-ed2abb7f83d8": {
+      "name": "Povilas URBŠYS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:7df5b2a3-f85f-4815-a6ee-94829e610fb9"
+      ]
+    },
+    "a5c3c95e-405b-4713-ba6f-aa1e1f0c0955": {
+      "name": "Gintaras VAIČEKAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:dac828b6-b281-4122-955b-41b40003dd86"
+      ]
+    },
+    "9bbc2667-5e21-4c4a-a10b-ee66583088ed": {
+      "name": "Egidijus VAREIKIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:b9e88907-a195-4c06-986a-0eccc262c494"
+      ]
+    },
+    "0b832184-c15a-4a6d-94bf-79146d1db8a3": {
+      "name": "Gediminas VASILIAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:896c0478-201d-4a5f-9efa-ecab008e3c48"
+      ]
+    },
+    "5db5310d-9783-4d8a-b5db-d06a44439148": {
+      "name": "Virginija VINGRIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:f65a60f0-20aa-40a5-8b48-9a6f40e8c77b"
+      ]
+    },
+    "0813251d-519e-45d4-b1d5-bb9258e2a3f3": {
+      "name": "Rokas ŽILINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/102/2/1306/rezultatai/lt/rezultataiIsrinktiNariai.html",
+      "candidacy_ids": [
+        "lt:candidacy:9e034390-c87b-4b61-a6df-0e3a76397038"
+      ]
+    },
+    "361fcd8b-11a1-4835-ad86-ca39d1b06db0": {
+      "name": "Sergej DMITRIJEV",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:a61e1745-72b1-4993-bb9b-5d0a741b3003"
+      ]
+    },
+    "83e968b7-5a6c-48a9-b2d0-24e0faff0395": {
+      "name": "Larisa DMITRIJEVA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:bf4bf72e-4bf3-4235-bd06-f681ff0bbde4"
+      ]
+    },
+    "c4c09e4e-82f8-41dc-b265-48b5cf4fda40": {
+      "name": "Arimantas DUMČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:8cf7acf8-427f-41ec-9414-b4aad0b69da2"
+      ]
+    },
+    "d7e03c62-063a-466d-a8a5-c257b5e5e650": {
+      "name": "Loreta GRAUŽINIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:e1c5c8b3-78f9-49c1-a9c3-3f66e1c1a8a2"
+      ]
+    },
+    "35126196-21ff-4b0f-8d79-c827c8c2b164": {
+      "name": "Donatas JANKAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:c463d2d4-f93e-41fe-b966-dc580edcc3ab"
+      ]
+    },
+    "136a7d69-5880-478d-9033-0fc0998a814f": {
+      "name": "Benediktas JUODKA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:88ec5074-9091-4574-93fd-25c025d67550"
+      ]
+    },
+    "fb0b27d1-d475-4dc5-844d-97a8b5607d68": {
+      "name": "Kęstas KOMSKIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:db61c63c-db54-450f-a55d-3846304335d9"
+      ]
+    },
+    "3ce62cae-2fff-4384-a9b2-4e6d2471059c": {
+      "name": "Kazimieras KUZMINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:9616ec52-a76e-4338-900e-7f535372c783"
+      ]
+    },
+    "4e30dfa3-5c1e-4986-a9db-50b23bef2730": {
+      "name": "Juzef KVETKOVSKIJ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:1a3c8aa7-877f-4d56-8e3f-5e86245d1f19"
+      ]
+    },
+    "b32347fc-4583-4b65-a548-5e2f4d0d47be": {
+      "name": "Vincė Vaidevutė MARGEVIČIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:08e01432-7040-44db-9691-333cf7cd3c5a"
+      ]
+    },
+    "f09e2ad1-daa2-4db8-9e4e-a3a847a96c7b": {
+      "name": "Dangutė MIKUTIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:3d504d17-46ab-47ff-8012-888447f8bbe2"
+      ]
+    },
+    "ccefea61-f409-4576-9002-041f063ce77a": {
+      "name": "Kristina MIŠKINIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:6a52078a-204b-4898-ac4e-a7f8bc6d15ab"
+      ]
+    },
+    "3651338e-6eaf-4cf6-88b0-890ba3026838": {
+      "name": "Albinas MITRULEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:4b579e72-3489-4021-abb0-382ef5bc3b8a"
+      ]
+    },
+    "fcd00a14-035a-4a4a-a010-a3e0aa7af331": {
+      "name": "Alma MONKAUSKAITĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:2873be7b-aae6-4aaf-adb9-182105804f71"
+      ]
+    },
+    "92741ace-3833-49c8-bef3-845915c6f0df": {
+      "name": "Zdzislav PALEVIČ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:b10a5ff5-9880-4575-bcf2-2769e515c58e"
+      ]
+    },
+    "55ef0a8e-344a-464d-b5d6-dc8951d42b78": {
+      "name": "Milda PETRAUSKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:7166f398-8046-4b65-a263-a6d5f1607161"
+      ]
+    },
+    "34a40c18-0411-4300-b090-efa7bc0e8b28": {
+      "name": "Audronė PITRĖNIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:4f6b80ed-5088-4605-971e-dbd83a723b71"
+      ]
+    },
+    "226f3eef-e3d2-4476-9687-0dd3ce152b02": {
+      "name": "Juras POŽELA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:aa01c69d-c8f5-4a6b-b849-bf336e5ac5a2"
+      ]
+    },
+    "ddf77f8f-7a6e-4db9-9376-481f5c361bb5": {
+      "name": "Aurelija STANCIKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:066a7e49-634a-4f7e-a753-31b16b414e26"
+      ]
+    },
+    "777c2884-3fdf-4984-ae22-f1e3ea064429": {
+      "name": "Eduardas ŠABLINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:3ec9fcda-b0aa-4925-a6da-325bc9125e71"
+      ]
+    },
+    "fb573108-3339-4fd3-8166-9cac45486f23": {
+      "name": "Valdemar TOMAŠEVSKI",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:c102c462-a7db-459c-8c9a-fe9b9c08b252"
+      ]
+    },
+    "044168b2-042a-4e6e-b6f8-41252d0f564a": {
+      "name": "Sergej URSUL",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:3f734b6b-a472-410a-b4d4-37291e1348e3"
+      ]
+    },
+    "e28d740b-dee8-4e8c-a6a3-3b9bf15b5c1d": {
+      "name": "Viktor USPASKICH",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:9c5b3a0b-c3e0-4388-bb85-be496527f6f8"
+      ]
+    },
+    "3939c772-0fc9-4262-b286-249257f3fc14": {
+      "name": "Jolita VAICKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:ac0fb169-65e1-49ae-82ff-6868a8971d0d"
+      ]
+    },
+    "177a3706-d78b-4101-b6b3-11b4b6c25c22": {
+      "name": "Ona VALIUKEVIČIŪTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:3d37b7ae-eeae-490d-909c-a726c33404e0"
+      ]
+    },
+    "a846f928-1e53-4c8a-a3d1-8e4fe1336f07": {
+      "name": "Neringa VENCKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:6f4bf8e8-eb9b-481d-847a-a808f76500d6"
+      ]
+    },
+    "394f30ca-aa32-4443-a97e-150ba40782c0": {
+      "name": "Vitalija VONŽUTAITĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:e7d4e56f-408b-4cfe-b8fb-2ce6febb8664"
+      ]
+    },
+    "f27fd3ed-ee35-43b1-8481-5b0cab511f70": {
+      "name": "Mečislovas ZASČIURINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:07a586bb-55b7-43ae-8146-2efee4a324bc"
+      ]
+    },
+    "4a85f1d3-dfd1-4632-aac1-373233a5548e": {
+      "name": "Edvardas ŽAKARIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:ac71a8b2-b672-4397-9f75-a5054730424c"
+      ]
+    },
+    "364dd5bf-cf8e-4869-8c29-9a425d6ae75b": {
+      "name": "Pranas ŽEIMYS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:0ebad441-fbe5-4f61-aaea-ed046e48b7bc"
+      ]
+    },
+    "f445a29b-d7b3-48bd-8131-dbeb8bc120e7": {
+      "name": "Zita ŽVIKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2012_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:177f4139-b590-461c-b1a3-542a03e9dc5e"
+      ]
+    },
+    "e0ab03af-40ae-4c75-8191-f2736253c8a6": {
+      "name": "Vincas BABILIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:3e01c996-5f37-4a18-a097-88772cd982db"
+      ]
+    },
+    "f9b3dd20-7d08-41db-9a09-841f5031ba3e": {
+      "name": "Vaidotas BACEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:a5e95b85-8255-433d-b2aa-f7c8a9d76cbf"
+      ]
+    },
+    "b158e489-3a01-4ad2-9753-22c70a54eca0": {
+      "name": "Danutė BEKINTIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:41e2fe55-9dfd-432a-a48c-8704ed684598"
+      ]
+    },
+    "8f552a41-19f2-4364-97d9-a4bbee815f64": {
+      "name": "Laimontas DINIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:6b2eab38-a0e0-4b7c-85b2-734f5500a14d"
+      ]
+    },
+    "1cbe602e-d43f-47e2-92ec-1983150ff0aa": {
+      "name": "Stanislovas GIEDRAITIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:ecf3f778-1902-42d0-916b-b8c134d6ebb1"
+      ]
+    },
+    "033a7a83-21f2-47d2-8675-61e350645b7b": {
+      "name": "Evaldas JURKEVIČIUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:2fafa791-4c25-4eda-a949-f36454c55aac"
+      ]
+    },
+    "d0dde6ac-2554-486c-8750-1d9189dbf19a": {
+      "name": "Česlovas JURŠĖNAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:b581444e-47be-4830-b567-a2b432c164fe"
+      ]
+    },
+    "45c046c9-c212-44b6-baa2-691bb017295d": {
+      "name": "Vitas MATUZAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:c2ca7a5d-fd8a-472f-9ace-5da4cf6ddcc8"
+      ]
+    },
+    "91b29d8b-8df3-4120-b072-aeed04e62da2": {
+      "name": "Donalda MEIŽELYTĖ SVILIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:4689b810-5a49-47eb-beb9-bc7f178774cc"
+      ]
+    },
+    "e3cab134-c04a-4ff8-93a1-d40657a540b4": {
+      "name": "Almantas PETKUS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:96d300d3-6e0a-4580-ace8-265853c1cd67"
+      ]
+    },
+    "f289650c-3cd0-4938-b3cf-bb6bb1382d98": {
+      "name": "Auksutė RAMANAUSKAITĖ-SKOKAUSKIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:a8d4f7a0-0278-4eb2-b857-c748ba6fff0b"
+      ]
+    },
+    "849c45c7-a6ff-4933-8c02-99b777d6b80c": {
+      "name": "Konstantas RAMELIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:5183a651-9e9e-4988-860a-aa6d2ff02f37"
+      ]
+    },
+    "c8a03a11-9065-43bb-9188-d1b071a5cf31": {
+      "name": "Arūnė STIRBLYTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:908ef596-151e-4ae2-b655-fa20c642c942"
+      ]
+    },
+    "9574fac6-1bed-4031-9758-2873fee112b3": {
+      "name": "Žilvinas ŠILGALIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:877264ee-512a-4b28-808a-a30ed91f6bd1"
+      ]
+    },
+    "b74a6b8f-08a9-47cc-8fea-896c4bedde0c": {
+      "name": "Erikas TAMAŠAUSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2008_seimo_rinkimai/output_lt/rinkimu_diena/isrinkti_seimo_nariai_kadencijaik.html",
+      "candidacy_ids": [
+        "lt:candidacy:54bac28e-a45e-49b6-80c9-6a0957c9c574"
+      ]
+    },
+    "6418759a-c0ea-490b-94b2-0b4226e746be": {
+      "name": "Jadvyga ZINKEVIČIŪTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:4259f903-7d04-487e-9f0b-514278e03d17"
+      ]
+    },
+    "fc087eb2-6eec-454d-a3aa-a4c9fd67c947": {
+      "name": "Vaclav STANKEVIČ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:61581ed4-8bb9-4d98-9ef9-753be169a6fa"
+      ]
+    },
+    "00a5a3e7-260c-4699-aff1-e2af6b31b13c": {
+      "name": "Romas VENCLOVAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:950ab43c-dd92-4268-8f5f-faf2f89710c4"
+      ]
+    },
+    "29daeb35-e529-43b5-abc9-7571fbbcd3ac": {
+      "name": "Manfredas ŽYMANTAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:bd994f3c-1502-4064-8f7e-5230eaa283c4"
+      ]
+    },
+    "f53a206e-1c9a-4019-b06b-ce1af63f8556": {
+      "name": "Leokadija POČIKOVSKA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:c67f1119-a61a-41e1-b0e5-90337fc0deff"
+      ]
+    },
+    "b0ac5210-35c2-464c-8f9e-9cc5c6b9a104": {
+      "name": "Vladimiras VOLČIOK",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:45c95c66-bf44-48c6-9c64-8d93b1774594"
+      ]
+    },
+    "65e4f5a7-f8bd-400a-8175-34c95316f21c": {
+      "name": "Aldona BALSIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:3c32c30e-1e5e-4c6c-a900-25b89734f507"
+      ]
+    },
+    "288bd07b-d277-46c0-86a0-1b5db55827ec": {
+      "name": "Romualda KŠANIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:cfb2608d-8061-4459-9cbb-3ca9a84fe851"
+      ]
+    },
+    "e48586e6-537a-473e-8dc7-714fd7c0def6": {
+      "name": "Vilma MARTINKAITIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:c6040a3d-8bc8-4d82-8d7d-4b2d80b5a460"
+      ]
+    },
+    "beacc4be-35a4-4669-bcae-a6bf21d6d47f": {
+      "name": "Vladimir ORECHOV",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:4e4ab13c-9e09-45f7-8cec-0050a3a93c7a"
+      ]
+    },
+    "4a4ff73e-95f4-44ab-8b34-8fe9e10a4351": {
+      "name": "Skirmantas PABEDINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:5a5ee27c-9cff-4a02-ac0a-f434fc436359"
+      ]
+    },
+    "686e6792-b06b-427a-bd9d-ea8fecc2795b": {
+      "name": "Vladimiras PRUDNIKOVAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:4fb4baf4-dae4-4c59-bba4-fd358d3bcff5"
+      ]
+    },
+    "0f7d8878-c9cd-41fc-9596-e0047631e074": {
+      "name": "Albertas SEREIKA",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:6d180121-a61c-4086-8fc6-5b4c4057d61b"
+      ]
+    },
+    "9cd0a050-5a4f-4f40-893d-3dddaed91dfc": {
+      "name": "Nijolė STEIBLIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:b758318b-be01-464a-aa74-7278920ddf12"
+      ]
+    },
+    "21d66216-e1bf-4751-a434-5d7831110014": {
+      "name": "Viačeslav ŠKIL",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:aac51347-3a96-4a78-8a13-b5f832b3cbc0"
+      ]
+    },
+    "ecc40acc-a2c4-4fb2-8a73-4554a50d5dc5": {
+      "name": "Rimvydas TURČINSKAS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:731d4faf-c76b-42ab-b23d-c6c3c78ed0c2"
+      ]
+    },
+    "8a41f449-058d-43f7-8e18-c5871c2731ba": {
+      "name": "Ramunė VISOCKYTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/seimas/rezultatai/rez_isrinkti_l_20_2.htm",
+      "candidacy_ids": [
+        "lt:candidacy:be5b9c71-2d85-4070-a2a9-74a2e05466cb"
+      ]
+    }
+  }
+}

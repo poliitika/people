@@ -1,20 +1,24 @@
-# Public election results in Finland and Latvia
+# Public parliamentary results in Finland, Latvia and Lithuania
 
-On 29–30 December 2026 we checked the sources for [1,800 initial wins](ROADMAP.md#priority-contests) in twelve direct parliamentary elections. Each candidacy and its outcome are public facts. **Open files support 1,500 results.** For the other 300 we verified the outcomes but could not confirm equivalent terms for reusing the archive tables in bulk. A person may win more than once.
+On 29–30 December 2026 we checked the sources for [3,044 initial wins](ROADMAP.md#priority-contests) in 20 direct parliamentary elections. Candidacy and outcome are public facts. Open files support 1,900 results in Finland and Latvia. In Lithuania the official decisions, electoral registers and vote tables support 844 initial wins. The review below distinguishes those facts from reuse of entire source tables.
 
-The [public result files](https://github.com/poliitika/candidacies#finland-and-latvia) cover the 1,500 wins supported by open data. The [person index](../README.md#country-files) links 1,028 of them to 660 people. The remaining 472 results give the ballot spelling and the evidence for the win.
+The [public results](https://github.com/poliitika/candidacies) cover 2,744 wins. The [person index](../README.md#country-files) links 1,325 of them to 957 people. The other 1,419 results retain their ballot names. A person may win more than once.
 
 | Election | Wins | Source for an individual result |
 | --- | ---: | --- |
+| Finland 1995, 1999 | 400 | Statistics Finland, parliamentary election results workbooks and printed reports. |
 | Finland 2003, 2007 | 400 | Statistics Finland, StatFin archive, 15 constituency tables per election under CC BY 4.0. |
 | Finland 2011, 2015, 2019, 2023 | 800 | Ministry of Justice nomination and inspection files. The Ministry permits free use. |
 | Latvia 2018, 2022 | 200 | The election commission (CVK) provides list results and elected candidates under CC0. |
 | Latvia 2014 | 100 | Reproduce the winning ranks from the CC0 results XML and the constituency seat counts. Use the elected return to check the outcome. |
 | Latvia 2010, 2011, 2026 | 300 | The CVK archive gives the results. Check terms for bulk reuse of these tables separately from the official gazette. |
+| Lithuania 2004–2024 | 844 | VRK registrations and initial elected returns, with each ballot checked separately. |
 
 ## Finland
 
-Statistics Finland publishes the [2003](https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px) and [2007](https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2007_fi.px) parliamentary returns under its [terms of use](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The links show constituency 01. Use the table cited by each result. Select all `Ehdokas` values, the matching `Alue` code from `VP01` to `VP15` and three `Äänestystiedot` fields. Read `Sar1` for the ballot number, `Sar3` for personal votes and `Sar5` for status. Keep status 1. Status 2 means substitute. We expanded list abbreviations against the constituency allocations, verified names in the [Ministry reports](ROADMAP.md#finland-in-2003-and-2007) and placed given names first. The StatFin licence covers these statistical tables only.
+The [1995 results](https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls) and [1999 results](https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls) are public tables from Statistics Finland. We selected starred rows, removed the election marks and padding, matched the nomination headings and retained personal votes. We used the [printed tables](ROADMAP.md#finland-in-1995-and-1999) to check these results. The [1985 amendment](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1985/370) to the Parliamentary Elections Act, §§ 29, 31 d and 31 f, required signed declarations from the candidates in 1995. In 1999 the [Election Act](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1998/714), §§ 110–111, 122 and 124, required signed agreement to stand and restricted multiple nominations.
+
+Statistics Finland publishes the [2003](https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px) and [2007](https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2007_fi.px) parliamentary returns under its [terms of use](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The links show constituency 01. Use the table cited by each result. Select all `Ehdokas` values, the matching `Alue` code from `VP01` to `VP15` and three `Äänestystiedot` fields. Read `Sar1` for the ballot number, `Sar3` for personal votes and `Sar5` for status. Keep status 1. Status 2 means substitute. We expanded list abbreviations against the constituency allocations, verified names in the [Ministry reports](ROADMAP.md#finland-in-2003-and-2007) and placed given names first. The same licence covers the two earlier public spreadsheets. The Ministry’s HTML archives have separate terms.
 
 For 2011–2023 we checked both download notices for each election. The Ministry describes the files as open and leaves responsibility for lawful handling of personal data with the user. Cite the Ministry, election and file. The notices name no specific Creative Commons licence.
 
@@ -34,6 +38,12 @@ Section 11 of the Saeima Election Law required signed agreement to stand in each
 For [2010](LATVIA.md#the-2010-election), [2011](LATVIA.md#the-2011-election) and [2026](LATVIA.md#the-2026-election), the CVK returns independently identify the winners. The current review also cites decisions in *Latvijas Vēstnesis*. The [gazette](https://www.vestnesis.lv/atkalizmantosana) requires users to agree on reuse of its material in writing and specify the intended product or service. Citing a decision to check a result obtained from CVK is a separate use. See [section 18](https://likumi.lv/ta/id/249322-oficialo-publikaciju-un-tiesiskas-informacijas-likums#p18) and the [Freedom of Information Law, sections 11¹ and 17](https://likumi.lv/ta/id/50601-informacijas-atklatibas-likums#p11_1).
 
 We could not confirm open terms for the [CVK archive](https://arhivs.cvk.lv/) or find equivalent CC0 datasets for these three elections. The 2011 open package covers a referendum. The [Copyright Law](https://likumi.lv/ta/id/5138-autortiesibu-likums#p6) excludes official decisions under section 6 and addresses substantial or repeated database extraction separately in sections 57–59.
+
+## Lithuania
+
+The [Seimas checks](LITHUANIA.md#checking-the-winning-entries) cover six direct elections. We cite the Central Electoral Commission (VRK) for the electoral facts of each initial win. A single seat can require checking two nominations, an original list position, a preference order and two rounds of district voting. Keeping these fields separate lets a reader verify the seat without counting a dual candidacy twice. We omit candidate profile links, electoral system identifiers for people and unrelated information.
+
+The [Lithuanian copyright law](https://www.wipo.int/wipolex/en/legislation/details/21605), Article 5(1)–(2), excludes individual data and official decisions from copyright. Articles 61–63 address database rights separately. [Directive (EU) 2019/1024](https://eur-lex.europa.eu/eli/dir/2019/1024/oj), Articles 1(4), 1(6) and 3, limits the use of public-sector database rights for documents within its scope and preserves data protection obligations. We report the winning entries in our own format and cite the official sources. The HTML reports carry no confirmed Creative Commons licence. The open data catalogue terms apply to the datasets it identifies. This independent compilation has no official status.
 
 ## What readers need to verify a win
 

@@ -7,13 +7,14 @@ This index connects people to their candidacies in public elections. Include eve
 | Country | Person IDs | Linked candidacies | Coverage |
 | --- | ---: | ---: | --- |
 | [Estonia](data/ee.json) | 25,235 | 29,308 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
-| [Finland](data/fi.json) | 460 | 828 | [Eduskunta winners in 2003–2023](docs/ROADMAP.md#linking-finnish-winners) |
+| [Finland](data/fi.json) | 484 | 852 | [Eduskunta winners in 1995–2023](docs/ROADMAP.md#linking-finnish-winners) |
 | [Latvia](data/lv.json) | 200 | 200 | [Saeima winners in 2014, 2018 and 2022](docs/LATVIA.md#identity-checks) |
-| Total | 25,895 | 30,336 | 26 elections |
+| [Lithuania](data/lt.json) | 273 | 273 | [Seimas winners in 2004–2024](docs/LITHUANIA.md#checking-the-winning-entries) |
+| Total | 26,192 | 30,633 | 34 elections |
 
-Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 10,521 initial wins. Of these, **8,279 link to 5,464 people**. The other 2,242 retain their ballot names, including 372 [Finnish wins](docs/ROADMAP.md#linking-finnish-winners), all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 100 [Latvian wins in 2014 and 2018](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
+Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 11,765 initial wins. Of these, **8,576 link to 5,761 people**. The other 3,189 retain their ballot names, including 748 [Finnish wins](docs/ROADMAP.md#linking-finnish-winners), 571 [Lithuanian wins](docs/LITHUANIA.md#checking-the-winning-entries), all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 100 [Latvian wins in 2014 and 2018](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/9c6d94e190ac0b18d199fea5492f5448efb571a6) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/d5792c45bea4e54ef84d19600ad4623e815d9a38) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
@@ -26,13 +27,13 @@ const namesById = new Map(
 );
 ```
 
-The [JSON Schema](people.schema.json) describes all fields. Optional [biographical metadata](docs/DATES.md) carries its own evidence and uncertainty. UUIDs remain linkable personal data. See the [Estonian assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [Finnish and Latvian sources](docs/PUBLICATION.md).
+The [JSON Schema](people.schema.json) describes all fields. Optional [biographical metadata](docs/DATES.md) carries its own evidence and uncertainty. UUIDs remain linkable personal data. See the [Estonian assessment](docs/ESTONIA.md), [design review](docs/IMPACT.md) and [Finnish, Latvian and Lithuanian sources](docs/PUBLICATION.md).
 
 Found an error? [Open an issue](https://github.com/poliitika/people/issues/new) or [submit a pull request](https://github.com/poliitika/people/compare) with the record reference and public source. See the [correction guide](docs/CONTRIBUTING.md).
 
 ## Name formats
 
-`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. All three country files use `{given_name} {family_name}`. The pattern is descriptive and never overrides an individual's `name`. The Estonian public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
+`name` is the ready-to-display full name. Use it rather than assuming a global order or separator. The optional snapshot-level `name_pattern` documents the default layout when all indicated fields exist. Estonia, Finland and Latvia use `{given_name} {family_name}` where both parts are available. The Finnish workbooks for 1995 and 1999 and the Lithuanian registers supply full names that we keep intact. The pattern is descriptive and never overrides an individual's `name`. The Estonian public XML reports provide separate `forename` and `surname` fields. We title-case all-capital fields for display. Linked records preserve the exact ballot spelling in `ballot_name` when needed. Capitalization is a formatting choice, not a verified personal preference.
 
 Name parts are optional and may contain several words. Only populate `middle_name` if the source identifies it separately. Never split a full name on spaces. Other countries may put the family name first, use a single name or omit separators.
 
@@ -76,10 +77,12 @@ The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this rep
 
 We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
 
-We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) StatFin constituency tables for the 2003 and 2007 parliamentary elections, reformatted names and expanded list labels. The StatFin material remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Finland’s Ministry of Justice permits free use of its nomination and election results files. Latvia’s Central Election Commission (CVK) released the candidate and results files under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices](docs/PUBLICATION.md).
+We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) results workbooks for 1995 and 1999 and StatFin tables for 2003 and 2007, removed result marks and expanded list labels. We reordered names where the sources gave separate fields. These tables remain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Finland’s Ministry of Justice permits free use of its nomination and election results files. Latvia’s Central Election Commission (CVK) released the candidate and results files under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices](docs/PUBLICATION.md).
 
 We use the [Riigikogu open data](https://www.riigikogu.ee/avaandmed/) API for date evidence. We consolidated repeated observations and reduced precision for conflicting evidence. This material and its adaptation remain under [CC BY-SA 3.0 EE](https://creativecommons.org/licenses/by-sa/3.0/ee/). Individual records cite the supporting parliamentary tables and news reports.
 
 We use factual statements from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The [coverage report](docs/COVERAGE.md) describes the sources and transformations.
 
-These licenses do not provide a legal basis for processing personal data.
+Lithuanian results cite the Central Electoral Commission (VRK). We checked both ballots and report the initial winners in our own format. This is an independent dataset. See the [Lithuanian source review](https://github.com/poliitika/people/blob/main/docs/PUBLICATION.md#lithuania).
+
+These terms do not provide a legal basis for processing personal data.

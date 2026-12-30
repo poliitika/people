@@ -1,6 +1,8 @@
 {
   "country_code": "fi",
   "sources": [
+    "https://otos.stat.fi/handle/123456789/17132",
+    "https://otos.stat.fi/handle/123456789/17135",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok02_2007_fi.px",
@@ -23,6 +25,8 @@
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok14_2007_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2003_fi.px",
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok15_2007_fi.px",
+    "https://stat.fi/tk/he/vaalit/vaalit95/risvaa.xls",
+    "https://stat.fi/tk/he/vaalit/vaalit99/ehdokas.xls",
     "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
     "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
@@ -5633,6 +5637,174 @@
       "source": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/lapinvaalipiiri.html",
       "candidacy_ids": [
         "fi:candidacy:326bb71a-1eaa-4a39-9b43-ea0e9bd58264"
+      ]
+    },
+    "84471e77-3e8f-4baf-ad12-097f97212fd2": {
+      "name": "Antvuori Pirjo-Riitta",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:518dde83-4936-426e-9a4d-5dfbf96e7ffb"
+      ]
+    },
+    "f9cb1e8b-f4ac-45e9-821a-fc1575e9ab60": {
+      "name": "Mertjärvi Rauha-Maria",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:1bfc5460-5e0d-4dae-bf17-7f9a4058b4eb"
+      ]
+    },
+    "151ba7ac-a24e-40c4-96de-28ddcd026321": {
+      "name": "Pietikäinen Margareta",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:c7787bda-17d4-46fd-93d3-2da1aa879020"
+      ]
+    },
+    "10bd499b-6189-4078-84ba-d0a8e8d4775f": {
+      "name": "Erlund Rainer",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:65ebc71e-a626-4168-8d22-6c51df8d1051"
+      ]
+    },
+    "50eb1247-f070-4c24-a508-6ae90667f9a8": {
+      "name": "Rosendahl Ola",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:03cbc7d5-ce20-4c72-97cb-6ec400bd3d83"
+      ]
+    },
+    "3cab85c7-baac-4c6a-a7aa-87e1c473cfe8": {
+      "name": "Aittoniemi Sulo",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:350119bd-c859-4ae9-80b6-98e2a82351f3"
+      ]
+    },
+    "ff2fc556-a047-4e6d-b59b-6bac6f07cbb0": {
+      "name": "Kummola Kalervo",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:73a7853e-6a73-41d4-a551-9230037e0fe2"
+      ]
+    },
+    "c3d2e250-e251-4372-b3f4-e4ad7080a648": {
+      "name": "Stenius-Kaukonen Marjatta",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:97d87d22-f5b3-47c3-9e15-f75197c7ed6d"
+      ]
+    },
+    "00ac5bbc-5d64-4f2c-9651-15b14b2963fb": {
+      "name": "Tykkyläinen Marja-Liisa",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:2ef63c55-55cc-4b2b-9acf-44f2d68e443d"
+      ]
+    },
+    "4c2b42d6-5d37-465d-bc12-9c2f1695965a": {
+      "name": "Vehkaoja Marjatta",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:51e55266-2677-488d-b378-24d3b15ff1d2"
+      ]
+    },
+    "68e6f598-7ffe-45d3-88ee-171cd98091f9": {
+      "name": "Karjalainen Tapio",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:33c004cb-5d7a-4814-b466-b5a99c8770bd"
+      ]
+    },
+    "ab861b3e-59cc-4ace-b83e-881a6f85a70e": {
+      "name": "Kemppainen Marja-Leena",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:7214fcd9-e76b-4ebf-92d7-135af5386d83"
+      ]
+    },
+    "81b9de78-2591-4706-bbeb-360743ca1245": {
+      "name": "Korteniemi Ossi",
+      "source": "https://otos.stat.fi/handle/123456789/17135",
+      "candidacy_ids": [
+        "fi:candidacy:91991cc3-e8b0-461c-b8f2-42891f344aad"
+      ]
+    },
+    "c86dc029-b519-4967-88cc-32c78631975d": {
+      "name": "Kaarilahti Marjut",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:ee1eaf4a-bc6f-4c8d-932f-2d616da0c67b"
+      ]
+    },
+    "7f42f3d1-b364-4e2d-a99e-9ecaf77d99ea": {
+      "name": "Viinanen Iiro",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:2bb6f022-0e68-4c1f-b42d-d09d69bb7a61"
+      ]
+    },
+    "c418c925-a739-485c-aec4-32945bd28d29": {
+      "name": "Saario Väinö",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:209ec2ec-021a-4877-bf65-6985e59e7252"
+      ]
+    },
+    "f428c428-f6bc-488d-aa92-7ff06a52e08a": {
+      "name": "Pehkonen Tauno",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:97962b7f-cab4-41bf-aab4-a640b32a6c81"
+      ]
+    },
+    "48d05588-248c-485f-8e62-651ca4be3f49": {
+      "name": "Törnqvist Kerttu",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:73321a23-049c-411f-a592-b29284110bda"
+      ]
+    },
+    "d4048a3d-5850-4ed3-8c81-856a683a0ca7": {
+      "name": "Saari Aapo",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:06c56e72-9e6e-4ef6-bf99-54f62a0055f5"
+      ]
+    },
+    "80852452-c314-42ff-95d8-799fafc684b0": {
+      "name": "Ala-Harja Kirsti",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:4a1acdcb-dec6-4412-8dd5-0d490a6c625c"
+      ]
+    },
+    "5c4e70dc-f7ad-4b08-a2de-e48ab9e04d7f": {
+      "name": "Suhola Aino",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:ee95f7d6-23e4-4ada-81ab-748ced09f05c"
+      ]
+    },
+    "c36e55df-8b3f-4fcc-89a2-bd33bc96adb4": {
+      "name": "Koistinen Annikki",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:dbe9b217-5926-4bc1-b9b5-adef36b67d89"
+      ]
+    },
+    "061a2e6f-c59f-45b1-b411-3a05239a0a46": {
+      "name": "Huttu Terttu",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:0705563d-4418-4a10-83a6-1acd18a874ad"
+      ]
+    },
+    "4dec2f03-1dd0-42cf-afd8-0964b3e53ae6": {
+      "name": "Apukka Asko",
+      "source": "https://otos.stat.fi/handle/123456789/17132",
+      "candidacy_ids": [
+        "fi:candidacy:edf4882a-19bf-4aff-8b61-b6d613dd56ba"
       ]
     }
   }

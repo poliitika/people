@@ -2,7 +2,7 @@
 
 ## The 1993 election
 
-The [national return](https://github.com/poliitika/elections/blob/main/docs/LV.md#5th-saeima-1993) assigns 100 seats to eight of the 23 lists. The election law required written consent and allowed the same candidate to stand in several constituencies under one list name. The five pre-election seat allocations and national list totals do not identify the winners. Check the original constituency returns, ballot numbers and decisions resolving multiple wins before assigning any of the 100 seats to people.
+The [national return](https://github.com/poliitika/elections/blob/main/docs/LV.md#5th-saeima-1993) assigns 100 seats to eight of the 23 lists. The election law required written consent and allowed the same candidate to stand in several constituencies under one list name. The [19 June 1993 returns](https://github.com/poliitika/elections/blob/main/docs/LV.md#initial-allocation-for-5-and-6-june-1993) identify 100 elected entries by list and give all 115 constituency vote and seat counts. We reproduced the allocation across the five constituencies. The elected table does not specify which district each winner represented. Check the original ballots, personal scores and decisions resolving multiple wins. Residence cannot establish where someone won.
 
 ## The 1995 election
 
