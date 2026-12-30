@@ -1,6 +1,12 @@
 {
   "country_code": "it",
   "sources": [
+    "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf",
+    "https://www.eunews.it/2024/04/22/elezioni-europee-liste-candidati-italia/",
+    "https://www.eunews.it/2024/05/02/candidati-italiani-elezioni-europee-2024/",
+    "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+    "https://www.eunews.it/2024/06/13/eurodeputati-italiani-elezioni-europee/",
+    "https://www.gazzettaufficiale.it/eli/gu/2019/06/25/147/sg/pdf",
     "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf"
   ],
   "retrieved_on": "2026-12-30",
@@ -12,8 +18,13 @@
       "family_name": "FIDANZA",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:558efa2f-b0a2-41ac-9925-4aa2d1daeca8"
-      ]
+        "it:candidacy:558efa2f-b0a2-41ac-9925-4aa2d1daeca8",
+        "it:candidacy:f644144a-7471-4677-8059-a603601c8330"
+      ],
+      "link_sources": {
+        "it:candidacy:558efa2f-b0a2-41ac-9925-4aa2d1daeca8": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:f644144a-7471-4677-8059-a603601c8330": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "9de6fe86-3b7e-460f-86a7-434701f543d4": {
       "name": "Mario MANTOVANI",
@@ -132,8 +143,13 @@
       "family_name": "PROCACCINI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:7a6266b7-dcec-4c1d-a1d5-a8d59bf44b21"
-      ]
+        "it:candidacy:7a6266b7-dcec-4c1d-a1d5-a8d59bf44b21",
+        "it:candidacy:75cd2edc-1d6f-4474-87ad-9b7919c4d89d"
+      ],
+      "link_sources": {
+        "it:candidacy:7a6266b7-dcec-4c1d-a1d5-a8d59bf44b21": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:75cd2edc-1d6f-4474-87ad-9b7919c4d89d": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "1ec2c166-a6b5-4369-9dd9-d95fff736d6d": {
       "name": "Marco SQUARTA",
@@ -222,8 +238,13 @@
       "family_name": "GEMMA",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:0ae5768b-19da-4706-8c3e-e0a23c52a418"
-      ]
+        "it:candidacy:0ae5768b-19da-4706-8c3e-e0a23c52a418",
+        "it:candidacy:b2bda127-27b2-430c-8330-742e2641ab54"
+      ],
+      "link_sources": {
+        "it:candidacy:0ae5768b-19da-4706-8c3e-e0a23c52a418": "https://www.eunews.it/2024/06/13/eurodeputati-italiani-elezioni-europee/",
+        "it:candidacy:b2bda127-27b2-430c-8330-742e2641ab54": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "293d9ffc-1ddf-4732-b985-dff225944006": {
       "name": "Giuseppe MILAZZO",
@@ -272,8 +293,13 @@
       "family_name": "TINAGLI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:cf779700-48bb-4524-be86-151081fd1d47"
-      ]
+        "it:candidacy:cf779700-48bb-4524-be86-151081fd1d47",
+        "it:candidacy:9981b3b9-0ed7-4389-a3da-d22a4caf1782"
+      ],
+      "link_sources": {
+        "it:candidacy:cf779700-48bb-4524-be86-151081fd1d47": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:9981b3b9-0ed7-4389-a3da-d22a4caf1782": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "d5248928-9e6f-472e-b670-61881a42f704": {
       "name": "Brando Maria BENIFEI",
@@ -282,8 +308,16 @@
       "family_name": "BENIFEI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:59be6758-6319-40c8-8b2d-a5b91f70b052"
-      ]
+        "it:candidacy:59be6758-6319-40c8-8b2d-a5b91f70b052",
+        "it:candidacy:a02af56a-bac6-4ffe-8474-f38a48292b41"
+      ],
+      "link_sources": {
+        "it:candidacy:59be6758-6319-40c8-8b2d-a5b91f70b052": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:a02af56a-bac6-4ffe-8474-f38a48292b41": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      },
+      "name_history": {
+        "it:candidacy:a02af56a-bac6-4ffe-8474-f38a48292b41": "BENIFEI Brando Maria detto Brando detto BONIFEI"
+      }
     },
     "c2b4509f-4222-454a-a5c7-136b6d0c9c0e": {
       "name": "Pierfrancesco MARAN",
@@ -322,8 +356,13 @@
       "family_name": "MORETTI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:027d54b7-08db-4789-8de4-b0e1522b51e1"
-      ]
+        "it:candidacy:027d54b7-08db-4789-8de4-b0e1522b51e1",
+        "it:candidacy:5e2c00b5-8431-4d01-9dee-1fc1a0ebf9b6"
+      ],
+      "link_sources": {
+        "it:candidacy:027d54b7-08db-4789-8de4-b0e1522b51e1": "https://www.eunews.it/2024/04/22/elezioni-europee-liste-candidati-italia/",
+        "it:candidacy:5e2c00b5-8431-4d01-9dee-1fc1a0ebf9b6": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "eceb30e4-786e-44c4-9976-bbc71d58ca50": {
       "name": "Elisabetta GUALMINI",
@@ -332,8 +371,13 @@
       "family_name": "GUALMINI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:9a45a394-e8ef-47ef-956c-20988f3a8cdf"
-      ]
+        "it:candidacy:9a45a394-e8ef-47ef-956c-20988f3a8cdf",
+        "it:candidacy:2bdf2a91-de38-424a-b808-b7afbdf0f731"
+      ],
+      "link_sources": {
+        "it:candidacy:9a45a394-e8ef-47ef-956c-20988f3a8cdf": "https://www.eunews.it/2024/04/22/elezioni-europee-liste-candidati-italia/",
+        "it:candidacy:2bdf2a91-de38-424a-b808-b7afbdf0f731": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "f7cdc007-b1e3-40ec-b5d4-b9aecf59ff92": {
       "name": "Annalisa CORRADO",
@@ -432,8 +476,16 @@
       "family_name": "PICIERNO",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:e7730c8f-b845-427f-9c9d-f506f28a271b"
-      ]
+        "it:candidacy:e7730c8f-b845-427f-9c9d-f506f28a271b",
+        "it:candidacy:7f876dd3-5a5c-4676-b4dc-97b3a6b683fe"
+      ],
+      "link_sources": {
+        "it:candidacy:e7730c8f-b845-427f-9c9d-f506f28a271b": "https://www.eunews.it/2024/04/22/elezioni-europee-liste-candidati-italia/",
+        "it:candidacy:7f876dd3-5a5c-4676-b4dc-97b3a6b683fe": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      },
+      "name_history": {
+        "it:candidacy:7f876dd3-5a5c-4676-b4dc-97b3a6b683fe": "PICIERNO Giuseppina detta Pina"
+      }
     },
     "33db8172-e2e7-477b-80e2-9b09e7d2a240": {
       "name": "Alessandro RUOTOLO",
@@ -472,8 +524,13 @@
       "family_name": "SALINI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:c1caa99a-43a4-4ab2-be59-605927091418"
-      ]
+        "it:candidacy:c1caa99a-43a4-4ab2-be59-605927091418",
+        "it:candidacy:e263ce84-a155-4b99-9903-efda7b7ad84a"
+      ],
+      "link_sources": {
+        "it:candidacy:c1caa99a-43a4-4ab2-be59-605927091418": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:e263ce84-a155-4b99-9903-efda7b7ad84a": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "26a1f496-94aa-4b0d-b73e-3fd9c07dfaac": {
       "name": "Herbert DORFAMANN",
@@ -482,8 +539,16 @@
       "family_name": "DORFAMANN",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:85d6894d-ebc8-46ca-aed5-d45ba75edfa7"
-      ]
+        "it:candidacy:85d6894d-ebc8-46ca-aed5-d45ba75edfa7",
+        "it:candidacy:e0f48f1f-15b8-4fd8-8b19-c02210af8ecc"
+      ],
+      "link_sources": {
+        "it:candidacy:85d6894d-ebc8-46ca-aed5-d45ba75edfa7": "https://www.eunews.it/2024/06/13/eurodeputati-italiani-elezioni-europee/",
+        "it:candidacy:e0f48f1f-15b8-4fd8-8b19-c02210af8ecc": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      },
+      "name_history": {
+        "it:candidacy:e0f48f1f-15b8-4fd8-8b19-c02210af8ecc": "DORFMANN Herbert"
+      }
     },
     "4a7e3693-8c7d-4249-98ac-4d9bda7595fd": {
       "name": "Flavio TOSI",
@@ -512,8 +577,13 @@
       "family_name": "MARTUSCIELLO",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:cc904b31-1756-4732-9aa5-f23d71550835"
-      ]
+        "it:candidacy:cc904b31-1756-4732-9aa5-f23d71550835",
+        "it:candidacy:0c83d3e7-250f-4ea4-9bbe-ff86ad7abb37"
+      ],
+      "link_sources": {
+        "it:candidacy:cc904b31-1756-4732-9aa5-f23d71550835": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:0c83d3e7-250f-4ea4-9bbe-ff86ad7abb37": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "7355b5ce-3ab2-4879-9b34-38b56e49223f": {
       "name": "Giuseppina PRINCI",
@@ -542,8 +612,13 @@
       "family_name": "CHINNICI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:a946df06-283f-4e47-a886-bae6de6087a3"
-      ]
+        "it:candidacy:a946df06-283f-4e47-a886-bae6de6087a3",
+        "it:candidacy:9aaab18e-8321-4c10-a909-68d041a8a3f0"
+      ],
+      "link_sources": {
+        "it:candidacy:a946df06-283f-4e47-a886-bae6de6087a3": "https://www.eunews.it/2024/04/22/elezioni-europee-liste-candidati-italia/",
+        "it:candidacy:9aaab18e-8321-4c10-a909-68d041a8a3f0": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "56e2cb7f-dc3f-4126-9d38-177792097380": {
       "name": "Gaetano PEDULLÀ",
@@ -602,8 +677,13 @@
       "family_name": "FURORE",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:63c13534-e874-4208-a731-44e5db6cbea7"
-      ]
+        "it:candidacy:63c13534-e874-4208-a731-44e5db6cbea7",
+        "it:candidacy:930aaa44-5500-4281-9026-8eed85ebd747"
+      ],
+      "link_sources": {
+        "it:candidacy:63c13534-e874-4208-a731-44e5db6cbea7": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:930aaa44-5500-4281-9026-8eed85ebd747": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "88c656c4-1796-41d3-8df3-aa232d48ca17": {
       "name": "Danilo DELLA VALLE",
@@ -642,8 +722,16 @@
       "family_name": "SARDONE",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:41dd03b1-60e3-4a2c-b8a3-677ef6e0ad9c"
-      ]
+        "it:candidacy:41dd03b1-60e3-4a2c-b8a3-677ef6e0ad9c",
+        "it:candidacy:8b48649e-57a3-493f-917a-0e6bb4202737"
+      ],
+      "link_sources": {
+        "it:candidacy:41dd03b1-60e3-4a2c-b8a3-677ef6e0ad9c": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:8b48649e-57a3-493f-917a-0e6bb4202737": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      },
+      "name_history": {
+        "it:candidacy:8b48649e-57a3-493f-917a-0e6bb4202737": "SARDONE Silvia Serafina detta NARDONE detta Silvia"
+      }
     },
     "80a726c1-7fb2-43fa-a342-0fe7118290e1": {
       "name": "Isabella TOVAGLIERI",
@@ -652,8 +740,13 @@
       "family_name": "TOVAGLIERI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:03ed2b7f-6794-4b5f-b2d2-a098c84da1a4"
-      ]
+        "it:candidacy:03ed2b7f-6794-4b5f-b2d2-a098c84da1a4",
+        "it:candidacy:c9d78ac6-0c18-4578-b400-b565c316fd00"
+      ],
+      "link_sources": {
+        "it:candidacy:03ed2b7f-6794-4b5f-b2d2-a098c84da1a4": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:c9d78ac6-0c18-4578-b400-b565c316fd00": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "cb71450d-ed0a-4035-a220-cf2fb96d5484": {
       "name": "Anna Maria CISINT",
@@ -672,8 +765,13 @@
       "family_name": "BORCHIA",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:3410d1a4-61b0-43e2-a4d7-78026c3f9a5c"
-      ]
+        "it:candidacy:3410d1a4-61b0-43e2-a4d7-78026c3f9a5c",
+        "it:candidacy:c30311cf-8d56-4a5e-b0b1-bfcc61152f51"
+      ],
+      "link_sources": {
+        "it:candidacy:3410d1a4-61b0-43e2-a4d7-78026c3f9a5c": "https://www.eunews.it/2024/05/02/candidati-italiani-elezioni-europee-2024/",
+        "it:candidacy:c30311cf-8d56-4a5e-b0b1-bfcc61152f51": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "e53b8bf5-bf4f-4cb4-8c97-a5a486f66f20": {
       "name": "Susanna CECCARDI",
@@ -702,8 +800,13 @@
       "family_name": "STANCANELLI",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:4bd8b740-92cc-4995-9400-1bb9111856ab"
-      ]
+        "it:candidacy:4bd8b740-92cc-4995-9400-1bb9111856ab",
+        "it:candidacy:5e63d09d-de57-4e87-9c8c-96c71d2dc631"
+      ],
+      "link_sources": {
+        "it:candidacy:4bd8b740-92cc-4995-9400-1bb9111856ab": "https://www.eunews.it/2024/06/10/eletti-italia-elezioni-europee-preferenze/",
+        "it:candidacy:5e63d09d-de57-4e87-9c8c-96c71d2dc631": "https://www.cortedicassazione.it/resources/cms/documents/20190621_VERBALE_UEN.pdf"
+      }
     },
     "4444a477-6c21-4358-adba-0a849d85b66e": {
       "name": "Ilaria SALIS",
@@ -763,6 +866,318 @@
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
         "it:candidacy:07414114-bf6f-4cba-9b02-783f0f47d38a"
+      ]
+    },
+    "cf76e3a5-58bc-4c8e-8494-05069f74a511": {
+      "name": "CIOCCA Angelo detto “COCCIA”",
+      "candidacy_ids": [
+        "it:candidacy:ba7a07e4-3736-447d-b0da-d1af3c0cfeff"
+      ]
+    },
+    "4a92784f-d11a-4e8c-ae3e-a32031d01905": {
+      "name": "LANCINI Danilo Oscar",
+      "candidacy_ids": [
+        "it:candidacy:b13380c2-fedf-4438-8269-6ca0ba55ed96"
+      ]
+    },
+    "50ff34e1-d72b-48ef-ba07-586862f0d4b6": {
+      "name": "GANCIA in CALDEROLI Gianna",
+      "candidacy_ids": [
+        "it:candidacy:076a8ebf-1007-4af6-9b94-9211ce30c524"
+      ]
+    },
+    "7ce85a47-7e6d-4e9b-a3f7-6fc647280ac1": {
+      "name": "ZAMBELLI Stefania",
+      "candidacy_ids": [
+        "it:candidacy:2bb04d6c-e4b6-43f6-a0c6-192b50c38fdd"
+      ]
+    },
+    "25c6addb-55f5-47ed-9576-29139e658fac": {
+      "name": "PANZA Alessandro",
+      "candidacy_ids": [
+        "it:candidacy:eaa18f79-ddae-4e9d-98c6-8c5810e2c6b1"
+      ]
+    },
+    "41088143-c14b-47db-a964-4423602c392c": {
+      "name": "ZANNI Marco",
+      "candidacy_ids": [
+        "it:candidacy:1f028a75-d205-4441-a63b-b15926e04c9f"
+      ]
+    },
+    "fbe90b9c-e09d-4332-8408-71cce2d6aa55": {
+      "name": "CAMPOMENOSI Marco",
+      "candidacy_ids": [
+        "it:candidacy:4d6e7d98-3460-49c2-81de-2591661bd951"
+      ]
+    },
+    "bca97a2f-8fbd-42b1-a0fb-95218811c1a5": {
+      "name": "BIZZOTTO Mara",
+      "candidacy_ids": [
+        "it:candidacy:c8948370-a1a0-46a3-add3-a99710eefc70"
+      ]
+    },
+    "ffb89993-df28-4808-89ee-9f7f1cb6adae": {
+      "name": "DA RE Gianantonio detto Toni",
+      "candidacy_ids": [
+        "it:candidacy:c4aac1cc-7af4-4c65-b38b-d156bc9083bd"
+      ]
+    },
+    "c2aec6b2-c256-40d6-a39e-d4771e3d00ad": {
+      "name": "BASSO Alessandra",
+      "candidacy_ids": [
+        "it:candidacy:851f01bf-1149-479a-a2b5-440dca4ce5ff"
+      ]
+    },
+    "ffd15ccc-fb7c-44e5-a6a3-b186832bcc30": {
+      "name": "LIZZI Elena",
+      "candidacy_ids": [
+        "it:candidacy:c56b133b-f360-449b-a32f-e4940a17084a"
+      ]
+    },
+    "b0bd917f-e8a1-466b-a2f0-82689cca3e4a": {
+      "name": "DREOSTO Marco",
+      "candidacy_ids": [
+        "it:candidacy:0c86379d-f2f9-41d7-811d-9a438c6c491c"
+      ]
+    },
+    "fd0a5c00-178b-4d7c-bbdc-13498275b169": {
+      "name": "CONTE Rosanna",
+      "candidacy_ids": [
+        "it:candidacy:2af70e39-5ca2-4d5b-b9db-11dc262564b9"
+      ]
+    },
+    "cbe60a40-18d8-435a-83e3-895a913292f9": {
+      "name": "RINALDI Antonio Maria",
+      "candidacy_ids": [
+        "it:candidacy:2754b432-48ae-4871-94df-88971499f46f"
+      ]
+    },
+    "5e03f9bf-dee3-4ddd-95a3-614f5f3ab073": {
+      "name": "BONFRISCO Anna detta Cinzia",
+      "candidacy_ids": [
+        "it:candidacy:4e515808-1373-441c-b676-3d36ebfa3dc6"
+      ]
+    },
+    "7aacf71f-5f29-4c4c-81af-38466e294d4b": {
+      "name": "BALDASSARRE Simona Renata",
+      "candidacy_ids": [
+        "it:candidacy:82e40b58-728c-4b9b-8097-b03c80c9ef8d"
+      ]
+    },
+    "eb1fe508-8e06-4173-8ea8-eefa22b39879": {
+      "name": "REGIMENTI Luisa",
+      "candidacy_ids": [
+        "it:candidacy:ad66cf7e-c35f-4f47-a178-2d0cdda49310"
+      ]
+    },
+    "ca649a49-69fc-4d68-8c61-4beb99cec518": {
+      "name": "ADINOLFI Matteo",
+      "candidacy_ids": [
+        "it:candidacy:5d8fddec-568e-400e-8a32-dbdf50f7b226"
+      ]
+    },
+    "bd8dd519-26cf-43d2-8fe6-59792a77983b": {
+      "name": "CASANOVA Massimo",
+      "candidacy_ids": [
+        "it:candidacy:f7532efd-886e-47e1-91dd-fb7364dafd0d"
+      ]
+    },
+    "63afc59b-6b64-4fbe-b5c8-74803e74a275": {
+      "name": "CAROPPO Andrea",
+      "candidacy_ids": [
+        "it:candidacy:ecac0b92-5122-4d50-8316-80ca4f45333e"
+      ]
+    },
+    "8c8fbae4-db22-4389-87fc-2ccd4cbc1fe8": {
+      "name": "VUOLO Lucia",
+      "candidacy_ids": [
+        "it:candidacy:6a7a52da-f12b-48ba-89df-8b8f543a4abd"
+      ]
+    },
+    "965b58f4-4037-49ab-9b3a-0b9785979e15": {
+      "name": "GRANT Valentino",
+      "candidacy_ids": [
+        "it:candidacy:634ad3fb-7d19-46d2-8710-cb5e8ac181f2"
+      ]
+    },
+    "9c6a5d27-c0fd-4a9f-a344-ed9a9d123e51": {
+      "name": "TARDINO Annalisa",
+      "candidacy_ids": [
+        "it:candidacy:eedae723-e406-4d58-a702-333df0d6b71b"
+      ]
+    },
+    "043919db-c53f-44bd-9c13-4994a323c0d1": {
+      "name": "DONATO Francesca",
+      "candidacy_ids": [
+        "it:candidacy:f3a36e0d-c5f0-404f-9eed-4883539f709e"
+      ]
+    },
+    "d14022c7-0037-4d71-b75a-4da6f740162d": {
+      "name": "PISAPIA Giuliano",
+      "candidacy_ids": [
+        "it:candidacy:96a62080-f39f-41cd-af28-7a3e7466cfe5"
+      ]
+    },
+    "1c312ea2-7e3b-412a-bfd0-6809bd2fab24": {
+      "name": "MAJORINO Pierfrancesco",
+      "candidacy_ids": [
+        "it:candidacy:64ae2443-e950-48c5-937f-1e7833e6d9ce"
+      ]
+    },
+    "96e637f9-919f-4aa8-90ed-38f87e9efe46": {
+      "name": "TOIA Patrizia Ferma Francesca",
+      "candidacy_ids": [
+        "it:candidacy:ac5b6906-f460-4dc3-81f9-883f3f3a03ce"
+      ]
+    },
+    "8db9d4a1-4dae-4798-a9e1-53ab6e5782f5": {
+      "name": "CALENDA Carlo",
+      "candidacy_ids": [
+        "it:candidacy:3fb3a434-47f6-487d-9258-2774a2b4c83a"
+      ]
+    },
+    "3c9b9382-3f29-411a-a363-84dd0cc99f41": {
+      "name": "DE CASTRO Paolo",
+      "candidacy_ids": [
+        "it:candidacy:8a6c1b1b-23b9-49a3-b5f9-9acb99515eb8"
+      ]
+    },
+    "7383784f-783c-4d65-9c9b-68e939a4009a": {
+      "name": "BONAFE’ Simona",
+      "candidacy_ids": [
+        "it:candidacy:93d8d98e-00cf-4a4c-9e76-ada22e1195fd"
+      ]
+    },
+    "26ce5ab6-ff45-465f-8bf0-fc3e3d38a7a4": {
+      "name": "SASSOLI David Maria",
+      "candidacy_ids": [
+        "it:candidacy:d291c5c9-2658-4d04-b8e7-24e5cde02ee7"
+      ]
+    },
+    "df2da6bc-31e3-4ff4-ae0e-88e98942bfdc": {
+      "name": "SMERIGLIO Massimiliano",
+      "candidacy_ids": [
+        "it:candidacy:cb4d8711-8568-4a18-805b-526803b4476c"
+      ]
+    },
+    "3ccf4622-0302-48c5-b5e2-4dc5df62de6c": {
+      "name": "GUALTIERI Roberto",
+      "candidacy_ids": [
+        "it:candidacy:155ee9e4-e748-4d95-a89f-74b0981d617f"
+      ]
+    },
+    "4df7304b-bda3-4c21-a6c4-b826d1b86e0a": {
+      "name": "ROBERTI Franco",
+      "candidacy_ids": [
+        "it:candidacy:df803d5b-7573-4651-828e-1ef25b087b8b"
+      ]
+    },
+    "87e0f78e-1b59-4cac-a659-1ac9e43077ba": {
+      "name": "FERRANDINO Giuseppe detto Giosi",
+      "candidacy_ids": [
+        "it:candidacy:654b9041-594e-4177-b2e5-b675108e3dfe"
+      ]
+    },
+    "386b3c80-7fbe-4b02-bf4a-bc359b8c5342": {
+      "name": "COZZOLINO Andrea",
+      "candidacy_ids": [
+        "it:candidacy:9af05a99-d419-4473-8af4-21210d6797dd"
+      ]
+    },
+    "e2fb511a-5acd-42e7-8a6e-5ceb4f1dccc3": {
+      "name": "BARTOLO Pietro",
+      "candidacy_ids": [
+        "it:candidacy:ff2a9046-6fa8-4fc2-9a65-7ce03c11b6ff"
+      ]
+    },
+    "205f25db-bf55-4484-b045-8b70f26ec483": {
+      "name": "EVI Eleonora",
+      "candidacy_ids": [
+        "it:candidacy:8e980947-5230-4e90-9b70-f50fbd176f04"
+      ]
+    },
+    "f92ddf26-32a6-40c7-a90d-66a75d74a650": {
+      "name": "BEGHIN Tiziana",
+      "candidacy_ids": [
+        "it:candidacy:071b943a-615b-4b27-860d-ff0c402c178c"
+      ]
+    },
+    "74cb3d59-f2ef-4b3b-b84c-200f3e287be8": {
+      "name": "ZULLO Marco",
+      "candidacy_ids": [
+        "it:candidacy:66469f49-4c30-4d5e-b737-1e489354c9b1"
+      ]
+    },
+    "e41cc5b7-2c3f-46fc-a989-17578a7ff67a": {
+      "name": "PIGNEDOLI Sabrina",
+      "candidacy_ids": [
+        "it:candidacy:cf85db75-51e0-4fce-b912-93d223566b0a"
+      ]
+    },
+    "681c2333-0cf1-44d5-906d-b9b953e49818": {
+      "name": "CASTALDO Fabio Massimo",
+      "candidacy_ids": [
+        "it:candidacy:dfbf4021-f201-47bc-96e1-e919034a3016"
+      ]
+    },
+    "944ac72f-c054-47b9-85a1-af7bdafce97c": {
+      "name": "RONDINELLI Daniela",
+      "candidacy_ids": [
+        "it:candidacy:97bf475c-9ebd-489f-a66b-abcab4f27641"
+      ]
+    },
+    "3b95aabf-2520-40a8-bb9e-445a5d264baa": {
+      "name": "FERRARA Laura",
+      "candidacy_ids": [
+        "it:candidacy:335a84ea-8736-4916-981b-997f985a1617"
+      ]
+    },
+    "d5bc8243-f970-4cdb-b0ab-ec92d1e0e545": {
+      "name": "PEDICINI Piernicola",
+      "candidacy_ids": [
+        "it:candidacy:2c056eca-35e7-4ec5-9c75-ea59b377c104"
+      ]
+    },
+    "5c33b34a-4065-4c54-92a4-4b802d9aa510": {
+      "name": "D’AMATO Rosa",
+      "candidacy_ids": [
+        "it:candidacy:7a69a24c-8da2-4e7f-8797-6949acce6317"
+      ]
+    },
+    "37232e48-ba06-45e4-bdb4-9aaf35b6498b": {
+      "name": "ADINOLFI Isabella detta Isa",
+      "candidacy_ids": [
+        "it:candidacy:54e95b76-ea19-4c7f-b3dd-37d498ac8b9b"
+      ]
+    },
+    "d53056b5-d6d8-4661-a255-a36330de4856": {
+      "name": "GIARRUSSO Dino Riccardo Maria detto Iena",
+      "candidacy_ids": [
+        "it:candidacy:2c0ed966-abe4-4aea-9931-23845a7c30d9"
+      ]
+    },
+    "fc75a323-e38e-475a-b4bd-a3313e5823de": {
+      "name": "CORRAO Ignazio",
+      "candidacy_ids": [
+        "it:candidacy:aa4c8391-2e48-4337-95d8-a94879687a8a"
+      ]
+    },
+    "8b4f71b3-8e09-415f-86a4-549bb6eb016a": {
+      "name": "BERLUSCONI Silvio",
+      "candidacy_ids": [
+        "it:candidacy:58057e2e-0ca7-4422-b5e6-0c0f39a81726"
+      ]
+    },
+    "2c482b1f-5096-427c-8bde-667806bf6de2": {
+      "name": "TAJANI Antonio",
+      "candidacy_ids": [
+        "it:candidacy:030566e6-c238-41b2-a602-86fc96c2432c"
+      ]
+    },
+    "36d4b18f-22c7-4fd6-b133-bb514e4df57d": {
+      "name": "FITTO Raffaele",
+      "candidacy_ids": [
+        "it:candidacy:49b0e26d-f4c6-4b3f-a274-7db85e0558cf"
       ]
     }
   },

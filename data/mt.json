@@ -1,15 +1,23 @@
 {
   "country_code": "mt",
   "sources": [
-    "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv"
+    "https://datawrapper.dwcdn.net/E5IUT/3/dataset.csv",
+    "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0020/402590/MEPdetailedcounts2019.xlsx",
+    "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
     "9f2d267e-5541-4f02-844a-b65660b6bfcc": {
       "name": "Alex Agius Saliba",
       "candidacy_ids": [
-        "mt:candidacy:84fe909c-7cb3-4a2a-960d-11b78b9c9765"
-      ]
+        "mt:candidacy:84fe909c-7cb3-4a2a-960d-11b78b9c9765",
+        "mt:candidacy:43c6ed0c-94fd-4701-8e9f-d5411c01c79e"
+      ],
+      "link_sources": {
+        "mt:candidacy:84fe909c-7cb3-4a2a-960d-11b78b9c9765": "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
+        "mt:candidacy:43c6ed0c-94fd-4701-8e9f-d5411c01c79e": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
+      }
     },
     "9ea5026a-5c1f-4b19-afe9-f4fee4930ba2": {
       "name": "Daniel Attard",
@@ -32,13 +40,41 @@
     "f7219606-975a-49e4-8313-969ffec71aa4": {
       "name": "David Casa",
       "candidacy_ids": [
-        "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a"
-      ]
+        "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a",
+        "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636"
+      ],
+      "link_sources": {
+        "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a": "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
+        "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
+      }
     },
     "067f17b7-e317-4646-a14e-2540df99805a": {
       "name": "Roberta Metsola",
       "candidacy_ids": [
-        "mt:candidacy:54091e96-8ec0-4002-b738-29bca5aa8886"
+        "mt:candidacy:54091e96-8ec0-4002-b738-29bca5aa8886",
+        "mt:candidacy:742263d2-5ca0-47f5-a2a2-0d5344b0a39e"
+      ],
+      "link_sources": {
+        "mt:candidacy:54091e96-8ec0-4002-b738-29bca5aa8886": "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
+        "mt:candidacy:742263d2-5ca0-47f5-a2a2-0d5344b0a39e": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019"
+      }
+    },
+    "7b105834-6423-4b20-a98f-9aec1f082f03": {
+      "name": "Josianne Cutajar",
+      "candidacy_ids": [
+        "mt:candidacy:1f184ed9-674c-487f-897c-0655f35f7155"
+      ]
+    },
+    "9ddcc8c7-5d2c-47eb-86c4-3b918edb1e59": {
+      "name": "Miriam Dalli",
+      "candidacy_ids": [
+        "mt:candidacy:3cc379dc-f5e5-4a74-9a67-000f3bc0dba0"
+      ]
+    },
+    "9d692331-95a6-46fd-b9e7-7bbc4c70302f": {
+      "name": "Alfred Sant",
+      "candidacy_ids": [
+        "mt:candidacy:1153b852-de22-4cb3-9383-6d25aaf12f88"
       ]
     }
   }

@@ -2,26 +2,45 @@
   "country_code": "se",
   "retrieved_on": "2026-12-30",
   "sources": [
+    "https://arquivo.pt/noFrame/replay/20190606223433id_/https://data.val.se/val/ep2019/slutresultat/protokoll/protokoll_00E.pdf",
+    "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html",
+    "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+    "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
     "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
   ],
   "people": {
     "8ef2c04f-42d2-41e4-854a-acd9112e34df": {
       "name": "Heléne Fritzon",
       "candidacy_ids": [
-        "se:candidacy:2c5d6f97-fcfb-4a85-889f-fc633def1014"
-      ]
+        "se:candidacy:2c5d6f97-fcfb-4a85-889f-fc633def1014",
+        "se:candidacy:2b7c38a6-bb23-4015-997b-03c9ab039e66"
+      ],
+      "link_sources": {
+        "se:candidacy:2c5d6f97-fcfb-4a85-889f-fc633def1014": "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+        "se:candidacy:2b7c38a6-bb23-4015-997b-03c9ab039e66": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "9144b13c-9d72-4ab0-b6a9-798f95cc1feb": {
       "name": "Johan Danielsson",
       "candidacy_ids": [
-        "se:candidacy:dd219dcb-b504-4502-ac99-ace48f856edb"
-      ]
+        "se:candidacy:dd219dcb-b504-4502-ac99-ace48f856edb",
+        "se:candidacy:76f2c8d8-1a4a-4613-ba10-3658f1306640"
+      ],
+      "link_sources": {
+        "se:candidacy:dd219dcb-b504-4502-ac99-ace48f856edb": "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
+        "se:candidacy:76f2c8d8-1a4a-4613-ba10-3658f1306640": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "f5075b20-b18d-4d57-aebb-beb19bfb2580": {
       "name": "Evin Incir",
       "candidacy_ids": [
-        "se:candidacy:500e2ea7-06d6-44b9-8fd0-a126d5cbe65a"
-      ]
+        "se:candidacy:500e2ea7-06d6-44b9-8fd0-a126d5cbe65a",
+        "se:candidacy:3a124f25-dbbe-4058-9aa0-fe0ee8d856bb"
+      ],
+      "link_sources": {
+        "se:candidacy:500e2ea7-06d6-44b9-8fd0-a126d5cbe65a": "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+        "se:candidacy:3a124f25-dbbe-4058-9aa0-fe0ee8d856bb": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "af3625b3-f3a0-43e6-9105-d37c51bae470": {
       "name": "Adnan Dibrani",
@@ -38,38 +57,68 @@
     "e743d06e-5e6c-4f45-8038-97b710ce0bc1": {
       "name": "Tomas Tobé",
       "candidacy_ids": [
-        "se:candidacy:02503182-3043-47f9-97b3-5e046601510d"
-      ]
+        "se:candidacy:02503182-3043-47f9-97b3-5e046601510d",
+        "se:candidacy:990d88a4-8c1c-41da-9efc-21f6cadb5e87"
+      ],
+      "link_sources": {
+        "se:candidacy:02503182-3043-47f9-97b3-5e046601510d": "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
+        "se:candidacy:990d88a4-8c1c-41da-9efc-21f6cadb5e87": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "9f4481d1-478e-40ad-a3f0-95bb56c7139c": {
       "name": "Jessica Polfjärd",
       "candidacy_ids": [
-        "se:candidacy:7665d790-f700-462e-82d7-cd9147d24cb5"
-      ]
+        "se:candidacy:7665d790-f700-462e-82d7-cd9147d24cb5",
+        "se:candidacy:6970129f-b211-4b16-a842-b4e1bc4a971f"
+      ],
+      "link_sources": {
+        "se:candidacy:7665d790-f700-462e-82d7-cd9147d24cb5": "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
+        "se:candidacy:6970129f-b211-4b16-a842-b4e1bc4a971f": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "aea4301c-a7b0-496d-b9ce-48183e85c4a7": {
       "name": "Jörgen Warborn",
       "candidacy_ids": [
-        "se:candidacy:735103d9-5bc9-4a3c-9bc7-d407ddbc7593"
-      ]
+        "se:candidacy:735103d9-5bc9-4a3c-9bc7-d407ddbc7593",
+        "se:candidacy:25eecc4f-e42d-4d77-a754-d49178e5b905"
+      ],
+      "link_sources": {
+        "se:candidacy:735103d9-5bc9-4a3c-9bc7-d407ddbc7593": "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
+        "se:candidacy:25eecc4f-e42d-4d77-a754-d49178e5b905": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "4b62b4e0-c7fc-4a6c-aa06-35d4001989bc": {
       "name": "Arba Kokalari",
       "candidacy_ids": [
-        "se:candidacy:244e63fd-a4ab-48b3-ade4-a3b6e99a2836"
-      ]
+        "se:candidacy:244e63fd-a4ab-48b3-ade4-a3b6e99a2836",
+        "se:candidacy:40fd985f-8096-4eec-9607-a438b62a7e10"
+      ],
+      "link_sources": {
+        "se:candidacy:244e63fd-a4ab-48b3-ade4-a3b6e99a2836": "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
+        "se:candidacy:40fd985f-8096-4eec-9607-a438b62a7e10": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "3d3c3020-838f-46f7-890c-991ec2ef48de": {
       "name": "Alice Bah Kuhnke",
       "candidacy_ids": [
-        "se:candidacy:262abbd0-cb28-46cf-a4c2-6dd9a320bf21"
-      ]
+        "se:candidacy:262abbd0-cb28-46cf-a4c2-6dd9a320bf21",
+        "se:candidacy:8f6bfe5e-b11f-41bc-9eae-a6387ce37de2"
+      ],
+      "link_sources": {
+        "se:candidacy:262abbd0-cb28-46cf-a4c2-6dd9a320bf21": "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+        "se:candidacy:8f6bfe5e-b11f-41bc-9eae-a6387ce37de2": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "11d52a9d-ee52-44e5-bc53-e6e34122922e": {
       "name": "Pär Holmgren",
       "candidacy_ids": [
-        "se:candidacy:99de35c8-78e8-41d1-aaf1-57616e719969"
-      ]
+        "se:candidacy:99de35c8-78e8-41d1-aaf1-57616e719969",
+        "se:candidacy:2c0fc88b-6e88-4c41-bd34-373727da3312"
+      ],
+      "link_sources": {
+        "se:candidacy:99de35c8-78e8-41d1-aaf1-57616e719969": "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+        "se:candidacy:2c0fc88b-6e88-4c41-bd34-373727da3312": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "ccc4cbb7-022e-4cb4-9285-5ceb1a625426": {
       "name": "Isabella Lövin",
@@ -80,8 +129,13 @@
     "4650ebfb-24f7-462c-973f-a86d429ef421": {
       "name": "Charlie Weimers",
       "candidacy_ids": [
-        "se:candidacy:a548b967-35a8-4c13-84c1-f1104086d7a2"
-      ]
+        "se:candidacy:a548b967-35a8-4c13-84c1-f1104086d7a2",
+        "se:candidacy:df802cb5-426b-4b4e-aa52-ea0d4a6ded38"
+      ],
+      "link_sources": {
+        "se:candidacy:a548b967-35a8-4c13-84c1-f1104086d7a2": "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+        "se:candidacy:df802cb5-426b-4b4e-aa52-ea0d4a6ded38": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "f1a04b75-2456-4528-b612-34f1be6b56d5": {
       "name": "Beatrice Timgren",
@@ -116,8 +170,13 @@
     "7946cec7-f121-422f-a47f-7223c3f95b38": {
       "name": "Abir Al-Sahlani",
       "candidacy_ids": [
-        "se:candidacy:a82e0679-0863-4584-a6c9-1b4dbaa9cc3f"
-      ]
+        "se:candidacy:a82e0679-0863-4584-a6c9-1b4dbaa9cc3f",
+        "se:candidacy:24f67e21-87ab-4064-81f7-3503804ee771"
+      ],
+      "link_sources": {
+        "se:candidacy:a82e0679-0863-4584-a6c9-1b4dbaa9cc3f": "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
+        "se:candidacy:24f67e21-87ab-4064-81f7-3503804ee771": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
     },
     "1308877b-83da-4a00-895c-7334b486d748": {
       "name": "Alice Teodorescu Måwe",
@@ -128,7 +187,60 @@
     "7de79b39-a1ca-4170-b32f-6ed584f37c2d": {
       "name": "Karin Karlsbro",
       "candidacy_ids": [
-        "se:candidacy:767f3dca-6cda-4c16-a6e0-0964f8f82ead"
+        "se:candidacy:767f3dca-6cda-4c16-a6e0-0964f8f82ead",
+        "se:candidacy:1307e0df-40b6-49f1-b459-80c92a05bb55"
+      ],
+      "link_sources": {
+        "se:candidacy:767f3dca-6cda-4c16-a6e0-0964f8f82ead": "https://data.val.se/filer/euval2024/parti/kandidaturer.zip",
+        "se:candidacy:1307e0df-40b6-49f1-b459-80c92a05bb55": "https://arquivo.pt/noFrame/replay/20190606223543id_/https://data.val.se/val/ep2019/valsedlar/E/rike/valsedlar.html"
+      }
+    },
+    "9e23dc21-e5dd-496c-adae-596177a9a4d7": {
+      "name": "Fredrick Federley",
+      "candidacy_ids": [
+        "se:candidacy:a6fa4342-d7f2-4df6-9c8e-c7ceab373bcf"
+      ]
+    },
+    "83a3d4ce-c926-4fe0-b684-7ff40148de56": {
+      "name": "Sara Skyttedal",
+      "candidacy_ids": [
+        "se:candidacy:0af8ff92-0800-4e96-ba48-9aa4e53fd098"
+      ]
+    },
+    "ccc76a41-0058-4141-a7ef-1f4597aa76a9": {
+      "name": "David Lega",
+      "candidacy_ids": [
+        "se:candidacy:95bdeb60-aa7b-4367-863a-8b0def6745ed"
+      ]
+    },
+    "888c4907-842a-4860-927b-2264dc5ec47e": {
+      "name": "Jytte Guteland",
+      "candidacy_ids": [
+        "se:candidacy:12b59a72-0de8-4e60-a231-7c60e0bd9364"
+      ]
+    },
+    "de3dd9cd-df77-4f0b-aa5c-ac51eb76cc43": {
+      "name": "Erik Bergkvist",
+      "candidacy_ids": [
+        "se:candidacy:79a95647-d17f-46fe-ba99-6f39655d61d9"
+      ]
+    },
+    "d8657f6f-504d-4dab-916c-eea3cdb409b6": {
+      "name": "Malin Björk",
+      "candidacy_ids": [
+        "se:candidacy:f76c8eaf-b554-4afc-97c8-21550461a93b"
+      ]
+    },
+    "31d3a587-7e3b-4e80-a95d-e178cc02cbe9": {
+      "name": "Peter Lundgren",
+      "candidacy_ids": [
+        "se:candidacy:594ce590-4ea9-42a9-9b98-99e89405006a"
+      ]
+    },
+    "8184f9b6-bb6a-49f6-b30c-d064186bd623": {
+      "name": "Jessica Stegrud",
+      "candidacy_ids": [
+        "se:candidacy:c0bfe9a0-9c45-4483-964e-ad77b4d198d8"
       ]
     }
   }

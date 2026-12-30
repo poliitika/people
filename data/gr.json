@@ -1,7 +1,12 @@
 {
   "country_code": "gr",
   "sources": [
-    "https://ekloges.ypes.gr/current/stat/e/cd_0.js"
+    "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js",
+    "https://ekloges-prev.singularlogic.eu/2019/stat/e/cd_0.js",
+    "https://ekloges.ypes.gr/current/stat/e/cd_0.js",
+    "https://www.iefimerida.gr/politiki/eyroekloges-2024-20-ypopsifioi-anakoinonei-nd",
+    "https://www.protothema.gr/politics/article/1489603/deite-live-i-parousiasi-ton-42-upopsifion-eurovouleuton-tou-suriza-apo-ton-kasselaki/",
+    "https://www.protothema.gr/politics/article/1507207/euroekloges-2024-oi-21-ellines-eurovouleutes-pou-eklegodai-deite-tous-staurous-pou-piran/"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
@@ -14,14 +19,27 @@
     "a2245eff-dd08-46b0-ba5a-726a8afe7d11": {
       "name": "Μεϊμαράκης Ευάγγελος-Βασίλειος",
       "candidacy_ids": [
-        "gr:candidacy:6db260b3-6bb1-4c08-856e-9de22e35dd59"
-      ]
+        "gr:candidacy:6db260b3-6bb1-4c08-856e-9de22e35dd59",
+        "gr:candidacy:1be6afc5-6d56-4c2f-aace-166e582c15b3"
+      ],
+      "link_sources": {
+        "gr:candidacy:6db260b3-6bb1-4c08-856e-9de22e35dd59": "https://www.iefimerida.gr/politiki/eyroekloges-2024-20-ypopsifioi-anakoinonei-nd",
+        "gr:candidacy:1be6afc5-6d56-4c2f-aace-166e582c15b3": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+      }
     },
     "ecac8a74-2c51-4f2f-86ca-1f64f3b9ecc7": {
       "name": "Βόζεμπεργκ-Βρυωνίδη Ελισσάβετ (Ελίζα)",
       "candidacy_ids": [
-        "gr:candidacy:4c6dd8e0-f7ab-4eef-b068-7ba0e775bc2a"
-      ]
+        "gr:candidacy:4c6dd8e0-f7ab-4eef-b068-7ba0e775bc2a",
+        "gr:candidacy:0ae53c1c-3875-4263-b5f5-067591fd9442"
+      ],
+      "link_sources": {
+        "gr:candidacy:4c6dd8e0-f7ab-4eef-b068-7ba0e775bc2a": "https://www.iefimerida.gr/politiki/eyroekloges-2024-20-ypopsifioi-anakoinonei-nd",
+        "gr:candidacy:0ae53c1c-3875-4263-b5f5-067591fd9442": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+      },
+      "name_history": {
+        "gr:candidacy:0ae53c1c-3875-4263-b5f5-067591fd9442": "Βόζεμπεργκ-Βρυωνίδη Ελισσάβετ"
+      }
     },
     "b3a61df6-4f8b-49bc-8196-7552e89f9cac": {
       "name": "Μπελέρης Διονύσιος-Φρέντης",
@@ -38,8 +56,13 @@
     "de9473d1-5404-4fbe-8afe-9ead53085d68": {
       "name": "Κεφαλογιάννης Εμμανουήλ",
       "candidacy_ids": [
-        "gr:candidacy:21cf5b4c-ccb7-43e1-a461-6ca8e8bf9284"
-      ]
+        "gr:candidacy:21cf5b4c-ccb7-43e1-a461-6ca8e8bf9284",
+        "gr:candidacy:3d2cd0e5-7c3f-438b-b4ca-abda13285783"
+      ],
+      "link_sources": {
+        "gr:candidacy:21cf5b4c-ccb7-43e1-a461-6ca8e8bf9284": "https://www.iefimerida.gr/politiki/eyroekloges-2024-20-ypopsifioi-anakoinonei-nd",
+        "gr:candidacy:3d2cd0e5-7c3f-438b-b4ca-abda13285783": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+      }
     },
     "92e92af5-4637-48ed-84b6-1a3d888e70a5": {
       "name": "Τσιόδρας Δημήτριος",
@@ -50,8 +73,13 @@
     "4e063f72-b72f-4540-8344-3056bbfac023": {
       "name": "Αρβανίτης Κωνσταντίνος",
       "candidacy_ids": [
-        "gr:candidacy:cd41ea27-e69b-41cd-ada0-ad661ba63997"
-      ]
+        "gr:candidacy:cd41ea27-e69b-41cd-ada0-ad661ba63997",
+        "gr:candidacy:7478fd7b-1f18-40ed-a46d-61316e841d6c"
+      ],
+      "link_sources": {
+        "gr:candidacy:cd41ea27-e69b-41cd-ada0-ad661ba63997": "https://www.protothema.gr/politics/article/1489603/deite-live-i-parousiasi-ton-42-upopsifion-eurovouleuton-tou-suriza-apo-ton-kasselaki/",
+        "gr:candidacy:7478fd7b-1f18-40ed-a46d-61316e841d6c": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+      }
     },
     "bd4f3524-8394-4246-942f-fece177709e0": {
       "name": "Φαραντούρης Νικόλαος",
@@ -68,8 +96,13 @@
     "da391837-8325-4c64-a7b8-3fe88b4bf4c5": {
       "name": "Κουντουρά Έλενα",
       "candidacy_ids": [
-        "gr:candidacy:4cc13d5e-03a6-43d2-9c2d-c12e64d07906"
-      ]
+        "gr:candidacy:4cc13d5e-03a6-43d2-9c2d-c12e64d07906",
+        "gr:candidacy:ebd17477-3558-4fd2-83ad-cb957b8b955a"
+      ],
+      "link_sources": {
+        "gr:candidacy:4cc13d5e-03a6-43d2-9c2d-c12e64d07906": "https://www.protothema.gr/politics/article/1489603/deite-live-i-parousiasi-ton-42-upopsifion-eurovouleuton-tou-suriza-apo-ton-kasselaki/",
+        "gr:candidacy:ebd17477-3558-4fd2-83ad-cb957b8b955a": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+      }
     },
     "73f9a2b9-0712-4091-a81a-d1d23c8de7de": {
       "name": "Παπανδρέου Νικόλαος",
@@ -98,8 +131,13 @@
     "5c1dc2f8-fd7f-46a3-985b-a758b43ec77a": {
       "name": "Παπαδάκης Κωνσταντίνος",
       "candidacy_ids": [
-        "gr:candidacy:36f6cced-e1e2-4928-98cd-4ec683352463"
-      ]
+        "gr:candidacy:36f6cced-e1e2-4928-98cd-4ec683352463",
+        "gr:candidacy:73f3817b-4ff2-4503-9ca0-cc11e8d49f5f"
+      ],
+      "link_sources": {
+        "gr:candidacy:36f6cced-e1e2-4928-98cd-4ec683352463": "https://www.protothema.gr/politics/article/1507207/euroekloges-2024-oi-21-ellines-eurovouleutes-pou-eklegodai-deite-tous-staurous-pou-piran/",
+        "gr:candidacy:73f3817b-4ff2-4503-9ca0-cc11e8d49f5f": "https://ekloges-prev.singularlogic.eu/2019/dyn/e/21.js"
+      }
     },
     "ddf6e651-9676-4445-8394-09085ce16fae": {
       "name": "Φράγκος Εμμανουήλ (Φραγκούλης)",
@@ -129,6 +167,96 @@
       "name": "Λατινοπούλου Αφροδίτη",
       "candidacy_ids": [
         "gr:candidacy:dbad195b-5565-4bd3-9202-4206190f2ee4"
+      ]
+    },
+    "d43b6fd6-862e-41ce-89fb-52893c30440d": {
+      "name": "Γεωργούλης Αλέξανδρος",
+      "candidacy_ids": [
+        "gr:candidacy:babeec75-94a9-44a8-a3d6-8f58630b0e6f"
+      ]
+    },
+    "9da138fb-2cee-4852-954a-3a45c50e9004": {
+      "name": "Κόκκαλης Πέτρος",
+      "candidacy_ids": [
+        "gr:candidacy:6b5741f2-cc7f-4505-b4e0-3cbb9ec56f23"
+      ]
+    },
+    "770c5df7-a83d-4585-aa80-e2f35c9cd3b3": {
+      "name": "Κούλογλου Στυλιανός",
+      "candidacy_ids": [
+        "gr:candidacy:c7b57cc0-e7f3-487f-be8c-eb21b236e311"
+      ]
+    },
+    "66d2dcdf-256e-403d-912c-dfd0e79b7434": {
+      "name": "Παπαδημούλης Δημήτριος",
+      "candidacy_ids": [
+        "gr:candidacy:0e6ee104-0b90-493b-b357-b3b8fbcf439b"
+      ]
+    },
+    "d36afbfd-c730-417d-9a76-50ea4d8df8cd": {
+      "name": "Ασημακοπούλου Αννα-Μισέλ",
+      "candidacy_ids": [
+        "gr:candidacy:a2f1d8e1-82b6-43e1-80bd-1c2bf6ad8ee0"
+      ]
+    },
+    "9702cea1-79ab-4e19-a226-5f43250ab2d8": {
+      "name": "Ζαγοράκης Θεόδωρος",
+      "candidacy_ids": [
+        "gr:candidacy:97fe8d24-204b-4f16-9bb1-a515f04e0278"
+      ]
+    },
+    "410ec5d4-55ce-4536-b6c5-9c104232d987": {
+      "name": "Κυμπουρόπουλος Στυλιανός",
+      "candidacy_ids": [
+        "gr:candidacy:a20dbde7-7eea-4192-9e80-a1a7964d9729"
+      ]
+    },
+    "1a313dea-450e-4cac-bba9-9de0b52eba5d": {
+      "name": "Κύρτσος Γεώργιος",
+      "candidacy_ids": [
+        "gr:candidacy:1d28dbdb-b306-43d4-b453-ccd1dc9867fc"
+      ]
+    },
+    "6986bd65-6d6f-4b1f-af73-08929c6f2cf8": {
+      "name": "Σπυράκη Μαρία",
+      "candidacy_ids": [
+        "gr:candidacy:ec0cd56c-0504-4d04-b6ce-3460c9766cc3"
+      ]
+    },
+    "dd87e2a6-6731-473e-a557-12903e7b8feb": {
+      "name": "Κωνσταντίνου Αθανάσιος",
+      "candidacy_ids": [
+        "gr:candidacy:ee847110-4f68-491a-a09d-74f877704a63"
+      ]
+    },
+    "024a01d9-ad59-41b6-93c9-f7ad839c0e9f": {
+      "name": "Λαγός Ιωάννης",
+      "candidacy_ids": [
+        "gr:candidacy:20e5713f-6beb-4327-ba34-e804c1020d69"
+      ]
+    },
+    "df094c3f-144e-484e-ab60-a27dc7da32ce": {
+      "name": "Ανδρουλάκης Νικόλαος",
+      "candidacy_ids": [
+        "gr:candidacy:8ff93109-2394-4ee5-9daf-fbbfecea57ee"
+      ]
+    },
+    "d1adb788-79d2-4423-99be-1a6c271377fd": {
+      "name": "Καϊλή Ευδοξία-Εύα",
+      "candidacy_ids": [
+        "gr:candidacy:54f34360-519f-446b-adcd-07a713dfc0cf"
+      ]
+    },
+    "1545cd95-c1db-4835-bf56-d6d8ed8b7742": {
+      "name": "Διγενή Ασημίνα (Σεμίνα)",
+      "candidacy_ids": [
+        "gr:candidacy:c4b3705f-c703-4790-9775-a32abbfc5bd3"
+      ]
+    },
+    "5bab7a0f-7a19-42be-afd6-8841a7b8962a": {
+      "name": "Βελόπουλος Κυριάκος",
+      "candidacy_ids": [
+        "gr:candidacy:f5058b8b-7418-4214-9f12-5762ad4b8071"
       ]
     }
   }

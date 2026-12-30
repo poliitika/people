@@ -1,16 +1,27 @@
 {
   "country_code": "cy",
   "sources": [
+    "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/",
     "https://reporter.com.cy/article/2024/6/10/780072/auta-einai-ta-telika-apotelesmata-ton-euroeklogon/",
-    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide"
+    "https://results.elections.moi.gov.cy/greek/european_elections_2024_163/islandwide",
+    "https://www.data.gov.cy/sites/default/files/Book2.csv",
+    "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
     "2644d526-0993-4858-ad0f-e7567dff4672": {
       "name": "ΛΟΥΚΑΣ ΦΟΥΡΛΑΣ",
       "candidacy_ids": [
-        "cy:candidacy:b8bbfcae-d920-4c53-ac6e-282941e30f2f"
-      ]
+        "cy:candidacy:b8bbfcae-d920-4c53-ac6e-282941e30f2f",
+        "cy:candidacy:bee89720-b427-49a4-ba66-3d6718519ee8"
+      ],
+      "link_sources": {
+        "cy:candidacy:b8bbfcae-d920-4c53-ac6e-282941e30f2f": "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou",
+        "cy:candidacy:bee89720-b427-49a4-ba66-3d6718519ee8": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
+      },
+      "name_history": {
+        "cy:candidacy:bee89720-b427-49a4-ba66-3d6718519ee8": "ΦΟΥΡΛΑΣ ΛΟΥΚΑΣ"
+      }
     },
     "325b9311-f40f-4b11-8598-877542954cbd": {
       "name": "ΜΙΧΑΛΗΣ ΧΑΤΖΗΠΑΝΤΕΛΑ",
@@ -21,8 +32,16 @@
     "e5da572d-dd4d-4032-aa15-d83b741a6c3e": {
       "name": "ΓΙΩΡΓΟΣ ΓΕΩΡΓΙΟΥ",
       "candidacy_ids": [
-        "cy:candidacy:7a3d9e66-3cf2-4f9e-80b6-cd77cb36f4d3"
-      ]
+        "cy:candidacy:7a3d9e66-3cf2-4f9e-80b6-cd77cb36f4d3",
+        "cy:candidacy:217a0edf-b00f-44ad-a697-b74932283e3c"
+      ],
+      "link_sources": {
+        "cy:candidacy:7a3d9e66-3cf2-4f9e-80b6-cd77cb36f4d3": "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou",
+        "cy:candidacy:217a0edf-b00f-44ad-a697-b74932283e3c": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
+      },
+      "name_history": {
+        "cy:candidacy:217a0edf-b00f-44ad-a697-b74932283e3c": "ΓΕΩΡΓΙΟΥ ΓIΩΡΓΟΣ"
+      }
     },
     "d9a2b288-a1f1-457c-b875-ad7e497e2033": {
       "name": "ΓΕΑΔΗΣ ΓΕΑΔΗ",
@@ -33,13 +52,39 @@
     "3a67dc24-9446-4c9d-82a4-5691a7c09257": {
       "name": "ΚΩΣΤΑΣ ΜΑΥΡΙΔΗΣ",
       "candidacy_ids": [
-        "cy:candidacy:5130f0ca-bf82-460c-8604-9062c1aca62a"
-      ]
+        "cy:candidacy:5130f0ca-bf82-460c-8604-9062c1aca62a",
+        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9"
+      ],
+      "link_sources": {
+        "cy:candidacy:5130f0ca-bf82-460c-8604-9062c1aca62a": "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou",
+        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9": "https://news.rik.cy/el/article/2019/5/27/anakeruxe-kuprion-eurobouleuton-kai-episema-telika-apotelesmata/"
+      },
+      "name_history": {
+        "cy:candidacy:e482133b-e845-4f1e-b478-7e4660f70cd9": "ΜΑΥΡΙΔΗΣ ΚΩΣΤΑΣ"
+      }
     },
     "fe732877-4a16-4f16-a17f-39d250588097": {
       "name": "ΦΕΙΔΙΑΣ ΠΑΝΑΓΙΩΤΟΥ",
       "candidacy_ids": [
         "cy:candidacy:a2b84c67-884f-4b4b-b2bc-2f05867ac118"
+      ]
+    },
+    "10d59249-ef8e-41c1-a013-3067c3aaf443": {
+      "name": "ΧΡΙΣΤΟΦΟΡΟΥ ΛΕΥΤΕΡΗΣ",
+      "candidacy_ids": [
+        "cy:candidacy:fdb95393-ae7b-4b26-8ec8-eff2fe981a95"
+      ]
+    },
+    "f4e592ea-299c-498e-8034-6a7fa8177b78": {
+      "name": "ΚΙΖΙΛΓΙΟΥΡΕΚ ΝΙΑΖΙ",
+      "candidacy_ids": [
+        "cy:candidacy:7c233020-e1dd-48d6-b04c-3d7e6834fce4"
+      ]
+    },
+    "8ac60fa7-4ec3-43fa-ac18-cad704656c84": {
+      "name": "ΠΑΠΑΔΑΚΗΣ ΔΗΜΗΤΡΗΣ",
+      "candidacy_ids": [
+        "cy:candidacy:a0e08e80-ccc1-4322-8392-5eac1856e21a"
       ]
     }
   }
