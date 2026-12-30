@@ -4,7 +4,7 @@ Cover people who voluntarily stood for political office in an election decided d
 
 ## Next steps
 
-1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 30 elections in Estonia, 16 in Finland, 11 in Latvia and eight in Lithuania. The [person index](../README.md#country-files) covers parts of 17 Estonian, four Finnish and three Latvian elections.
+1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 30 elections in Estonia, 16 in Finland, 11 in Latvia and eight in Lithuania. The [person index](../README.md#country-files) covers parts of 17 Estonian, six Finnish and three Latvian elections.
 2. **Verify who won.** Match the official initial allocation to individual results. Reconcile seats by district, electoral group and mandate type where applicable. Verify each winner's identity separately. Keep substitutes and later changes in office out of the initial result.
 3. **Cover the remaining candidates.** Work through official ballots by election and district, including independents. Count each verified appearance once. Record missing results and unlinked appearances separately. An absent person link says nothing about the outcome.
 
@@ -17,18 +17,22 @@ Cover people who voluntarily stood for political office in an election decided d
 | [Estonian municipal councils, 2013](COVERAGE.md#municipal-councils-in-2013) | 2,951 | All 215 council allocations verified. Two wins need independent identity evidence. Keep the two-vote discrepancy separate from the verified seats. |
 | [Estonian municipal councils, 2017](COVERAGE.md#municipal-councils-in-2017) | 1,729 | Verified every winning result across 79 councils and 106 districts. Seek independent evidence for all 1,729 person links. |
 | [Estonian municipal councils, 2021 and 2025](COVERAGE.md#municipal-councils-in-2021-and-2025) | 3,401 | All 157 council allocations verified. One win in 2021 and three in 2025 need further identity checks. |
-| [Finnish Eduskunta, 1966–2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#1966-initial-winners) | 3,200 | Verified 200 initial winners in each election. Check the [two-vote gap in Kuopio in 1975](https://github.com/poliitika/elections/blob/main/docs/FI.md#1975-initial-winners) and the original ballot numbers before 2003. Check the [14 unresolved wins](#linking-finnish-winners) before extending the index to earlier elections. Map municipal contests separately. |
+| [Finnish Eduskunta, 1966–2023](https://github.com/poliitika/elections/blob/main/docs/FI.md#1966-initial-winners) | 3,200 | Verified 200 initial winners in each election. Check the [two-vote gap in Kuopio in 1975](https://github.com/poliitika/elections/blob/main/docs/FI.md#1975-initial-winners) and the original ballot numbers before 2003. Find independent comparisons for the [372 unresolved wins](#linking-finnish-winners). Map municipal contests separately. |
 | [Latvian Saeima, 1993](LATVIA.md#the-1993-election) | 100 | Verified the national totals and pre-election seat allocations. Find the five constituency returns and match the original winners. |
 | [Latvian Saeima, 1995–2026](LATVIA.md) | 1,000 | Verified 100 initial winners per election. Preserve multiple constituency entries within one candidacy through 2006. Review the 1995 score discrepancies. Keep the 2010 registration counts separate from the published results. |
 | [Lithuanian Seimas, 1996–2024](LITHUANIA.md) | 1,122 | Verified 70 list wins per election. Four districts missed the turnout threshold in 1996 and two results were annulled in 2012. Count the two winners in 1997 and two in 2013 separately. Count a candidate on both ballots once. |
 
 The 35 Finnish, Latvian and Lithuanian elections account for 5,422 initial mandates. We checked 5,322 winning entries in 34 elections. For Latvia in 1993 the remaining 100 seats are verified only by list at national level. The Lithuanian repeat contests in 1997–1999 and 2013 are separate.
 
-We validated 1,400 winning candidacies in ten Finnish and Latvian elections. The [seven elections with open files](https://github.com/poliitika/candidacies#finland-and-latvia) account for 1,100 published results. Of these, 986 link to 618 people. The next identity checks concern 14 [Finnish](#linking-finnish-winners) and 100 [Latvian](LATVIA.md#identity-checks) results. For 300 other Latvian wins see the [archive review](PUBLICATION.md#latvia). For Lithuania the candidacy model must first support [two ballots for one candidate](LITHUANIA.md#the-2024-election).
+We validated 1,800 winning candidacies in twelve Finnish and Latvian elections. The [nine elections with open files](https://github.com/poliitika/candidacies#finland-and-latvia) account for 1,500 published results. Of these, 1,028 link to 660 people. The next identity checks concern 372 [Finnish](#linking-finnish-winners) and 100 [Latvian](LATVIA.md#identity-checks) results. For 300 other Latvian wins see the [archive review](PUBLICATION.md#latvia). For Lithuania the candidacy model must first support [two ballots for one candidate](LITHUANIA.md#the-2024-election).
 
 Once winners have been reviewed, return to the [remaining appearances](COVERAGE.md#linked-records). In Estonia, 9,336 recorded results await a person link, including 1,770 wins. Another 17,496 appearances in these 18 elections are outside the snapshot, including 390 across the five European Parliament elections. Keep the 1999 count discrepancy open. For Finland, all [234 constituency allocations](https://github.com/poliitika/elections/blob/main/docs/FI.md#constituency-allocations-in-19661991) agree with the Ministry of Justice tables. In Latvia, check the 1993 allocation for candidates who won in several constituencies. For [Lithuania in 1992](https://github.com/poliitika/elections/blob/main/docs/LT.md#1992-source-review), check the first sitting, runoff date and certified totals before adding the election.
 
 At each step check source terms, the need for each field, [privacy and retention](IMPACT.md) and [how to correct a record](CONTRIBUTING.md). Preserve existing UUIDs where identity is verified. Never match by name alone. Keep unresolved links out of the index. Check [optional metadata](DATES.md) only for eligible people, births before deaths. Check both snapshots in both directions and update the [coverage table](../README.md#country-files) with each verified batch.
+
+### Finland in 2003 and 2007
+
+We checked [all 30 constituency tables](PUBLICATION.md#finland) against the Ministry’s [2003](https://github.com/poliitika/elections/blob/main/docs/FI.md#2003-initial-winners) and [2007](https://github.com/poliitika/elections/blob/main/docs/FI.md#2007-initial-winners) reports. All 4,033 ballot numbers matched the nomination lists. The personal vote count and status in each constituency identified exactly one result for every winner and substitute. We verified the two name fields against the comma-separated nominations and the surname-first returns. We kept the double quotes found in both Ministry reports for one winning spelling in 2007. We excluded all 144 substitutes.
 
 ### Finland in 2011, 2015 and 2019
 
@@ -44,7 +48,9 @@ The [source review](PUBLICATION.md#finland) covers all four sets of nomination a
 
 ### Linking Finnish winners
 
-The [Finnish index](../data/fi.json) links 786 of the 800 initial wins to 418 people. We checked each entry against the Ministry’s nomination file and final inspection result using the constituency, candidate number, nomination and both name fields. That evidence identifies a candidate in one election.
+The [Finnish index](../data/fi.json) links 828 of the 1,200 initial wins to 460 people. In 2003 and 2007 we linked 23 and 19 wins respectively to new IDs for those contests alone. We screened each older result against all later winning entries. We withheld a link if the full spelling recurred or either name field recurred as a field or word. We ignored case, punctuation and diacritics in this screen. The 358 remaining wins lack independent evidence to confirm or distinguish possible repeat winners. Constituency and candidate numbers can recur in other elections.
+
+For 2011–2023, 786 wins link to 418 people. We checked each entry against the Ministry’s nomination file and final inspection result using the constituency, candidate number, nomination and both name fields. That evidence identifies a candidate in one election.
 
 For repeat wins, the Ministry supplies an additional fact. The later result reports the previous election and the candidate’s personal votes in it. [CSV fields 31 and 32](https://tulospalvelu.vaalit.fi/EKV-2023/ohje/EKV2023_CSV_record_description_en.pdf#page=23) give this comparison. Select fields 4, 43 and 44 equal to `V`, `V` and `T`. Compare with field 35 of the earlier result. We checked both files against their XML equivalents across 9,353 candidates, including those who lost. The two formats come from the same count. The 2011 files give no earlier result.
 
@@ -58,7 +64,7 @@ Both name fields had to match exactly. We required a positive vote count unique 
 
 Of these 362 pairs, 361 appear together in the index. One pair belongs to a longer sequence with a conflicting spelling. Seven further links use two consecutive, nationally unique comparisons through an intervening candidacy without an initial seat. Five connect 2011 to 2019 and two connect 2015 to 2023. Read the comparison files in `link_sources` from newest to oldest. Only the winning entries count towards the 786.
 
-Fourteen wins retain the ballot name alone. Seven conflicting spellings affect eight results, and six repeated names lack a verified comparison between the wins. Seek further electoral evidence before assigning or joining IDs.
+Fourteen wins in 2011–2023 retain the ballot name alone. Seven conflicting spellings affect eight results, and six repeated names lack a verified comparison between the wins. Seek further electoral evidence before assigning or joining IDs.
 
 ## Scope review
 

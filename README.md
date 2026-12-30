@@ -7,13 +7,13 @@ This index connects people to their candidacies in public elections. Include eve
 | Country | Person IDs | Linked candidacies | Coverage |
 | --- | ---: | ---: | --- |
 | [Estonia](data/ee.json) | 25,235 | 29,308 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
-| [Finland](data/fi.json) | 418 | 786 | [Eduskunta winners in 2011, 2015, 2019 and 2023](docs/ROADMAP.md#linking-finnish-winners) |
+| [Finland](data/fi.json) | 460 | 828 | [Eduskunta winners in 2003–2023](docs/ROADMAP.md#linking-finnish-winners) |
 | [Latvia](data/lv.json) | 200 | 200 | [Saeima winners in 2014, 2018 and 2022](docs/LATVIA.md#identity-checks) |
-| Total | 25,853 | 30,294 | 24 elections |
+| Total | 25,895 | 30,336 | 26 elections |
 
-Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 10,121 initial wins. Of these, **8,237 link to 5,422 people**. The other 1,884 retain their ballot names, including all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 100 [Latvian wins in 2014 and 2018](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
+Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 10,521 initial wins. Of these, **8,279 link to 5,464 people**. The other 2,242 retain their ballot names, including 372 [Finnish wins](docs/ROADMAP.md#linking-finnish-winners), all 1,729 [Estonian council wins in 2017](docs/COVERAGE.md#municipal-councils-in-2017) and 100 [Latvian wins in 2014 and 2018](docs/LATVIA.md#identity-checks). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/c444b611ad26446f8ef1077909c6e1e9e853cd7f) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/9c6d94e190ac0b18d199fea5492f5448efb571a6) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 
@@ -76,7 +76,7 @@ The [MIT + NO CLAUDE License](LICENSE) covers original contributions to this rep
 
 We selected and reformatted data from the Estonian State Electoral Office’s [election open data](https://www.valimised.ee/et/valimiste-arhiiv/valimiste-avaandmed) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The source data remains under CC BY 4.0.
 
-Finland’s Ministry of Justice permits free use of its nomination and election results files. Latvia’s Central Election Commission (CVK) released the candidate and results files under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices](docs/PUBLICATION.md).
+We selected winners from the [Statistics Finland](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) StatFin constituency tables for the 2003 and 2007 parliamentary elections, reformatted names and expanded list labels. The StatFin material remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Finland’s Ministry of Justice permits free use of its nomination and election results files. Latvia’s Central Election Commission (CVK) released the candidate and results files under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). See the [source notices](docs/PUBLICATION.md).
 
 We use the [Riigikogu open data](https://www.riigikogu.ee/avaandmed/) API for date evidence. We consolidated repeated observations and reduced precision for conflicting evidence. This material and its adaptation remain under [CC BY-SA 3.0 EE](https://creativecommons.org/licenses/by-sa/3.0/ee/). Individual records cite the supporting parliamentary tables and news reports.
 

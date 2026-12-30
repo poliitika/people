@@ -1,11 +1,12 @@
 # Public election results in Finland and Latvia
 
-On 29 December 2026 we checked the sources for [1,400 initial wins](ROADMAP.md#priority-contests) in ten direct parliamentary elections. Each candidacy and its outcome are public facts. **Open files support 1,100 results.** For the other 300 we verified the outcomes but could not confirm equivalent terms for reusing the archive tables in bulk. A person may win more than once.
+On 29–30 December 2026 we checked the sources for [1,800 initial wins](ROADMAP.md#priority-contests) in twelve direct parliamentary elections. Each candidacy and its outcome are public facts. **Open files support 1,500 results.** For the other 300 we verified the outcomes but could not confirm equivalent terms for reusing the archive tables in bulk. A person may win more than once.
 
-The [public result files](https://github.com/poliitika/candidacies#finland-and-latvia) cover the 1,100 wins supported by open data. The [person index](../README.md#country-files) links 986 of them to 618 people. The remaining 114 results give the ballot spelling and the evidence for the win.
+The [public result files](https://github.com/poliitika/candidacies#finland-and-latvia) cover the 1,500 wins supported by open data. The [person index](../README.md#country-files) links 1,028 of them to 660 people. The remaining 472 results give the ballot spelling and the evidence for the win.
 
 | Election | Wins | Source for an individual result |
 | --- | ---: | --- |
+| Finland 2003, 2007 | 400 | Statistics Finland, StatFin archive, 15 constituency tables per election under CC BY 4.0. |
 | Finland 2011, 2015, 2019, 2023 | 800 | Ministry of Justice nomination and inspection files. The Ministry permits free use. |
 | Latvia 2018, 2022 | 200 | The election commission (CVK) provides list results and elected candidates under CC0. |
 | Latvia 2014 | 100 | Reproduce the winning ranks from the CC0 results XML and the constituency seat counts. Use the elected return to check the outcome. |
@@ -13,7 +14,9 @@ The [public result files](https://github.com/poliitika/candidacies#finland-and-l
 
 ## Finland
 
-We checked both download notices for each election. The Ministry describes the files as open and leaves responsibility for lawful handling of personal data with the user. Cite the Ministry, election and file. The notices name no specific Creative Commons licence.
+Statistics Finland publishes the [2003](https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2003_fi.px) and [2007](https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/evaa/oi57_statfin_ehdok01_2007_fi.px) parliamentary returns under its [terms of use](https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The links show constituency 01. Use the table cited by each result. Select all `Ehdokas` values, the matching `Alue` code from `VP01` to `VP15` and three `Äänestystiedot` fields. Read `Sar1` for the ballot number, `Sar3` for personal votes and `Sar5` for status. Keep status 1. Status 2 means substitute. We expanded list abbreviations against the constituency allocations, verified names in the [Ministry reports](ROADMAP.md#finland-in-2003-and-2007) and placed given names first. The StatFin licence covers these statistical tables only.
+
+For 2011–2023 we checked both download notices for each election. The Ministry describes the files as open and leaves responsibility for lawful handling of personal data with the user. Cite the Ministry, election and file. The notices name no specific Creative Commons licence.
 
 | Year | Nominations | Results |
 | --- | --- | --- |
