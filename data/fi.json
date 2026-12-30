@@ -67,7 +67,9 @@
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
+    "https://tulospalvelu.vaalit.fi/EPV-2014/en/ehd_maa.csv",
     "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
+    "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.xml.zip",
     "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.csv.zip",
@@ -299,11 +301,15 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2023/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:430f7139-a14a-4e98-9d32-654db60dfa71",
-        "fi:candidacy:05bc5f9c-ff14-48d5-bb00-8147e1a9602d"
+        "fi:candidacy:05bc5f9c-ff14-48d5-bb00-8147e1a9602d",
+        "fi:candidacy:aefa8dcf-4fda-4b3e-bc90-0fd063d56aeb",
+        "fi:candidacy:377929d6-86b6-44eb-864f-e6ac7699be6f"
       ],
       "link_sources": {
         "fi:candidacy:430f7139-a14a-4e98-9d32-654db60dfa71": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
-        "fi:candidacy:05bc5f9c-ff14-48d5-bb00-8147e1a9602d": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip"
+        "fi:candidacy:05bc5f9c-ff14-48d5-bb00-8147e1a9602d": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
+        "fi:candidacy:aefa8dcf-4fda-4b3e-bc90-0fd063d56aeb": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
+        "fi:candidacy:377929d6-86b6-44eb-864f-e6ac7699be6f": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip"
       }
     },
     "23ce64a6-1fc0-49a0-b9c9-789ef114cd9a": {
@@ -664,12 +670,14 @@
       "candidacy_ids": [
         "fi:candidacy:857ff828-cfd0-4bb6-8103-48bda5f91556",
         "fi:candidacy:fa0e1ac7-235f-447d-97f8-09ad7a90041b",
+        "fi:candidacy:ab56e650-5620-4b3b-83a0-8c5d5a5d2238",
         "fi:candidacy:0d1dcaea-878a-4e60-a138-514a34a97333",
         "fi:candidacy:c470b0c1-d08c-4e2f-a08b-680ed4515545"
       ],
       "link_sources": {
         "fi:candidacy:857ff828-cfd0-4bb6-8103-48bda5f91556": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
         "fi:candidacy:fa0e1ac7-235f-447d-97f8-09ad7a90041b": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
+        "fi:candidacy:ab56e650-5620-4b3b-83a0-8c5d5a5d2238": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
         "fi:candidacy:0d1dcaea-878a-4e60-a138-514a34a97333": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
         "fi:candidacy:c470b0c1-d08c-4e2f-a08b-680ed4515545": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
       }
@@ -2622,12 +2630,18 @@
       "candidacy_ids": [
         "fi:candidacy:38d4f56e-9801-442a-bd7b-7c4043119fc4",
         "fi:candidacy:decb168a-932b-4672-ab51-e440e600a76d",
-        "fi:candidacy:995bd821-72ce-47dc-b721-8524b6c70520"
+        "fi:candidacy:995bd821-72ce-47dc-b721-8524b6c70520",
+        "fi:candidacy:6c0f8da9-dc20-49b5-a241-b9d0e3c305f9",
+        "fi:candidacy:05dad84a-fbb7-46d0-a107-93d3770a0a6c",
+        "fi:candidacy:c6897a53-12e9-47a1-ab74-9819a758af5e"
       ],
       "link_sources": {
         "fi:candidacy:38d4f56e-9801-442a-bd7b-7c4043119fc4": "https://s3-eu-west-1.amazonaws.com/eduskunta-avoindata-documents-prod/vaski%2FPR-78%2B2024%2B2.3-rd.pdf",
         "fi:candidacy:decb168a-932b-4672-ab51-e440e600a76d": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
-        "fi:candidacy:995bd821-72ce-47dc-b721-8524b6c70520": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip"
+        "fi:candidacy:995bd821-72ce-47dc-b721-8524b6c70520": "https://tulospalvelu.vaalit.fi/EKV-2023/ekv-2023_ehd_maa.csv.zip",
+        "fi:candidacy:6c0f8da9-dc20-49b5-a241-b9d0e3c305f9": "https://tulospalvelu.vaalit.fi/EKV-2019/ekv-2019_ehd_maa.csv.zip",
+        "fi:candidacy:05dad84a-fbb7-46d0-a107-93d3770a0a6c": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
+        "fi:candidacy:c6897a53-12e9-47a1-ab74-9819a758af5e": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
       }
     },
     "6d157e82-a558-41cb-9daa-4581ca38e13a": {
@@ -3744,8 +3758,13 @@
       "family_name": "Rehn",
       "source": "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:ae7832e4-bccd-4740-9b38-27a36d094383"
-      ]
+        "fi:candidacy:ae7832e4-bccd-4740-9b38-27a36d094383",
+        "fi:candidacy:e64019b1-bf88-47a6-b8a9-167a5bb22e7f"
+      ],
+      "link_sources": {
+        "fi:candidacy:ae7832e4-bccd-4740-9b38-27a36d094383": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
+        "fi:candidacy:e64019b1-bf88-47a6-b8a9-167a5bb22e7f": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+      }
     },
     "adcf558e-bb9c-40fa-baf1-552fc94203b4": {
       "name": "Silvia Modig",
@@ -3828,8 +3847,13 @@
       "family_name": "Terho",
       "source": "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:c1179062-253c-4007-9297-04317a68eabc"
-      ]
+        "fi:candidacy:c1179062-253c-4007-9297-04317a68eabc",
+        "fi:candidacy:941bbb60-83cd-41ef-a731-452ce793c42e"
+      ],
+      "link_sources": {
+        "fi:candidacy:c1179062-253c-4007-9297-04317a68eabc": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
+        "fi:candidacy:941bbb60-83cd-41ef-a731-452ce793c42e": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+      }
     },
     "2077e8b7-cdf3-47da-b3c4-c677f4429788": {
       "name": "Simon Elo",
@@ -4042,10 +4066,12 @@
       "source": "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:30b3bfdf-0148-40ae-8d38-f9d2189f0960",
+        "fi:candidacy:bcba7765-9987-4382-b3cf-9cb23dce7902",
         "fi:candidacy:7dac10b5-d342-424e-a04a-76bce7fd2454"
       ],
       "link_sources": {
         "fi:candidacy:30b3bfdf-0148-40ae-8d38-f9d2189f0960": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
+        "fi:candidacy:bcba7765-9987-4382-b3cf-9cb23dce7902": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
         "fi:candidacy:7dac10b5-d342-424e-a04a-76bce7fd2454": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
       }
     },
@@ -4856,8 +4882,13 @@
       "family_name": "Väyrynen",
       "source": "https://tulospalvelu.vaalit.fi/E-2015/en/ehd_maa.csv",
       "candidacy_ids": [
-        "fi:candidacy:f4f81f1e-7012-4443-b84a-4c7f5f879155"
-      ]
+        "fi:candidacy:f4f81f1e-7012-4443-b84a-4c7f5f879155",
+        "fi:candidacy:8782faba-08b5-4b38-8284-49b9aeb4fee8"
+      ],
+      "link_sources": {
+        "fi:candidacy:f4f81f1e-7012-4443-b84a-4c7f5f879155": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
+        "fi:candidacy:8782faba-08b5-4b38-8284-49b9aeb4fee8": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip"
+      }
     },
     "eb049369-9ff9-420c-824e-5bd9205a9b77": {
       "name": "Anni Sinnemäki",
@@ -5559,12 +5590,14 @@
       "candidacy_ids": [
         "fi:candidacy:f8a2c2ee-5dd8-49d6-a8f3-a2685c397b8f",
         "fi:candidacy:b3d33e22-12e0-485a-a0ea-325988c86b83",
+        "fi:candidacy:9055813b-f71a-4020-86b5-3f9009fa2b63",
         "fi:candidacy:ed5786c3-8aea-4ad4-81de-8e08d2207d2b",
         "fi:candidacy:69d9d561-e207-441f-8a72-6fde15581eb3"
       ],
       "link_sources": {
         "fi:candidacy:f8a2c2ee-5dd8-49d6-a8f3-a2685c397b8f": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.csv.zip",
         "fi:candidacy:b3d33e22-12e0-485a-a0ea-325988c86b83": "https://tulospalvelu.vaalit.fi/EPV-2024/epv-2024_ehd_maa.csv.zip",
+        "fi:candidacy:9055813b-f71a-4020-86b5-3f9009fa2b63": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
         "fi:candidacy:ed5786c3-8aea-4ad4-81de-8e08d2207d2b": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
         "fi:candidacy:69d9d561-e207-441f-8a72-6fde15581eb3": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
       }
@@ -6207,6 +6240,48 @@
       "link_sources": {
         "fi:candidacy:1f2b3ea8-49c5-47e6-a212-46d30bea66b2": "https://www.asub.ax/sites/default/files/statistics/statistik_val_1999_1.pdf",
         "fi:candidacy:c425339e-1cac-45eb-b0c2-ccb6e42fee4f": "https://www.asub.ax/sites/default/files/statistics/statistik_val_1999_1.pdf"
+      }
+    },
+    "52b32885-ba36-4523-b2c9-dc16bb1633a6": {
+      "name": "Sirpa Pietikäinen",
+      "given_name": "Sirpa",
+      "family_name": "Pietikäinen",
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/en/ehd_maa.csv",
+      "candidacy_ids": [
+        "fi:candidacy:1e50c901-e40e-4fbb-b737-b5aacaa53f3f",
+        "fi:candidacy:59ee73f7-2063-465e-b3c7-bd600b56d06c"
+      ],
+      "link_sources": {
+        "fi:candidacy:1e50c901-e40e-4fbb-b737-b5aacaa53f3f": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
+        "fi:candidacy:59ee73f7-2063-465e-b3c7-bd600b56d06c": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip"
+      }
+    },
+    "7f030cc6-377a-478d-a811-e5b443856bd7": {
+      "name": "Heidi Hautala",
+      "given_name": "Heidi",
+      "family_name": "Hautala",
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/en/ehd_maa.csv",
+      "candidacy_ids": [
+        "fi:candidacy:54c2d1e5-2ab2-48df-9c6a-b6f2763dadab",
+        "fi:candidacy:f4d6a51f-0fcd-4b37-929b-b88b865ef781"
+      ],
+      "link_sources": {
+        "fi:candidacy:54c2d1e5-2ab2-48df-9c6a-b6f2763dadab": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
+        "fi:candidacy:f4d6a51f-0fcd-4b37-929b-b88b865ef781": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip"
+      }
+    },
+    "30876cf3-1af0-49ff-9656-c5a62753a946": {
+      "name": "Nils Torvalds",
+      "given_name": "Nils",
+      "family_name": "Torvalds",
+      "source": "https://tulospalvelu.vaalit.fi/EPV-2014/en/ehd_maa.csv",
+      "candidacy_ids": [
+        "fi:candidacy:4b9bcd3d-3bdd-4e9b-82f7-e2c6b0b8d92c",
+        "fi:candidacy:161c217e-ef1e-4285-887a-42a2bb8aa322"
+      ],
+      "link_sources": {
+        "fi:candidacy:4b9bcd3d-3bdd-4e9b-82f7-e2c6b0b8d92c": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
+        "fi:candidacy:161c217e-ef1e-4285-887a-42a2bb8aa322": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip"
       }
     }
   }

@@ -7,8 +7,8 @@ This index connects people to their candidacies in public elections. Include eve
 | Country | Person IDs | Linked candidacies | Coverage |
 | --- | ---: | ---: | --- |
 | [Estonia](data/ee.json) | 25,235 | 29,308 | [Riigikogu 1992–2023, municipal councils 2013, 2021 and 2025, European Parliament 2004–2024](docs/COVERAGE.md) |
-| [Finland](data/fi.json) | 485 | 977 | [Eduskunta winners in 1995–2023](docs/ROADMAP.md#linking-finnish-winners) and European Parliament winners in [2019](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2019.md#linking-wins-to-other-elections) and [2024](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2024.md#identity-and-reuse) |
-| [Latvia](data/lv.json) | 318 | 326 | [Saeima winners in 2010–2026](docs/LATVIA.md#identity-checks) and European Parliament winners in [2019](docs/LATVIA.md#european-parliament-in-2019) and [2024](docs/LATVIA.md#european-parliament-in-2024) |
+| [Finland](data/fi.json) | 488 | 994 | [Eduskunta winners in 1995–2023](docs/ROADMAP.md#linking-finnish-winners) and European Parliament winners in [2014](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2014.md#identity-and-reuse), [2019](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2019.md#linking-wins-to-other-elections) and [2024](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2024.md#identity-and-reuse) |
+| [Latvia](data/lv.json) | 320 | 332 | [Saeima winners in 2010–2026](docs/LATVIA.md#identity-checks) and European Parliament winners in [2014](docs/LATVIA.md#european-parliament-in-2014), [2019](docs/LATVIA.md#european-parliament-in-2019) and [2024](docs/LATVIA.md#european-parliament-in-2024) |
 | [Lithuania](data/lt.json) | 301 | 301 | [Seimas winners in 1996–2024](docs/LITHUANIA.md#checking-the-winning-entries) and [one European Parliament win in 2024](docs/PUBLICATION.md#european-parliament-in-2024) |
 | [Austria](data/at.json) | 20 | 20 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2024.md) |
 | [Belgium](data/be.json) | 22 | 22 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/BE-EP-2024.md) |
@@ -22,7 +22,7 @@ This index connects people to their candidacies in public elections. Include eve
 | [Hungary](data/hu.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/HU-EP-2024.md) |
 | [Ireland](data/ie.json) | 14 | 14 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/IE-EP-2024.md) |
 | [Italy](data/it.json) | 76 | 76 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/IT-EP-2024.md) |
-| [Luxembourg](data/lu.json) | 6 | 6 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2024.md) |
+| [Luxembourg](data/lu.json) | 8 | 8 | European Parliament winners in [2019](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2019.md) and [2024](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2024.md) |
 | [Malta](data/mt.json) | 6 | 6 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/MT-EP-2024.md) |
 | [Netherlands](data/nl.json) | 31 | 31 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/NL-EP-2024.md) |
 | [Poland](data/pl.json) | 53 | 53 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/PL-EP-2024.md) |
@@ -32,11 +32,11 @@ This index connects people to their candidacies in public elections. Include eve
 | [Slovenia](data/si.json) | 9 | 9 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SI-EP-2024.md) |
 | [Spain](data/es.json) | 61 | 61 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/ES-EP-2024.md) |
 | [Sweden](data/se.json) | 21 | 21 | [European Parliament winners in 2024](https://github.com/poliitika/elections/blob/main/docs/SE-EP-2024.md) |
-| Total | 26,921 | 31,494 | 66 elections |
+| Total | 26,928 | 31,519 | 69 elections |
 
-Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 12,992 initial wins. Of these, **9,437 link to 6,490 people**. The other 3,555 retain their ballot names, including 18 [European Parliament wins in 2019](docs/PUBLICATION.md#european-parliament-in-2019), 13 [European Parliament wins in 2024](docs/PUBLICATION.md#european-parliament-in-2024), 1,770 [Estonian wins](docs/COVERAGE.md) and parliamentary wins in [Finland](docs/ROADMAP.md#linking-finnish-winners) (643), [Latvia](docs/LATVIA.md#identity-checks) (289) and [Lithuania](docs/LITHUANIA.md#checking-the-winning-entries) (822). Country refers to the election and makes no citizenship claim.
+Coverage is partial. The [candidacy dataset](https://github.com/poliitika/candidacies) records 13,019 initial wins. Of these, **9,462 link to 6,497 people**. The other 3,557 retain their ballot names, including six [European Parliament wins in 2014](docs/PUBLICATION.md#european-parliament-in-2014), 19 [European Parliament wins in 2019](docs/PUBLICATION.md#european-parliament-in-2019), 13 [European Parliament wins in 2024](docs/PUBLICATION.md#european-parliament-in-2024), 1,770 [Estonian wins](docs/COVERAGE.md) and parliamentary wins in [Finland](docs/ROADMAP.md#linking-finnish-winners) (640), [Latvia](docs/LATVIA.md#identity-checks) (287) and [Lithuania](docs/LITHUANIA.md#checking-the-winning-entries) (822). Country refers to the election and makes no citizenship claim.
 
-**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/3b49ecfb97f61239aa55f385b16ed8cd35e7704b) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
+**Migration from the previous repository** — On 2026-12-28 we started a new repository at the same address. Clone it afresh, discard old exports and rebuild local indexes from the current country files. Do not merge old branches into this history. Use the [matching candidacies snapshot](https://github.com/poliitika/candidacies/tree/51909b71ddcaebe69f1c9bd77f857a46939b84d5) for this update. A candidate list entry identifies the contest without asserting a vote count, electoral group or mandate. See the [scope review and next steps](docs/ROADMAP.md).
 
 ## Using the index
 

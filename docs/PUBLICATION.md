@@ -4,7 +4,7 @@
 
 On 29–30 December 2026 we checked the sources for [3,322 initial wins](ROADMAP.md#priority-contests) in 22 direct parliamentary elections. Candidacy and outcome are public facts. Open files support 1,900 results in Finland and Latvia. In Lithuania the official decisions, electoral registers and vote tables support 1,122 initial wins. The review below distinguishes those facts from reuse of entire source tables.
 
-The [public results](https://github.com/poliitika/candidacies) cover 3,322 wins. The [person index](../README.md#country-files) links 1,568 of them to 1,095 people. The other 1,754 results retain their ballot names. A person may win more than once.
+The [public results](https://github.com/poliitika/candidacies) cover 3,322 wins. The [person index](../README.md#country-files) links 1,573 of them to 1,097 people. The other 1,749 results retain their ballot names. A person may win more than once.
 
 | Election | Wins | Source for an individual result |
 | --- | ---: | --- |
@@ -47,13 +47,22 @@ The [Seimas checks](LITHUANIA.md#checking-the-winning-entries) cover eight direc
 
 The [Lithuanian copyright law](https://www.wipo.int/wipolex/en/legislation/details/21605), Article 5(1)–(2), excludes individual data and official decisions from copyright. Articles 61–63 address database rights separately. [Directive (EU) 2019/1024](https://eur-lex.europa.eu/eli/dir/2019/1024/oj), Articles 1(4), 1(6) and 3, limits the use of public-sector database rights for documents within its scope and preserves data protection obligations. We report the winning entries in our own format and cite the official sources. The HTML reports carry no confirmed Creative Commons licence. The open data catalogue terms apply to the datasets it identifies. This independent compilation has no official status.
 
+## European Parliament in 2014
+
+We verified [21 wins outside Estonia](https://github.com/poliitika/elections#european-parliament-in-2014) on 30 December 2026. Eleven Finnish and four Latvian wins link to people. The other six retain their original ballot names.
+
+In [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2014.md#identity-and-reuse), the Ministry of Justice’s nomination and inspection files permit free use. We checked both name fields, official incumbent indicators, earlier personal votes where available and each initial result. Eight wins link to existing IDs. Three pairs of European wins in 2014 and 2019 share new IDs. We excluded unconfirmed parliamentary matches.
+
+The [CVK archive](https://arhivs.cvk.lv/lv/2014-gada-velesanas/) and [published nominations](https://www.vestnesis.lv/laidiens/2014/04/30/nr/84) confirm eight initial European Parliament winners in 2014. The Gazette presents the ballot name as a single field. Use the original list positions and reference the [CVK decision](https://www.vestnesis.lv/op/2014/107.14) for the outcome. We checked the public electoral facts and compared years locally for identity review. We found no CC0 European election dataset for Latvia in 2014. The CVK archive's bulk reuse terms remain unconfirmed. The Gazette requires written coordination for reuse of its own material. Retain source references and independently verified electoral facts, without copying profiles or narrative text. The [Latvian comparisons](LATVIA.md#european-parliament-in-2014) cover the links to the Saeima and the next European election.
+
 ## European Parliament in 2019
 
-We checked 32 initial wins outside [Estonia](COVERAGE.md#european-parliament-20042019) on 30 December 2026. Fourteen link to people. We record electoral facts and omit life dates for these additions.
+We checked 38 initial wins outside [Estonia](COVERAGE.md#european-parliament-20042019) on 30 December 2026. Nineteen link to people. We record electoral facts and omit life dates for these additions.
 
-* [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2019.md) has seven links among 13 winners. The Ministry of Justice publishes nominations and inspection files for free use. Its personal vote comparisons and incumbent indicators support these links and one additional 2011 parliamentary result. Six results retain ballot names.
+* [Finland](https://github.com/poliitika/elections/blob/main/docs/FI-EP-2019.md) has ten links among 13 winners. The Ministry of Justice publishes nominations and inspection files for free use. Its personal vote comparisons and incumbent indicators support these links and one additional 2011 parliamentary result. Three results retain ballot names.
 * [Latvia](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2019.md) has seven links among eight winners. The CVK open files carry CC0. We checked positions against the official gazette. The [comparisons](LATVIA.md#european-parliament-in-2019) confirm four re-elections and one connection to the national parliament. Two other entries passed the check for possible repeat winners.
 * [Lithuania](https://github.com/poliitika/elections/blob/main/docs/LT-EP-2019.md) has eleven results from VRK. Ten names recur in other returns and one has a partial match. Election-specific candidate references cannot verify a repeat win. We retained all eleven original ballot names. See the [terms and source review](#lithuania).
+* [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2019.md) has two links among six winners. Three names recur in 2024 and another has a possible variant. We credit the government for the original counts and the electoral bureau for the proclamation. The catalogue classifies the files as `other-open`. We could not confirm the exact licence.
 
 ## European Parliament in 2024
 
@@ -89,7 +98,7 @@ Where a nomination reveals political opinions, [Article 9(2)(e)](https://publica
 
 The separate purpose of the person index is to distinguish individual winners from seats won. Counting one person for every result overcounts repeat winners. Merging matching names can assign someone else's nomination to a candidate. The same legitimate interest in checking electoral outcomes extends to identifying repeat wins when the electoral record supports the connection.
 
-In [Finland](ROADMAP.md#linking-finnish-winners), 274 people have more than one linked win. The Ministry’s comparisons and the [Åland and Helsinki reports](ROADMAP.md#earlier-finnish-links) let readers check the links without a birth date. In [Latvia](LATVIA.md#identity-checks), the 2018 and 2022 candidate files give birth years. We retain the year to distinguish namesakes and check the candidate against the correct ballot. A matching name and year alone leave identity across elections unresolved. For the linked pair of Saeima wins, a separate election report explicitly confirms re-election. The [European election comparisons](LATVIA.md#european-parliament-in-2019) document the other links.
+In [Finland](ROADMAP.md#linking-finnish-winners), 280 people have more than one linked win. The Ministry’s comparisons and the [Åland and Helsinki reports](ROADMAP.md#earlier-finnish-links) let readers check the links without a birth date. In [Latvia](LATVIA.md#identity-checks), the 2018 and 2022 candidate files give birth years. We retain the year to distinguish namesakes and check the candidate against the correct ballot. A matching name and year alone leave identity across elections unresolved. For the linked pair of Saeima wins, a separate election report explicitly confirms re-election. The [2014](LATVIA.md#european-parliament-in-2014), [2019](LATVIA.md#european-parliament-in-2019) and [2024](LATVIA.md#european-parliament-in-2024) comparisons document the European election links.
 
 Public links make it easier to combine historical nominations or mistake a past result for a current affiliation. The index limits these links to verified elections, preserves the dated evidence and omits uncertain matches. It includes no other offices, membership records or national identifiers. Recheck the underlying results if an earlier link changes. A disputed match can affect several elections.
 

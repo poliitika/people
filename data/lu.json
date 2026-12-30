@@ -1,6 +1,7 @@
 {
   "country_code": "lu",
   "sources": [
+    "https://download.data.public.lu/resources/elections-europeennes-2019/20190611-141631/eur-2019-06-06-09-41-33-998.xml",
     "https://download.data.public.lu/resources/elections-legislatives-2024-donnees-officielles/20240624-100852/20240617-elec-ue-2024-tableau-resultats-officiels.xlsx"
   ],
   "retrieved_on": "2026-12-30",
@@ -39,6 +40,18 @@
       "name": "METZ Tilly",
       "candidacy_ids": [
         "lu:candidacy:a422f9e9-acfd-4a2d-a05f-44d60752c6e4"
+      ]
+    },
+    "7b317f7d-a37e-4508-bd1c-82f1c2ba938c": {
+      "name": "SEMEDO Monica",
+      "candidacy_ids": [
+        "lu:candidacy:ae0f2fc6-e82c-4287-b6bc-8a5304a7af58"
+      ]
+    },
+    "2e791dfc-c34b-4eaa-82f9-a1e25dce76c1": {
+      "name": "SCHMIT Nicolas",
+      "candidacy_ids": [
+        "lu:candidacy:d6b699a0-fd9e-4edd-a2d0-0de715a5d9ad"
       ]
     }
   }
