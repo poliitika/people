@@ -59,9 +59,18 @@
     "https://www.vestnesis.lv/op/2024/96.3",
     "https://www.vestnesis.lv/op/2024/96.5",
     "https://www.vestnesis.lv/op/2024/96.7",
-    "https://www.vestnesis.lv/ta/id/235392"
+    "https://www.vestnesis.lv/ta/id/235392",
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.vestnesis.lv/ta/id/192234",
+    "https://www.vestnesis.lv/op/2014/84.24",
+    "https://www.vestnesis.lv/ta/id/192237",
+    "https://www.vestnesis.lv/ta/id/192238",
+    "https://www.vestnesis.lv/ta/id/192243",
+    "https://www.vestnesis.lv/ta/id/192249"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "name_pattern": "{given_name} {family_name}",
   "people": {
     "1d222cd8-e7f9-4782-a017-0bf5f496bebc": {
@@ -3143,7 +3152,8 @@
       "candidacy_ids": [
         "lv:candidacy:ea9d9626-69f0-4e78-a5cc-01d5693da182",
         "lv:candidacy:6cdf8d3d-3265-436a-9958-3a943399f53f",
-        "lv:candidacy:6b10828b-e4f4-4647-87d4-fa163e6c24ed"
+        "lv:candidacy:6b10828b-e4f4-4647-87d4-fa163e6c24ed",
+        "lv:candidacy:5e33d209-e0b5-46a1-b7f4-04a6d2989af8"
       ],
       "given_name": "Roberts",
       "family_name": "Zīle",
@@ -3151,7 +3161,8 @@
       "link_sources": {
         "lv:candidacy:ea9d9626-69f0-4e78-a5cc-01d5693da182": "https://www.vestnesis.lv/op/2024/96.5",
         "lv:candidacy:6cdf8d3d-3265-436a-9958-3a943399f53f": "https://nra.lv/politika/459775-zile-gandarits-ka-isti-zdanokas-mantinieki-netika-ieveleti-ep.htm",
-        "lv:candidacy:6b10828b-e4f4-4647-87d4-fa163e6c24ed": "https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm"
+        "lv:candidacy:6b10828b-e4f4-4647-87d4-fa163e6c24ed": "https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm",
+        "lv:candidacy:5e33d209-e0b5-46a1-b7f4-04a6d2989af8": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "219155bb-2d07-464f-80fa-ecf940276843": {
@@ -3182,7 +3193,8 @@
       "candidacy_ids": [
         "lv:candidacy:eb02e62b-9a4a-4d9f-ba6a-2be32de73d4d",
         "lv:candidacy:e9c55dfc-c34b-46ec-a997-9eb77bf393d2",
-        "lv:candidacy:85321885-0e30-4a01-90fb-31d216f5442b"
+        "lv:candidacy:85321885-0e30-4a01-90fb-31d216f5442b",
+        "lv:candidacy:a980854a-f365-4206-a893-861a36bfd75f"
       ],
       "given_name": "Sandra",
       "family_name": "Kalniete",
@@ -3190,7 +3202,8 @@
       "link_sources": {
         "lv:candidacy:eb02e62b-9a4a-4d9f-ba6a-2be32de73d4d": "https://www.vestnesis.lv/op/2024/96.17",
         "lv:candidacy:e9c55dfc-c34b-46ec-a997-9eb77bf393d2": "https://nra.lv/neatkariga/politika/459883-jaunas-vienotibas-eiroparlamentariesi-jau-tagad-zina-ko-velas-darit-eiropa.htm",
-        "lv:candidacy:85321885-0e30-4a01-90fb-31d216f5442b": "https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm"
+        "lv:candidacy:85321885-0e30-4a01-90fb-31d216f5442b": "https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm",
+        "lv:candidacy:a980854a-f365-4206-a893-861a36bfd75f": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "8ffd156f-5109-4765-877c-7a5e30c8a3bd": {
@@ -3208,8 +3221,15 @@
       "family_name": "Ždanoka",
       "source": "https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/bde3f657-959d-4bd3-9c52-fdb1539f1a40/download/candidates.json",
       "candidacy_ids": [
-        "lv:candidacy:a8c99a6a-4934-4784-a8aa-0a80109d2bcc"
-      ]
+        "lv:candidacy:a8c99a6a-4934-4784-a8aa-0a80109d2bcc",
+        "lv:candidacy:0ec760ac-8305-4491-9420-ea577c24e665",
+        "lv:candidacy:654d506b-d4f4-402e-8222-e3bc5062f331"
+      ],
+      "link_sources": {
+        "lv:candidacy:a8c99a6a-4934-4784-a8aa-0a80109d2bcc": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "lv:candidacy:0ec760ac-8305-4491-9420-ea577c24e665": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "lv:candidacy:654d506b-d4f4-402e-8222-e3bc5062f331": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "bd564b3c-b2a2-4b87-9687-68b27e04bca9": {
       "name": "Valdis Dombrovskis",
@@ -3245,6 +3265,34 @@
         "lv:candidacy:2b22393b-2e04-40c9-9c92-921c60ea8f12": "https://www.saeima.lv/lv/aktualitates/aktualitates/22280-saeima-apstiprina-deputata-pilnvaras-lienei-liepinai-ilzei-verginai-un-marim-kucinskism-pastavigo-ma/",
         "lv:candidacy:b6e73602-cfd4-4152-b5da-7ef43ce5e557": "https://www.vestnesis.lv/ta/id/235392"
       }
+    },
+    "37320d33-5626-47d8-b855-6826688b6403": {
+      "name": "Ivars Godmanis",
+      "source": "https://www.vestnesis.lv/ta/id/192234",
+      "candidacy_ids": [
+        "lv:candidacy:3c9f8261-adeb-4f42-a59c-ae9c81d1ca6b"
+      ]
+    },
+    "c357f816-ad77-406a-9a5b-332665f7056e": {
+      "name": "Inese Vaidere",
+      "source": "https://www.vestnesis.lv/ta/id/192238",
+      "candidacy_ids": [
+        "lv:candidacy:1eafa91a-8434-4809-9f17-a8d27d5c411b"
+      ]
+    },
+    "f1549930-e7d7-4206-931d-f4cb2b5292fa": {
+      "name": "Alfrēds Rubiks",
+      "source": "https://www.vestnesis.lv/ta/id/192243",
+      "candidacy_ids": [
+        "lv:candidacy:a86d602b-d20d-4dfa-b2f4-c0878c7f49a6"
+      ]
+    },
+    "89fe1b02-be00-48f5-8473-db5c09485129": {
+      "name": "Aleksandrs Mirskis",
+      "source": "https://www.vestnesis.lv/ta/id/192243",
+      "candidacy_ids": [
+        "lv:candidacy:30046179-572f-4666-9da8-c193030649d3"
+      ]
     }
   }
 }

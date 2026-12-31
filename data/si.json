@@ -1,6 +1,6 @@
 {
   "country_code": "si",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json",
     "https://dvk-rs.si/arhivi/ep2019/data/kandidati_rezultati.json",
@@ -12,7 +12,11 @@
     "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2014/volitve-v-ep-2014-izzidi-glasovanja-po-voliscih.xlsx",
     "https://dvk-rs.si/arhivi/ep2014/rez_kan.html",
     "https://www.delo.si/evropa-smo-ljudje/novice/na-srecanju-s-premierom-ni-evroposlancev-iz-vrst-sds-in-sls",
-    "https://www.delo.si/evropa-smo-ljudje/novice/za-kaj-se-bodo-zavzemali-slovenski-evroposlanci"
+    "https://www.delo.si/evropa-smo-ljudje/novice/za-kaj-se-bodo-zavzemali-slovenski-evroposlanci",
+    "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+    "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://www.europarl.europa.eu/meps/en/directory/8"
   ],
   "people": {
     "4e587ced-c716-472e-acea-ba0f774597f9": {
@@ -75,7 +79,8 @@
       "candidacy_ids": [
         "si:candidacy:74f8cfa4-f56b-4b85-b7a3-3c0ba1e6a4f5",
         "si:candidacy:5bf1358e-8232-40e6-a08e-aba9321a3a98",
-        "si:candidacy:8c621f2d-79fc-45a8-8a7d-e5c87463e9d8"
+        "si:candidacy:8c621f2d-79fc-45a8-8a7d-e5c87463e9d8",
+        "si:candidacy:9e5f2faf-654e-469d-b3d5-990174c0d6fd"
       ],
       "given_name": "Milan",
       "family_name": "Zver",
@@ -84,11 +89,13 @@
       "link_sources": {
         "si:candidacy:74f8cfa4-f56b-4b85-b7a3-3c0ba1e6a4f5": "https://n1info.si/novice/slovenija/v-sds-dolocili-listo-za-evropske-volitve-na-njej-tudi-presenecenja/",
         "si:candidacy:5bf1358e-8232-40e6-a08e-aba9321a3a98": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv",
-        "si:candidacy:8c621f2d-79fc-45a8-8a7d-e5c87463e9d8": "https://www.delo.si/evropa-smo-ljudje/novice/na-srecanju-s-premierom-ni-evroposlancev-iz-vrst-sds-in-sls"
+        "si:candidacy:8c621f2d-79fc-45a8-8a7d-e5c87463e9d8": "https://www.delo.si/evropa-smo-ljudje/novice/na-srecanju-s-premierom-ni-evroposlancev-iz-vrst-sds-in-sls",
+        "si:candidacy:9e5f2faf-654e-469d-b3d5-990174c0d6fd": "https://www.europarl.europa.eu/meps/en/directory/7"
       },
       "name_history": {
         "si:candidacy:5bf1358e-8232-40e6-a08e-aba9321a3a98": "MILAN ZVER",
-        "si:candidacy:8c621f2d-79fc-45a8-8a7d-e5c87463e9d8": "MILAN ZVER"
+        "si:candidacy:8c621f2d-79fc-45a8-8a7d-e5c87463e9d8": "MILAN ZVER",
+        "si:candidacy:9e5f2faf-654e-469d-b3d5-990174c0d6fd": "MILAN ZVER"
       }
     },
     "4cd3893b-2be3-4a02-8d60-573312afb046": {
@@ -167,7 +174,8 @@
       "name": "Tanja Fajon",
       "candidacy_ids": [
         "si:candidacy:7baf945b-b6ca-4643-9928-acfd0a3d7515",
-        "si:candidacy:4e339830-b539-4bb7-bce3-046069340fc0"
+        "si:candidacy:4e339830-b539-4bb7-bce3-046069340fc0",
+        "si:candidacy:3da614bc-90d1-4759-bfcf-28933ff6b4d5"
       ],
       "given_name": "Tanja",
       "family_name": "Fajon",
@@ -175,7 +183,8 @@
       "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json",
       "link_sources": {
         "si:candidacy:7baf945b-b6ca-4643-9928-acfd0a3d7515": "https://dvk-rs.si/arhivi/ep2019/data/mandati.csv",
-        "si:candidacy:4e339830-b539-4bb7-bce3-046069340fc0": "https://www.delo.si/evropa-smo-ljudje/novice/za-kaj-se-bodo-zavzemali-slovenski-evroposlanci"
+        "si:candidacy:4e339830-b539-4bb7-bce3-046069340fc0": "https://www.delo.si/evropa-smo-ljudje/novice/za-kaj-se-bodo-zavzemali-slovenski-evroposlanci",
+        "si:candidacy:3da614bc-90d1-4759-bfcf-28933ff6b4d5": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "4960aa0a-e4e8-47c3-89cd-33f48e7eee77": {
@@ -189,10 +198,23 @@
     "eace4d7d-adb2-4869-9e43-7d0890c8a8c7": {
       "name": "Lojze Peterle",
       "candidacy_ids": [
-        "si:candidacy:3b3d8ec0-4150-42f3-b21b-6d0a634834fe"
+        "si:candidacy:3b3d8ec0-4150-42f3-b21b-6d0a634834fe",
+        "si:candidacy:b587e042-768f-4ef4-a30e-6e16dfd8acf7"
       ],
       "ballot_name": "LOJZE PETERLE",
-      "source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+      "source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html",
+      "link_sources": {
+        "si:candidacy:3b3d8ec0-4150-42f3-b21b-6d0a634834fe": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "si:candidacy:b587e042-768f-4ef4-a30e-6e16dfd8acf7": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "flags": [
+        {
+          "field": "name",
+          "checked_on": "2026-12-31",
+          "comment": "The 2009 candidate table and 2014 register agree. Both formal declarations use the same alternate spelling, also found in the European Parliament directories.",
+          "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
+        }
+      ]
     },
     "7e2f0fc3-8e07-4a1e-8a00-db1e52319783": {
       "name": "Patricija Šulin",
@@ -205,10 +227,15 @@
     "ba213192-4c9a-424e-b2d9-f480c0bc303e": {
       "name": "Ivo Vajgl",
       "candidacy_ids": [
-        "si:candidacy:de73e777-749b-4b49-b474-7951221a4263"
+        "si:candidacy:de73e777-749b-4b49-b474-7951221a4263",
+        "si:candidacy:b021cda5-8ddd-4ac8-8b6a-44874e651d2b"
       ],
       "ballot_name": "IVO VAJGL",
-      "source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html"
+      "source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html",
+      "link_sources": {
+        "si:candidacy:de73e777-749b-4b49-b474-7951221a4263": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "si:candidacy:b021cda5-8ddd-4ac8-8b6a-44874e651d2b": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "973db088-c7b0-4180-870a-e3ec21829e29": {
       "name": "Milan Brglez",
@@ -219,6 +246,30 @@
       "family_name": "Brglez",
       "ballot_name": "MILAN BRGLEZ",
       "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json"
+    },
+    "0ecdc586-29f3-45cf-9cb0-07aa60b90aaf": {
+      "name": "Zoran Thaler",
+      "candidacy_ids": [
+        "si:candidacy:674e0ac7-bd64-48fb-8511-54b173aa1809"
+      ],
+      "ballot_name": "ZORAN THALER",
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html"
+    },
+    "2d2fb4fb-eee5-475b-bd16-7aa10b27dd1a": {
+      "name": "Romana Jordan Cizelj",
+      "candidacy_ids": [
+        "si:candidacy:7a61ca08-36ce-48f0-84a9-c2023b321659"
+      ],
+      "ballot_name": "ROMANA JORDAN CIZELJ",
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html"
+    },
+    "5edec982-4536-410f-aee8-b025b9994237": {
+      "name": "Jelko Kacin",
+      "candidacy_ids": [
+        "si:candidacy:d1c2d76a-24e7-4a10-9493-f23f4860d6ce"
+      ],
+      "ballot_name": "JELKO KACIN",
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html"
     }
   },
   "name_pattern": "{given_name} {family_name}"

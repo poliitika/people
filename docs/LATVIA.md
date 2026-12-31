@@ -79,15 +79,19 @@ The result IDs apply only within their election. Both name fields together with 
 
 We linked one 2026 result to an existing 2022 ID. The [2022 decision, point 1.5.1](https://www.vestnesis.lv/op/2022/202.2) and the [2026 decision, point 2.2.1](https://www.vestnesis.lv/op/2026/201.5) verify the initial wins. Both ballot name fields and the published year agree. [Latvian Public Media on 3 November 2026](https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-jaunas-un-labi-zinamas-sejas-kas-ir-15-saeimas-deputati.a667748/) explicitly confirms election to the preceding Saeima. A similar entry from 2010 lacks that independent confirmation and remains separate.
 
+## European Parliament in 2009
+
+The [2009 returns](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2009.md) confirm eight initial winners among 186 candidates. Seven have person links. The election records and European Parliament directories corroborate three repeat winners, including the first candidate on list 12 in 2014. Four winners received new IDs. One recurring name also appears in the 2022 Saeima results. The name and year alone leave that comparison open.
+
 ## European Parliament in 2014
 
 The [2014 returns](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2014.md) confirm eight initial winners among 170 candidates. We kept each ballot name intact. We checked the list and original position in the [30 April registrations](https://www.vestnesis.lv/laidiens/2014/04/30/nr/84) and compared names and years against all 617 existing Latvian wins. Among 54 pairs with a repeated name component, the years ruled out all 17 possible matches for the winner on list 1.
 
 On [5 June 2014](https://www.saeima.lv/lv/aktualitates/aktualitates/22280-saeima-apstiprina-deputata-pilnvaras-lienei-liepinai-ilzei-verginai-un-marim-kucinskism-pastavigo-ma/) the Saeima explicitly identified three deputies of the 11th Saeima elected to the European Parliament. Their 2011 ballot entries on lists [11](https://www.vestnesis.lv/ta/id/235392) and [1](https://www.vestnesis.lv/ta/id/235382) agree with [list 9](https://www.vestnesis.lv/op/2014/84.21) and [list 11](https://www.vestnesis.lv/op/2014/84.23) in 2014. One pair received a shared ID. One joined an existing ID through the 2019 result. The third pair has a possible match in 2018 and awaits confirmation.
 
-A 26 May 2019 election report published by [Neatkarīgā](https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm) and [TV3](https://tv3.lv/zinas/latvija/politika/neparveletie-deputati-vares-sanemt-pabalstu-875770-eiro-apmera-par-katru-ep-nostradato-gadu/) explicitly identifies three returning winners. The [2019 registrations](https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/bde3f657-959d-4bd3-9c52-fdb1539f1a40/download/candidates.json) and the 2014 ballots agree on spelling and year. All three now link to 2019 IDs, including the [winner also confirmed in 2024](#european-parliament-in-2019). Positions 3 and 4 on list 11 and position 1 on list 12 still require independent evidence.
+A 26 May 2019 election report published by [Neatkarīgā](https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm) and [TV3](https://tv3.lv/zinas/latvija/politika/neparveletie-deputati-vares-sanemt-pabalstu-875770-eiro-apmera-par-katru-ep-nostradato-gadu/) explicitly identifies three returning winners. The [2019 registrations](https://data.gov.lv/dati/dataset/c5cc30b1-0dce-403b-a0b2-370defe4de6d/resource/bde3f657-959d-4bd3-9c52-fdb1539f1a40/download/candidates.json) and the 2014 ballots agree on spelling and year. All three now link to 2019 IDs, including the [winner also confirmed in 2024](#european-parliament-in-2019). The [2009 comparison](#european-parliament-in-2009) also confirms position 1 on list 12. Positions 3 and 4 on list 11 still require independent evidence.
 
-Five of the eight 2014 wins have a person link. The comparison also identifies two additional 2011 parliamentary wins. The possible 2010 links remain open.
+Six of the eight 2014 wins have a person link. The comparison also identifies two additional 2011 parliamentary wins. The possible 2010 links remain open.
 
 ## European Parliament in 2019
 
