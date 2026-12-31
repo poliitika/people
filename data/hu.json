@@ -18,7 +18,9 @@
     "https://static.valasztas.hu/ep09vt/l2-tl2.html",
     "https://static.valasztas.hu/ep09vt/l2-tl1.html",
     "https://static.valasztas.hu/ep09vt/l2-tl4.html",
-    "https://www.europarl.europa.eu/meps/en/directory/7"
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://magyarkozlony.hu/hivatalos-lapok/3732c1a06ac9d329e2401fb545157f03e2e6df2e/dokumentumok/bff363e00731ba7e8035aae19b1f389576ba3774/letoltes",
+    "https://www.europarl.europa.eu/meps/en/directory/6"
   ],
   "people": {
     "ad9aa7fa-a5b3-4fb6-a47f-110d3f09e37c": {
@@ -73,17 +75,20 @@
         "hu:candidacy:4a2f64aa-6008-453d-9ee2-a551f0aefc15",
         "hu:candidacy:256ad0e2-5591-4848-af76-16cdd8c75519",
         "hu:candidacy:3fcdbffe-849b-47a5-a2bd-8d57bd08f1c3",
-        "hu:candidacy:c09bbe08-1b4e-4c7e-ab28-2a6755d7faa2"
+        "hu:candidacy:c09bbe08-1b4e-4c7e-ab28-2a6755d7faa2",
+        "hu:candidacy:25850847-57d9-4252-aab6-a0008c4af980"
       ],
       "link_sources": {
         "hu:candidacy:4a2f64aa-6008-453d-9ee2-a551f0aefc15": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
         "hu:candidacy:256ad0e2-5591-4848-af76-16cdd8c75519": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json",
         "hu:candidacy:3fcdbffe-849b-47a5-a2bd-8d57bd08f1c3": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "hu:candidacy:c09bbe08-1b4e-4c7e-ab28-2a6755d7faa2": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "hu:candidacy:c09bbe08-1b4e-4c7e-ab28-2a6755d7faa2": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:25850847-57d9-4252-aab6-a0008c4af980": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "name_history": {
         "hu:candidacy:3fcdbffe-849b-47a5-a2bd-8d57bd08f1c3": "Gál Kinga",
-        "hu:candidacy:c09bbe08-1b4e-4c7e-ab28-2a6755d7faa2": "Gál Kinga"
+        "hu:candidacy:c09bbe08-1b4e-4c7e-ab28-2a6755d7faa2": "Gál Kinga",
+        "hu:candidacy:25850847-57d9-4252-aab6-a0008c4af980": "DR. GÁL KINGA"
       }
     },
     "a2ee19c5-bb84-41ce-9c4b-f883731e6e78": {
@@ -92,13 +97,15 @@
         "hu:candidacy:4e0d4ffd-3ac6-4102-a8b6-6d2c7187215f",
         "hu:candidacy:cdd6b5fd-c642-4687-9570-9d66dc463437",
         "hu:candidacy:6fbbbac7-b07b-4235-8943-cf68c3e2506b",
-        "hu:candidacy:8ca5417f-9e19-4a20-8cf8-30cf99ab6c7c"
+        "hu:candidacy:8ca5417f-9e19-4a20-8cf8-30cf99ab6c7c",
+        "hu:candidacy:76ada6f9-5608-4c6b-abca-a7c26d12912c"
       ],
       "link_sources": {
         "hu:candidacy:4e0d4ffd-3ac6-4102-a8b6-6d2c7187215f": "https://telex.hu/belfold/2024/06/10/magyar-ep-kepviselok-europai-parlament-fidesz-kdnp-dk-mi-hazank-tisza-part",
         "hu:candidacy:cdd6b5fd-c642-4687-9570-9d66dc463437": "https://portal-data.valasztas.hu/ep2019/data/06201530/szavossz/ListasJkv.json",
         "hu:candidacy:6fbbbac7-b07b-4235-8943-cf68c3e2506b": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "hu:candidacy:8ca5417f-9e19-4a20-8cf8-30cf99ab6c7c": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "hu:candidacy:8ca5417f-9e19-4a20-8cf8-30cf99ab6c7c": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:76ada6f9-5608-4c6b-abca-a7c26d12912c": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "name_history": {
         "hu:candidacy:6fbbbac7-b07b-4235-8943-cf68c3e2506b": "Gyürk András",
@@ -244,30 +251,36 @@
       "candidacy_ids": [
         "hu:candidacy:215ef017-f4ce-43fa-aeb8-f85600d0ba1a",
         "hu:candidacy:99399f61-f806-4a96-8a30-76ec87b3f7b7",
-        "hu:candidacy:02dfeb97-6088-4a76-abcb-d7589497a49c"
+        "hu:candidacy:02dfeb97-6088-4a76-abcb-d7589497a49c",
+        "hu:candidacy:5f07e587-2e1b-47cd-b955-e45f3b91d88d"
       ],
       "link_sources": {
         "hu:candidacy:215ef017-f4ce-43fa-aeb8-f85600d0ba1a": "https://www.europarl.europa.eu/meps/en/directory/9",
         "hu:candidacy:99399f61-f806-4a96-8a30-76ec87b3f7b7": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "hu:candidacy:02dfeb97-6088-4a76-abcb-d7589497a49c": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "hu:candidacy:02dfeb97-6088-4a76-abcb-d7589497a49c": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:5f07e587-2e1b-47cd-b955-e45f3b91d88d": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "name_history": {
         "hu:candidacy:99399f61-f806-4a96-8a30-76ec87b3f7b7": "Szájer József",
-        "hu:candidacy:02dfeb97-6088-4a76-abcb-d7589497a49c": "Dr. Szájer József"
+        "hu:candidacy:02dfeb97-6088-4a76-abcb-d7589497a49c": "Dr. Szájer József",
+        "hu:candidacy:5f07e587-2e1b-47cd-b955-e45f3b91d88d": "DR. SZÁJER JÓZSEF"
       }
     },
     "12c945c2-ef90-4e82-a7b3-13cffc09f6dc": {
       "name": "JÁRÓKA LIVIA",
       "candidacy_ids": [
         "hu:candidacy:3f1b5b26-0475-412e-a5f8-b18274d3aa50",
-        "hu:candidacy:7ba73393-513b-4e10-96c7-02af2056f105"
+        "hu:candidacy:7ba73393-513b-4e10-96c7-02af2056f105",
+        "hu:candidacy:fed0f697-972d-40b0-8f40-2545a1f159b5"
       ],
       "link_sources": {
         "hu:candidacy:3f1b5b26-0475-412e-a5f8-b18274d3aa50": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "hu:candidacy:7ba73393-513b-4e10-96c7-02af2056f105": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "hu:candidacy:7ba73393-513b-4e10-96c7-02af2056f105": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:fed0f697-972d-40b0-8f40-2545a1f159b5": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "name_history": {
-        "hu:candidacy:7ba73393-513b-4e10-96c7-02af2056f105": "Járóka Livia"
+        "hu:candidacy:7ba73393-513b-4e10-96c7-02af2056f105": "Járóka Livia",
+        "hu:candidacy:fed0f697-972d-40b0-8f40-2545a1f159b5": "JÁRÓKA LÍVIA"
       }
     },
     "2ec3f980-1bef-4cf0-8c70-87d70330eb14": {
@@ -379,11 +392,16 @@
       "name": "Schöpflin György",
       "candidacy_ids": [
         "hu:candidacy:c86fb3d6-1767-43ff-bd2f-41ad5777964a",
-        "hu:candidacy:73ec18e7-d66e-4ad5-9556-4808a90bb7fc"
+        "hu:candidacy:73ec18e7-d66e-4ad5-9556-4808a90bb7fc",
+        "hu:candidacy:730bd57d-1e34-443f-a0b1-dbf9d2711c45"
       ],
       "link_sources": {
         "hu:candidacy:c86fb3d6-1767-43ff-bd2f-41ad5777964a": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "hu:candidacy:73ec18e7-d66e-4ad5-9556-4808a90bb7fc": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "hu:candidacy:73ec18e7-d66e-4ad5-9556-4808a90bb7fc": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:730bd57d-1e34-443f-a0b1-dbf9d2711c45": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "hu:candidacy:730bd57d-1e34-443f-a0b1-dbf9d2711c45": "DR. SCHÖPFLIN GYÖRGY"
       }
     },
     "29f728f5-7631-4bfa-b6f2-58f31303a587": {
@@ -444,8 +462,16 @@
     "a7cdaccd-718d-40b4-8e2d-e3593b5206e9": {
       "name": "Dr. Schmitt Pál",
       "candidacy_ids": [
-        "hu:candidacy:0ef76cec-0d40-4cb4-bec2-bbb13fc5376e"
-      ]
+        "hu:candidacy:0ef76cec-0d40-4cb4-bec2-bbb13fc5376e",
+        "hu:candidacy:06100b0c-7911-41b4-9878-565676e95124"
+      ],
+      "link_sources": {
+        "hu:candidacy:0ef76cec-0d40-4cb4-bec2-bbb13fc5376e": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:06100b0c-7911-41b4-9878-565676e95124": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "hu:candidacy:06100b0c-7911-41b4-9878-565676e95124": "DR. SCHMITT PÁL"
+      }
     },
     "94662f27-ec39-42ce-a75f-8aed088b4a70": {
       "name": "Dr. Áder János",
@@ -456,20 +482,44 @@
     "091e9ffd-7842-4591-bfc9-1046b5437592": {
       "name": "Dr. Surján László",
       "candidacy_ids": [
-        "hu:candidacy:2d3b4f02-28ca-4a8c-b425-3664a3be8e77"
-      ]
+        "hu:candidacy:2d3b4f02-28ca-4a8c-b425-3664a3be8e77",
+        "hu:candidacy:641c90b4-7478-4605-ae15-739e1efac9e8"
+      ],
+      "link_sources": {
+        "hu:candidacy:2d3b4f02-28ca-4a8c-b425-3664a3be8e77": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:641c90b4-7478-4605-ae15-739e1efac9e8": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "hu:candidacy:641c90b4-7478-4605-ae15-739e1efac9e8": "DR. SURJÁN LÁSZLÓ"
+      }
     },
     "0a13ad6b-6c57-4030-b77f-de339c85b9ce": {
       "name": "Dr. Őry Csaba",
       "candidacy_ids": [
-        "hu:candidacy:4a09e0d7-1ad5-4b4b-b04e-e259aa0df6db"
-      ]
+        "hu:candidacy:4a09e0d7-1ad5-4b4b-b04e-e259aa0df6db",
+        "hu:candidacy:b28344ca-7114-4f51-bfda-6e07d2b678d4"
+      ],
+      "link_sources": {
+        "hu:candidacy:4a09e0d7-1ad5-4b4b-b04e-e259aa0df6db": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:b28344ca-7114-4f51-bfda-6e07d2b678d4": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "hu:candidacy:b28344ca-7114-4f51-bfda-6e07d2b678d4": "DR. ŐRY CSABA"
+      }
     },
     "b4cea6e8-89ff-4caf-877c-8cb60580a609": {
       "name": "Glattfelder Béla",
       "candidacy_ids": [
-        "hu:candidacy:7b9e0a71-beff-4331-bd6b-4d78b38d1daf"
-      ]
+        "hu:candidacy:7b9e0a71-beff-4331-bd6b-4d78b38d1daf",
+        "hu:candidacy:b9927df3-ef79-4e95-b9f5-1a7340f24986"
+      ],
+      "link_sources": {
+        "hu:candidacy:7b9e0a71-beff-4331-bd6b-4d78b38d1daf": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:b9927df3-ef79-4e95-b9f5-1a7340f24986": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "hu:candidacy:b9927df3-ef79-4e95-b9f5-1a7340f24986": "GLATTFELDER BÉLA"
+      }
     },
     "7e0338c8-4bc2-48ac-80a9-b19349039b33": {
       "name": "Dr. Hankiss Ágnes",
@@ -486,20 +536,44 @@
     "c3d72f30-989a-48a9-9045-105c23b8f13e": {
       "name": "Herczog Edit",
       "candidacy_ids": [
-        "hu:candidacy:eba922aa-41d7-433d-96fb-ee0630cac588"
-      ]
+        "hu:candidacy:eba922aa-41d7-433d-96fb-ee0630cac588",
+        "hu:candidacy:12025b0a-0b10-4287-85f8-b2e53a8c485a"
+      ],
+      "link_sources": {
+        "hu:candidacy:eba922aa-41d7-433d-96fb-ee0630cac588": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:12025b0a-0b10-4287-85f8-b2e53a8c485a": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "hu:candidacy:12025b0a-0b10-4287-85f8-b2e53a8c485a": "HERCZOG EDIT"
+      }
     },
     "5acc42b7-6789-4fbc-839b-feb7144117a1": {
       "name": "Gulyásné Gurmai Zita",
       "candidacy_ids": [
-        "hu:candidacy:9d21de43-cc0c-4ef6-bc6b-45db0c12808f"
-      ]
+        "hu:candidacy:9d21de43-cc0c-4ef6-bc6b-45db0c12808f",
+        "hu:candidacy:09325063-604f-4a9a-a644-8a3f4542a973"
+      ],
+      "link_sources": {
+        "hu:candidacy:9d21de43-cc0c-4ef6-bc6b-45db0c12808f": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:09325063-604f-4a9a-a644-8a3f4542a973": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "hu:candidacy:09325063-604f-4a9a-a644-8a3f4542a973": "GULYÁSNÉ DR. GURMAI ZITA"
+      }
     },
     "e57e8193-c3b8-48ab-95a7-10f3cba58ea3": {
       "name": "Dr. Tabajdi Csaba",
       "candidacy_ids": [
-        "hu:candidacy:226a9167-9971-4dab-be7b-e50ea56f2a57"
-      ]
+        "hu:candidacy:226a9167-9971-4dab-be7b-e50ea56f2a57",
+        "hu:candidacy:ce870c5d-592d-4ca0-a6fc-71d1ac50f6d8"
+      ],
+      "link_sources": {
+        "hu:candidacy:226a9167-9971-4dab-be7b-e50ea56f2a57": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "hu:candidacy:ce870c5d-592d-4ca0-a6fc-71d1ac50f6d8": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "hu:candidacy:ce870c5d-592d-4ca0-a6fc-71d1ac50f6d8": "DR. TABAJDI CSABA SÁNDOR"
+      }
     },
     "4ae54bf4-7ae7-4c18-a415-d7757c99bf28": {
       "name": "Szegedi Csanád",
@@ -511,6 +585,78 @@
       "name": "Dr. Bokros Lajos",
       "candidacy_ids": [
         "hu:candidacy:b192ecdb-3b18-4798-842c-298c35d4ced1"
+      ]
+    },
+    "5e0a65c2-4113-4b06-8d5c-478b29c508c5": {
+      "name": "DR. DÁVID IBOLYA",
+      "candidacy_ids": [
+        "hu:candidacy:9b331e6b-6cc8-4b65-9640-bb12d84cc949"
+      ]
+    },
+    "2acdb696-adc3-420b-a502-2dd492adc8c7": {
+      "name": "DR. DEMSZKY GÁBOR",
+      "candidacy_ids": [
+        "hu:candidacy:0b2da85c-71af-4f4d-9bc8-ad93455e0b6d"
+      ]
+    },
+    "0e1ce0e7-c7a2-457a-9852-eabcfc39df71": {
+      "name": "DR. SZENT-IVÁNYI ISTVÁN",
+      "candidacy_ids": [
+        "hu:candidacy:1ae90824-174f-4f62-9b34-eb28f0c70a9d"
+      ]
+    },
+    "8ba802d7-509a-4aa1-a589-cd9c39d21e23": {
+      "name": "KOVÁCS LÁSZLÓ",
+      "candidacy_ids": [
+        "hu:candidacy:31ba96f5-758a-45cb-9922-363dbd17f730"
+      ]
+    },
+    "4fb51070-ab9b-488d-b019-92e5aee6501e": {
+      "name": "DR. HORN GYULA",
+      "candidacy_ids": [
+        "hu:candidacy:fcbede57-e755-4e2d-bf9a-9d4ce27c8a4b"
+      ]
+    },
+    "a9994d8c-d193-47e9-830f-8f07cba2288d": {
+      "name": "DR. LÉVAI KATALIN",
+      "candidacy_ids": [
+        "hu:candidacy:23e978b1-3267-47f0-9253-7f1abb7fdb2b"
+      ]
+    },
+    "dbc1e1c4-2706-4b93-8137-752f131d1e68": {
+      "name": "HARANGOZÓ GÁBOR",
+      "candidacy_ids": [
+        "hu:candidacy:a91ba6c9-f830-4e8b-86d3-b741029de7ec"
+      ]
+    },
+    "5440ce29-dcc1-40c5-b9e3-f7563aea75da": {
+      "name": "DR. KÓSÁNÉ KOVÁCS MAGDA",
+      "candidacy_ids": [
+        "hu:candidacy:ddf40dc9-d1a2-42b4-8704-a2d819e8f390"
+      ]
+    },
+    "48ee49db-6518-4615-b1e2-e902ce566032": {
+      "name": "DR. FAZAKAS SZABOLCS",
+      "candidacy_ids": [
+        "hu:candidacy:42edde74-fb19-4e6a-a87c-90ae89ab07e1"
+      ]
+    },
+    "083e7b28-52a2-4c96-b544-072f1c1bd057": {
+      "name": "BARSINÉ PATAKY ETELKA",
+      "candidacy_ids": [
+        "hu:candidacy:8207ab7e-52b7-4314-8325-d54109583f80"
+      ]
+    },
+    "c77bc7ce-1b24-411b-8853-99709c3f0d14": {
+      "name": "DR. BECSEY ZSOLT LÁSZLÓ",
+      "candidacy_ids": [
+        "hu:candidacy:236e77dc-4689-48ba-b011-573e598ae200"
+      ]
+    },
+    "da508cea-6d4f-44d2-809b-61b6362fa8d5": {
+      "name": "PÁLFI ISTVÁN",
+      "candidacy_ids": [
+        "hu:candidacy:928562e9-c6dd-4c8b-932a-84865a704ba6"
       ]
     }
   }
