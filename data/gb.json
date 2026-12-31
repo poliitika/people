@@ -27,11 +27,14 @@
     "https://candidates.democracyclub.org.uk/media/official_documents/europarl.uk-yorkshire-and-the-humber.2019-05-23/YandH_Statement_of_Parties_and_Individual_Candidates_Nominated.pdf",
     "https://data.london.gov.uk/download/vqnmn/70e692b0-d621-4740-b338-fa343587914c/European-elections-2009.pdf",
     "https://wayback.archive-it.org/11112/20190805100731/http://www.eoni.org.uk/getmedia/f89affa3-9c3b-4ae3-9613-a5108ad7d28c/european_election_2009_-_result",
+    "https://web.archive.org/web/20090618170559id_/http://www.parliament.uk/commons/lib/research/rp2009/RP09-053.pdf",
+    "https://www.bromsgrove.gov.uk/media/wx1nduq1/european-parliamentary-election-declaration-of-results-4-june-2009.pdf",
     "https://www.dover.gov.uk/Council--Democracy/Elections/Election-Results/European-Parliamentary-Election-South-East-Region-4-June-2009.pdf",
     "https://www.edinburgh.gov.uk/downloads/file/23173/scotland-region-results-2009",
     "https://www.europarl.europa.eu/meps/en/directory/7",
     "https://www.europarl.europa.eu/meps/en/directory/8",
-    "https://www.europarl.europa.eu/meps/en/directory/9"
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.southend.gov.uk/downloads/file/872/the-european-election-results-2009"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -95,8 +98,13 @@
     "266bda9d-2e4d-4c3b-ab26-b219772ce645": {
       "name": "Chris Davies",
       "candidacy_ids": [
-        "gb:candidacy:b6c8ffed-802e-4793-a86d-a9510afd4e47"
-      ]
+        "gb:candidacy:b6c8ffed-802e-4793-a86d-a9510afd4e47",
+        "gb:candidacy:af4cf4ee-3bab-4b67-a4d6-7f47c5516149"
+      ],
+      "link_sources": {
+        "gb:candidacy:b6c8ffed-802e-4793-a86d-a9510afd4e47": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "gb:candidacy:af4cf4ee-3bab-4b67-a4d6-7f47c5516149": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "584adbd4-e84b-4d14-ab19-a78fe27a21de": {
       "name": "Jane Elisabeth Brophy",
@@ -175,8 +183,16 @@
     "8bef33dc-b96c-460a-b232-b32b95842a6c": {
       "name": "William Francis Newton Dunn",
       "candidacy_ids": [
-        "gb:candidacy:e3e95786-8da7-4e4c-83c2-f97827a45089"
-      ]
+        "gb:candidacy:e3e95786-8da7-4e4c-83c2-f97827a45089",
+        "gb:candidacy:4994d018-4faf-4c98-baff-ca2fa41cc91d"
+      ],
+      "link_sources": {
+        "gb:candidacy:e3e95786-8da7-4e4c-83c2-f97827a45089": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "gb:candidacy:4994d018-4faf-4c98-baff-ca2fa41cc91d": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "gb:candidacy:4994d018-4faf-4c98-baff-ca2fa41cc91d": "Bill Newton Dunn"
+      }
     },
     "7dee9c72-c0d6-4d5f-b74d-5a959c56aad5": {
       "name": "Annunziata Mary Rees-Mogg",
@@ -255,11 +271,13 @@
       "name": "Geoffrey Charles Van Orden",
       "candidacy_ids": [
         "gb:candidacy:04513c8f-042d-4996-922c-8511dd677590",
-        "gb:candidacy:2e440edd-4b6c-4126-a6b4-4f64839eec8f"
+        "gb:candidacy:2e440edd-4b6c-4126-a6b4-4f64839eec8f",
+        "gb:candidacy:b9e67a61-2618-4aa8-a542-be1d744143e0"
       ],
       "link_sources": {
         "gb:candidacy:04513c8f-042d-4996-922c-8511dd677590": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "gb:candidacy:2e440edd-4b6c-4126-a6b4-4f64839eec8f": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "gb:candidacy:2e440edd-4b6c-4126-a6b4-4f64839eec8f": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:b9e67a61-2618-4aa8-a542-be1d744143e0": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "274a206d-49d9-478c-8f59-d508c4805afe": {
@@ -501,11 +519,13 @@
       "name": "Jill Evans",
       "candidacy_ids": [
         "gb:candidacy:b4e8bf06-a77a-478c-82c0-d399009fb6d9",
-        "gb:candidacy:c0a62b90-dd99-4001-8ded-1bf793044ee5"
+        "gb:candidacy:c0a62b90-dd99-4001-8ded-1bf793044ee5",
+        "gb:candidacy:4afd3f80-8974-4ebc-956a-20193c71f4de"
       ],
       "link_sources": {
         "gb:candidacy:b4e8bf06-a77a-478c-82c0-d399009fb6d9": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "gb:candidacy:c0a62b90-dd99-4001-8ded-1bf793044ee5": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "gb:candidacy:c0a62b90-dd99-4001-8ded-1bf793044ee5": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:4afd3f80-8974-4ebc-956a-20193c71f4de": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "1cd8abe2-a332-4c1b-976f-27d6e048ab84": {
@@ -632,14 +652,27 @@
     "5a3cd83e-3c6d-4521-914a-ad574611e04e": {
       "name": "Paul Andrew Nuttall",
       "candidacy_ids": [
-        "gb:candidacy:22e18ab2-a3b6-4b98-ab08-9e6a5f07ce9c"
-      ]
+        "gb:candidacy:22e18ab2-a3b6-4b98-ab08-9e6a5f07ce9c",
+        "gb:candidacy:c1e78d9b-a417-4409-8dce-bba2b4f07fed"
+      ],
+      "link_sources": {
+        "gb:candidacy:22e18ab2-a3b6-4b98-ab08-9e6a5f07ce9c": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:c1e78d9b-a417-4409-8dce-bba2b4f07fed": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "gb:candidacy:c1e78d9b-a417-4409-8dce-bba2b4f07fed": "Paul Nuttall"
+      }
     },
     "7e6f6c9e-5b9f-4e01-9d92-24b6ae773b42": {
       "name": "Jacqueline Foster",
       "candidacy_ids": [
-        "gb:candidacy:fdc2aeb3-dcd6-4747-aac0-205b31f6cf1b"
-      ]
+        "gb:candidacy:fdc2aeb3-dcd6-4747-aac0-205b31f6cf1b",
+        "gb:candidacy:1d83bf7b-4d8d-41dc-be06-315181285cfe"
+      ],
+      "link_sources": {
+        "gb:candidacy:fdc2aeb3-dcd6-4747-aac0-205b31f6cf1b": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:1d83bf7b-4d8d-41dc-be06-315181285cfe": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "50811b02-12c7-4c2d-87bc-893a6eb9ac83": {
       "name": "Afzal Khan",
@@ -656,8 +689,13 @@
     "00e92364-d75a-4f50-9f59-d245ce2982de": {
       "name": "Sajjad Karim",
       "candidacy_ids": [
-        "gb:candidacy:a9b869e0-5631-453a-9f0c-25476ac895b7"
-      ]
+        "gb:candidacy:a9b869e0-5631-453a-9f0c-25476ac895b7",
+        "gb:candidacy:0f347817-cf20-4810-917c-de8b7c2d6960"
+      ],
+      "link_sources": {
+        "gb:candidacy:a9b869e0-5631-453a-9f0c-25476ac895b7": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:0f347817-cf20-4810-917c-de8b7c2d6960": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "d813e55d-9918-420b-86da-3c163c2175df": {
       "name": "Steven Marcus Woolfe",
@@ -674,14 +712,27 @@
     "63e9e267-2df8-4a5e-997a-fb8729cbae1d": {
       "name": "Linda McAvan",
       "candidacy_ids": [
-        "gb:candidacy:486122d0-6fca-4a77-96d4-97951c2aee0f"
-      ]
+        "gb:candidacy:486122d0-6fca-4a77-96d4-97951c2aee0f",
+        "gb:candidacy:963678dd-5fce-4536-ab7a-5801dcfdc987"
+      ],
+      "link_sources": {
+        "gb:candidacy:486122d0-6fca-4a77-96d4-97951c2aee0f": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:963678dd-5fce-4536-ab7a-5801dcfdc987": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "daa24288-1a5d-48c0-9a80-38cb57bef5e6": {
       "name": "Timothy John Robert Kirkhope",
       "candidacy_ids": [
-        "gb:candidacy:491186be-d221-4c99-ac67-10de71d37f57"
-      ]
+        "gb:candidacy:491186be-d221-4c99-ac67-10de71d37f57",
+        "gb:candidacy:24e52675-3c44-463b-aced-b7d7a80fef50"
+      ],
+      "link_sources": {
+        "gb:candidacy:491186be-d221-4c99-ac67-10de71d37f57": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:24e52675-3c44-463b-aced-b7d7a80fef50": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "gb:candidacy:24e52675-3c44-463b-aced-b7d7a80fef50": "Timothy Kirkhope"
+      }
     },
     "6ba3b80a-9084-40ce-8fe2-7fe3500f4716": {
       "name": "Amjad Mahmood Bashir",
@@ -698,20 +749,35 @@
     "ed46e8ec-9658-42ae-a83d-5cee29d002e3": {
       "name": "Roger Helmer",
       "candidacy_ids": [
-        "gb:candidacy:80c8aa47-da62-4a15-86bb-6a293dee3b01"
-      ]
+        "gb:candidacy:80c8aa47-da62-4a15-86bb-6a293dee3b01",
+        "gb:candidacy:653ecc20-9ff7-4305-9677-b441fcb0cc64"
+      ],
+      "link_sources": {
+        "gb:candidacy:80c8aa47-da62-4a15-86bb-6a293dee3b01": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:653ecc20-9ff7-4305-9677-b441fcb0cc64": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "64bf179d-9c5e-49fc-8097-87c0a37aafd3": {
       "name": "Emma McClarkin",
       "candidacy_ids": [
-        "gb:candidacy:04204ea6-2469-4bec-aad5-1891bc344cba"
-      ]
+        "gb:candidacy:04204ea6-2469-4bec-aad5-1891bc344cba",
+        "gb:candidacy:f8f2b0eb-193d-4f8e-a7a8-0af18df593fb"
+      ],
+      "link_sources": {
+        "gb:candidacy:04204ea6-2469-4bec-aad5-1891bc344cba": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:f8f2b0eb-193d-4f8e-a7a8-0af18df593fb": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "bedfb771-f07f-4cd5-8fe1-b06949b57b12": {
       "name": "Glenis Willmott",
       "candidacy_ids": [
-        "gb:candidacy:6e38f4e8-5f2f-41c8-a42e-07d37ec4e516"
-      ]
+        "gb:candidacy:6e38f4e8-5f2f-41c8-a42e-07d37ec4e516",
+        "gb:candidacy:4f542bf1-c293-4446-bd82-310a470b3be6"
+      ],
+      "link_sources": {
+        "gb:candidacy:6e38f4e8-5f2f-41c8-a42e-07d37ec4e516": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:4f542bf1-c293-4446-bd82-310a470b3be6": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "2af80aa3-a54c-473f-bb3a-cc48fb67c6c9": {
       "name": "Margot Parker",
@@ -734,8 +800,16 @@
     "c5eb5a60-b139-47ad-8d2d-97ae52065efd": {
       "name": "Philip Bradbourn",
       "candidacy_ids": [
-        "gb:candidacy:39fd538b-7f83-4a67-8232-ec44840dfcb8"
-      ]
+        "gb:candidacy:39fd538b-7f83-4a67-8232-ec44840dfcb8",
+        "gb:candidacy:70efb144-4272-400a-9ac9-622566865233"
+      ],
+      "link_sources": {
+        "gb:candidacy:39fd538b-7f83-4a67-8232-ec44840dfcb8": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:70efb144-4272-400a-9ac9-622566865233": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "gb:candidacy:70efb144-4272-400a-9ac9-622566865233": "Philip Charles Bradbourn"
+      }
     },
     "51443529-a54b-4dfa-a54f-44f3e97ca360": {
       "name": "Jim Carver",
@@ -764,20 +838,41 @@
     "d2682c82-5f0f-48af-b995-22e1c8799726": {
       "name": "Vicky Ford",
       "candidacy_ids": [
-        "gb:candidacy:b30f8fb2-50ef-4507-8838-642142e13fac"
-      ]
+        "gb:candidacy:b30f8fb2-50ef-4507-8838-642142e13fac",
+        "gb:candidacy:7efedd65-5196-4025-848e-118ba45abfa3"
+      ],
+      "link_sources": {
+        "gb:candidacy:b30f8fb2-50ef-4507-8838-642142e13fac": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:7efedd65-5196-4025-848e-118ba45abfa3": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "gb:candidacy:7efedd65-5196-4025-848e-118ba45abfa3": "Victoria Grace Ford"
+      }
     },
     "785615f5-c902-4ea7-b9b4-071fe1bbc880": {
       "name": "Richard Stuart Howitt",
       "candidacy_ids": [
-        "gb:candidacy:594a76de-f6c0-454c-8468-bbb3fbafdc7e"
-      ]
+        "gb:candidacy:594a76de-f6c0-454c-8468-bbb3fbafdc7e",
+        "gb:candidacy:cc25a0c3-941c-4e57-85ca-8aa6257b3657"
+      ],
+      "link_sources": {
+        "gb:candidacy:594a76de-f6c0-454c-8468-bbb3fbafdc7e": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:cc25a0c3-941c-4e57-85ca-8aa6257b3657": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "dfef605b-a489-438b-a049-a8d4830730af": {
       "name": "Stuart Agnew",
       "candidacy_ids": [
-        "gb:candidacy:e955b6bd-3530-403b-ad01-c51b7c823f36"
-      ]
+        "gb:candidacy:e955b6bd-3530-403b-ad01-c51b7c823f36",
+        "gb:candidacy:d3357d7e-c20d-47bd-afc5-36d6e988274c"
+      ],
+      "link_sources": {
+        "gb:candidacy:e955b6bd-3530-403b-ad01-c51b7c823f36": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:d3357d7e-c20d-47bd-afc5-36d6e988274c": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "gb:candidacy:d3357d7e-c20d-47bd-afc5-36d6e988274c": "John Stuart Agnew"
+      }
     },
     "3178bbad-522f-4486-8131-498f97986f37": {
       "name": "Tim Mark Aker",
@@ -788,8 +883,13 @@
     "734a8dbf-31f4-45e0-a3cc-5d90b429c4de": {
       "name": "David Campbell Bannerman",
       "candidacy_ids": [
-        "gb:candidacy:72d0e136-f473-4127-bec0-bb1fce5001be"
-      ]
+        "gb:candidacy:72d0e136-f473-4127-bec0-bb1fce5001be",
+        "gb:candidacy:4d64e513-2f50-4872-9118-c3869706f7db"
+      ],
+      "link_sources": {
+        "gb:candidacy:72d0e136-f473-4127-bec0-bb1fce5001be": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:4d64e513-2f50-4872-9118-c3869706f7db": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "e173ffb0-c06b-4117-8c6f-03687f40ee61": {
       "name": "Syed Salah Kamall",
@@ -919,14 +1019,27 @@
     "8589a3ac-2e0c-45d1-9c53-d5799a1767d4": {
       "name": "William Dartmouth",
       "candidacy_ids": [
-        "gb:candidacy:467c7d23-631b-40ef-beee-e2da40441bc6"
-      ]
+        "gb:candidacy:467c7d23-631b-40ef-beee-e2da40441bc6",
+        "gb:candidacy:0c3a5d4a-2bf9-4aef-a21f-29a6652576e5"
+      ],
+      "link_sources": {
+        "gb:candidacy:467c7d23-631b-40ef-beee-e2da40441bc6": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:0c3a5d4a-2bf9-4aef-a21f-29a6652576e5": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "f1eecf18-7280-45f5-8d8d-5263946e7cc7": {
       "name": "Ashley Peter Fox",
       "candidacy_ids": [
-        "gb:candidacy:52adc0f2-df89-4077-94b0-56ce118fbb15"
-      ]
+        "gb:candidacy:52adc0f2-df89-4077-94b0-56ce118fbb15",
+        "gb:candidacy:f48ec70e-2886-457b-8af5-5aa94e2a4ce8"
+      ],
+      "link_sources": {
+        "gb:candidacy:52adc0f2-df89-4077-94b0-56ce118fbb15": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:f48ec70e-2886-457b-8af5-5aa94e2a4ce8": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "gb:candidacy:f48ec70e-2886-457b-8af5-5aa94e2a4ce8": "Ashley Fox"
+      }
     },
     "64652134-971d-4dab-9d8e-13199637d1f3": {
       "name": "Julia Reid",
@@ -937,8 +1050,16 @@
     "efad74a1-68e4-46b8-bba2-d1632c2efc85": {
       "name": "Julie McCulloch Girling",
       "candidacy_ids": [
-        "gb:candidacy:45765376-e70e-4247-8bf1-302417f9e8f8"
-      ]
+        "gb:candidacy:45765376-e70e-4247-8bf1-302417f9e8f8",
+        "gb:candidacy:253f3a8e-b28d-4058-a9d4-44f6b287c29a"
+      ],
+      "link_sources": {
+        "gb:candidacy:45765376-e70e-4247-8bf1-302417f9e8f8": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:253f3a8e-b28d-4058-a9d4-44f6b287c29a": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "gb:candidacy:253f3a8e-b28d-4058-a9d4-44f6b287c29a": "Julie Girling"
+      }
     },
     "627530af-4d2f-4214-91de-6463222c1ef3": {
       "name": "Clare Miranda Moody",
@@ -949,14 +1070,24 @@
     "3d684a17-e79f-41b7-9ab8-def6ad8a82fe": {
       "name": "Derek Vaughan",
       "candidacy_ids": [
-        "gb:candidacy:930ddbb1-23cd-4296-8598-feb90a685df2"
-      ]
+        "gb:candidacy:930ddbb1-23cd-4296-8598-feb90a685df2",
+        "gb:candidacy:e3301723-894e-46bc-b5e5-ae9aad107027"
+      ],
+      "link_sources": {
+        "gb:candidacy:930ddbb1-23cd-4296-8598-feb90a685df2": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:e3301723-894e-46bc-b5e5-ae9aad107027": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "68d82f9f-bcc3-48f2-8234-e3c3c82ccabf": {
       "name": "Kay Swinburne",
       "candidacy_ids": [
-        "gb:candidacy:9bb0991f-1738-48a1-a2b5-7fca67dcab91"
-      ]
+        "gb:candidacy:9bb0991f-1738-48a1-a2b5-7fca67dcab91",
+        "gb:candidacy:d367bf59-cab0-46c9-ad76-23d7d0546bc8"
+      ],
+      "link_sources": {
+        "gb:candidacy:9bb0991f-1738-48a1-a2b5-7fca67dcab91": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "gb:candidacy:d367bf59-cab0-46c9-ad76-23d7d0546bc8": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "7a2fbc2f-19c9-4c4b-a378-5cd69b2918f6": {
       "name": "Ian Hudghton",
@@ -1084,6 +1215,144 @@
       "name": "Bairbre de Brún",
       "candidacy_ids": [
         "gb:candidacy:46ff9a98-492f-43e9-8670-06e9a5081074"
+      ]
+    },
+    "e706e5a5-f09f-491b-a619-c3f29a0ca12a": {
+      "name": "Stephen Hughes",
+      "candidacy_ids": [
+        "gb:candidacy:8a4faccc-610f-4e34-8170-b36f79a6c8aa"
+      ]
+    },
+    "32ccb8c3-3062-4b12-9c3a-7ef79efd8070": {
+      "name": "Martin Callanan",
+      "candidacy_ids": [
+        "gb:candidacy:fe391ae1-fd58-4703-ac1b-5cda2dd540e2"
+      ]
+    },
+    "c6416d7b-cc36-4885-bf25-785303072bb4": {
+      "name": "Fiona Hall",
+      "candidacy_ids": [
+        "gb:candidacy:2717d166-ca7f-4917-8312-31312fe2be58"
+      ]
+    },
+    "8143cbb3-4691-4e7f-8559-f75017ab1167": {
+      "name": "Robert Atkins",
+      "candidacy_ids": [
+        "gb:candidacy:4312d25f-01ca-4132-b83e-2287842e88a9"
+      ]
+    },
+    "df1b8485-4506-47f1-84b8-456d587506a3": {
+      "name": "Arlene McCarthy",
+      "candidacy_ids": [
+        "gb:candidacy:44d6bb7c-d5a3-4e7b-a60a-788f73c4b58b"
+      ]
+    },
+    "0c7a277b-5d23-423e-89e1-c703a5959588": {
+      "name": "Brian Simpson",
+      "candidacy_ids": [
+        "gb:candidacy:365918ba-feca-4fc6-96f1-2a35d4ee934e"
+      ]
+    },
+    "12bc58ab-9a6e-4df8-a293-07b5d59c6720": {
+      "name": "Nick Griffin",
+      "candidacy_ids": [
+        "gb:candidacy:756564de-9c3f-43d7-8e59-ac1a7c306168"
+      ]
+    },
+    "a3c96da6-8e30-4090-b260-c610a9b253ed": {
+      "name": "Edward McMillan-Scott",
+      "candidacy_ids": [
+        "gb:candidacy:fa97f8d7-c41b-4640-b0d1-dde9ef1c6f99"
+      ]
+    },
+    "32054202-0059-4e63-b5b0-e50317515ba8": {
+      "name": "Godfrey Bloom",
+      "candidacy_ids": [
+        "gb:candidacy:814a1484-3d38-4b46-bccc-43b6daf69140"
+      ]
+    },
+    "7e1aa900-aaaa-47d3-9887-1ebbec33f7e8": {
+      "name": "Diana Wallis",
+      "candidacy_ids": [
+        "gb:candidacy:696874f1-7f59-4361-9456-8b5a2ada2f08"
+      ]
+    },
+    "13d722e8-5f84-49f1-a62a-511ea32071da": {
+      "name": "Andrew Brons",
+      "candidacy_ids": [
+        "gb:candidacy:c5b46a77-7192-4e3a-a8cf-cfc33b30423b"
+      ]
+    },
+    "1be8ae8d-0652-4c9b-97e1-dadf5b7af93e": {
+      "name": "Derek Clark",
+      "candidacy_ids": [
+        "gb:candidacy:f62535fe-f32a-4251-ad13-7c0f65510002"
+      ]
+    },
+    "3d86dade-5efb-487b-b707-d7ca99e0b9fc": {
+      "name": "Mike Nattrass",
+      "candidacy_ids": [
+        "gb:candidacy:4298d3fe-0018-43ca-8369-ca7bc05b26e2"
+      ]
+    },
+    "940b4943-3084-437f-b432-4eb6d7dc25e0": {
+      "name": "Michael Maurice Cashman",
+      "candidacy_ids": [
+        "gb:candidacy:bdf26fc6-ad15-4235-a3d3-9be7eb52522b"
+      ]
+    },
+    "d1c25ed1-d730-4e25-84f5-62151b99db43": {
+      "name": "Malcolm John Charles Harbour",
+      "candidacy_ids": [
+        "gb:candidacy:5b91459b-5837-4e2d-b057-364b0b1a421d"
+      ]
+    },
+    "5cc2b076-a2ce-48ef-ac64-64000dadc6fc": {
+      "name": "Liz Lynne",
+      "candidacy_ids": [
+        "gb:candidacy:97334815-4289-491b-8cd6-504f03f72687"
+      ]
+    },
+    "6694f7a3-40f3-4518-877f-cda03b00ada7": {
+      "name": "Nikki Sinclaire",
+      "candidacy_ids": [
+        "gb:candidacy:08105a1e-bc82-448e-8f2a-a0c9392ca71c"
+      ]
+    },
+    "c35ea3a3-f13d-412e-b498-dcc845e1a90d": {
+      "name": "Robert William Sturdy",
+      "candidacy_ids": [
+        "gb:candidacy:641ca3ce-5fdb-4db8-954e-a5b2ad30d4a2"
+      ]
+    },
+    "76df53ad-cd01-4d9b-9ffa-683a26794310": {
+      "name": "Andrew Nicholas Duff",
+      "candidacy_ids": [
+        "gb:candidacy:50f98aea-5c1d-4c79-917d-bc483c6c8f9e"
+      ]
+    },
+    "309c8d36-967c-456a-9659-31b36a20e00b": {
+      "name": "Giles Chichester",
+      "candidacy_ids": [
+        "gb:candidacy:085ac74a-a519-415c-9dca-09e79d4c6dc6"
+      ]
+    },
+    "d44e3620-985a-4ad7-a7a8-cfb9d9ecedd0": {
+      "name": "Trevor Colman",
+      "candidacy_ids": [
+        "gb:candidacy:b762ccfa-4cf7-4df4-ac20-c934a97aedd6"
+      ]
+    },
+    "a3d2969e-d19e-4f63-aaa2-3373f6ea178e": {
+      "name": "Graham Watson",
+      "candidacy_ids": [
+        "gb:candidacy:e50220ac-b3d0-4e30-9eb8-a106f7086406"
+      ]
+    },
+    "e13d1e53-f072-4c77-acbc-231789502020": {
+      "name": "John Bufton",
+      "candidacy_ids": [
+        "gb:candidacy:c4dd06a6-df1d-416e-b75a-da9326ecd2e2"
       ]
     }
   }
