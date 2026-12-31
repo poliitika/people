@@ -13,9 +13,18 @@
     "https://bntnews.bg/bg/a/gerb-i-sds-obyavikha-listata-si-za-evropeyskite-izbori",
     "https://bntnews.bg/bg/a/v-ochakvane-na-nominatsiyata-za-blgarski-evrokomisar",
     "https://arquivo.pt/wayback/20140914040856id_/http://www.europarl.europa.eu/meps/pt/directory.html?filter=P&leg=0",
-    "https://www.europarl.europa.eu/meps/en/directory/10"
+    "https://www.europarl.europa.eu/meps/en/directory/10",
+    "https://ep2009.cik.bg/elected/list_3.html",
+    "https://ep2009.cik.bg/elected/list_4.html",
+    "https://ep2009.cik.bg/elected/list_5.html",
+    "https://ep2009.cik.bg/elected/list_6.html",
+    "https://ep2009.cik.bg/elected/list_8.html",
+    "https://ep2009.cik.bg/elected/list_11.html",
+    "https://www.europarl.europa.eu/meps/bg/directory/7",
+    "https://www.europarl.europa.eu/meps/bg/directory/8",
+    "https://www.europarl.europa.eu/meps/bg/directory/10"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "people": {
     "5a7b119c-a9dd-4af6-9cb1-0e2c4adbddd5": {
       "name": "Ивайло Ванев Вълчев",
@@ -124,8 +133,13 @@
     "82897c0a-9718-4b53-8fb3-5e6057338ef8": {
       "name": "Кристиан Иванов Вигенин",
       "candidacy_ids": [
-        "bg:candidacy:6d859a7f-3eef-4685-994d-04d7ef0cb0be"
-      ]
+        "bg:candidacy:6d859a7f-3eef-4685-994d-04d7ef0cb0be",
+        "bg:candidacy:74ba7ce3-11ab-4193-b8f3-cd94a9a01248"
+      ],
+      "link_sources": {
+        "bg:candidacy:6d859a7f-3eef-4685-994d-04d7ef0cb0be": "https://www.europarl.europa.eu/meps/bg/directory/10",
+        "bg:candidacy:74ba7ce3-11ab-4193-b8f3-cd94a9a01248": "https://www.europarl.europa.eu/meps/bg/directory/7"
+      }
     },
     "b98dd053-b57f-4a0e-b2c1-fad75f6d200c": {
       "name": "Цветелина Маринова Пенкова",
@@ -189,11 +203,16 @@
       "name": "Мария Иванова Габриел",
       "candidacy_ids": [
         "bg:candidacy:9cf2de10-6ccb-4a9e-ae06-5c8334142d98",
-        "bg:candidacy:842b3b98-3931-4469-9ba4-1a111eea2524"
+        "bg:candidacy:842b3b98-3931-4469-9ba4-1a111eea2524",
+        "bg:candidacy:2c58fcb2-0c9e-4d8b-8676-cc30913210cb"
       ],
       "link_sources": {
         "bg:candidacy:9cf2de10-6ccb-4a9e-ae06-5c8334142d98": "https://bntnews.bg/bg/a/gerb-i-sds-obyavikha-listata-si-za-evropeyskite-izbori",
-        "bg:candidacy:842b3b98-3931-4469-9ba4-1a111eea2524": "https://bntnews.bg/bg/a/v-ochakvane-na-nominatsiyata-za-blgarski-evrokomisar"
+        "bg:candidacy:842b3b98-3931-4469-9ba4-1a111eea2524": "https://bntnews.bg/bg/a/v-ochakvane-na-nominatsiyata-za-blgarski-evrokomisar",
+        "bg:candidacy:2c58fcb2-0c9e-4d8b-8676-cc30913210cb": "https://www.europarl.europa.eu/meps/bg/directory/7"
+      },
+      "name_history": {
+        "bg:candidacy:2c58fcb2-0c9e-4d8b-8676-cc30913210cb": "Мария Иванова Неделчева"
       }
     },
     "6b962389-7f1b-47d1-8cf4-e83bf782a406": {
@@ -257,8 +276,13 @@
     "dd1981ff-e8f0-47ed-b6be-23247d219906": {
       "name": "Илияна Малинова Йотова",
       "candidacy_ids": [
-        "bg:candidacy:0bce115f-5133-4151-9ddd-a3a9b75b818e"
-      ]
+        "bg:candidacy:0bce115f-5133-4151-9ddd-a3a9b75b818e",
+        "bg:candidacy:df9264b5-ab99-4a84-8612-ce6d58ffdf04"
+      ],
+      "link_sources": {
+        "bg:candidacy:0bce115f-5133-4151-9ddd-a3a9b75b818e": "https://www.europarl.europa.eu/meps/bg/directory/8",
+        "bg:candidacy:df9264b5-ab99-4a84-8612-ce6d58ffdf04": "https://www.europarl.europa.eu/meps/bg/directory/7"
+      }
     },
     "e0d4472d-6326-4b18-b9b8-d333d0429fb4": {
       "name": "Георги Георгиев Пирински",
@@ -281,8 +305,13 @@
     "00fdc5e4-d8c3-4d38-9b77-34197124f9c0": {
       "name": "Владимир Андреев Уручев",
       "candidacy_ids": [
-        "bg:candidacy:aa82fb40-e934-4598-a752-2ec869197fb9"
-      ]
+        "bg:candidacy:aa82fb40-e934-4598-a752-2ec869197fb9",
+        "bg:candidacy:0c0a5629-4c0e-4dbb-85a7-ebe71378b8d3"
+      ],
+      "link_sources": {
+        "bg:candidacy:aa82fb40-e934-4598-a752-2ec869197fb9": "https://www.europarl.europa.eu/meps/bg/directory/8",
+        "bg:candidacy:0c0a5629-4c0e-4dbb-85a7-ebe71378b8d3": "https://www.europarl.europa.eu/meps/bg/directory/7"
+      }
     },
     "af0dcecf-4792-4a8d-8d2b-4d1a9731bac1": {
       "name": "Николай Тихомиров Бареков",
@@ -293,13 +322,90 @@
     "8b2682f0-f382-471d-b5a9-4d7653162b39": {
       "name": "Филиз Хакъева Хюсменова",
       "candidacy_ids": [
-        "bg:candidacy:0f94d2ed-1b4c-42aa-a7cd-aa321499b3fb"
-      ]
+        "bg:candidacy:0f94d2ed-1b4c-42aa-a7cd-aa321499b3fb",
+        "bg:candidacy:3590a91b-8a11-4190-8194-e65d46cf1600"
+      ],
+      "link_sources": {
+        "bg:candidacy:0f94d2ed-1b4c-42aa-a7cd-aa321499b3fb": "https://www.europarl.europa.eu/meps/bg/directory/8",
+        "bg:candidacy:3590a91b-8a11-4190-8194-e65d46cf1600": "https://www.europarl.europa.eu/meps/bg/directory/7"
+      }
     },
     "7693bd27-7e34-44eb-be98-f562a2fb547a": {
       "name": "Неджми Ниязи Али",
       "candidacy_ids": [
         "bg:candidacy:8a8eb1d3-06ee-465f-b27f-8a30354df683"
+      ]
+    },
+    "522e675d-88f8-4adb-9671-1c697afb0070": {
+      "name": "Румяна Русева Желева",
+      "candidacy_ids": [
+        "bg:candidacy:471278c5-faea-4238-9820-a4833fb9a683"
+      ]
+    },
+    "3d1d0760-4d05-4d7e-80e4-900e4a289b0e": {
+      "name": "Илиана Найденова Иванова",
+      "candidacy_ids": [
+        "bg:candidacy:33664248-79ed-49bd-ae92-bae3750e127e"
+      ]
+    },
+    "9d80d509-cee0-4f03-a3bc-12ef0240521b": {
+      "name": "Емил Стефанов Стоянов",
+      "candidacy_ids": [
+        "bg:candidacy:0be592e7-973d-4a82-b12b-b83f8bdbdced"
+      ]
+    },
+    "ae524be7-1622-47b4-98b1-8962e2236598": {
+      "name": "Владко Тодоров Панайотов",
+      "candidacy_ids": [
+        "bg:candidacy:205e5b3a-27ff-4e1e-8a2c-4c3499737845"
+      ]
+    },
+    "1acff256-ab2f-48fc-970d-15821d74c3da": {
+      "name": "Метин Хюсеин Казак",
+      "candidacy_ids": [
+        "bg:candidacy:b7632bb1-044a-4af8-a1d0-63702686ad34"
+      ]
+    },
+    "96a34d25-467e-40b2-a1aa-d4e2a39b8c24": {
+      "name": "Димитър Кинов Стоянов",
+      "candidacy_ids": [
+        "bg:candidacy:28904657-d4f1-4cf5-9a0c-50f02edccde9"
+      ]
+    },
+    "e1175d3a-969b-40cd-8861-dd33d58fc638": {
+      "name": "Славчо Пенчев Бинев",
+      "candidacy_ids": [
+        "bg:candidacy:e7c1a7c7-b3b9-43a8-8aba-10fc39199f72"
+      ]
+    },
+    "f4159e4b-8dff-4227-a3b4-95e128da1160": {
+      "name": "Ивайло Георгиев Калфин",
+      "candidacy_ids": [
+        "bg:candidacy:9aa39aa3-bd5e-4b1d-adbb-d3ec1ed650e0"
+      ]
+    },
+    "20973948-42ce-4ed8-aa03-4045268d3145": {
+      "name": "Евгени Захариев Кирилов",
+      "candidacy_ids": [
+        "bg:candidacy:e31d9f26-fb90-4f48-920c-f02a70c739cd"
+      ]
+    },
+    "dcf7a7cb-3fa1-4da8-aaff-5000649a3e3e": {
+      "name": "Меглена Щилиянова Кунева",
+      "candidacy_ids": [
+        "bg:candidacy:b82b6b01-0a2f-468e-aeec-c2803aed17e1"
+      ]
+    },
+    "79683222-d171-4d67-ba8c-07798ba031e5": {
+      "name": "Антония Стефанова Първанова",
+      "candidacy_ids": [
+        "bg:candidacy:f275e24e-4a2f-48d9-8d80-5fcc5cd9cb21"
+      ]
+    },
+    "41611a85-ba3f-443f-9bb2-5e9687fb3045": {
+      "name": "Надежда Николова Михайлова",
+      "candidacy_ids": [
+        "bg:candidacy:d6cb87b1-3f5b-43c5-83fb-819d86ac5afa"
       ]
     }
   }
