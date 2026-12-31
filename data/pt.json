@@ -14,7 +14,9 @@
     "https://www.europarl.europa.eu/meps/en/directory/7",
     "https://www.cne.pt/sites/default/files/dl/resultados_pe_2009_.pdf",
     "https://www.cne.pt/sites/default/files/dl/ce_pe2004.pdf",
-    "https://www.europarl.europa.eu/meps/en/directory/6"
+    "https://www.europarl.europa.eu/meps/en/directory/6",
+    "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/5"
   ],
   "people": {
     "9f5ef49d-56b2-4585-9938-4a4f92635b46": {
@@ -426,12 +428,14 @@
       "candidacy_ids": [
         "pt:candidacy:88c5009d-dfbc-454b-8ed7-62668977311d",
         "pt:candidacy:8ea43c15-2589-4a95-af0b-acac088ec07c",
-        "pt:candidacy:415ebd70-49fa-4d8d-8ea5-03a5ecec9adb"
+        "pt:candidacy:415ebd70-49fa-4d8d-8ea5-03a5ecec9adb",
+        "pt:candidacy:d391b1e9-56a4-4b7f-ab65-4547c9b77f04"
       ],
       "link_sources": {
         "pt:candidacy:88c5009d-dfbc-454b-8ed7-62668977311d": "https://www.europarl.europa.eu/meps/en/directory/8",
         "pt:candidacy:8ea43c15-2589-4a95-af0b-acac088ec07c": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "pt:candidacy:415ebd70-49fa-4d8d-8ea5-03a5ecec9adb": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "pt:candidacy:415ebd70-49fa-4d8d-8ea5-03a5ecec9adb": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "pt:candidacy:d391b1e9-56a4-4b7f-ab65-4547c9b77f04": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "bb089ef2-45a6-422b-805b-ef0583cf3c52": {
@@ -455,11 +459,13 @@
       "name": "Maria Ilda da Costa Figueiredo",
       "candidacy_ids": [
         "pt:candidacy:b861c9cb-48e7-4512-9ee3-4309b90995cb",
-        "pt:candidacy:99271136-4117-402e-a9e9-ccf6b8553a81"
+        "pt:candidacy:99271136-4117-402e-a9e9-ccf6b8553a81",
+        "pt:candidacy:a7e19bf4-8abc-4a88-80ad-94fe541497bf"
       ],
       "link_sources": {
         "pt:candidacy:b861c9cb-48e7-4512-9ee3-4309b90995cb": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "pt:candidacy:99271136-4117-402e-a9e9-ccf6b8553a81": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "pt:candidacy:99271136-4117-402e-a9e9-ccf6b8553a81": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "pt:candidacy:a7e19bf4-8abc-4a88-80ad-94fe541497bf": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "4fd0098b-cead-463f-977b-bfbb148f956f": {
@@ -541,8 +547,13 @@
     "48a78704-0526-4860-9d04-693bc9b851e3": {
       "name": "Vasco Navarro da Graça Moura",
       "candidacy_ids": [
-        "pt:candidacy:c003b9f5-4ef7-4ab8-93ea-a2acd9c80c5f"
-      ]
+        "pt:candidacy:c003b9f5-4ef7-4ab8-93ea-a2acd9c80c5f",
+        "pt:candidacy:d0347e99-4940-44af-b213-94f9b5272fde"
+      ],
+      "link_sources": {
+        "pt:candidacy:c003b9f5-4ef7-4ab8-93ea-a2acd9c80c5f": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "pt:candidacy:d0347e99-4940-44af-b213-94f9b5272fde": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "348fbf52-d4e3-4a39-9f2a-ef55fbdc06f3": {
       "name": "Maria da Assunção Andrade Esteves",
@@ -553,8 +564,13 @@
     "556230e6-8d29-424f-aece-8f3d667f82e3": {
       "name": "Luís Afonso Cortez Rodrigues Queiró",
       "candidacy_ids": [
-        "pt:candidacy:84783fcf-990b-431c-90ab-cf1131de6b35"
-      ]
+        "pt:candidacy:84783fcf-990b-431c-90ab-cf1131de6b35",
+        "pt:candidacy:b2e39bd5-409e-4a0d-a7e2-528cbf3b6432"
+      ],
+      "link_sources": {
+        "pt:candidacy:84783fcf-990b-431c-90ab-cf1131de6b35": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "pt:candidacy:b2e39bd5-409e-4a0d-a7e2-528cbf3b6432": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "4424b42c-951a-44bb-8039-107a3b7cbb02": {
       "name": "José Albino da Silva Peneda",
@@ -565,8 +581,13 @@
     "2bf72eff-c41b-4669-9c13-e18c2e7bcd11": {
       "name": "Mário Sérgio Quaresma Gonçalves Marques",
       "candidacy_ids": [
-        "pt:candidacy:f7663250-3436-4460-9180-695fb98e8646"
-      ]
+        "pt:candidacy:f7663250-3436-4460-9180-695fb98e8646",
+        "pt:candidacy:4c51d6b6-276a-41b8-88d1-d5bd078b8789"
+      ],
+      "link_sources": {
+        "pt:candidacy:f7663250-3436-4460-9180-695fb98e8646": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "pt:candidacy:4c51d6b6-276a-41b8-88d1-d5bd078b8789": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "96afb1fa-bc1b-4c37-a11b-575b3d031fa6": {
       "name": "Duarte Nuno D’Ávila Martins de Freitas",
@@ -595,14 +616,24 @@
     "14ae7283-1cf4-4c2a-884f-1ce7aacc228c": {
       "name": "José Paulo Martins Casaca",
       "candidacy_ids": [
-        "pt:candidacy:fa8c2861-42bd-435d-9eea-e29629dd8e69"
-      ]
+        "pt:candidacy:fa8c2861-42bd-435d-9eea-e29629dd8e69",
+        "pt:candidacy:b0988210-8df0-4ad8-946d-b05d77f44b85"
+      ],
+      "link_sources": {
+        "pt:candidacy:fa8c2861-42bd-435d-9eea-e29629dd8e69": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "pt:candidacy:b0988210-8df0-4ad8-946d-b05d77f44b85": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "8b97ec4a-0622-4195-800a-ce9ca1f7fb86": {
       "name": "Sérgio Paulo Mendes de Sousa Pinto",
       "candidacy_ids": [
-        "pt:candidacy:d26bfe2a-427d-4955-84d9-edaba960e3eb"
-      ]
+        "pt:candidacy:d26bfe2a-427d-4955-84d9-edaba960e3eb",
+        "pt:candidacy:215bb677-6766-4352-a1ab-0740da127341"
+      ],
+      "link_sources": {
+        "pt:candidacy:d26bfe2a-427d-4955-84d9-edaba960e3eb": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "pt:candidacy:215bb677-6766-4352-a1ab-0740da127341": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "3de1a7fc-2caa-48b7-b7cb-112e19e6da3b": {
       "name": "Fausto de Sousa Correia",
@@ -627,6 +658,132 @@
       "candidacy_ids": [
         "pt:candidacy:58b059da-7b82-4396-a384-3cad50b8f353"
       ]
+    },
+    "835284ed-d085-4ab4-9503-00ee0d2a8496": {
+      "name": "Mário Alberto Nobre Lopes Soares",
+      "candidacy_ids": [
+        "pt:candidacy:a85055ed-c669-47a3-8e91-06c3acaa9601"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "706b4828-1ebe-4d0a-aea9-06ce62626977": {
+      "name": "António José Martins Seguro",
+      "candidacy_ids": [
+        "pt:candidacy:781499de-7d61-476e-b96d-5c2d69c3757f"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "a600e886-161d-4e78-82b4-57f622b48c87": {
+      "name": "Fernando Luís de Almeida Torres Marinho",
+      "candidacy_ids": [
+        "pt:candidacy:3997736d-9530-446f-89c7-754da6fc6231"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "57868d8c-4080-4a76-97ab-015389507eb0": {
+      "name": "Helena de Melo Torres Marques",
+      "candidacy_ids": [
+        "pt:candidacy:4e6b9b4a-9649-4fc1-9252-831bd5e85a4b"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "377002a2-b513-4ff2-bd6d-8df59cea89f2": {
+      "name": "Carlos Cardoso Lage",
+      "candidacy_ids": [
+        "pt:candidacy:8f6c3cf3-21d0-4629-94d7-d0ce782d30bc"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "3352bdf4-4e24-417a-ae6d-0470df8fc819": {
+      "name": "António Carlos Ribeiro Campos",
+      "candidacy_ids": [
+        "pt:candidacy:26dc33d0-b9f9-4ed4-b114-04c96e18bef2"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "ec48147e-63ff-4f82-902d-895c21e46e82": {
+      "name": "Maria Jesuína Carrilho Bernardo",
+      "candidacy_ids": [
+        "pt:candidacy:3ec347e2-2604-4724-8b8e-69162eb0992e"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "56c367a8-3d57-4b31-bcb1-0764f5f3b2c8": {
+      "name": "Carlos Manuel Natividade da Costa Candal",
+      "candidacy_ids": [
+        "pt:candidacy:2371fbf5-bddc-444d-8cc2-c3ea5a02a63a"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "2e03ac55-4367-4133-b0da-039e5fbf1e7b": {
+      "name": "Elisa Maria Ramos Damião",
+      "candidacy_ids": [
+        "pt:candidacy:c7840626-eb22-4295-80b9-041dca4780ba"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "c457ba7f-496e-4b14-b3c5-4f31124c2358": {
+      "name": "Joaquim Manuel dos Santos Vairinhos",
+      "candidacy_ids": [
+        "pt:candidacy:d54eb205-f8d4-4d1a-b849-21686b303e55"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "5489aaed-3141-4fd6-b3c1-ea47976daa1a": {
+      "name": "José Álvaro Machado Pacheco Pereira",
+      "candidacy_ids": [
+        "pt:candidacy:6dad51f6-a89d-45ab-a808-3359b9c32b1f"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "35b66de1-8707-432f-80ec-1d8fd8e4afe5": {
+      "name": "Maria Teresa Bahia de Almeida Garrett Lucas Pires",
+      "candidacy_ids": [
+        "pt:candidacy:b41fd380-bf67-4636-964d-f1eb28039aad"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "dab3d45c-7874-4700-a8be-7abc0a0f6163": {
+      "name": "Arlindo Marques Cunha",
+      "candidacy_ids": [
+        "pt:candidacy:dea389d4-cd48-40c6-91db-84cfbfab5508"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "a556c462-a185-455b-91f8-8f587fe875eb": {
+      "name": "Carlos Henrique da Costa Neves",
+      "candidacy_ids": [
+        "pt:candidacy:1bc979b7-8745-4db7-a017-31dd7208dcf0"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "96b33f3e-0ffb-4721-8c0e-202f45b2baf1": {
+      "name": "Jorge Manuel Lopes Moreira da Silva",
+      "candidacy_ids": [
+        "pt:candidacy:bca96b49-778d-45e7-a34f-8bfc6d67b6e3"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "935bcd47-1b46-4b87-b00f-e3a3755e6743": {
+      "name": "Fernando Ribeiro dos Reis",
+      "candidacy_ids": [
+        "pt:candidacy:8f293603-6f35-46d8-b739-849cd44bbe4b"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "e2cacf2e-caf8-4b1c-86b2-7dfe14ef815f": {
+      "name": "Joaquim António Miranda da Silva",
+      "candidacy_ids": [
+        "pt:candidacy:2852956b-c39b-49bf-90cf-2097f55931d8"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
+    },
+    "3b2ea670-3db1-4220-aa80-cbf2973ef2e4": {
+      "name": "Paulo Sacadura Cabral Portas",
+      "candidacy_ids": [
+        "pt:candidacy:16d499b3-ec2c-402b-b14d-42798b8cd3ef"
+      ],
+      "source": "https://www.cne.pt/sites/default/files/dl/resultados_pe_1999.pdf"
     }
   }
 }

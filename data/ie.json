@@ -15,7 +15,9 @@
     "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
     "https://www.europarl.europa.eu/meps/en/directory/7",
     "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
-    "https://www.europarl.europa.eu/meps/en/directory/6"
+    "https://www.europarl.europa.eu/meps/en/directory/6",
+    "https://opendata.housing.gov.ie/dataset/6b7f5db1-ebc3-430b-8ebe-fb324b8824db/resource/091d1d9e-5fc0-4aaf-bf4a-ece369b15570/download/euros-1999-results.xlsx",
+    "https://www.europarl.europa.eu/meps/en/directory/5"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -296,16 +298,19 @@
       "candidacy_ids": [
         "ie:candidacy:676f3ec1-9946-40c3-af89-caa468c97fbb",
         "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6",
-        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99"
+        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99",
+        "ie:candidacy:0cad97c4-9a17-47bf-a9de-c97e9b485841"
       ],
       "link_sources": {
         "ie:candidacy:676f3ec1-9946-40c3-af89-caa468c97fbb": "https://www.europarl.europa.eu/meps/en/directory/8",
         "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "ie:candidacy:0cad97c4-9a17-47bf-a9de-c97e9b485841": "https://www.europarl.europa.eu/meps/en/directory/5"
       },
       "name_history": {
         "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6": "Brian CROWLEY",
-        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99": "Brian CROWLEY"
+        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99": "Brian CROWLEY",
+        "ie:candidacy:0cad97c4-9a17-47bf-a9de-c97e9b485841": "Brian CROWLEY"
       }
     },
     "33f09170-711c-44d6-8417-0b70b8e9bdbd": {
@@ -324,11 +329,13 @@
       "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
       "candidacy_ids": [
         "ie:candidacy:6a617066-b73c-44cb-bad8-96b72f649bc6",
-        "ie:candidacy:de8a8fb3-03bc-40b7-86d4-3d260a0262cb"
+        "ie:candidacy:de8a8fb3-03bc-40b7-86d4-3d260a0262cb",
+        "ie:candidacy:7d2dcd54-8c11-47ac-9312-63920c0ac3c9"
       ],
       "link_sources": {
         "ie:candidacy:6a617066-b73c-44cb-bad8-96b72f649bc6": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "ie:candidacy:de8a8fb3-03bc-40b7-86d4-3d260a0262cb": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "ie:candidacy:de8a8fb3-03bc-40b7-86d4-3d260a0262cb": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "ie:candidacy:7d2dcd54-8c11-47ac-9312-63920c0ac3c9": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "9b02017d-a9cb-401b-a127-f10545d602d5": {
@@ -374,8 +381,16 @@
       "family_name": "GALLAGER",
       "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
       "candidacy_ids": [
-        "ie:candidacy:93a8a2a0-9ebf-4f69-9771-4bc40053e485"
-      ]
+        "ie:candidacy:93a8a2a0-9ebf-4f69-9771-4bc40053e485",
+        "ie:candidacy:2152a013-4f72-41f4-92c5-cf9dab76af44"
+      ],
+      "link_sources": {
+        "ie:candidacy:93a8a2a0-9ebf-4f69-9771-4bc40053e485": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "ie:candidacy:2152a013-4f72-41f4-92c5-cf9dab76af44": "https://www.europarl.europa.eu/meps/en/directory/5"
+      },
+      "name_history": {
+        "ie:candidacy:2152a013-4f72-41f4-92c5-cf9dab76af44": "Pat the Cope GALLAGHER"
+      }
     },
     "303eb97e-dd53-4797-a109-29bbe481da5c": {
       "name": "Jim HIGGINS",
@@ -424,8 +439,13 @@
       "family_name": "DOYLE",
       "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
       "candidacy_ids": [
-        "ie:candidacy:58f2cdaf-bcf3-4185-8855-453a03b75a91"
-      ]
+        "ie:candidacy:58f2cdaf-bcf3-4185-8855-453a03b75a91",
+        "ie:candidacy:f89cf681-dd75-4cdb-9b23-a1c4898b420d"
+      ],
+      "link_sources": {
+        "ie:candidacy:58f2cdaf-bcf3-4185-8855-453a03b75a91": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "ie:candidacy:f89cf681-dd75-4cdb-9b23-a1c4898b420d": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "7d5ecd0d-bd73-4550-b6a6-3c5d0998b5d5": {
       "name": "Seán Ó NEACHTAIN",
@@ -452,6 +472,72 @@
       "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
       "candidacy_ids": [
         "ie:candidacy:4b587401-f820-46a6-ab2a-5eaf525a94cf"
+      ]
+    },
+    "519d7d69-0918-470d-87a1-66668e7cab3d": {
+      "name": "Niall ANDREWS",
+      "candidacy_ids": [
+        "ie:candidacy:2eba2054-1a17-4ad5-a25c-843719ff40b8"
+      ]
+    },
+    "c61e16f8-2ede-4582-92d5-807bf059ff23": {
+      "name": "Mary BANOTTI",
+      "candidacy_ids": [
+        "ie:candidacy:21e66baf-0b0e-4b84-a047-b9f768bb1468"
+      ]
+    },
+    "701a87a2-dab1-4146-b45a-4d352056091c": {
+      "name": "Patricia McKENNA",
+      "candidacy_ids": [
+        "ie:candidacy:d7dfa355-4341-495d-bf8c-b1b07e8a3f18"
+      ]
+    },
+    "fa5d7790-54b7-4818-846d-009e1932ffb1": {
+      "name": "Nuala AHERN",
+      "candidacy_ids": [
+        "ie:candidacy:610dac0a-4f42-4064-a007-e01f2f67b4ae"
+      ]
+    },
+    "763e8148-f666-4387-a702-f94d5bda3aed": {
+      "name": "Jim FITZSIMONS",
+      "candidacy_ids": [
+        "ie:candidacy:6c4def14-ceec-4e51-a0bd-2cb40d2912aa"
+      ]
+    },
+    "89e9f2ba-4ba2-45ca-995b-651b1ff1ec19": {
+      "name": "Liam HYLAND",
+      "candidacy_ids": [
+        "ie:candidacy:bccf1fd7-cdc1-4c42-bbfe-609e4c1eb2dd"
+      ]
+    },
+    "f9226bd1-2111-4d38-a032-34ecea1fdfe1": {
+      "name": "Gerard COLLINS",
+      "candidacy_ids": [
+        "ie:candidacy:e43efd4c-d466-4e4e-8dbd-b920152a52ec"
+      ]
+    },
+    "364eb7be-8ff1-4f82-8c59-f44cc1f031fe": {
+      "name": "Pat COX",
+      "candidacy_ids": [
+        "ie:candidacy:214d6a9a-e161-420d-9393-a086a5533e9e"
+      ]
+    },
+    "02c403db-f48d-4ecd-8de0-72885fc5b3c4": {
+      "name": "John CUSHNAHAN",
+      "candidacy_ids": [
+        "ie:candidacy:3cfaa326-d659-40fc-a466-d1823c7637e4"
+      ]
+    },
+    "937eb26a-fa80-43c1-8517-87cb1eadf481": {
+      "name": "John Joseph McCARTIN",
+      "candidacy_ids": [
+        "ie:candidacy:2cb0ed81-8694-40dd-87e0-d5647936209a"
+      ]
+    },
+    "727deb22-983b-49d8-982e-c1d4e0782b0a": {
+      "name": "Dana Rosemary SCALLON",
+      "candidacy_ids": [
+        "ie:candidacy:af92e08c-00f8-4716-8c67-ae19659d691c"
       ]
     }
   }
