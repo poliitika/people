@@ -9,7 +9,9 @@
     "https://www.europarl.europa.eu/meps/en/directory/8",
     "https://www.europarl.europa.eu/meps/en/directory/9",
     "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls",
-    "https://www.europarl.europa.eu/meps/en/directory/7"
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0003/180552/mep2004.xls",
+    "https://www.europarl.europa.eu/meps/en/directory/6"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -48,13 +50,15 @@
         "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a",
         "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636",
         "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883",
-        "mt:candidacy:f5495dcb-141f-4f89-adb9-9c21493b5802"
+        "mt:candidacy:f5495dcb-141f-4f89-adb9-9c21493b5802",
+        "mt:candidacy:2b8e3e94-535e-4198-84af-bae64833e7e1"
       ],
       "link_sources": {
         "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a": "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
         "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
         "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "mt:candidacy:f5495dcb-141f-4f89-adb9-9c21493b5802": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "mt:candidacy:f5495dcb-141f-4f89-adb9-9c21493b5802": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "mt:candidacy:2b8e3e94-535e-4198-84af-bae64833e7e1": "https://www.europarl.europa.eu/meps/en/directory/6"
       }
     },
     "067f17b7-e317-4646-a14e-2540df99805a": {
@@ -113,14 +117,24 @@
     "4d7ed451-8968-4bb1-a668-ea2beb345014": {
       "name": "John Attard Montalto",
       "candidacy_ids": [
-        "mt:candidacy:daa6f595-d663-4adc-8393-0e6306a8f192"
-      ]
+        "mt:candidacy:daa6f595-d663-4adc-8393-0e6306a8f192",
+        "mt:candidacy:05e3d62c-77f3-4a64-8d43-6c487a83b7b4"
+      ],
+      "link_sources": {
+        "mt:candidacy:daa6f595-d663-4adc-8393-0e6306a8f192": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "mt:candidacy:05e3d62c-77f3-4a64-8d43-6c487a83b7b4": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "e681f3d9-a624-491f-a5b0-b0c12d7f208e": {
       "name": "Louis Grech",
       "candidacy_ids": [
-        "mt:candidacy:74ea337a-6760-4f88-9538-11aa3f1cb3f0"
-      ]
+        "mt:candidacy:74ea337a-6760-4f88-9538-11aa3f1cb3f0",
+        "mt:candidacy:706447b3-3bcd-4088-a6d9-af9e238b50ea"
+      ],
+      "link_sources": {
+        "mt:candidacy:74ea337a-6760-4f88-9538-11aa3f1cb3f0": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "mt:candidacy:706447b3-3bcd-4088-a6d9-af9e238b50ea": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "fddb0e27-dcda-4af4-97ce-527d15aac8c2": {
       "name": "Edward Scicluna",
@@ -131,7 +145,18 @@
     "7824b93c-c201-4f25-89be-e982fb9cedf2": {
       "name": "Simon Busuttil",
       "candidacy_ids": [
-        "mt:candidacy:d1320e11-e93f-4d9b-9c6a-9a3abb424cfc"
+        "mt:candidacy:d1320e11-e93f-4d9b-9c6a-9a3abb424cfc",
+        "mt:candidacy:46bd3a6c-3cc1-4906-92a1-792b081d8837"
+      ],
+      "link_sources": {
+        "mt:candidacy:d1320e11-e93f-4d9b-9c6a-9a3abb424cfc": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "mt:candidacy:46bd3a6c-3cc1-4906-92a1-792b081d8837": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
+    },
+    "23d3cab8-c0ae-4279-82a0-693d77532c07": {
+      "name": "Joseph Muscat",
+      "candidacy_ids": [
+        "mt:candidacy:3cc90624-3ddd-43dc-9778-fcdfad1a2d04"
       ]
     }
   }

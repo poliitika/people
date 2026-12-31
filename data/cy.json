@@ -11,7 +11,9 @@
     "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou",
     "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
     "https://archive.cyprus-mail.com/2009/06/10/crossroads-for-diko/",
-    "https://www.europarl.europa.eu/meps/en/directory/7"
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://archive.cyprus-mail.com/2004/06/15/the-six-who-go-to-brussels/",
+    "https://www.europarl.europa.eu/meps/en/directory/6"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -148,15 +150,31 @@
       "name": "Kyriacos Triantafyllides",
       "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
       "candidacy_ids": [
-        "cy:candidacy:23b1aa43-e9ce-4ca9-9b8d-c08ce918b394"
-      ]
+        "cy:candidacy:23b1aa43-e9ce-4ca9-9b8d-c08ce918b394",
+        "cy:candidacy:1538aa62-807b-41a1-b46c-493ebe6d12ff"
+      ],
+      "link_sources": {
+        "cy:candidacy:23b1aa43-e9ce-4ca9-9b8d-c08ce918b394": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cy:candidacy:1538aa62-807b-41a1-b46c-493ebe6d12ff": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "cy:candidacy:1538aa62-807b-41a1-b46c-493ebe6d12ff": "Kyriacos Triantafylides"
+      }
     },
     "53b53889-9151-4677-8d90-5be9e210e878": {
       "name": "Ioannis Kasoulides",
       "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
       "candidacy_ids": [
-        "cy:candidacy:002bfdbe-b2fe-4544-9290-b90916fa62d8"
-      ]
+        "cy:candidacy:002bfdbe-b2fe-4544-9290-b90916fa62d8",
+        "cy:candidacy:9a180885-5778-4bbc-b246-e429cded765f"
+      ],
+      "link_sources": {
+        "cy:candidacy:002bfdbe-b2fe-4544-9290-b90916fa62d8": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cy:candidacy:9a180885-5778-4bbc-b246-e429cded765f": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "cy:candidacy:9a180885-5778-4bbc-b246-e429cded765f": "Ioannis Casoulides"
+      }
     },
     "c3efdb39-69f3-410e-ae1b-d8d7ff9a8032": {
       "name": "Antigoni Papadopoulou",
@@ -170,6 +188,34 @@
       "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
       "candidacy_ids": [
         "cy:candidacy:ddd9140b-4c1b-4abc-8412-55d0eb9637c7"
+      ]
+    },
+    "9151fda4-75bb-4cd0-ad6d-5f399edd2fd9": {
+      "name": "Panayiotis Demetriou",
+      "source": "https://archive.cyprus-mail.com/2004/06/15/the-six-who-go-to-brussels/",
+      "candidacy_ids": [
+        "cy:candidacy:1eac221a-0dee-4bb8-ac5e-4e8147424e03"
+      ]
+    },
+    "3588c086-de80-4558-a829-5b8242a48ff3": {
+      "name": "Adamos Adamou",
+      "source": "https://archive.cyprus-mail.com/2004/06/15/the-six-who-go-to-brussels/",
+      "candidacy_ids": [
+        "cy:candidacy:94ddeea4-4d36-4146-bb1c-e73b73c014af"
+      ]
+    },
+    "98064ff2-a569-4d90-982d-f19b213fc1e3": {
+      "name": "Yiannakis Matsis",
+      "source": "https://archive.cyprus-mail.com/2004/06/15/the-six-who-go-to-brussels/",
+      "candidacy_ids": [
+        "cy:candidacy:bc1d97eb-1898-4f41-adce-df038359b06c"
+      ]
+    },
+    "24cb1af3-ee21-4279-9d66-9278ad4db256": {
+      "name": "Marios Matsakis",
+      "source": "https://archive.cyprus-mail.com/2004/06/15/the-six-who-go-to-brussels/",
+      "candidacy_ids": [
+        "cy:candidacy:a75a90d0-cae3-4d39-879c-bf7cf3ec14ce"
       ]
     }
   }
