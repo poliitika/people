@@ -1,13 +1,16 @@
 {
   "country_code": "cz",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
     "https://www.volby.cz/opendata/ep2024/EP2024reg20240609_xml.zip",
     "https://www.volby.cz/pls/ep2019/vysledky",
     "https://www.volby.cz/pls/ep2024/vysledky",
     "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip",
-    "https://www.volby.cz/pls/ep2014/vysledky"
+    "https://www.volby.cz/pls/ep2014/vysledky",
+    "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://www.europarl.europa.eu/meps/en/directory/8"
   ],
   "people": {
     "ab1eeae1-fb11-4921-81c3-b42bd9df3b3a": {
@@ -196,11 +199,13 @@
       "name": "Evžen Tošenovský",
       "candidacy_ids": [
         "cz:candidacy:4b132aab-1279-4ca6-aa9f-14a0663f86e2",
-        "cz:candidacy:afa85ef5-8907-4712-949d-8915eba8c658"
+        "cz:candidacy:afa85ef5-8907-4712-949d-8915eba8c658",
+        "cz:candidacy:c39d93a4-4c8c-4fb4-b3bc-f7b9b698cc43"
       ],
       "link_sources": {
         "cz:candidacy:4b132aab-1279-4ca6-aa9f-14a0663f86e2": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
-        "cz:candidacy:afa85ef5-8907-4712-949d-8915eba8c658": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+        "cz:candidacy:afa85ef5-8907-4712-949d-8915eba8c658": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip",
+        "cz:candidacy:c39d93a4-4c8c-4fb4-b3bc-f7b9b698cc43": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "1c412ca0-72af-43ea-91e9-894e911fb7c4": {
@@ -297,14 +302,24 @@
     "a44daddc-503c-4e3c-80f4-c79710008e01": {
       "name": "Jiří Maštálka",
       "candidacy_ids": [
-        "cz:candidacy:068cf8d3-14df-41f1-ab9f-ccbdb378e1e2"
-      ]
+        "cz:candidacy:068cf8d3-14df-41f1-ab9f-ccbdb378e1e2",
+        "cz:candidacy:e0ddb833-6202-45c2-b5e8-18c57b5b7e2e"
+      ],
+      "link_sources": {
+        "cz:candidacy:068cf8d3-14df-41f1-ab9f-ccbdb378e1e2": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "cz:candidacy:e0ddb833-6202-45c2-b5e8-18c57b5b7e2e": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "9df14930-537e-425f-8f68-8e8d284db937": {
       "name": "Miloslav Ransdorf",
       "candidacy_ids": [
-        "cz:candidacy:69065b61-44d3-4fc5-bd32-3097e7a95d0b"
-      ]
+        "cz:candidacy:69065b61-44d3-4fc5-bd32-3097e7a95d0b",
+        "cz:candidacy:a7f57ce1-9d74-49a7-b213-93dd4d792b8e"
+      ],
+      "link_sources": {
+        "cz:candidacy:69065b61-44d3-4fc5-bd32-3097e7a95d0b": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "cz:candidacy:a7f57ce1-9d74-49a7-b213-93dd4d792b8e": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "d88e1027-06aa-4dc1-a170-39002298ad78": {
       "name": "Jan Keller",
@@ -315,14 +330,24 @@
     "3028fca9-4e88-41eb-b8c8-3189982508e9": {
       "name": "Olga Sehnalová",
       "candidacy_ids": [
-        "cz:candidacy:a89ca838-3896-47ae-9c48-74b3455a04d8"
-      ]
+        "cz:candidacy:a89ca838-3896-47ae-9c48-74b3455a04d8",
+        "cz:candidacy:07ca5076-25cc-4227-b7af-734bcbce76be"
+      ],
+      "link_sources": {
+        "cz:candidacy:a89ca838-3896-47ae-9c48-74b3455a04d8": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "cz:candidacy:07ca5076-25cc-4227-b7af-734bcbce76be": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "61ad337a-2560-45db-95a6-1e62f1ed9e11": {
       "name": "Pavel Poc",
       "candidacy_ids": [
-        "cz:candidacy:56e503c8-3527-42c8-a342-2acd88a74848"
-      ]
+        "cz:candidacy:56e503c8-3527-42c8-a342-2acd88a74848",
+        "cz:candidacy:8ba4c24e-079f-4f1a-b331-99f16bcbbff6"
+      ],
+      "link_sources": {
+        "cz:candidacy:56e503c8-3527-42c8-a342-2acd88a74848": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "cz:candidacy:8ba4c24e-079f-4f1a-b331-99f16bcbbff6": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "f867ec85-12f4-4b64-a062-b64256370bc1": {
       "name": "Miroslav Poche",
@@ -346,17 +371,115 @@
       "name": "Jan Zahradil",
       "candidacy_ids": [
         "cz:candidacy:95e52bb7-de8a-4a93-9c70-15f220e2d025",
-        "cz:candidacy:00970e12-1857-448c-bcde-c936138b1500"
+        "cz:candidacy:00970e12-1857-448c-bcde-c936138b1500",
+        "cz:candidacy:a2295910-b76d-47d0-aba6-6938d8492da0"
       ],
       "link_sources": {
         "cz:candidacy:95e52bb7-de8a-4a93-9c70-15f220e2d025": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
-        "cz:candidacy:00970e12-1857-448c-bcde-c936138b1500": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip"
+        "cz:candidacy:00970e12-1857-448c-bcde-c936138b1500": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip",
+        "cz:candidacy:a2295910-b76d-47d0-aba6-6938d8492da0": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "8725a9e8-e8cd-4339-96ce-3ed389c3e885": {
       "name": "Petr Mach",
       "candidacy_ids": [
         "cz:candidacy:63a75c63-fc19-49b9-b866-27ecc4b41d84"
+      ]
+    },
+    "07fd653d-76af-4fa1-bdf3-a5c876d2fdbb": {
+      "name": "Zuzana Roithová",
+      "candidacy_ids": [
+        "cz:candidacy:0180fb46-ee65-4fef-844d-4b92eb553f76"
+      ]
+    },
+    "89e3fe83-db9a-408e-9223-8d82a2d83043": {
+      "name": "Jan Březina",
+      "candidacy_ids": [
+        "cz:candidacy:d62c489b-4db0-4b2a-8b76-24426cc79c71"
+      ]
+    },
+    "0c917eb4-7efd-457a-a6fa-1ee59bc3ffb6": {
+      "name": "Oldřich Vlasák",
+      "candidacy_ids": [
+        "cz:candidacy:3629d83d-a66a-4562-99fe-9ef35f10bd31"
+      ]
+    },
+    "36ad982a-9aa6-4b91-9ac9-4127205574fe": {
+      "name": "Milan Cabrnoch",
+      "candidacy_ids": [
+        "cz:candidacy:3195180e-e200-4bac-b7b1-09e070f12d6d"
+      ]
+    },
+    "549e711f-5490-4d62-b015-a78e034ac222": {
+      "name": "Ivo Strejček",
+      "candidacy_ids": [
+        "cz:candidacy:2ee4805d-b090-4406-8120-8a8e9b522917"
+      ]
+    },
+    "fb9b17f0-3553-4104-88ad-448424f4ef64": {
+      "name": "Miroslav Ouzký",
+      "candidacy_ids": [
+        "cz:candidacy:e5cd28a4-bf33-48c8-b440-d6ee03f55f18"
+      ]
+    },
+    "b361af50-0ba8-4100-8f4b-418aa6bdb8ce": {
+      "name": "Edvard Kožušník",
+      "candidacy_ids": [
+        "cz:candidacy:c5fdcc36-544c-4080-98a6-06f6bf079fa5"
+      ]
+    },
+    "399b236c-974e-47f7-b0d1-682476a48995": {
+      "name": "Hynek Fajmon",
+      "candidacy_ids": [
+        "cz:candidacy:b473d050-38a1-4340-af77-725a7845197b"
+      ]
+    },
+    "dc884626-24eb-4164-a07e-4b22f72078c6": {
+      "name": "Andrea Češková",
+      "candidacy_ids": [
+        "cz:candidacy:50c8a402-6085-4408-b0e2-fa7715b2aeb7"
+      ]
+    },
+    "024e3c55-e211-45f3-886a-66785d1efce3": {
+      "name": "Vladimír Remek",
+      "candidacy_ids": [
+        "cz:candidacy:faa561c1-d56d-459e-b4b2-e31c21427ca7"
+      ]
+    },
+    "4559b10b-ee65-44d0-81c0-3065c2a17cfa": {
+      "name": "Jaromír Kohlíček",
+      "candidacy_ids": [
+        "cz:candidacy:db878880-ee74-4a78-bd6f-43bc081f7e8c"
+      ]
+    },
+    "dbed865f-6059-4ca1-9e87-e446f0eabb83": {
+      "name": "Jiří Havel",
+      "candidacy_ids": [
+        "cz:candidacy:af0690cb-156a-41cf-acf6-b17115a576ee"
+      ]
+    },
+    "e2abd810-7ddf-456e-925e-d4e753006720": {
+      "name": "Richard Falbr",
+      "candidacy_ids": [
+        "cz:candidacy:d28460a2-8686-4cf1-8f2b-df571bee908c"
+      ]
+    },
+    "d06b0099-ccff-40f7-a1b2-ae723b7b8c74": {
+      "name": "Libor Rouček",
+      "candidacy_ids": [
+        "cz:candidacy:600c6f8e-d736-4e1b-9a94-983f1e5c5aa3"
+      ]
+    },
+    "ebbaa050-62a0-41e5-a6b9-b56a2e4e948d": {
+      "name": "Zuzana Brzobohatá",
+      "candidacy_ids": [
+        "cz:candidacy:f1927aa3-2fcc-4aa5-be05-a485072678a5"
+      ]
+    },
+    "f8b28fe0-2b46-4ff6-b167-09ba8e860c5b": {
+      "name": "Robert Dušek",
+      "candidacy_ids": [
+        "cz:candidacy:2346c447-bcdc-4b1e-b563-902524de2e5d"
       ]
     }
   }

@@ -47,6 +47,14 @@ The [Seimas checks](LITHUANIA.md#checking-the-winning-entries) cover eight direc
 
 The [Lithuanian copyright law](https://www.wipo.int/wipolex/en/legislation/details/21605), Article 5(1)–(2), excludes individual data and official decisions from copyright. Articles 61–63 address database rights separately. [Directive (EU) 2019/1024](https://eur-lex.europa.eu/eli/dir/2019/1024/oj), Articles 1(4), 1(6) and 3, limits the use of public-sector database rights for documents within its scope and preserves data protection obligations. We report the winning entries in our own format and cite the official sources. The HTML reports carry no confirmed Creative Commons licence. The open data catalogue terms apply to the datasets it identifies. This independent compilation has no official status.
 
+## European Parliament in 2009
+
+On 31 December 2026 we verified [45 initial wins outside Estonia](https://github.com/poliitika/elections#european-parliament-in-2009). All have person links. We added 27 people and confirmed 18 repeat winners. The national declarations establish each award. The European Parliament term directories provide independent evidence of identity only.
+
+* [Austria](https://github.com/poliitika/elections/blob/main/docs/AT-EP-2009.md) has 17 links. We compared the federal return and preference tables with the later nominations and results. Parliamentary directories corroborate eight repeat winners. We retained one earlier spelling. The ministry permits noncommercial reproduction with credit. We used the electoral facts and found no separate open licence for the workbooks.
+* [Czechia](https://github.com/poliitika/elections/blob/main/docs/CZ-EP-2009.md) has 22 links. The ČSÚ register, table 13 and appendix 1 agree on every award. Precinct returns confirm the preferences. Six winners won again in 2014, including two who also won in 2019. The parliamentary directories confirm the matches.
+* [Luxembourg](https://github.com/poliitika/elections/blob/main/docs/LU-EP-2009.md) has six links. The register and the 22 June return establish the original order and awards. Parliamentary directories corroborate three repeat winners. A comparison of both elections in *d’Lëtzebuerger Land* confirms a fourth. We found no separate licence on the signed return.
+
 ## European Parliament in 2014
 
 We verified [617 wins outside Estonia](https://github.com/poliitika/elections#european-parliament-in-2014) on 30–31 December 2026. Of these, 599 link to people. The 18 unlinked wins are in Croatia (2), Finland (2), Latvia (3), Lithuania (10) and the Netherlands (1).
