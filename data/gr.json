@@ -9,9 +9,17 @@
     "https://www.protothema.gr/politics/article/1507207/euroekloges-2024-oi-21-ellines-eurovouleutes-pou-eklegodai-deite-tous-staurous-pou-piran/",
     "https://ekloges-prev.singularlogic.eu/may2014/stat/e/cd_0.js",
     "https://www.europarl.europa.eu/meps/el/directory/8",
-    "https://www.europarl.europa.eu/meps/el/directory/9"
+    "https://www.europarl.europa.eu/meps/el/directory/9",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32310/ypopshfioi-eyroboyleytes-toy-pasok/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/32300/h-m-giannakoy-epikefalhs-toy-eyropshfodeltioy-ths-nd/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/30916/kke-o-th-pafilhs-epikefalhs-toy-eyropshfodeltioy/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31634/anakoinothhke-to-eyropshfodeltio-toy-syn/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31780/h-n-tzabella-epikefalhs-sto-pshfodeltio-toy-laos/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31779/to-eyropshfodeltio-ton-oikologon-prasinon/",
+    "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "people": {
     "f6ec88f1-ae5c-40f3-a6a8-7150d2094377": {
       "name": "Αυτιάς Γεώργιος",
@@ -394,6 +402,184 @@
       "candidacy_ids": [
         "gr:candidacy:d3d28db3-43ef-4131-b0c2-fd75d459c6ff"
       ]
+    },
+    "cd149327-cd03-47e7-9c9f-884b50613244": {
+      "name": "Γιώργος Παπακωνσταντίνου",
+      "candidacy_ids": [
+        "gr:candidacy:aa607892-fe48-477f-aea5-58af57cf7d6f"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "852820b3-c3ac-4b24-9b9b-24aee84c0801": {
+      "name": "Συλβάνα Ράπτη",
+      "candidacy_ids": [
+        "gr:candidacy:cc73e49b-a1d7-4ef6-88f7-4d35e445911f"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "ec6c6a40-126d-4aed-83a0-8650fb6cd30b": {
+      "name": "Σταύρος Λαμπρινίδης",
+      "candidacy_ids": [
+        "gr:candidacy:0d14276b-9099-4500-aa40-44f395b6ea0e"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "93fd6f22-e7fa-4eb0-8b65-4635fea4cd79": {
+      "name": "Χρυσούλα Σαάτσογλου- Παλιαδέλη",
+      "candidacy_ids": [
+        "gr:candidacy:1feb456d-4280-4fdc-918b-d99a9c6a698f"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+      "flags": [
+        {
+          "field": "name",
+          "checked_on": "2026-12-31",
+          "comment": "The two results reports differ in accent placement and spacing within the compound surname. We retained the form in Ta Nea.",
+          "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/"
+        }
+      ]
+    },
+    "8666a128-d73d-4c9e-a8b6-24a2cdb22d31": {
+      "name": "Γιώργος Σταυρακάκης",
+      "candidacy_ids": [
+        "gr:candidacy:e3bca7f4-5ded-4fb7-83ea-9ed0ceb23a50"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "1e72bbc0-51d3-4a7f-8aa4-da901e8e642a": {
+      "name": "Μαριλένα Κοππά",
+      "candidacy_ids": [
+        "gr:candidacy:6c546b08-aaa2-4d16-a2e4-71d0ac482a35"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "84cfbf02-955c-4848-a10e-a974953ec095": {
+      "name": "Αννυ Ποδηματά",
+      "candidacy_ids": [
+        "gr:candidacy:cc96eb1d-dd75-4450-8375-7fd99b303d6a"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "dcc8533f-a2bf-460e-a397-6c0dbfaf7066": {
+      "name": "Κρίτων Αρσένης",
+      "candidacy_ids": [
+        "gr:candidacy:973b3dc5-6ad6-4328-bdbb-10c3e0b8b7c7"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "404ebc7f-3316-48d8-b981-c3b77950261d": {
+      "name": "Μαριέττα Γιαννάκου",
+      "candidacy_ids": [
+        "gr:candidacy:f73a4b38-e884-4dc1-b019-fd79ef82e727"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "b4fe9ccd-81ec-4f98-b894-3ff671b4ba92": {
+      "name": "Ρόδη Κράτσα",
+      "candidacy_ids": [
+        "gr:candidacy:d3af801f-2f1c-4e7c-9a61-f98a28efc9df"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "8713f55e-a5b4-4001-9e7e-3f5b3e1453a0": {
+      "name": "Γιώργος Παπαστάμκος",
+      "candidacy_ids": [
+        "gr:candidacy:10cca9fc-747f-4d48-bcc6-e16a04962b32"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "79ede9a6-e59c-49a3-8d17-c2c522d62de2": {
+      "name": "Κώστας Πουπάκης",
+      "candidacy_ids": [
+        "gr:candidacy:b8652c05-e679-43ce-848d-805c67247708"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "9380879a-17dd-4683-b07d-ac85b895023c": {
+      "name": "Θόδωρος Σκυλακάκης",
+      "candidacy_ids": [
+        "gr:candidacy:0d7dcae2-f13a-40d6-bc1c-230051f553ea"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "8fbbb138-8875-4581-b088-77920a8aeedf": {
+      "name": "Γιώργος Κουμουτσάκος",
+      "candidacy_ids": [
+        "gr:candidacy:73bb14ec-3df3-4976-9c29-29a4f57c85bb"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "58597e72-179b-4499-b123-69cca844e4eb": {
+      "name": "Γιώργος Παπανικολάου",
+      "candidacy_ids": [
+        "gr:candidacy:c975eda6-bfed-4395-a5ba-7b596f4e6e09"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "e29b25f6-8263-4dfd-a511-3b18fe701e45": {
+      "name": "Γιάννης Τσουκαλάς",
+      "candidacy_ids": [
+        "gr:candidacy:96df58c3-6f0c-4c8d-b794-0476362f2b19"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "aea40a02-90cf-4360-84a3-89a7b24e6d56": {
+      "name": "Θανάσης Παφίλης",
+      "candidacy_ids": [
+        "gr:candidacy:1d3ff09c-ea94-4d00-9a3a-344e6f1ba051"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "64f2ff5a-046b-49de-9a89-046187927e42": {
+      "name": "Γιώργος Τούσσας",
+      "candidacy_ids": [
+        "gr:candidacy:6c4219f8-6a6d-4c52-93c6-6abc001c1859"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "11a9085e-532d-4915-abce-1d5ff2ca51c7": {
+      "name": "Νίκη Τζαβέλλα",
+      "candidacy_ids": [
+        "gr:candidacy:344b55d2-9fa6-477d-9f77-6a3ec1a85c75"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+      "flags": [
+        {
+          "field": "name",
+          "checked_on": "2026-12-31",
+          "comment": "The second results report spells the surname differently by one letter. The announced list and the result in Ta Nea agree.",
+          "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/"
+        }
+      ]
+    },
+    "89f0a251-7232-41c5-8b34-33a37252eabc": {
+      "name": "Θανάσης Πλεύρης",
+      "candidacy_ids": [
+        "gr:candidacy:b01a5465-d297-4ab5-a63b-971c07a9d815"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+      "flags": [
+        {
+          "field": "name",
+          "checked_on": "2026-12-31",
+          "comment": "The second results report gives a different form of the given name. The announced list and the result in Ta Nea agree.",
+          "source": "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/"
+        }
+      ]
+    },
+    "56aa918f-14e1-4683-8868-d4742a410e60": {
+      "name": "Νίκος Χουντής",
+      "candidacy_ids": [
+        "gr:candidacy:0a83de9d-fb96-4a6f-a838-938f6f0f386d"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "d193ad08-587f-421f-8c70-4e7d4fc8c213": {
+      "name": "Μιχάλης Τρεμόπουλος",
+      "candidacy_ids": [
+        "gr:candidacy:0af6084c-b941-403b-9263-490c17cfa247"
+      ],
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
     }
   }
 }

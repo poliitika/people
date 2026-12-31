@@ -8,9 +8,12 @@
     "https://www.europarl.europa.eu/meps/en/directory/8",
     "https://www.europarl.europa.eu/meps/en/directory/9",
     "https://www.sigmalive.com/euroekloges/euroelectionnews/129586/euroekloges-kypros-oi-stavroi-protimisis-stis-kalpes",
-    "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou"
+    "https://www.sigmalive.com/news/politics/1229117/ta-telika-apotelesmata-ton-euroeklogon-oi-eksi-eurovouleftes-tis-kyprou",
+    "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+    "https://archive.cyprus-mail.com/2009/06/10/crossroads-for-diko/",
+    "https://www.europarl.europa.eu/meps/en/directory/7"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "people": {
     "2644d526-0993-4858-ad0f-e7567dff4672": {
       "name": "ΛΟΥΚΑΣ ΦΟΥΡΛΑΣ",
@@ -104,8 +107,16 @@
     "e1599076-7bbc-4202-975f-01212c708ca7": {
       "name": "Θεοχάρου Ελένη",
       "candidacy_ids": [
-        "cy:candidacy:79a8a1a5-1dbe-4a51-9e74-fcbd8a438ced"
-      ]
+        "cy:candidacy:79a8a1a5-1dbe-4a51-9e74-fcbd8a438ced",
+        "cy:candidacy:e6576bc9-fe95-4787-89cd-59c9c455ebb1"
+      ],
+      "link_sources": {
+        "cy:candidacy:79a8a1a5-1dbe-4a51-9e74-fcbd8a438ced": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "cy:candidacy:e6576bc9-fe95-4787-89cd-59c9c455ebb1": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "cy:candidacy:e6576bc9-fe95-4787-89cd-59c9c455ebb1": "Eleni Theocharous"
+      }
     },
     "476f9290-3f41-4043-83b2-4daeee6e16ee": {
       "name": "Στυλιανίδης Χρήστος",
@@ -116,13 +127,49 @@
     "d56d1105-2fe6-4730-b3ad-86dae19abda8": {
       "name": "Χατζηγεωργίου Τάκης",
       "candidacy_ids": [
-        "cy:candidacy:ce76b900-850f-427f-8b51-382140a7d3e0"
-      ]
+        "cy:candidacy:ce76b900-850f-427f-8b51-382140a7d3e0",
+        "cy:candidacy:70e9c56e-9fc0-47a7-90fb-ab4e87e7b86f"
+      ],
+      "link_sources": {
+        "cy:candidacy:ce76b900-850f-427f-8b51-382140a7d3e0": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "cy:candidacy:70e9c56e-9fc0-47a7-90fb-ab4e87e7b86f": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "cy:candidacy:70e9c56e-9fc0-47a7-90fb-ab4e87e7b86f": "Takis Hadjigeorgiou"
+      }
     },
     "b013a51d-02cf-43d6-849e-648c80e786f8": {
       "name": "Συλικιώτης Νεοκλής",
       "candidacy_ids": [
         "cy:candidacy:485babdb-e652-4235-964d-f76b6aa12bbb"
+      ]
+    },
+    "0be938c2-a556-46cb-a534-0afefd12c4d2": {
+      "name": "Kyriacos Triantafyllides",
+      "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+      "candidacy_ids": [
+        "cy:candidacy:23b1aa43-e9ce-4ca9-9b8d-c08ce918b394"
+      ]
+    },
+    "53b53889-9151-4677-8d90-5be9e210e878": {
+      "name": "Ioannis Kasoulides",
+      "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+      "candidacy_ids": [
+        "cy:candidacy:002bfdbe-b2fe-4544-9290-b90916fa62d8"
+      ]
+    },
+    "c3efdb39-69f3-410e-ae1b-d8d7ff9a8032": {
+      "name": "Antigoni Papadopoulou",
+      "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+      "candidacy_ids": [
+        "cy:candidacy:39af5215-71a3-47fa-8073-5081c9c76d4e"
+      ]
+    },
+    "eb47479e-3c1d-4099-b654-1b338456a1d7": {
+      "name": "Koullis Mavronikolas",
+      "source": "https://archive.cyprus-mail.com/2009/06/10/beach-was-not-the-only-factor-in-low-poll-turnout/",
+      "candidacy_ids": [
+        "cy:candidacy:ddd9140b-4c1b-4abc-8412-55d0eb9637c7"
       ]
     }
   }

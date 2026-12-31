@@ -1,6 +1,6 @@
 {
   "country_code": "sk",
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "sources": [
     "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK11.pdf",
     "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK18.pdf",
@@ -14,7 +14,11 @@
     "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
     "https://arquivo.pt/wayback/20240617171722id_/https://volby.statistics.sk/ep/ep2014/EP-dv/reg_kandidat.html",
     "https://www.europarl.europa.eu/meps/en/directory/8",
-    "https://www.europarl.europa.eu/meps/en/directory/9"
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://web.archive.org/web/20210108230014id_/https://volby.statistics.sk/ep/ep2009/info/regkand_slov.html",
+    "https://web.archive.org/web/20150317021040id_/http://volby.statistics.sk:80/ep/ep2009/sr/tab5c719.html",
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://www.europarl.europa.eu/meps/en/directory/10"
   ],
   "people": {
     "da28c920-34dd-46cf-bbe0-4246de4d86fe": {
@@ -51,15 +55,18 @@
       "candidacy_ids": [
         "sk:candidacy:960966ac-9043-4ae7-acfd-12a09a4e49fd",
         "sk:candidacy:e3cd9794-0219-4428-8dc7-c2c17cbe2f6a",
-        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493"
+        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493",
+        "sk:candidacy:d2707087-a4c4-4bdd-87d4-14ad52cf2fd2"
       ],
       "link_sources": {
         "sk:candidacy:960966ac-9043-4ae7-acfd-12a09a4e49fd": "https://www.minv.sk/swift_data/source/statna_komisia_pre_volby/60_zapisnice_ep/EP24_n000St.pdf",
         "sk:candidacy:e3cd9794-0219-4428-8dc7-c2c17cbe2f6a": "https://arquivo.pt/wayback/20240617180917id_/https://volby.statistics.sk/opendata/eup/2019/EP_2019_SK_tab06.csv",
-        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "sk:candidacy:d2707087-a4c4-4bdd-87d4-14ad52cf2fd2": "https://www.europarl.europa.eu/meps/en/directory/7"
       },
       "name_history": {
-        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493": "Monika Flašíková Beňová"
+        "sk:candidacy:b1cbe9a3-922e-471d-978a-f0569a7e1493": "Monika Flašíková Beňová",
+        "sk:candidacy:d2707087-a4c4-4bdd-87d4-14ad52cf2fd2": "Monika Flašíková - Beňová"
       }
     },
     "14012686-7e3a-4027-a2b0-09a6a63e3a2b": {
@@ -71,8 +78,16 @@
     "83289ad0-463d-4c77-9910-e31d203d8d7c": {
       "name": "Katarína Roth Neveďalová",
       "candidacy_ids": [
-        "sk:candidacy:c5b6e7ed-db0b-4d99-a9ca-3cc0d7f90f31"
-      ]
+        "sk:candidacy:c5b6e7ed-db0b-4d99-a9ca-3cc0d7f90f31",
+        "sk:candidacy:156272aa-4506-4482-b820-3934f400fae6"
+      ],
+      "link_sources": {
+        "sk:candidacy:c5b6e7ed-db0b-4d99-a9ca-3cc0d7f90f31": "https://www.europarl.europa.eu/meps/en/directory/10",
+        "sk:candidacy:156272aa-4506-4482-b820-3934f400fae6": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "sk:candidacy:156272aa-4506-4482-b820-3934f400fae6": "Katarína Neveďalová"
+      }
     },
     "b011f7e1-a405-43d0-98a4-29c57a33bb9d": {
       "name": "Miriam Lexmann",
@@ -218,14 +233,24 @@
     "88bef921-fc16-44e5-ab85-c0420ba114cf": {
       "name": "Anna Záborská",
       "candidacy_ids": [
-        "sk:candidacy:c69616ae-ed46-4c76-b365-290cbf22e5c0"
-      ]
+        "sk:candidacy:c69616ae-ed46-4c76-b365-290cbf22e5c0",
+        "sk:candidacy:9f62221e-a627-4a2a-8aef-e1ffdfa0d279"
+      ],
+      "link_sources": {
+        "sk:candidacy:c69616ae-ed46-4c76-b365-290cbf22e5c0": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "sk:candidacy:9f62221e-a627-4a2a-8aef-e1ffdfa0d279": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "50bb9020-ac2b-47fa-a879-c431f2dd47db": {
       "name": "Miroslav Mikolášik",
       "candidacy_ids": [
-        "sk:candidacy:8e13ab0c-d277-4ada-a127-f051a79e533f"
-      ]
+        "sk:candidacy:8e13ab0c-d277-4ada-a127-f051a79e533f",
+        "sk:candidacy:901524d9-93cf-40ea-8845-35f885bf4fe6"
+      ],
+      "link_sources": {
+        "sk:candidacy:8e13ab0c-d277-4ada-a127-f051a79e533f": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "sk:candidacy:901524d9-93cf-40ea-8845-35f885bf4fe6": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "6d134ad0-cb3a-4ad4-a0aa-b4a4fc905a9e": {
       "name": "Maroš Šefčovič",
@@ -236,14 +261,24 @@
     "a9038b75-0e84-4e11-a3a9-431052cfab03": {
       "name": "Boris Zala",
       "candidacy_ids": [
-        "sk:candidacy:2e923277-5f11-4e43-a5bb-4badee90bb36"
-      ]
+        "sk:candidacy:2e923277-5f11-4e43-a5bb-4badee90bb36",
+        "sk:candidacy:360d7ef0-7a09-4a3d-910f-85ba198e289e"
+      ],
+      "link_sources": {
+        "sk:candidacy:2e923277-5f11-4e43-a5bb-4badee90bb36": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "sk:candidacy:360d7ef0-7a09-4a3d-910f-85ba198e289e": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "44d7feec-b826-4ab3-ac50-ea93b1b0a0dc": {
       "name": "Vladimír Maňka",
       "candidacy_ids": [
-        "sk:candidacy:947d0aca-6902-41e5-ba92-04934a91a0dc"
-      ]
+        "sk:candidacy:947d0aca-6902-41e5-ba92-04934a91a0dc",
+        "sk:candidacy:9f3fbe78-ced7-4e77-a069-823847b2f0b7"
+      ],
+      "link_sources": {
+        "sk:candidacy:947d0aca-6902-41e5-ba92-04934a91a0dc": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "sk:candidacy:9f3fbe78-ced7-4e77-a069-823847b2f0b7": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "00e86cd7-5295-4d9f-b6fa-89a178c49be0": {
       "name": "József Nagy",
@@ -266,14 +301,67 @@
     "0cf84918-2e59-41c7-a60f-36f5a849e63b": {
       "name": "Eduard Kukan",
       "candidacy_ids": [
-        "sk:candidacy:80e183db-811b-4276-b8d5-857183484507"
-      ]
+        "sk:candidacy:80e183db-811b-4276-b8d5-857183484507",
+        "sk:candidacy:703f089c-7004-4d96-adb5-39c822839ad3"
+      ],
+      "link_sources": {
+        "sk:candidacy:80e183db-811b-4276-b8d5-857183484507": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "sk:candidacy:703f089c-7004-4d96-adb5-39c822839ad3": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "9fe007cb-8264-469a-b54c-dc64e8e179e4": {
       "name": "Pál Csáky",
       "candidacy_ids": [
         "sk:candidacy:acc0cb75-10c4-4820-8cde-8ff5466104e3"
       ]
+    },
+    "ef4a67e1-86cf-4ed5-b5ab-8f102e298772": {
+      "name": "Sergej Kozlík",
+      "candidacy_ids": [
+        "sk:candidacy:3f634417-2a25-4f95-8df4-b820edee2b32"
+      ],
+      "given_name": "Sergej",
+      "family_name": "Kozlík"
+    },
+    "2450f111-9a77-44c3-b9ae-1712955fe8e6": {
+      "name": "Monika Smolková",
+      "candidacy_ids": [
+        "sk:candidacy:3bf0f853-dde5-478b-a750-cef6560ebe8a"
+      ],
+      "given_name": "Monika",
+      "family_name": "Smolková"
+    },
+    "37491b8e-e1ae-4f30-b52b-13d5c9af1f24": {
+      "name": "Peter Šťastný",
+      "candidacy_ids": [
+        "sk:candidacy:a939bcab-a653-4aa1-a5db-405fd6a0c776"
+      ],
+      "given_name": "Peter",
+      "family_name": "Šťastný"
+    },
+    "ba8e649f-92d9-4cae-a9b9-b42f60a5ed0c": {
+      "name": "Edit Bauer",
+      "candidacy_ids": [
+        "sk:candidacy:8c7b38a0-d6ea-4ea1-991b-e475696e11b1"
+      ],
+      "given_name": "Edit",
+      "family_name": "Bauer"
+    },
+    "d7515f71-0c8a-423c-9642-6bf654561a9f": {
+      "name": "Alajos Mészáros",
+      "candidacy_ids": [
+        "sk:candidacy:8d594348-7686-4102-9c2d-1888f8d1b6f7"
+      ],
+      "given_name": "Alajos",
+      "family_name": "Mészáros"
+    },
+    "b3621a28-7b85-49c9-8944-9c201c585460": {
+      "name": "Jaroslav Paška",
+      "candidacy_ids": [
+        "sk:candidacy:d07a27f3-3d44-4698-9fd7-264d064f022f"
+      ],
+      "given_name": "Jaroslav",
+      "family_name": "Paška"
     }
   }
 }
