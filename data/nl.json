@@ -15,7 +15,11 @@
     "https://www.kiesraad.nl/documenten/2024/05/06/kandidatenlijsten-europees-parlementsverkiezing-2024",
     "https://www.kiesraad.nl/documenten/2009/04/27/kandidatenlijst-verkiezingen-europees-parlement-2009",
     "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
-    "https://www.europarl.europa.eu/meps/en/directory/7"
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://www.kiesraad.nl/actueel/nieuws/2004/05/04/kiesraad-keurt-kandidatenlijsten-voor-verkiezing-europees-parlement-goed",
+    "https://en.wikipedia.org/wiki/Special:PermanentLink/1384508989",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+    "https://www.europarl.europa.eu/meps/en/directory/6"
   ],
   "retrieved_on": "2026-12-31",
   "name_pattern": "{given_name} {family_name}",
@@ -410,12 +414,14 @@
       "candidacy_ids": [
         "nl:candidacy:1af1c23a-0ca6-4ed2-9604-86f12154f25c",
         "nl:candidacy:30c57018-9ce0-4b15-8d92-674388b7c846",
-        "nl:candidacy:e3007b6a-6876-43aa-bed3-8667877f9403"
+        "nl:candidacy:e3007b6a-6876-43aa-bed3-8667877f9403",
+        "nl:candidacy:fe1f1805-40f5-4a9f-b9ed-6ce5a9f1e4d4"
       ],
       "link_sources": {
         "nl:candidacy:1af1c23a-0ca6-4ed2-9604-86f12154f25c": "https://www.europarl.europa.eu/meps/en/directory/9",
         "nl:candidacy:30c57018-9ce0-4b15-8d92-674388b7c846": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "nl:candidacy:e3007b6a-6876-43aa-bed3-8667877f9403": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "nl:candidacy:e3007b6a-6876-43aa-bed3-8667877f9403": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:fe1f1805-40f5-4a9f-b9ed-6ce5a9f1e4d4": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "flags": [
         {
@@ -424,7 +430,10 @@
           "source": "https://www.europarl.europa.eu/meps/en/directory/8",
           "comment": "The 2014 and 2019 ballot names agree exactly. Both parliamentary directories use the same reference with a one-letter variation in the given name. The surname, initials on the ballots and list label support the link."
         }
-      ]
+      ],
+      "name_history": {
+        "nl:candidacy:fe1f1805-40f5-4a9f-b9ed-6ce5a9f1e4d4": "In ’t Veld, S.H. (Sophie)"
+      }
     },
     "688942fd-fbcc-408a-bae1-ac6cbf67f259": {
       "name": "Samira Rafaela",
@@ -593,11 +602,16 @@
       "source": "https://www.kiesraad.nl/documenten/2019/4/26/staatscourant-publicatie-vastgestelde-kandidatenlijsten-europees-parlementsverkiezing-2019",
       "candidacy_ids": [
         "nl:candidacy:15ee7cc5-89dd-46f5-ab83-b331c3629a16",
-        "nl:candidacy:97ac10f6-4f70-4e9f-a20f-299751ab9986"
+        "nl:candidacy:97ac10f6-4f70-4e9f-a20f-299751ab9986",
+        "nl:candidacy:df8cdaca-3fda-4dd0-9b32-88bf8316ff41"
       ],
       "link_sources": {
         "nl:candidacy:15ee7cc5-89dd-46f5-ab83-b331c3629a16": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "nl:candidacy:97ac10f6-4f70-4e9f-a20f-299751ab9986": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "nl:candidacy:97ac10f6-4f70-4e9f-a20f-299751ab9986": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:df8cdaca-3fda-4dd0-9b32-88bf8316ff41": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:df8cdaca-3fda-4dd0-9b32-88bf8316ff41": "Toine Manders"
       }
     },
     "ea004548-ba36-40f8-ac71-0ee83b24422f": {
@@ -641,11 +655,16 @@
       "source": "https://www.kiesraad.nl/documenten/2014/staatscourant/staatscourant-publicatie-kandidatenlijsten-europees-parlementsverkiezing/staatscourant-publicatie-28-4-2014-kandidatenlijsten-voor-europees-parlementsverkiezing",
       "candidacy_ids": [
         "nl:candidacy:eed02c1d-4d37-4f5a-888b-73d5ba062fa0",
-        "nl:candidacy:3d1fb566-045c-4790-b849-189b1eafa691"
+        "nl:candidacy:3d1fb566-045c-4790-b849-189b1eafa691",
+        "nl:candidacy:f9153b0f-cd58-4495-b4e5-48fec50fe4aa"
       ],
       "link_sources": {
         "nl:candidacy:eed02c1d-4d37-4f5a-888b-73d5ba062fa0": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "nl:candidacy:3d1fb566-045c-4790-b849-189b1eafa691": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "nl:candidacy:3d1fb566-045c-4790-b849-189b1eafa691": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:f9153b0f-cd58-4495-b4e5-48fec50fe4aa": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:f9153b0f-cd58-4495-b4e5-48fec50fe4aa": "Lambert van Nistelrooij"
       }
     },
     "5ae6d02d-ab94-4de3-a18e-787ab650d496": {
@@ -776,11 +795,16 @@
       "source": "https://www.kiesraad.nl/documenten/2014/staatscourant/staatscourant-publicatie-kandidatenlijsten-europees-parlementsverkiezing/staatscourant-publicatie-28-4-2014-kandidatenlijsten-voor-europees-parlementsverkiezing",
       "candidacy_ids": [
         "nl:candidacy:a1bbf908-8598-4ae5-bce7-b93b052fc526",
-        "nl:candidacy:af3ca2af-1fe0-424a-9a69-426b1f7a17f6"
+        "nl:candidacy:af3ca2af-1fe0-424a-9a69-426b1f7a17f6",
+        "nl:candidacy:e73a8233-6897-47a7-ae2c-ac9fad066f74"
       ],
       "link_sources": {
         "nl:candidacy:a1bbf908-8598-4ae5-bce7-b93b052fc526": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "nl:candidacy:af3ca2af-1fe0-424a-9a69-426b1f7a17f6": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "nl:candidacy:af3ca2af-1fe0-424a-9a69-426b1f7a17f6": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:e73a8233-6897-47a7-ae2c-ac9fad066f74": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:e73a8233-6897-47a7-ae2c-ac9fad066f74": "Bas Belder"
       }
     },
     "cb039283-653f-4c4b-a4dd-c62de15911e8": {
@@ -790,8 +814,16 @@
       "family_name": "Wortmann-Kool",
       "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
       "candidacy_ids": [
-        "nl:candidacy:0dd61f26-2ce6-4243-997f-d03fb2a36bdb"
-      ]
+        "nl:candidacy:0dd61f26-2ce6-4243-997f-d03fb2a36bdb",
+        "nl:candidacy:69993bf7-679f-4b0b-98f3-ea0e71b809ab"
+      ],
+      "link_sources": {
+        "nl:candidacy:0dd61f26-2ce6-4243-997f-d03fb2a36bdb": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:69993bf7-679f-4b0b-98f3-ea0e71b809ab": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:69993bf7-679f-4b0b-98f3-ea0e71b809ab": "Corien Wortmann-Kool"
+      }
     },
     "e33116a8-28eb-4c0d-9f90-72a6c02e62ab": {
       "name": "Ria Oomen-Ruijten",
@@ -800,8 +832,16 @@
       "family_name": "Oomen-Ruijten",
       "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
       "candidacy_ids": [
-        "nl:candidacy:7d013265-97cf-460b-a9b1-60ac7d65a0e1"
-      ]
+        "nl:candidacy:7d013265-97cf-460b-a9b1-60ac7d65a0e1",
+        "nl:candidacy:35a481be-d1ba-4b69-ad0d-f8bf01a01418"
+      ],
+      "link_sources": {
+        "nl:candidacy:7d013265-97cf-460b-a9b1-60ac7d65a0e1": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:35a481be-d1ba-4b69-ad0d-f8bf01a01418": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:35a481be-d1ba-4b69-ad0d-f8bf01a01418": "Ria Oomen-Ruijten"
+      }
     },
     "da5dd030-06fa-4074-9705-6df91cde5034": {
       "name": "Thijs Berman",
@@ -810,8 +850,16 @@
       "family_name": "Berman",
       "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
       "candidacy_ids": [
-        "nl:candidacy:b4effe8b-ec41-45ef-98c4-5244994f2d4f"
-      ]
+        "nl:candidacy:b4effe8b-ec41-45ef-98c4-5244994f2d4f",
+        "nl:candidacy:6e9f9d51-cc57-41a2-88ac-f86f7e6aa2c9"
+      ],
+      "link_sources": {
+        "nl:candidacy:b4effe8b-ec41-45ef-98c4-5244994f2d4f": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:6e9f9d51-cc57-41a2-88ac-f86f7e6aa2c9": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:6e9f9d51-cc57-41a2-88ac-f86f7e6aa2c9": "Thijs Berman"
+      }
     },
     "78756a28-0540-4e20-b4bc-cf9045a4ba91": {
       "name": "Emine Bozkurt",
@@ -820,8 +868,16 @@
       "family_name": "Bozkurt",
       "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
       "candidacy_ids": [
-        "nl:candidacy:29f7603f-0f6e-47f1-ad34-14736cd2ffe4"
-      ]
+        "nl:candidacy:29f7603f-0f6e-47f1-ad34-14736cd2ffe4",
+        "nl:candidacy:e168085f-594f-428b-bd00-208549f42f1b"
+      ],
+      "link_sources": {
+        "nl:candidacy:29f7603f-0f6e-47f1-ad34-14736cd2ffe4": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:e168085f-594f-428b-bd00-208549f42f1b": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:e168085f-594f-428b-bd00-208549f42f1b": "Emine Bozkurt"
+      }
     },
     "de593eee-63b8-4058-bacd-3489d33bd176": {
       "name": "Judith Merkies",
@@ -840,8 +896,16 @@
       "family_name": "Hennis-Plasschaert",
       "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
       "candidacy_ids": [
-        "nl:candidacy:0f6e93fc-3d54-4c0d-b4b1-e3a01848a431"
-      ]
+        "nl:candidacy:0f6e93fc-3d54-4c0d-b4b1-e3a01848a431",
+        "nl:candidacy:898999e2-ce6c-4767-9236-32725e4f6452"
+      ],
+      "link_sources": {
+        "nl:candidacy:0f6e93fc-3d54-4c0d-b4b1-e3a01848a431": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:898999e2-ce6c-4767-9236-32725e4f6452": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:898999e2-ce6c-4767-9236-32725e4f6452": "Jeanine Hennis-Plasschaert"
+      }
     },
     "23734940-1e3e-4505-8cba-91df9d286d96": {
       "name": "Marije Cornelissen",
@@ -860,8 +924,16 @@
       "family_name": "Liotard",
       "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
       "candidacy_ids": [
-        "nl:candidacy:25f8dbad-2385-4034-bfc9-f31684bface3"
-      ]
+        "nl:candidacy:25f8dbad-2385-4034-bfc9-f31684bface3",
+        "nl:candidacy:37badce2-cb3e-408f-a363-74a04cc761b5"
+      ],
+      "link_sources": {
+        "nl:candidacy:25f8dbad-2385-4034-bfc9-f31684bface3": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "nl:candidacy:37badce2-cb3e-408f-a363-74a04cc761b5": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "nl:candidacy:37badce2-cb3e-408f-a363-74a04cc761b5": "Kartika Liotard"
+      }
     },
     "d85766f3-9005-4242-84ec-8ce524431faf": {
       "name": "Barry Madlener",
@@ -891,6 +963,146 @@
       "source": "https://data.overheid.nl/sites/default/files/dataset/199da59f-ffb6-4ef0-9f21-0373cbc0df2e/resources/EML_bestanden_EP2009.zip",
       "candidacy_ids": [
         "nl:candidacy:65cc3edc-8e21-4e0d-bbfa-49cde0676c41"
+      ]
+    },
+    "cd598123-c4c9-4ac5-a994-c19f9a8fe7d5": {
+      "name": "Camiel Eurlings",
+      "ballot_name": "Eurlings, C.M.P.S. (Camiel)",
+      "given_name": "Camiel",
+      "family_name": "Eurlings",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:ce6a27d5-d996-4040-843c-ff0d502e17a5"
+      ]
+    },
+    "c0328acb-d74c-424a-b1de-5e071d107d57": {
+      "name": "Maria Martens",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:cedc7b85-cc82-4326-bc63-34228e968c83"
+      ]
+    },
+    "a08971ab-31c9-4d7f-8a3a-2e0643211ab0": {
+      "name": "Albert Jan Maat",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:5471eb44-9e03-49bf-960f-caf206a35ac2"
+      ]
+    },
+    "9a1ff467-82d4-44a1-aefe-10ae0d241370": {
+      "name": "Bert Doorn",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:53480659-0010-48b4-b973-e1ac7225d64e"
+      ]
+    },
+    "9c126d74-82d1-4b51-8f10-b0025979dc6c": {
+      "name": "Max van den Berg",
+      "ballot_name": "Van den Berg, M.J. (Max)",
+      "given_name": "Max",
+      "family_name": "Van den Berg",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:4ff386a5-f948-48da-a56f-2220cd487d60"
+      ]
+    },
+    "6d1b94e6-cd93-44bd-bded-f8818c12e387": {
+      "name": "Jan Marinus Wiersma",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:7afd3a37-4d85-4c49-b694-eb30e994e5c4"
+      ]
+    },
+    "1f3d0cce-f764-4abe-bd4b-6f80186de78c": {
+      "name": "Edith Mastenbroek",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:48195c7e-b742-4279-a5e6-ea04e4d2f896"
+      ]
+    },
+    "47a29cd4-4fca-460e-a77d-484572ff1d5a": {
+      "name": "Dorette Corbey",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:a16b33f7-9deb-499c-b5bf-4822fe620bf3"
+      ]
+    },
+    "7bd4a103-80a9-4031-b5ce-37dc56fb2310": {
+      "name": "Ieke van den Burg",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:2216a0ad-793c-4d90-be56-961aeb89bcfa"
+      ]
+    },
+    "c1b5d687-614a-4e23-add5-00869cf2cf23": {
+      "name": "Jules Maaten",
+      "ballot_name": "Maaten, J. (Jules)",
+      "given_name": "Jules",
+      "family_name": "Maaten",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:ddc74785-3e95-4deb-b566-f03ee6e18388"
+      ]
+    },
+    "ef573eba-e119-4075-a152-9bbb85f9fd12": {
+      "name": "Jan Mulder",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:3376cc4d-fcc3-4ac9-ad71-d3b1a44c6abe"
+      ]
+    },
+    "8207d844-9b1a-4ed0-8a26-e2c8e88eddb4": {
+      "name": "Kathalijne Buitenweg",
+      "ballot_name": "Buitenweg, K.M. (Kathalijne)",
+      "given_name": "Kathalijne",
+      "family_name": "Buitenweg",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:c4825abe-7d30-408a-a8fd-8705cb29c655"
+      ]
+    },
+    "e5aac8be-c3b5-49ab-9bf4-302dc06545e1": {
+      "name": "Joost Lagendijk",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:9be37cc3-1983-424e-8f09-6727ce136540"
+      ]
+    },
+    "2a8eca91-6fd5-441b-a392-63ee508949fc": {
+      "name": "Hans Blokland",
+      "ballot_name": "Blokland, J. (Hans)",
+      "given_name": "Hans",
+      "family_name": "Blokland",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:2a9a1adb-f8c5-4e4d-b1ae-739da9a3de97"
+      ]
+    },
+    "8819aee7-a73d-4553-9015-eb6b25ffb109": {
+      "name": "Erik Meijer",
+      "ballot_name": "Meijer, E.T.M. (Erik)",
+      "given_name": "Erik",
+      "family_name": "Meijer",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:da1bb7a7-0571-45c7-bbd0-5b11e625f269"
+      ]
+    },
+    "e52c75c9-f9e0-4c8f-90f8-7c00af0514d6": {
+      "name": "Paul van Buitenen",
+      "ballot_name": "Van Buitenen, P.K.T.J. (Paul)",
+      "given_name": "Paul",
+      "family_name": "Van Buitenen",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:bb67962f-b873-4188-be8d-26c2933c13ff"
+      ]
+    },
+    "6df5d5af-be9d-4aaf-9f15-be65929df7b8": {
+      "name": "Els de Groen",
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
+      "candidacy_ids": [
+        "nl:candidacy:42f11aca-647b-4f9d-9950-bb8e3ba42472"
       ]
     }
   }

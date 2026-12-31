@@ -79,9 +79,15 @@ The result IDs apply only within their election. Both name fields together with 
 
 We linked one 2026 result to an existing 2022 ID. The [2022 decision, point 1.5.1](https://www.vestnesis.lv/op/2022/202.2) and the [2026 decision, point 2.2.1](https://www.vestnesis.lv/op/2026/201.5) verify the initial wins. Both ballot name fields and the published year agree. [Latvian Public Media on 3 November 2026](https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-jaunas-un-labi-zinamas-sejas-kas-ir-15-saeimas-deputati.a667748/) explicitly confirms election to the preceding Saeima. A similar entry from 2010 lacks that independent confirmation and remains separate.
 
+## European Parliament in 2004
+
+We matched all nine winners in [CVK Decision 37](https://www.vestnesis.lv/ta/id/90580) to their original positions among 245 nominations on 16 lists. The [identity checks](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2004.md#identity-checks) confirm four repeat winners using the election returns and shared references in Parliament’s directories. They stood on list 5 at positions 2 and 5 and headed lists 6 and 12. The winner on list 12 also has a verified 2011 Saeima win.
+
+Four winners received new IDs. List 5 position 3 retains the original ballot name. The name and year match a 2010 Saeima winner in Rīga, but the link still needs independent evidence. A similar comparison for list 12 position 1 in Vidzeme leaves the 2010 entry open.
+
 ## European Parliament in 2009
 
-The [2009 returns](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2009.md) confirm eight initial winners among 186 candidates. Seven have person links. The election records and European Parliament directories corroborate three repeat winners, including the first candidate on list 12 in 2014. Four winners received new IDs. One recurring name also appears in the 2022 Saeima results. The name and year alone leave that comparison open.
+The [2009 returns](https://github.com/poliitika/elections/blob/main/docs/LV-EP-2009.md) confirm eight initial winners among 186 candidates. Seven have person links. The election records and European Parliament directories confirm three winners who also won in 2004 and three who won later, including the first candidate on list 12 in 2014. Two won both earlier and later. Three have only the 2009 win in the index. One recurring name also appears in the 2022 Saeima results. The name and year alone leave that comparison open.
 
 ## European Parliament in 2014
 

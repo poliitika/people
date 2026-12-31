@@ -17,7 +17,12 @@
     "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31780/h-n-tzabella-epikefalhs-sto-pshfodeltio-toy-laos/",
     "https://www.protothema.gr/naked-city/genikes-eidiseis/article/31779/to-eyropshfodeltio-ton-oikologon-prasinon/",
     "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
-    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/"
+    "https://www.protothema.gr/naked-city/genikes-eidiseis/article/34811/oi-eklegmenoi-ellhnes-eyroboyleytes/",
+    "https://www.tanea.gr/2004/06/14/greece/eypwekloges-2004-oi-24-ellinikes-protaseis-gia-tin-eyrwpi-twn-25/",
+    "https://www.europarl.europa.eu/meps/el/directory/6",
+    "https://www.europarl.europa.eu/meps/el/directory/7",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2",
+    "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -215,14 +220,17 @@
       "name": "Παπαδημούλης Δημήτριος",
       "candidacy_ids": [
         "gr:candidacy:0e6ee104-0b90-493b-b357-b3b8fbcf439b",
-        "gr:candidacy:8a7b42af-1a62-4fa9-a458-8ec0ce9fd8f4"
+        "gr:candidacy:8a7b42af-1a62-4fa9-a458-8ec0ce9fd8f4",
+        "gr:candidacy:d6b216eb-6de5-4056-8b15-0bed2cc67538"
       ],
       "link_sources": {
         "gr:candidacy:0e6ee104-0b90-493b-b357-b3b8fbcf439b": "https://www.europarl.europa.eu/meps/el/directory/9",
-        "gr:candidacy:8a7b42af-1a62-4fa9-a458-8ec0ce9fd8f4": "https://www.europarl.europa.eu/meps/el/directory/8"
+        "gr:candidacy:8a7b42af-1a62-4fa9-a458-8ec0ce9fd8f4": "https://www.europarl.europa.eu/meps/el/directory/8",
+        "gr:candidacy:d6b216eb-6de5-4056-8b15-0bed2cc67538": "https://www.europarl.europa.eu/meps/el/directory/6"
       },
       "name_history": {
-        "gr:candidacy:8a7b42af-1a62-4fa9-a458-8ec0ce9fd8f4": "ΠΑΠΑΔΗΜΟΥΛΗΣ ΔΗΜΗΤΡΙΟΣ"
+        "gr:candidacy:8a7b42af-1a62-4fa9-a458-8ec0ce9fd8f4": "ΠΑΠΑΔΗΜΟΥΛΗΣ ΔΗΜΗΤΡΙΟΣ",
+        "gr:candidacy:d6b216eb-6de5-4056-8b15-0bed2cc67538": "ΔΗΜΗΤΡΗΣ ΠΑΠΑΔΗΜΟΥΛΗΣ"
       }
     },
     "d36afbfd-c730-417d-9a76-50ea4d8df8cd": {
@@ -420,9 +428,17 @@
     "ec6c6a40-126d-4aed-83a0-8650fb6cd30b": {
       "name": "Σταύρος Λαμπρινίδης",
       "candidacy_ids": [
-        "gr:candidacy:0d14276b-9099-4500-aa40-44f395b6ea0e"
+        "gr:candidacy:0d14276b-9099-4500-aa40-44f395b6ea0e",
+        "gr:candidacy:03642372-ee69-4054-a6d9-01ab86737dde"
       ],
-      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+      "link_sources": {
+        "gr:candidacy:0d14276b-9099-4500-aa40-44f395b6ea0e": "https://www.europarl.europa.eu/meps/el/directory/7",
+        "gr:candidacy:03642372-ee69-4054-a6d9-01ab86737dde": "https://www.europarl.europa.eu/meps/el/directory/6"
+      },
+      "name_history": {
+        "gr:candidacy:03642372-ee69-4054-a6d9-01ab86737dde": "ΣΤΑΥΡΟΣ ΛΑΜΠΡΙΝΙΔΗΣ"
+      }
     },
     "93fd6f22-e7fa-4eb0-8b65-4635fea4cd79": {
       "name": "Χρυσούλα Σαάτσογλου- Παλιαδέλη",
@@ -477,16 +493,32 @@
     "b4fe9ccd-81ec-4f98-b894-3ff671b4ba92": {
       "name": "Ρόδη Κράτσα",
       "candidacy_ids": [
-        "gr:candidacy:d3af801f-2f1c-4e7c-9a61-f98a28efc9df"
+        "gr:candidacy:d3af801f-2f1c-4e7c-9a61-f98a28efc9df",
+        "gr:candidacy:c3d24c13-6748-4ffd-8326-d0ca532fe4d8"
       ],
-      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+      "link_sources": {
+        "gr:candidacy:d3af801f-2f1c-4e7c-9a61-f98a28efc9df": "https://www.europarl.europa.eu/meps/el/directory/7",
+        "gr:candidacy:c3d24c13-6748-4ffd-8326-d0ca532fe4d8": "https://www.europarl.europa.eu/meps/el/directory/6"
+      },
+      "name_history": {
+        "gr:candidacy:c3d24c13-6748-4ffd-8326-d0ca532fe4d8": "ΡΟΔΗ ΚΡΑΤΣΑ"
+      }
     },
     "8713f55e-a5b4-4001-9e7e-3f5b3e1453a0": {
       "name": "Γιώργος Παπαστάμκος",
       "candidacy_ids": [
-        "gr:candidacy:10cca9fc-747f-4d48-bcc6-e16a04962b32"
+        "gr:candidacy:10cca9fc-747f-4d48-bcc6-e16a04962b32",
+        "gr:candidacy:e9fe0098-08ae-41cf-b87e-89d20f1eac14"
       ],
-      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+      "link_sources": {
+        "gr:candidacy:10cca9fc-747f-4d48-bcc6-e16a04962b32": "https://www.europarl.europa.eu/meps/el/directory/7",
+        "gr:candidacy:e9fe0098-08ae-41cf-b87e-89d20f1eac14": "https://www.europarl.europa.eu/meps/el/directory/6"
+      },
+      "name_history": {
+        "gr:candidacy:e9fe0098-08ae-41cf-b87e-89d20f1eac14": "ΓΙΩΡΓΟΣ ΠΑΠΑΣΤΑΜΚΟΣ"
+      }
     },
     "79ede9a6-e59c-49a3-8d17-c2c522d62de2": {
       "name": "Κώστας Πουπάκης",
@@ -526,16 +558,32 @@
     "aea40a02-90cf-4360-84a3-89a7b24e6d56": {
       "name": "Θανάσης Παφίλης",
       "candidacy_ids": [
-        "gr:candidacy:1d3ff09c-ea94-4d00-9a3a-344e6f1ba051"
+        "gr:candidacy:1d3ff09c-ea94-4d00-9a3a-344e6f1ba051",
+        "gr:candidacy:cf9f8561-7395-459a-92f4-8dd5f82c6ac6"
       ],
-      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+      "link_sources": {
+        "gr:candidacy:1d3ff09c-ea94-4d00-9a3a-344e6f1ba051": "https://www.europarl.europa.eu/meps/el/directory/7",
+        "gr:candidacy:cf9f8561-7395-459a-92f4-8dd5f82c6ac6": "https://www.europarl.europa.eu/meps/el/directory/6"
+      },
+      "name_history": {
+        "gr:candidacy:cf9f8561-7395-459a-92f4-8dd5f82c6ac6": "ΘΑΝΑΣΗΣ ΠΑΦΙΛΗΣ"
+      }
     },
     "64f2ff5a-046b-49de-9a89-046187927e42": {
       "name": "Γιώργος Τούσσας",
       "candidacy_ids": [
-        "gr:candidacy:6c4219f8-6a6d-4c52-93c6-6abc001c1859"
+        "gr:candidacy:6c4219f8-6a6d-4c52-93c6-6abc001c1859",
+        "gr:candidacy:9dff6a89-7718-4563-825a-5dde52930e55"
       ],
-      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+      "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/",
+      "link_sources": {
+        "gr:candidacy:6c4219f8-6a6d-4c52-93c6-6abc001c1859": "https://www.europarl.europa.eu/meps/el/directory/7",
+        "gr:candidacy:9dff6a89-7718-4563-825a-5dde52930e55": "https://www.europarl.europa.eu/meps/el/directory/6"
+      },
+      "name_history": {
+        "gr:candidacy:9dff6a89-7718-4563-825a-5dde52930e55": "ΓΙΩΡΓΟΣ ΤΟΥΣΣΑΣ"
+      }
     },
     "11a9085e-532d-4915-abce-1d5ff2ca51c7": {
       "name": "Νίκη Τζαβέλλα",
@@ -580,6 +628,132 @@
         "gr:candidacy:0af6084c-b941-403b-9263-490c17cfa247"
       ],
       "source": "https://www.tanea.gr/2009/06/08/greece/ta-telika-apotelesmata-twn-eyrweklogwn/"
+    },
+    "3a83d78b-bc7c-4313-b3fd-d3baccde87a5": {
+      "name": "ΙΩΑΝΝΗΣ ΒΑΡΒΙΤΣΙΩΤΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:09df441a-4ebf-410f-aedd-9494ab8368cc"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "7a80efd9-3fc7-4293-b902-2a0bdcbde84c": {
+      "name": "ΑΝΤΩΝΗΣ ΣΑΜΑΡΑΣ",
+      "candidacy_ids": [
+        "gr:candidacy:419c452c-7e35-44b6-9d85-6ccbbe90170d"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "f76e17c3-43c5-41d2-8cab-6ced698b0dfd": {
+      "name": "ΑΝΤΩΝΗΣ ΤΡΑΚΑΤΕΛΛΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:87294353-e762-4129-8d37-1071f10ffed8"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "5f3af6bd-1b5e-4ead-b2ad-5f26a567a3df": {
+      "name": "ΓΙΩΡΓΟΣ ΔΗΜΗΤΡΑΚΟΠΟΥΛΟΣ",
+      "candidacy_ids": [
+        "gr:candidacy:dbb4261a-f757-4b6f-a7f0-46ae7ecd9502"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "dddeb592-3f12-46f4-9383-c641a9c65779": {
+      "name": "ΚΩΣΤΑΣ ΧΑΤΖΗΔΑΚΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:2203760f-6b11-4281-8656-5ffe7f5b230c"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2"
+    },
+    "c0339c21-b45c-49ad-bb3a-ef4685ba7f60": {
+      "name": "ΓΙΑΝΝΗΣ ΓΚΛΑΒΑΚΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:8a08dc56-4e3a-4d97-ae4e-a338389099fe"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "d3b06970-c6fc-4e16-a9b2-13376204a244": {
+      "name": "MAPIA ΚΑΣΣΙΩΤΟΥ – ΠΑΝΑΓΙΩΤΟΠΟΥΛΟΥ",
+      "candidacy_ids": [
+        "gr:candidacy:8ec11840-aea3-4937-ab23-6e363bc41701"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "40337d55-deb4-4a0a-8e51-5f7d4972465b": {
+      "name": "ΝΙΚΟΣ ΒΑΚΑΛΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:9451cb3c-70d1-42ae-9766-1d7ddffd58af"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "4a42cd72-2d19-4e2b-917b-065c284dab88": {
+      "name": "ΜΑΝΩΛΗΣ ΜΑΥΡΟΜΜΑΤΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:4be4d9bf-1ea9-48dd-973f-39f0d5c2798a"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "aae71de7-8b0f-4976-8729-7b9007e4197f": {
+      "name": "MAIPH ΜΑΤΣΟΥΚΑ",
+      "candidacy_ids": [
+        "gr:candidacy:6831437e-5c20-4acd-875c-04b2465e3211"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "7433a0b1-ccd7-4ea8-99b3-8dd8c80f1e19": {
+      "name": "ΜΑΡΙΛΙΖΑ ΞΕΝΟΓΙΑΝ-ΝΑΚΟΠΟΥΛΟΥ",
+      "candidacy_ids": [
+        "gr:candidacy:465f208d-034d-4ce8-921a-38f28c2edc0f"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "d78e227c-d9c1-4a20-abfb-692bb2b448f0": {
+      "name": "ΣΤΑΥΡΟΣ ΑΡΝΑΟΥΤΑΚΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:779a17bb-69b1-4b0a-b201-b9558c716570"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "8674aa98-fa72-4ff1-98e8-96f3a938eaf7": {
+      "name": "KATEPINA ΜΠΑΤΖΕΛΗ",
+      "candidacy_ids": [
+        "gr:candidacy:f7f48444-c668-4459-a71f-2494b8b84f1f"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "ea8cf78b-0b1a-4055-811d-ce2133ad4e5d": {
+      "name": "ΠΑΝΟΣ ΜΠΕΓΛΙΤΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:70067732-cae3-4104-a051-547c1a5bb96e"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "ab0aff54-622b-4a41-b8a2-2203db6b2957": {
+      "name": "ΕΥΑΓΓΕΛΙΑ ΤΖΑΜΠΑΖΗ",
+      "candidacy_ids": [
+        "gr:candidacy:6aa8b6f2-7761-42f5-8ab8-d3377562b4a4"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "cdbf2f34-749d-4831-8185-f46669568e63": {
+      "name": "ΝΙΚΟΣ ΣΗΦΟΥΝΑΚΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:61cdc98c-7359-4d0d-bd35-50d61aadb11e"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "616e785c-439f-455f-9e4f-0860b5df84ea": {
+      "name": "ΓΙΩΡΓΟΣ ΚΑΡΑΤΖΑΦΕΡΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:94720ffd-cb4a-47d7-b8b4-cfba9c4abf05"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
+    },
+    "049d6231-3be9-45e6-b5bd-f61aa8b8178e": {
+      "name": "ΔΙΑΜΑΝΤΩ ΜΑΝΩΛΑΚΟΥ",
+      "candidacy_ids": [
+        "gr:candidacy:2b03f182-8f86-4fc7-b25f-9692359fc8eb"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2"
     }
   }
 }

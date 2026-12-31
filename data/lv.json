@@ -68,7 +68,13 @@
     "https://www.vestnesis.lv/ta/id/192237",
     "https://www.vestnesis.lv/ta/id/192238",
     "https://www.vestnesis.lv/ta/id/192243",
-    "https://www.vestnesis.lv/ta/id/192249"
+    "https://www.vestnesis.lv/ta/id/192249",
+    "https://www.vestnesis.lv/ta/id/88780",
+    "https://www.europarl.europa.eu/meps/en/directory/6",
+    "https://www.vestnesis.lv/ta/id/88787",
+    "https://www.vestnesis.lv/ta/id/88781",
+    "https://www.vestnesis.lv/ta/id/88788",
+    "https://www.vestnesis.lv/ta/id/88777"
   ],
   "retrieved_on": "2026-12-31",
   "name_pattern": "{given_name} {family_name}",
@@ -3153,7 +3159,8 @@
         "lv:candidacy:ea9d9626-69f0-4e78-a5cc-01d5693da182",
         "lv:candidacy:6cdf8d3d-3265-436a-9958-3a943399f53f",
         "lv:candidacy:6b10828b-e4f4-4647-87d4-fa163e6c24ed",
-        "lv:candidacy:5e33d209-e0b5-46a1-b7f4-04a6d2989af8"
+        "lv:candidacy:5e33d209-e0b5-46a1-b7f4-04a6d2989af8",
+        "lv:candidacy:6b63258e-7672-4dc9-a9fb-7132ec7a26af"
       ],
       "given_name": "Roberts",
       "family_name": "Zīle",
@@ -3162,7 +3169,8 @@
         "lv:candidacy:ea9d9626-69f0-4e78-a5cc-01d5693da182": "https://www.vestnesis.lv/op/2024/96.5",
         "lv:candidacy:6cdf8d3d-3265-436a-9958-3a943399f53f": "https://nra.lv/politika/459775-zile-gandarits-ka-isti-zdanokas-mantinieki-netika-ieveleti-ep.htm",
         "lv:candidacy:6b10828b-e4f4-4647-87d4-fa163e6c24ed": "https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm",
-        "lv:candidacy:5e33d209-e0b5-46a1-b7f4-04a6d2989af8": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "lv:candidacy:5e33d209-e0b5-46a1-b7f4-04a6d2989af8": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "lv:candidacy:6b63258e-7672-4dc9-a9fb-7132ec7a26af": "https://www.europarl.europa.eu/meps/en/directory/6"
       }
     },
     "219155bb-2d07-464f-80fa-ecf940276843": {
@@ -3223,12 +3231,14 @@
       "candidacy_ids": [
         "lv:candidacy:a8c99a6a-4934-4784-a8aa-0a80109d2bcc",
         "lv:candidacy:0ec760ac-8305-4491-9420-ea577c24e665",
-        "lv:candidacy:654d506b-d4f4-402e-8222-e3bc5062f331"
+        "lv:candidacy:654d506b-d4f4-402e-8222-e3bc5062f331",
+        "lv:candidacy:12d238f4-f3aa-4bb5-a6b9-9d6cae4d63f2"
       ],
       "link_sources": {
         "lv:candidacy:a8c99a6a-4934-4784-a8aa-0a80109d2bcc": "https://www.europarl.europa.eu/meps/en/directory/9",
         "lv:candidacy:0ec760ac-8305-4491-9420-ea577c24e665": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "lv:candidacy:654d506b-d4f4-402e-8222-e3bc5062f331": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "lv:candidacy:654d506b-d4f4-402e-8222-e3bc5062f331": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "lv:candidacy:12d238f4-f3aa-4bb5-a6b9-9d6cae4d63f2": "https://www.europarl.europa.eu/meps/en/directory/6"
       }
     },
     "bd564b3c-b2a2-4b87-9687-68b27e04bca9": {
@@ -3240,13 +3250,15 @@
         "lv:candidacy:be41b7a1-4f4f-4939-96a3-f68f898f8cdc",
         "lv:candidacy:fcd3b2c0-c1c7-441a-8194-3a8670a8069c",
         "lv:candidacy:e1500117-79ff-4013-8c03-c07890c105c5",
-        "lv:candidacy:f9bc2e6b-5d99-428c-a85c-5a685dd88850"
+        "lv:candidacy:f9bc2e6b-5d99-428c-a85c-5a685dd88850",
+        "lv:candidacy:e903095e-c749-4726-b2bf-3f98a255d289"
       ],
       "link_sources": {
         "lv:candidacy:be41b7a1-4f4f-4939-96a3-f68f898f8cdc": "https://tv3.lv/zinas/latvija/politika/dombrovska-paliksana-eirokomisara-amata-silinas-rokas/",
         "lv:candidacy:fcd3b2c0-c1c7-441a-8194-3a8670a8069c": "https://tv3.lv/zinas/latvija/politika/valdiba-jau-pavisam-driz-lems-par-dombrovska-virzisanu-eirokomisara-kreslam/",
         "lv:candidacy:e1500117-79ff-4013-8c03-c07890c105c5": "https://nra.lv/politika/281929-neparveletie-deputati-vares-sanemt-8757-eiro-pabalstu-par-katru-ep-nostradato-gadu.htm",
-        "lv:candidacy:f9bc2e6b-5d99-428c-a85c-5a685dd88850": "https://www.saeima.lv/lv/aktualitates/aktualitates/22280-saeima-apstiprina-deputata-pilnvaras-lienei-liepinai-ilzei-verginai-un-marim-kucinskism-pastavigo-ma/"
+        "lv:candidacy:f9bc2e6b-5d99-428c-a85c-5a685dd88850": "https://www.saeima.lv/lv/aktualitates/aktualitates/22280-saeima-apstiprina-deputata-pilnvaras-lienei-liepinai-ilzei-verginai-un-marim-kucinskism-pastavigo-ma/",
+        "lv:candidacy:e903095e-c749-4726-b2bf-3f98a255d289": "https://www.europarl.europa.eu/meps/en/directory/6"
       }
     },
     "2a8435ed-7e75-4ef6-9b13-783758628b2b": {
@@ -3277,8 +3289,13 @@
       "name": "Inese Vaidere",
       "source": "https://www.vestnesis.lv/ta/id/192238",
       "candidacy_ids": [
-        "lv:candidacy:1eafa91a-8434-4809-9f17-a8d27d5c411b"
-      ]
+        "lv:candidacy:1eafa91a-8434-4809-9f17-a8d27d5c411b",
+        "lv:candidacy:a396d3b4-9b8d-47ea-bbe9-3dc0b9c05102"
+      ],
+      "link_sources": {
+        "lv:candidacy:1eafa91a-8434-4809-9f17-a8d27d5c411b": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "lv:candidacy:a396d3b4-9b8d-47ea-bbe9-3dc0b9c05102": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "f1549930-e7d7-4206-931d-f4cb2b5292fa": {
       "name": "Alfrēds Rubiks",
@@ -3292,6 +3309,30 @@
       "source": "https://www.vestnesis.lv/ta/id/192243",
       "candidacy_ids": [
         "lv:candidacy:30046179-572f-4666-9da8-c193030649d3"
+      ]
+    },
+    "3ebeb11b-8e5f-4e9f-adf3-c0f6a4fa2723": {
+      "name": "Guntars Krasts",
+      "candidacy_ids": [
+        "lv:candidacy:0c0d145d-2c0f-41cf-a875-e6567f6b61d1"
+      ]
+    },
+    "eca5eb4b-c20d-43a7-b10a-e53a65dadd43": {
+      "name": "Aldis Kušķis",
+      "candidacy_ids": [
+        "lv:candidacy:c324d27a-e5c9-4d07-a9bf-b9ae978c3bbf"
+      ]
+    },
+    "3b8d72ad-b42e-47a9-8e5b-b51255834470": {
+      "name": "Georgs Andrejevs",
+      "candidacy_ids": [
+        "lv:candidacy:00819f8a-2926-4cc4-9be7-5604eb39b9ee"
+      ]
+    },
+    "49dd2b44-7798-4236-b1db-883fb8bbf92c": {
+      "name": "Rihards Pīks",
+      "candidacy_ids": [
+        "lv:candidacy:bfc5c216-343e-4eaa-8416-c31d2cdcb9dd"
       ]
     }
   }
