@@ -135,7 +135,12 @@
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3583.html",
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html",
     "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3572.html",
-    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html"
+    "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai3565.html",
+    "https://www.europarl.europa.eu/meps/en/directory/6",
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1698.htm",
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1738.htm"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -2296,11 +2301,16 @@
     "98afbad4-353a-4c45-8694-3f6bad246ed7": {
       "name": "Justas Vincas PALECKIS",
       "candidacy_ids": [
-        "lt:candidacy:f9988aa3-0841-4e57-b359-1f013b756089"
+        "lt:candidacy:f9988aa3-0841-4e57-b359-1f013b756089",
+        "lt:candidacy:951699d3-8f69-4d19-af2f-decc94732760"
       ],
       "given_name": "Justas Vincas",
       "family_name": "PALECKIS",
-      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+      "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html",
+      "link_sources": {
+        "lt:candidacy:f9988aa3-0841-4e57-b359-1f013b756089": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "lt:candidacy:951699d3-8f69-4d19-af2f-decc94732760": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "e1408eb0-a584-43ab-8798-42727cb3d543": {
       "name": "Leonidas DONSKIS",
@@ -2319,6 +2329,56 @@
       "given_name": "Radvilė",
       "family_name": "MORKŪNAITĖ",
       "source": "https://www.vrk.lt/statiniai/puslapiai/2009_ep_rinkimai/output_lt/rezultatai/index.html"
+    },
+    "38b7e38b-dcce-4fcb-8d58-9a88440b5901": {
+      "name": "Ona Juknevičienė",
+      "candidacy_ids": [
+        "lt:candidacy:89517264-51cd-4d56-a549-4b22f2faf601"
+      ],
+      "given_name": "Ona",
+      "family_name": "Juknevičienė",
+      "ballot_name": "Ona JUKNEVIČIENĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm"
+    },
+    "f8ba8b5f-ced8-4ce4-b396-ff8785e8e4d9": {
+      "name": "Arūnas Degutis",
+      "candidacy_ids": [
+        "lt:candidacy:b5598972-7d89-4e7e-a1d5-0d035bd8cafc"
+      ],
+      "given_name": "Arūnas",
+      "family_name": "Degutis",
+      "ballot_name": "Arūnas DEGUTIS",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm"
+    },
+    "812a7208-6304-4e3f-b0be-9d51a080e4e0": {
+      "name": "Danutė Budreikaitė",
+      "candidacy_ids": [
+        "lt:candidacy:ea52c45b-2e12-4bc9-888a-51c10509242d"
+      ],
+      "given_name": "Danutė",
+      "family_name": "Budreikaitė",
+      "ballot_name": "Danutė BUDREIKAITĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm"
+    },
+    "bb6f7ae2-5638-4433-bcff-ae5d116ffadc": {
+      "name": "Jolanta Dičkutė",
+      "candidacy_ids": [
+        "lt:candidacy:acedc5c8-4720-4b09-84ea-25ae21c0f6c5"
+      ],
+      "given_name": "Jolanta",
+      "family_name": "Dičkutė",
+      "ballot_name": "Jolanta DIČKUTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1781.htm"
+    },
+    "f600565f-305f-40bf-9150-692685d5d709": {
+      "name": "Margarita Starkevičiūtė",
+      "candidacy_ids": [
+        "lt:candidacy:6b16793b-6a90-4ef3-a955-e854e41ebbbb"
+      ],
+      "given_name": "Margarita",
+      "family_name": "Starkevičiūtė",
+      "ballot_name": "Margarita STARKEVIČIŪTĖ",
+      "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/2004/euro/rezultatai/rez_pirm_l_1738.htm"
     }
   }
 }

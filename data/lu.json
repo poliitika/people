@@ -11,7 +11,9 @@
     "https://www.europarl.europa.eu/meps/en/directory/8",
     "https://www.europarl.europa.eu/meps/en/directory/7",
     "https://land.lu/de/politik/institutionen-und-demokratie/die-paternalistische-option/",
-    "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html"
+    "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
+    "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
+    "https://www.europarl.europa.eu/meps/en/directory/6"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -128,11 +130,13 @@
       "name": "TURMES Claude",
       "candidacy_ids": [
         "lu:candidacy:844cba59-a549-4774-92be-575fb1674993",
-        "lu:candidacy:553ab962-fc38-461e-a851-a2096b5ec4b9"
+        "lu:candidacy:553ab962-fc38-461e-a851-a2096b5ec4b9",
+        "lu:candidacy:2b5d4a7b-bad5-4c54-8392-547a6055e434"
       ],
       "link_sources": {
         "lu:candidacy:844cba59-a549-4774-92be-575fb1674993": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "lu:candidacy:553ab962-fc38-461e-a851-a2096b5ec4b9": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "lu:candidacy:553ab962-fc38-461e-a851-a2096b5ec4b9": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "lu:candidacy:2b5d4a7b-bad5-4c54-8392-547a6055e434": "https://www.europarl.europa.eu/meps/en/directory/6"
       }
     },
     "f9eb6a1a-6886-4060-b9fe-be31393cb426": {
@@ -145,6 +149,36 @@
       "name": "LULLING Astrid",
       "candidacy_ids": [
         "lu:candidacy:1a2be36f-5c11-4a57-96e5-f35ea95f094e"
+      ]
+    },
+    "7bb72e97-fcee-419e-8969-2d2a48a8e1f9": {
+      "name": "POLFER Lydie",
+      "candidacy_ids": [
+        "lu:candidacy:7f4045d2-9c7e-42c4-bae9-76658caba7ea"
+      ]
+    },
+    "f032445f-ba5c-4cf5-aae7-d3134e0a522b": {
+      "name": "ASSELBORN Jean",
+      "candidacy_ids": [
+        "lu:candidacy:8d43c41b-5301-4ca5-9214-0c157f326564"
+      ]
+    },
+    "e2436007-9300-4489-b174-af22b360b9af": {
+      "name": "JUNCKER Jean-Claude",
+      "candidacy_ids": [
+        "lu:candidacy:c938a9ae-f026-4a6b-a12b-816c16b2cfd8"
+      ]
+    },
+    "a47567d1-5796-47c9-a7fc-4b7cc124ac8b": {
+      "name": "FRIEDEN Luc",
+      "candidacy_ids": [
+        "lu:candidacy:f45308ea-5e69-45b9-b083-06da7019835b"
+      ]
+    },
+    "f3d26af2-5fa6-4518-baaf-369350262e45": {
+      "name": "BILTGEN François",
+      "candidacy_ids": [
+        "lu:candidacy:c2bd54d7-8270-403b-9e96-35b65ee67531"
       ]
     }
   }
