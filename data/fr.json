@@ -13,7 +13,17 @@
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020735390",
     "https://www.europarl.europa.eu/meps/en/directory/7",
     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000803088",
-    "https://www.europarl.europa.eu/meps/en/directory/6"
+    "https://www.europarl.europa.eu/meps/en/directory/6",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561593",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378987",
+    "https://www.europarl.europa.eu/meps/en/directory/5",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000744864",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198346",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561594",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000198347",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378988",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000561596",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000378990"
   ],
   "people": {
     "e8382cd2-b46a-4e7c-ab03-30348f3da66a": {
@@ -1302,17 +1312,20 @@
       "candidacy_ids": [
         "fr:candidacy:2981c743-9951-4bdc-994d-023ecda6a3b9",
         "fr:candidacy:dd613f04-4af6-47cf-a862-d6c4847da9f4",
-        "fr:candidacy:c8c7009b-dc41-4393-8296-c8a7f283c55d"
+        "fr:candidacy:c8c7009b-dc41-4393-8296-c8a7f283c55d",
+        "fr:candidacy:fe96237a-2cc7-47e1-93d5-29a0229d28b0"
       ],
       "given_name": "Tokia",
       "family_name": "SAÏFI",
       "link_sources": {
         "fr:candidacy:2981c743-9951-4bdc-994d-023ecda6a3b9": "https://www.europarl.europa.eu/meps/en/directory/8",
         "fr:candidacy:dd613f04-4af6-47cf-a862-d6c4847da9f4": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:c8c7009b-dc41-4393-8296-c8a7f283c55d": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:c8c7009b-dc41-4393-8296-c8a7f283c55d": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:fe96237a-2cc7-47e1-93d5-29a0229d28b0": "https://www.europarl.europa.eu/meps/en/directory/5"
       },
       "name_history": {
-        "fr:candidacy:c8c7009b-dc41-4393-8296-c8a7f283c55d": "Tokia SAIFI"
+        "fr:candidacy:c8c7009b-dc41-4393-8296-c8a7f283c55d": "Tokia SAIFI",
+        "fr:candidacy:fe96237a-2cc7-47e1-93d5-29a0229d28b0": "Tokia SAIFI"
       }
     },
     "4f9dbe12-5e4b-4a75-bf50-f1d85d1499dc": {
@@ -1550,17 +1563,20 @@
       "candidacy_ids": [
         "fr:candidacy:9d631895-298b-420d-b790-abbfef5a5f9b",
         "fr:candidacy:28031d68-c4f4-4656-8aa0-2b1befb57f9c",
-        "fr:candidacy:4d6fbd62-1659-475f-8574-c91f56ebde87"
+        "fr:candidacy:4d6fbd62-1659-475f-8574-c91f56ebde87",
+        "fr:candidacy:9c1e916f-fc43-4330-933e-cea334936fe2"
       ],
       "given_name": "Françoise",
       "family_name": "GROSSETÊTE",
       "link_sources": {
         "fr:candidacy:9d631895-298b-420d-b790-abbfef5a5f9b": "https://www.europarl.europa.eu/meps/en/directory/8",
         "fr:candidacy:28031d68-c4f4-4656-8aa0-2b1befb57f9c": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:4d6fbd62-1659-475f-8574-c91f56ebde87": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:4d6fbd62-1659-475f-8574-c91f56ebde87": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:9c1e916f-fc43-4330-933e-cea334936fe2": "https://www.europarl.europa.eu/meps/en/directory/5"
       },
       "name_history": {
-        "fr:candidacy:4d6fbd62-1659-475f-8574-c91f56ebde87": "Françoise GROSSETETE"
+        "fr:candidacy:4d6fbd62-1659-475f-8574-c91f56ebde87": "Françoise GROSSETETE",
+        "fr:candidacy:9c1e916f-fc43-4330-933e-cea334936fe2": "Françoise GROSSETETE, née VIVIER-CASTEL"
       }
     },
     "e6394376-3083-4cee-a603-2d74e450b8c0": {
@@ -1576,14 +1592,16 @@
       "candidacy_ids": [
         "fr:candidacy:12394972-fbb1-4a9f-8872-ef28d1117b46",
         "fr:candidacy:900e0b79-5350-4a27-a2ee-948e94e7b5f7",
-        "fr:candidacy:f6adc8fd-03ea-45c1-bb0f-ebef12f0936a"
+        "fr:candidacy:f6adc8fd-03ea-45c1-bb0f-ebef12f0936a",
+        "fr:candidacy:f36fd995-4359-4055-bba9-0600b2935acf"
       ],
       "given_name": "Jean-Marie",
       "family_name": "LE PEN",
       "link_sources": {
         "fr:candidacy:12394972-fbb1-4a9f-8872-ef28d1117b46": "https://www.europarl.europa.eu/meps/en/directory/8",
         "fr:candidacy:900e0b79-5350-4a27-a2ee-948e94e7b5f7": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:f6adc8fd-03ea-45c1-bb0f-ebef12f0936a": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:f6adc8fd-03ea-45c1-bb0f-ebef12f0936a": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:f36fd995-4359-4055-bba9-0600b2935acf": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "c1f7da3c-411e-4e9a-94ef-bd27cf32e7c4": {
@@ -1599,14 +1617,16 @@
       "candidacy_ids": [
         "fr:candidacy:bdadcc68-9466-4d93-a77e-1d4453193c3c",
         "fr:candidacy:8a43b0db-0c16-434b-9572-ce1fced0b2ea",
-        "fr:candidacy:41301f34-dd0e-4528-a035-8f104d9377af"
+        "fr:candidacy:41301f34-dd0e-4528-a035-8f104d9377af",
+        "fr:candidacy:9d6602ce-7f2d-42e1-8ef4-9ac24321f301"
       ],
       "given_name": "Bruno",
       "family_name": "GOLLNISCH",
       "link_sources": {
         "fr:candidacy:bdadcc68-9466-4d93-a77e-1d4453193c3c": "https://www.europarl.europa.eu/meps/en/directory/8",
         "fr:candidacy:8a43b0db-0c16-434b-9572-ce1fced0b2ea": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:41301f34-dd0e-4528-a035-8f104d9377af": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:41301f34-dd0e-4528-a035-8f104d9377af": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:9d6602ce-7f2d-42e1-8ef4-9ac24321f301": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "23a22ea4-eea5-449b-8261-a12b2ea9499a": {
@@ -1716,14 +1736,16 @@
       "candidacy_ids": [
         "fr:candidacy:f4ae9520-1629-43b7-9261-29cb613ceef0",
         "fr:candidacy:c606c8ad-8875-4ad2-9e31-4f3cf67464ee",
-        "fr:candidacy:5be89d51-ebcf-45c7-a57e-b932ee726655"
+        "fr:candidacy:5be89d51-ebcf-45c7-a57e-b932ee726655",
+        "fr:candidacy:fe62d8c2-b21c-4d5d-a2cf-2391d8fd01ef"
       ],
       "given_name": "Alain",
       "family_name": "LAMASSOURE",
       "link_sources": {
         "fr:candidacy:f4ae9520-1629-43b7-9261-29cb613ceef0": "https://www.europarl.europa.eu/meps/en/directory/8",
         "fr:candidacy:c606c8ad-8875-4ad2-9e31-4f3cf67464ee": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:5be89d51-ebcf-45c7-a57e-b932ee726655": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:5be89d51-ebcf-45c7-a57e-b932ee726655": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:fe62d8c2-b21c-4d5d-a2cf-2391d8fd01ef": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "c6107305-351f-4dec-8eac-7d9ca2a27fc1": {
@@ -1765,14 +1787,19 @@
       "candidacy_ids": [
         "fr:candidacy:18873096-1110-4c59-9f3b-0ddf103ff3f8",
         "fr:candidacy:66ae2f02-1a89-4236-868b-8e99e2223a63",
-        "fr:candidacy:e85918ef-5ef3-4fe8-b982-b44baba237fd"
+        "fr:candidacy:e85918ef-5ef3-4fe8-b982-b44baba237fd",
+        "fr:candidacy:bd9bdc4f-9dfc-41a8-b9e1-677492cebdeb"
       ],
       "given_name": "Marielle",
       "family_name": "DE SARNEZ",
       "link_sources": {
         "fr:candidacy:18873096-1110-4c59-9f3b-0ddf103ff3f8": "https://www.europarl.europa.eu/meps/en/directory/8",
         "fr:candidacy:66ae2f02-1a89-4236-868b-8e99e2223a63": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:e85918ef-5ef3-4fe8-b982-b44baba237fd": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:e85918ef-5ef3-4fe8-b982-b44baba237fd": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:bd9bdc4f-9dfc-41a8-b9e1-677492cebdeb": "https://www.europarl.europa.eu/meps/en/directory/5"
+      },
+      "name_history": {
+        "fr:candidacy:bd9bdc4f-9dfc-41a8-b9e1-677492cebdeb": "Marielle de SARNEZ"
       }
     },
     "d54d3cbd-73eb-4155-8c28-863595ace86e": {
@@ -1795,14 +1822,16 @@
       "candidacy_ids": [
         "fr:candidacy:6a58d1c9-51b6-475b-b679-2550a659a69c",
         "fr:candidacy:21414477-2d7f-4d1b-af66-5fe1f280acb3",
-        "fr:candidacy:573b46a2-7d77-4ecd-87ee-4ed64164dcef"
+        "fr:candidacy:573b46a2-7d77-4ecd-87ee-4ed64164dcef",
+        "fr:candidacy:e5edbbaf-e955-47e0-96e0-cf322fd99b68"
       ],
       "given_name": "Pervenche",
       "family_name": "BERES",
       "link_sources": {
         "fr:candidacy:6a58d1c9-51b6-475b-b679-2550a659a69c": "https://www.europarl.europa.eu/meps/en/directory/8",
         "fr:candidacy:21414477-2d7f-4d1b-af66-5fe1f280acb3": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:573b46a2-7d77-4ecd-87ee-4ed64164dcef": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:573b46a2-7d77-4ecd-87ee-4ed64164dcef": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:e5edbbaf-e955-47e0-96e0-cf322fd99b68": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "1076e454-c15b-4468-be87-e0ef7dc88dd7": {
@@ -1907,13 +1936,15 @@
       "name": "Hélène FLAUTRE",
       "candidacy_ids": [
         "fr:candidacy:121ce3f3-22b7-4510-9401-504ca362ff34",
-        "fr:candidacy:aae0d5e7-114e-4503-b128-7640e5862090"
+        "fr:candidacy:aae0d5e7-114e-4503-b128-7640e5862090",
+        "fr:candidacy:9b68659f-46f2-4c8b-9e25-38c6df7ef2b8"
       ],
       "given_name": "Hélène",
       "family_name": "FLAUTRE",
       "link_sources": {
         "fr:candidacy:121ce3f3-22b7-4510-9401-504ca362ff34": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:aae0d5e7-114e-4503-b128-7640e5862090": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:aae0d5e7-114e-4503-b128-7640e5862090": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:9b68659f-46f2-4c8b-9e25-38c6df7ef2b8": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "2e7059d7-da71-4d15-b753-fdb146bd6c5a": {
@@ -1957,13 +1988,18 @@
       "name": "Philippe DE VILLIERS",
       "candidacy_ids": [
         "fr:candidacy:60afbd9f-ef34-42c3-bce4-1a85abbf2ee6",
-        "fr:candidacy:17d1fcdf-8370-4a05-aa77-8bc5a28f6408"
+        "fr:candidacy:17d1fcdf-8370-4a05-aa77-8bc5a28f6408",
+        "fr:candidacy:aa683d65-3ad3-4d0d-ba11-40e1e909de3b"
       ],
       "given_name": "Philippe",
       "family_name": "DE VILLIERS",
       "link_sources": {
         "fr:candidacy:60afbd9f-ef34-42c3-bce4-1a85abbf2ee6": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:17d1fcdf-8370-4a05-aa77-8bc5a28f6408": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:17d1fcdf-8370-4a05-aa77-8bc5a28f6408": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:aa683d65-3ad3-4d0d-ba11-40e1e909de3b": "https://www.europarl.europa.eu/meps/en/directory/5"
+      },
+      "name_history": {
+        "fr:candidacy:aa683d65-3ad3-4d0d-ba11-40e1e909de3b": "Philippe de VILLIERS"
       }
     },
     "326f474b-60f0-413d-8d5e-c8813b183bab": {
@@ -2033,26 +2069,30 @@
       "name": "Joseph DAUL",
       "candidacy_ids": [
         "fr:candidacy:6991c5ca-443f-47c9-90fd-77afe6a74de0",
-        "fr:candidacy:33ca7b14-339e-4d7a-8b6f-e46ec88cedf1"
+        "fr:candidacy:33ca7b14-339e-4d7a-8b6f-e46ec88cedf1",
+        "fr:candidacy:04f86b6f-0add-4726-9a27-ec304bb59bfa"
       ],
       "given_name": "Joseph",
       "family_name": "DAUL",
       "link_sources": {
         "fr:candidacy:6991c5ca-443f-47c9-90fd-77afe6a74de0": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:33ca7b14-339e-4d7a-8b6f-e46ec88cedf1": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:33ca7b14-339e-4d7a-8b6f-e46ec88cedf1": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:04f86b6f-0add-4726-9a27-ec304bb59bfa": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "bed50ac1-0863-49a6-8ffd-0a08fbf99aae": {
       "name": "Véronique MATHIEU",
       "candidacy_ids": [
         "fr:candidacy:dd78025d-e9ce-44db-9a56-a7f30152be09",
-        "fr:candidacy:6afb45ee-dbd0-4b83-872c-4c5d2e3fd94d"
+        "fr:candidacy:6afb45ee-dbd0-4b83-872c-4c5d2e3fd94d",
+        "fr:candidacy:3784f1d4-9f42-4562-8ec6-ed5946a47200"
       ],
       "given_name": "Véronique",
       "family_name": "MATHIEU",
       "link_sources": {
         "fr:candidacy:dd78025d-e9ce-44db-9a56-a7f30152be09": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:6afb45ee-dbd0-4b83-872c-4c5d2e3fd94d": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:6afb45ee-dbd0-4b83-872c-4c5d2e3fd94d": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:3784f1d4-9f42-4562-8ec6-ed5946a47200": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "d8214952-dcb2-44e4-909d-41ceaa18857f": {
@@ -2091,13 +2131,18 @@
       "name": "Christine DE VEYRAC",
       "candidacy_ids": [
         "fr:candidacy:1d24d3ad-1a43-403b-b63e-60af5fc9e8fd",
-        "fr:candidacy:a1526fa3-abe8-4709-a76f-bd5819fe6576"
+        "fr:candidacy:a1526fa3-abe8-4709-a76f-bd5819fe6576",
+        "fr:candidacy:4362bf14-af37-4975-972f-2dffaa2627b9"
       ],
       "given_name": "Christine",
       "family_name": "DE VEYRAC",
       "link_sources": {
         "fr:candidacy:1d24d3ad-1a43-403b-b63e-60af5fc9e8fd": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:a1526fa3-abe8-4709-a76f-bd5819fe6576": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:a1526fa3-abe8-4709-a76f-bd5819fe6576": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:4362bf14-af37-4975-972f-2dffaa2627b9": "https://www.europarl.europa.eu/meps/en/directory/5"
+      },
+      "name_history": {
+        "fr:candidacy:4362bf14-af37-4975-972f-2dffaa2627b9": "Christine de VEYRAC"
       }
     },
     "7ccc4114-0f1b-4a15-aaf5-4dd25646e997": {
@@ -2246,10 +2291,18 @@
     "36f1fc8c-1cd8-4e6f-82fb-eaa02b059a70": {
       "name": "Daniel COHN-BENDIT",
       "candidacy_ids": [
-        "fr:candidacy:81b9fcbf-8130-4ec0-b118-a6cbc919446b"
+        "fr:candidacy:81b9fcbf-8130-4ec0-b118-a6cbc919446b",
+        "fr:candidacy:fe3aa8f4-c34e-4250-82cc-104339358da1"
       ],
       "given_name": "Daniel",
-      "family_name": "COHN-BENDIT"
+      "family_name": "COHN-BENDIT",
+      "link_sources": {
+        "fr:candidacy:81b9fcbf-8130-4ec0-b118-a6cbc919446b": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "fr:candidacy:fe3aa8f4-c34e-4250-82cc-104339358da1": "https://www.europarl.europa.eu/meps/en/directory/5"
+      },
+      "name_history": {
+        "fr:candidacy:fe3aa8f4-c34e-4250-82cc-104339358da1": "Dany COHN-BENDIT"
+      }
     },
     "7bc7306a-9083-474c-b088-8dbd91676667": {
       "name": "Michel BARNIER",
@@ -2271,16 +2324,19 @@
       "name": "Harlem DÉSIR",
       "candidacy_ids": [
         "fr:candidacy:dbb3bdb3-8470-41a8-be34-01e33417c2d1",
-        "fr:candidacy:b3f51f62-f7d4-4f71-a23a-2a51852fdddc"
+        "fr:candidacy:b3f51f62-f7d4-4f71-a23a-2a51852fdddc",
+        "fr:candidacy:b5931be7-370f-4556-b207-bc73c7c3e9ec"
       ],
       "given_name": "Harlem",
       "family_name": "DÉSIR",
       "link_sources": {
         "fr:candidacy:dbb3bdb3-8470-41a8-be34-01e33417c2d1": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "fr:candidacy:b3f51f62-f7d4-4f71-a23a-2a51852fdddc": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "fr:candidacy:b3f51f62-f7d4-4f71-a23a-2a51852fdddc": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:b5931be7-370f-4556-b207-bc73c7c3e9ec": "https://www.europarl.europa.eu/meps/en/directory/5"
       },
       "name_history": {
-        "fr:candidacy:b3f51f62-f7d4-4f71-a23a-2a51852fdddc": "Harlem DESIR"
+        "fr:candidacy:b3f51f62-f7d4-4f71-a23a-2a51852fdddc": "Harlem DESIR",
+        "fr:candidacy:b5931be7-370f-4556-b207-bc73c7c3e9ec": "Harlem DESIR"
       }
     },
     "106442fb-14a5-42ac-816f-d6bed6341442": {
@@ -2302,10 +2358,15 @@
     "baa09494-d8d1-4782-a855-23114a118914": {
       "name": "Marie-Noëlle LIENEMANN",
       "candidacy_ids": [
-        "fr:candidacy:2b934d3a-c9cb-4e6b-9b2e-dcc41b06bc9d"
+        "fr:candidacy:2b934d3a-c9cb-4e6b-9b2e-dcc41b06bc9d",
+        "fr:candidacy:76a3f168-7e94-46f2-b342-90fb9cad36d0"
       ],
       "given_name": "Marie-Noëlle",
-      "family_name": "LIENEMANN"
+      "family_name": "LIENEMANN",
+      "link_sources": {
+        "fr:candidacy:2b934d3a-c9cb-4e6b-9b2e-dcc41b06bc9d": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:76a3f168-7e94-46f2-b342-90fb9cad36d0": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "034c2b34-e228-40fe-aef0-7be8fecc3864": {
       "name": "Brigitte DOUAY",
@@ -2326,10 +2387,15 @@
     "981d87f0-0a7f-479e-bcaf-a233b8c4edbf": {
       "name": "Carl LANG",
       "candidacy_ids": [
-        "fr:candidacy:77192a1f-14e4-4bb7-bf46-dfcf322b1563"
+        "fr:candidacy:77192a1f-14e4-4bb7-bf46-dfcf322b1563",
+        "fr:candidacy:820fc9a6-dded-4dda-ace7-e771829c3348"
       ],
       "given_name": "Carl",
-      "family_name": "LANG"
+      "family_name": "LANG",
+      "link_sources": {
+        "fr:candidacy:77192a1f-14e4-4bb7-bf46-dfcf322b1563": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:820fc9a6-dded-4dda-ace7-e771829c3348": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "e03095e9-f319-46bb-a796-ef4f6f568f12": {
       "name": "Chantal SIMONOT, épouse DESTOUCHES",
@@ -2340,10 +2406,15 @@
     "185c76e2-88d0-4494-9a13-8e0f92e95283": {
       "name": "Jean-Louis BOURLANGES",
       "candidacy_ids": [
-        "fr:candidacy:721dce7f-8570-49c2-b925-4850f5b53b24"
+        "fr:candidacy:721dce7f-8570-49c2-b925-4850f5b53b24",
+        "fr:candidacy:28f40078-797c-4672-89e2-d09a7585c107"
       ],
       "given_name": "Jean-Louis",
-      "family_name": "BOURLANGES"
+      "family_name": "BOURLANGES",
+      "link_sources": {
+        "fr:candidacy:721dce7f-8570-49c2-b925-4850f5b53b24": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:28f40078-797c-4672-89e2-d09a7585c107": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "1cd89a3f-64fc-4684-91e4-9a49fbe29c96": {
       "name": "Roselyne BACHELOT",
@@ -2364,10 +2435,15 @@
     "3e2ce4bd-06c7-4b1d-96aa-94bba7b5eb64": {
       "name": "Bernard POIGNANT",
       "candidacy_ids": [
-        "fr:candidacy:455a537a-6f4d-4607-a22a-5d5ffc9a12a5"
+        "fr:candidacy:455a537a-6f4d-4607-a22a-5d5ffc9a12a5",
+        "fr:candidacy:aa88351f-b387-4a1d-abd6-86652259e299"
       ],
       "given_name": "Bernard",
-      "family_name": "POIGNANT"
+      "family_name": "POIGNANT",
+      "link_sources": {
+        "fr:candidacy:455a537a-6f4d-4607-a22a-5d5ffc9a12a5": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:aa88351f-b387-4a1d-abd6-86652259e299": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "ab0d808f-305e-4dff-b617-893e7719c7b2": {
       "name": "Marie-Line REYNAUD",
@@ -2396,10 +2472,15 @@
     "a563cb89-f8d8-4721-be77-c412a1122127": {
       "name": "Philippe MORILLON",
       "candidacy_ids": [
-        "fr:candidacy:10f7cb37-72a6-4e16-8bdc-3baf4fe5b14e"
+        "fr:candidacy:10f7cb37-72a6-4e16-8bdc-3baf4fe5b14e",
+        "fr:candidacy:f5a121d9-2f76-44ea-a9e2-221da1ab2c2a"
       ],
       "given_name": "Philippe",
-      "family_name": "MORILLON"
+      "family_name": "MORILLON",
+      "link_sources": {
+        "fr:candidacy:10f7cb37-72a6-4e16-8bdc-3baf4fe5b14e": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:f5a121d9-2f76-44ea-a9e2-221da1ab2c2a": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "5ecfa4f9-13c8-42bf-9795-eb10015abedd": {
       "name": "Pierre MOSCOVICI",
@@ -2412,10 +2493,15 @@
     "56117c98-500b-4253-91ad-c667e663cef4": {
       "name": "Adeline HAZAN",
       "candidacy_ids": [
-        "fr:candidacy:a351afb4-820e-4c34-a5ff-cce3d20c2fb5"
+        "fr:candidacy:a351afb4-820e-4c34-a5ff-cce3d20c2fb5",
+        "fr:candidacy:8db0b2c9-173b-4509-904f-20af5e279f83"
       ],
       "given_name": "Adeline",
-      "family_name": "HAZAN"
+      "family_name": "HAZAN",
+      "link_sources": {
+        "fr:candidacy:a351afb4-820e-4c34-a5ff-cce3d20c2fb5": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:8db0b2c9-173b-4509-904f-20af5e279f83": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "c3136ddc-2cd0-45cc-b42d-3b9845ca047f": {
       "name": "Benoît HAMON",
@@ -2428,10 +2514,15 @@
     "028ca725-059c-4cc6-9ab2-13fec031e9e7": {
       "name": "Marie-Anne ISLER-BEGUIN",
       "candidacy_ids": [
-        "fr:candidacy:e2af3622-d74d-44e5-9b4d-ef2c5ac0772d"
+        "fr:candidacy:e2af3622-d74d-44e5-9b4d-ef2c5ac0772d",
+        "fr:candidacy:5655d46c-b842-4ee7-87af-8d37c0438f51"
       ],
       "given_name": "Marie-Anne",
-      "family_name": "ISLER-BEGUIN"
+      "family_name": "ISLER-BEGUIN",
+      "link_sources": {
+        "fr:candidacy:e2af3622-d74d-44e5-9b4d-ef2c5ac0772d": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:5655d46c-b842-4ee7-87af-8d37c0438f51": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "78560773-4074-4d71-9725-155d36939720": {
       "name": "Jean-Marie BEAUPUY",
@@ -2444,10 +2535,15 @@
     "7332d51d-7fe9-4b0a-a121-4e7a44251a67": {
       "name": "Béatrice PATRIE",
       "candidacy_ids": [
-        "fr:candidacy:dd6f1efb-55a0-4b1d-8c70-a4ae8359b0ae"
+        "fr:candidacy:dd6f1efb-55a0-4b1d-8c70-a4ae8359b0ae",
+        "fr:candidacy:5a83281c-534c-4c08-b3c1-d02a024d283a"
       ],
       "given_name": "Béatrice",
-      "family_name": "PATRIE"
+      "family_name": "PATRIE",
+      "link_sources": {
+        "fr:candidacy:dd6f1efb-55a0-4b1d-8c70-a4ae8359b0ae": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:5a83281c-534c-4c08-b3c1-d02a024d283a": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "71f23604-5f2e-47ac-b04f-36ab2236610d": {
       "name": "Robert NAVARRO",
@@ -2460,18 +2556,28 @@
     "42b3bdad-3c24-4d81-84f3-0f304e632d96": {
       "name": "Jean-Claude MARTINEZ",
       "candidacy_ids": [
-        "fr:candidacy:17b04f9a-b10b-4500-ae23-4420164e1d82"
+        "fr:candidacy:17b04f9a-b10b-4500-ae23-4420164e1d82",
+        "fr:candidacy:e2f6a5bc-b3d8-42c4-bb8e-71b581ee25c1"
       ],
       "given_name": "Jean-Claude",
-      "family_name": "MARTINEZ"
+      "family_name": "MARTINEZ",
+      "link_sources": {
+        "fr:candidacy:17b04f9a-b10b-4500-ae23-4420164e1d82": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:e2f6a5bc-b3d8-42c4-bb8e-71b581ee25c1": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "c6a0b720-ba73-4ce2-bc25-80bcf0151602": {
       "name": "Gérard ONESTA",
       "candidacy_ids": [
-        "fr:candidacy:2a4d230a-8883-4ab6-82a0-221a50704e4b"
+        "fr:candidacy:2a4d230a-8883-4ab6-82a0-221a50704e4b",
+        "fr:candidacy:34c44818-88e5-46b0-8046-88104e214db0"
       ],
       "given_name": "Gérard",
-      "family_name": "ONESTA"
+      "family_name": "ONESTA",
+      "link_sources": {
+        "fr:candidacy:2a4d230a-8883-4ab6-82a0-221a50704e4b": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:34c44818-88e5-46b0-8046-88104e214db0": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "06b40bea-f1ea-4618-a0d1-244e3877ecf2": {
       "name": "Anne LAPERROUZE",
@@ -2490,18 +2596,28 @@
     "f31a158a-0d3f-4fbd-8ef3-304e52b123c4": {
       "name": "Michel ROCARD",
       "candidacy_ids": [
-        "fr:candidacy:0e62e511-8f23-4852-8466-be49fce9f962"
+        "fr:candidacy:0e62e511-8f23-4852-8466-be49fce9f962",
+        "fr:candidacy:9cfcb1f6-e182-4b07-908b-b106691779a1"
       ],
       "given_name": "Michel",
-      "family_name": "ROCARD"
+      "family_name": "ROCARD",
+      "link_sources": {
+        "fr:candidacy:0e62e511-8f23-4852-8466-be49fce9f962": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:9cfcb1f6-e182-4b07-908b-b106691779a1": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "beaf3761-4ce5-47f8-9d0f-003eb6e348f6": {
       "name": "Martine ROURE",
       "candidacy_ids": [
-        "fr:candidacy:4a7720f1-9cc7-44b0-82a6-8a06e7b548da"
+        "fr:candidacy:4a7720f1-9cc7-44b0-82a6-8a06e7b548da",
+        "fr:candidacy:0a2e6a37-fe3d-416d-9515-927663f10c6a"
       ],
       "given_name": "Martine",
-      "family_name": "ROURE"
+      "family_name": "ROURE",
+      "link_sources": {
+        "fr:candidacy:4a7720f1-9cc7-44b0-82a6-8a06e7b548da": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:0a2e6a37-fe3d-416d-9515-927663f10c6a": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "ac6a66fd-2d21-4af3-a642-da53b2a2a7c1": {
       "name": "Guy BONO",
@@ -2514,10 +2630,15 @@
     "acd985c0-d3c3-4781-a431-1cd2a47ed37a": {
       "name": "Marie-Arlette CARLOTTI",
       "candidacy_ids": [
-        "fr:candidacy:3c582307-9bf5-4e1e-929e-515d841c9e22"
+        "fr:candidacy:3c582307-9bf5-4e1e-929e-515d841c9e22",
+        "fr:candidacy:671b0bc6-19e5-4157-a692-d0e8b2a4b46f"
       ],
       "given_name": "Marie-Arlette",
-      "family_name": "CARLOTTI"
+      "family_name": "CARLOTTI",
+      "link_sources": {
+        "fr:candidacy:3c582307-9bf5-4e1e-929e-515d841c9e22": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:671b0bc6-19e5-4157-a692-d0e8b2a4b46f": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "0fa06d20-4aca-4ac6-b6b5-67d6c8b0855a": {
       "name": "Ari VATANEN",
@@ -2538,10 +2659,15 @@
     "fbb8600b-56da-4a54-9eb8-fc724fb70ed2": {
       "name": "Thierry CORNILLET",
       "candidacy_ids": [
-        "fr:candidacy:3202989c-261d-4760-9605-5ada24c0be47"
+        "fr:candidacy:3202989c-261d-4760-9605-5ada24c0be47",
+        "fr:candidacy:23b85904-0187-499b-8a1f-f7d09f9dd13a"
       ],
       "given_name": "Thierry",
-      "family_name": "CORNILLET"
+      "family_name": "CORNILLET",
+      "link_sources": {
+        "fr:candidacy:3202989c-261d-4760-9605-5ada24c0be47": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:23b85904-0187-499b-8a1f-f7d09f9dd13a": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "8a1c1fb7-c24d-41c1-9af0-8d07dc72d571": {
       "name": "Claire GIBAULT",
@@ -2560,10 +2686,15 @@
     "ed2ebb5a-2512-4b44-b552-86359c37d065": {
       "name": "Catherine GUY-QUINT",
       "candidacy_ids": [
-        "fr:candidacy:82402f4e-a7a8-4bda-9161-d12cc40e24b4"
+        "fr:candidacy:82402f4e-a7a8-4bda-9161-d12cc40e24b4",
+        "fr:candidacy:a444d2a9-67ad-4fbf-82b0-d1bb0166653b"
       ],
       "given_name": "Catherine",
-      "family_name": "GUY-QUINT"
+      "family_name": "GUY-QUINT",
+      "link_sources": {
+        "fr:candidacy:82402f4e-a7a8-4bda-9161-d12cc40e24b4": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:a444d2a9-67ad-4fbf-82b0-d1bb0166653b": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "9d2cd96b-d536-40f9-a4b8-1631d06e9560": {
       "name": "André LAIGNEL",
@@ -2584,18 +2715,28 @@
     "231bfeb4-3162-4e68-a046-876f62cfcb13": {
       "name": "Janelly FOURTOU",
       "candidacy_ids": [
-        "fr:candidacy:bb3aa6f5-99ec-4818-901b-4a9a39c0b813"
+        "fr:candidacy:bb3aa6f5-99ec-4818-901b-4a9a39c0b813",
+        "fr:candidacy:cb481ffb-5386-47b7-aeb4-bf7b53f03c10"
       ],
       "given_name": "Janelly",
-      "family_name": "FOURTOU"
+      "family_name": "FOURTOU",
+      "link_sources": {
+        "fr:candidacy:bb3aa6f5-99ec-4818-901b-4a9a39c0b813": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:cb481ffb-5386-47b7-aeb4-bf7b53f03c10": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "03a32702-8975-4715-950d-b6522eabd823": {
       "name": "Gilles SAVARY",
       "candidacy_ids": [
-        "fr:candidacy:64640cf8-3b3a-4f80-b452-f19920e03855"
+        "fr:candidacy:64640cf8-3b3a-4f80-b452-f19920e03855",
+        "fr:candidacy:c7e55a1f-763d-4451-803a-97347ccb931f"
       ],
       "given_name": "Gilles",
-      "family_name": "SAVARY"
+      "family_name": "SAVARY",
+      "link_sources": {
+        "fr:candidacy:64640cf8-3b3a-4f80-b452-f19920e03855": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:c7e55a1f-763d-4451-803a-97347ccb931f": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "c1c085ac-558a-4321-b9a2-3e35dd8dfc5b": {
       "name": "Anne FERREIRA",
@@ -2616,10 +2757,15 @@
     "54e51756-b1b5-4bf8-9125-89c9cdc128a4": {
       "name": "Francis WURTZ",
       "candidacy_ids": [
-        "fr:candidacy:42ec9646-d4ef-42c2-b672-26ca47c2ed48"
+        "fr:candidacy:42ec9646-d4ef-42c2-b672-26ca47c2ed48",
+        "fr:candidacy:5bd56c3e-c9f5-4a74-9338-a645769a3a44"
       ],
       "given_name": "Francis",
-      "family_name": "WURTZ"
+      "family_name": "WURTZ",
+      "link_sources": {
+        "fr:candidacy:42ec9646-d4ef-42c2-b672-26ca47c2ed48": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:5bd56c3e-c9f5-4a74-9338-a645769a3a44": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "db87e589-0c06-4a9c-b62e-3edecd57bc77": {
       "name": "Patrick GAUBERT",
@@ -2632,8 +2778,16 @@
     "6145698c-86ec-4f9a-9fe3-b982d1622ce3": {
       "name": "Nicole FONTAINE, née GARNIER",
       "candidacy_ids": [
-        "fr:candidacy:ecdf2908-41f6-4232-b301-c395ee6344dd"
-      ]
+        "fr:candidacy:ecdf2908-41f6-4232-b301-c395ee6344dd",
+        "fr:candidacy:3f769932-332a-40f8-a374-1c7fb6c347f3"
+      ],
+      "link_sources": {
+        "fr:candidacy:ecdf2908-41f6-4232-b301-c395ee6344dd": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:3f769932-332a-40f8-a374-1c7fb6c347f3": "https://www.europarl.europa.eu/meps/en/directory/5"
+      },
+      "name_history": {
+        "fr:candidacy:3f769932-332a-40f8-a374-1c7fb6c347f3": "Nicole FONTAINE"
+      }
     },
     "783005f0-f3b5-4355-ab3f-d28c7817dbeb": {
       "name": "Jacques TOUBON",
@@ -2646,18 +2800,28 @@
     "03368865-c6c7-4c1b-a227-c45d798d1da3": {
       "name": "Alain LIPIETZ",
       "candidacy_ids": [
-        "fr:candidacy:cdc32535-4615-4c63-b6b0-fbdc7d951d71"
+        "fr:candidacy:cdc32535-4615-4c63-b6b0-fbdc7d951d71",
+        "fr:candidacy:61f546a8-d713-46b0-87c2-0597e700ea07"
       ],
       "given_name": "Alain",
-      "family_name": "LIPIETZ"
+      "family_name": "LIPIETZ",
+      "link_sources": {
+        "fr:candidacy:cdc32535-4615-4c63-b6b0-fbdc7d951d71": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:61f546a8-d713-46b0-87c2-0597e700ea07": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "ee47bd38-7b8c-4568-b5e2-5c39d72903c8": {
       "name": "Paul-Marie COUTEAUX",
       "candidacy_ids": [
-        "fr:candidacy:1288b4e1-b8b2-4c24-838f-7629d3ff90e9"
+        "fr:candidacy:1288b4e1-b8b2-4c24-838f-7629d3ff90e9",
+        "fr:candidacy:3c413d9f-03d9-4303-a19b-2869a4f00bb1"
       ],
       "given_name": "Paul-Marie",
-      "family_name": "COUTEAUX"
+      "family_name": "COUTEAUX",
+      "link_sources": {
+        "fr:candidacy:1288b4e1-b8b2-4c24-838f-7629d3ff90e9": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:3c413d9f-03d9-4303-a19b-2869a4f00bb1": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "870d853b-a7b0-4f4e-addf-1c1a7dd8d990": {
       "name": "Bernard LEHIDEUX",
@@ -2670,16 +2834,29 @@
     "c53c92c2-a10e-4d7b-af79-7ac10e3f2535": {
       "name": "Marguerite dite Margie SUDRE, née DEMAICHE",
       "candidacy_ids": [
-        "fr:candidacy:a1a989db-6fe2-46e4-914b-4c5589e0ef17"
-      ]
+        "fr:candidacy:a1a989db-6fe2-46e4-914b-4c5589e0ef17",
+        "fr:candidacy:79ba01d2-19f1-4acb-91fe-b750c610dec7"
+      ],
+      "link_sources": {
+        "fr:candidacy:a1a989db-6fe2-46e4-914b-4c5589e0ef17": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:79ba01d2-19f1-4acb-91fe-b750c610dec7": "https://www.europarl.europa.eu/meps/en/directory/5"
+      },
+      "name_history": {
+        "fr:candidacy:79ba01d2-19f1-4acb-91fe-b750c610dec7": "Marguerite SUDRE, née DEMAICHE, dite (Margie)"
+      }
     },
     "6585022f-dc89-4dcd-ba32-9304968b9143": {
       "name": "Jean-Claude FRUTEAU",
       "candidacy_ids": [
-        "fr:candidacy:e213908b-d89c-4006-a523-e7fe2479e3e8"
+        "fr:candidacy:e213908b-d89c-4006-a523-e7fe2479e3e8",
+        "fr:candidacy:6fe7c79d-8ee2-4974-bed9-a76b65df4c3d"
       ],
       "given_name": "Jean-Claude",
-      "family_name": "FRUTEAU"
+      "family_name": "FRUTEAU",
+      "link_sources": {
+        "fr:candidacy:e213908b-d89c-4006-a523-e7fe2479e3e8": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "fr:candidacy:6fe7c79d-8ee2-4974-bed9-a76b65df4c3d": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "f1b37ff1-38ad-4f1f-8f20-be5492fdfe88": {
       "name": "Paul VERGES",
@@ -2688,6 +2865,400 @@
       ],
       "given_name": "Paul",
       "family_name": "VERGES"
+    },
+    "325755e7-9874-4344-9548-41c2c991b922": {
+      "name": "Arlette LAGUILLER",
+      "candidacy_ids": [
+        "fr:candidacy:e2c16009-2690-48b6-a5d3-c58b0e331eb3"
+      ],
+      "given_name": "Arlette",
+      "family_name": "LAGUILLER"
+    },
+    "1fde8798-e1e0-4cb6-ac94-d190001a630c": {
+      "name": "Alain KRIVINE",
+      "candidacy_ids": [
+        "fr:candidacy:3ece2c04-729d-4ee1-b2f8-f31f2cd01e41"
+      ],
+      "given_name": "Alain",
+      "family_name": "KRIVINE"
+    },
+    "b06f4fe3-e85e-4b20-852e-35f873910eff": {
+      "name": "Armonia ORTS, épouse BORDES",
+      "candidacy_ids": [
+        "fr:candidacy:11915ef0-334e-4f90-80d6-01651662cd22"
+      ]
+    },
+    "84537b16-9cf1-4187-8ec5-94f5d91d42aa": {
+      "name": "Roseline GOUBARD, épouse VACHETTA",
+      "candidacy_ids": [
+        "fr:candidacy:a3798d31-331d-4cdd-8ae6-ebff997e283d"
+      ]
+    },
+    "f2ccc1e3-258a-48e4-a504-6ffcfcbc84a4": {
+      "name": "Chantal CAUQUIL",
+      "candidacy_ids": [
+        "fr:candidacy:1c46b347-5bb4-4b4a-880f-9696c41d8967"
+      ],
+      "given_name": "Chantal",
+      "family_name": "CAUQUIL"
+    },
+    "07a50b10-1c90-42b0-bc66-9b2766075956": {
+      "name": "Danielle AUROI",
+      "candidacy_ids": [
+        "fr:candidacy:c8fb8ff9-ba7e-4703-94fb-8154543e9a13"
+      ],
+      "given_name": "Danielle",
+      "family_name": "AUROI"
+    },
+    "c6adc7f3-4fca-4c47-939c-4acdf4099dea": {
+      "name": "Didier ROD",
+      "candidacy_ids": [
+        "fr:candidacy:33fbacc8-b261-4227-9747-4953a6e05447"
+      ],
+      "given_name": "Didier",
+      "family_name": "ROD"
+    },
+    "d13ffd33-1382-4006-9187-7844b61abf6a": {
+      "name": "Alima BOUMEDIENE-THIERY",
+      "candidacy_ids": [
+        "fr:candidacy:851f967c-8696-4732-b160-5200c7b651d5"
+      ],
+      "given_name": "Alima",
+      "family_name": "BOUMEDIENE-THIERY"
+    },
+    "70ea1e08-a540-4fb8-8abe-15984591fdb1": {
+      "name": "Yves PIETRASANTA",
+      "candidacy_ids": [
+        "fr:candidacy:f191401e-c2b5-414e-9002-d26d24da419f"
+      ],
+      "given_name": "Yves",
+      "family_name": "PIETRASANTA"
+    },
+    "dd2c55f1-5a67-4fbd-bb01-9ee4ebe6452a": {
+      "name": "François HOLLANDE",
+      "candidacy_ids": [
+        "fr:candidacy:732a9e75-503d-407a-b95c-8ec349c27a91"
+      ],
+      "given_name": "François",
+      "family_name": "HOLLANDE"
+    },
+    "83fe5782-545a-4771-b455-586a16059355": {
+      "name": "Sami NAIR",
+      "candidacy_ids": [
+        "fr:candidacy:45fc152e-7a3f-464d-b7c5-bee9133c31c3"
+      ],
+      "given_name": "Sami",
+      "family_name": "NAIR"
+    },
+    "ce3026e2-b05b-4fa5-8e49-8fe549373de9": {
+      "name": "Catherine LALUMIERE",
+      "candidacy_ids": [
+        "fr:candidacy:3558f965-1aad-47cd-ae0c-1bdc8e6bfff6"
+      ],
+      "given_name": "Catherine",
+      "family_name": "LALUMIERE"
+    },
+    "6a7fd5c7-6a7f-48eb-85f1-f97e94c03dad": {
+      "name": "Danielle DARRAS",
+      "candidacy_ids": [
+        "fr:candidacy:33971b25-25e6-490e-8e55-ca71e9f2650e"
+      ],
+      "given_name": "Danielle",
+      "family_name": "DARRAS"
+    },
+    "63fb52a5-8dc0-4a2f-b78b-077ee2b79c2c": {
+      "name": "Georges GAROT",
+      "candidacy_ids": [
+        "fr:candidacy:b9f78607-6d17-4c47-b429-c5572770c8b0"
+      ],
+      "given_name": "Georges",
+      "family_name": "GAROT"
+    },
+    "5d4e7dee-db53-484b-9c88-6251c99d06c3": {
+      "name": "Gérard CAUDRON",
+      "candidacy_ids": [
+        "fr:candidacy:7e944648-1c76-4506-914d-7fa74aacdb1b"
+      ],
+      "given_name": "Gérard",
+      "family_name": "CAUDRON"
+    },
+    "88a1cca2-ad0f-4979-818b-86523668fcec": {
+      "name": "Marie-Hélène GILLIG",
+      "candidacy_ids": [
+        "fr:candidacy:e79e4fb0-6197-4700-af19-ac30b1d8e28d"
+      ],
+      "given_name": "Marie-Hélène",
+      "family_name": "GILLIG"
+    },
+    "c044c7f7-9635-4f6a-aa75-58cc3cb84038": {
+      "name": "Michel DARY",
+      "candidacy_ids": [
+        "fr:candidacy:8ad755d1-3181-428c-8228-c8c9f779fb0b"
+      ],
+      "given_name": "Michel",
+      "family_name": "DARY"
+    },
+    "51927f62-e3f3-49b5-ae8f-becd6876c0e5": {
+      "name": "Olivier DUHAMEL",
+      "candidacy_ids": [
+        "fr:candidacy:6ca13914-231b-4a1c-add1-dc3db77959f9"
+      ],
+      "given_name": "Olivier",
+      "family_name": "DUHAMEL"
+    },
+    "9df482ac-b19c-4611-93d2-1dda8267a15e": {
+      "name": "François ZIMERAY",
+      "candidacy_ids": [
+        "fr:candidacy:6e3e6d61-b5c0-49fe-84dc-800f7511ff0e"
+      ],
+      "given_name": "François",
+      "family_name": "ZIMERAY"
+    },
+    "90c05119-d220-481f-bff6-80b19d2123a8": {
+      "name": "Robert HUE",
+      "candidacy_ids": [
+        "fr:candidacy:79b1f40d-8155-4848-b8a2-37ee3d38d8d9"
+      ],
+      "given_name": "Robert",
+      "family_name": "HUE"
+    },
+    "4f4c370d-1390-495e-b1d3-b06fb3c458cf": {
+      "name": "Geneviève FRAISSE",
+      "candidacy_ids": [
+        "fr:candidacy:98e3a22e-0124-47e4-acb2-77ca11ad555d"
+      ],
+      "given_name": "Geneviève",
+      "family_name": "FRAISSE"
+    },
+    "462bbde0-1d56-4238-8023-ca65d5a058d7": {
+      "name": "Yasmine BOUDJENAH",
+      "candidacy_ids": [
+        "fr:candidacy:a1afb75f-ee29-4661-86b0-c6ae96dffaf3"
+      ],
+      "given_name": "Yasmine",
+      "family_name": "BOUDJENAH"
+    },
+    "1ae7e621-4c4c-4805-9758-3660d8e0b58a": {
+      "name": "Fode SYLLA",
+      "candidacy_ids": [
+        "fr:candidacy:8f8b8f53-5a87-4fb6-af5c-1b9458ca0c3d"
+      ],
+      "given_name": "Fode",
+      "family_name": "SYLLA"
+    },
+    "596c4dda-db37-4fbc-b5cf-037c46ab3810": {
+      "name": "Sylviane AINARDI",
+      "candidacy_ids": [
+        "fr:candidacy:98761ea5-ce9b-470b-a97c-44580f21d2b3"
+      ],
+      "given_name": "Sylviane",
+      "family_name": "AINARDI"
+    },
+    "cff79925-c8b8-43da-895e-fccc6185596f": {
+      "name": "François BAYROU",
+      "candidacy_ids": [
+        "fr:candidacy:f4005613-0f78-4281-bf39-d5c3b49b94e9"
+      ],
+      "given_name": "François",
+      "family_name": "BAYROU"
+    },
+    "ad479876-e2b7-4e49-a220-7865b2cf85ab": {
+      "name": "Francis DECOURRIERE",
+      "candidacy_ids": [
+        "fr:candidacy:276e2182-9297-40df-be32-f0e7e5318fa5"
+      ],
+      "given_name": "Francis",
+      "family_name": "DECOURRIERE"
+    },
+    "a1f5cd7b-d18b-4925-ba57-423737ddaa52": {
+      "name": "Jean SAINT-JOSSE",
+      "candidacy_ids": [
+        "fr:candidacy:f223560a-8f10-4321-80a8-7734e8620467"
+      ],
+      "given_name": "Jean",
+      "family_name": "SAINT-JOSSE"
+    },
+    "e440f5dc-1e1d-4b60-88df-0a3a8acfa87c": {
+      "name": "Michel RAYMOND",
+      "candidacy_ids": [
+        "fr:candidacy:adb35775-2305-450b-bca4-222f8466a437"
+      ],
+      "given_name": "Michel",
+      "family_name": "RAYMOND"
+    },
+    "b0d1cd06-e2fc-4c2f-bc23-ae73bd1ec1b7": {
+      "name": "Yves BUTEL",
+      "candidacy_ids": [
+        "fr:candidacy:f8aa1a8f-520c-4e1a-b6cd-7c60f27a7437"
+      ],
+      "given_name": "Yves",
+      "family_name": "BUTEL"
+    },
+    "cba86ef0-a459-473c-9322-dba5de50df66": {
+      "name": "Jean-Louis BERNIE",
+      "candidacy_ids": [
+        "fr:candidacy:ec63eb1f-c9e6-40d5-87a2-6f122c54a2f1"
+      ],
+      "given_name": "Jean-Louis",
+      "family_name": "BERNIE"
+    },
+    "bdf8f4b4-3200-433a-900a-df67511ec64b": {
+      "name": "Alain ESCLOPE",
+      "candidacy_ids": [
+        "fr:candidacy:bca4cff3-07d5-4bef-b897-bc5731be43c1"
+      ],
+      "given_name": "Alain",
+      "family_name": "ESCLOPE"
+    },
+    "e9d1df4a-9748-4c37-8957-6070726feffe": {
+      "name": "Charles de GAULLE",
+      "candidacy_ids": [
+        "fr:candidacy:efebe3ac-8b81-4a95-96a9-18ccd5dcb699"
+      ],
+      "given_name": "Charles",
+      "family_name": "de GAULLE"
+    },
+    "55a76253-b7d9-4a44-a218-29c5242d6990": {
+      "name": "Nicolas SARKOZY",
+      "candidacy_ids": [
+        "fr:candidacy:ea36edb7-4085-427d-9cd3-628bea2401a9"
+      ],
+      "given_name": "Nicolas",
+      "family_name": "SARKOZY"
+    },
+    "6ed96c68-03e9-4889-bb6f-9cd512a5dc3a": {
+      "name": "Alain MADELIN",
+      "candidacy_ids": [
+        "fr:candidacy:a53df0b0-ccaf-45ea-9424-25101f2cd0c9"
+      ],
+      "given_name": "Alain",
+      "family_name": "MADELIN"
+    },
+    "c523619a-c2dd-476b-a665-261c78acef75": {
+      "name": "Hugues MARTIN",
+      "candidacy_ids": [
+        "fr:candidacy:098955c5-20ee-4beb-99a6-1d0b7b662f16"
+      ],
+      "given_name": "Hugues",
+      "family_name": "MARTIN"
+    },
+    "d197e54e-5ca5-4189-93d0-7059ce970851": {
+      "name": "Thierry JEAN-PIERRE",
+      "candidacy_ids": [
+        "fr:candidacy:d26d8936-1399-497f-969b-ed0e963c5ba3"
+      ],
+      "given_name": "Thierry",
+      "family_name": "JEAN-PIERRE"
+    },
+    "dc3f003d-6d24-4017-a970-fcc0a64baea5": {
+      "name": "Marie-Thérèse HERMANGE, née JACONO",
+      "candidacy_ids": [
+        "fr:candidacy:6939abeb-0328-4775-9850-0efb2b302b4b"
+      ]
+    },
+    "d5db72c4-1bf3-4866-bdca-9649a4d5a919": {
+      "name": "Roger KAROUTCHI",
+      "candidacy_ids": [
+        "fr:candidacy:65b8a55e-1ba7-4493-b1a2-009595b5a73a"
+      ],
+      "given_name": "Roger",
+      "family_name": "KAROUTCHI"
+    },
+    "813f6ae4-0928-4fd9-bf78-046be056c12d": {
+      "name": "Hervé NOVELLI",
+      "candidacy_ids": [
+        "fr:candidacy:d9f6719c-09c8-472f-8023-dcef03c1a674"
+      ],
+      "given_name": "Hervé",
+      "family_name": "NOVELLI"
+    },
+    "4af83f7a-34b4-4e76-bc68-a8f040724715": {
+      "name": "Charles PASQUA",
+      "candidacy_ids": [
+        "fr:candidacy:f060d3d6-7e4c-496b-a1fd-25e806e89a66"
+      ],
+      "given_name": "Charles",
+      "family_name": "PASQUA"
+    },
+    "3737dacb-9314-4160-a3bd-048b33377329": {
+      "name": "Marie-France GARAUD",
+      "candidacy_ids": [
+        "fr:candidacy:afabaa86-ef1d-48ab-88a9-5e8f07e8c3a7"
+      ],
+      "given_name": "Marie-France",
+      "family_name": "GARAUD"
+    },
+    "3adf145f-9d4c-4d7d-a969-cb115036731c": {
+      "name": "Georges BERTHU",
+      "candidacy_ids": [
+        "fr:candidacy:94351745-5b17-4c75-bfea-e5901bae43da"
+      ],
+      "given_name": "Georges",
+      "family_name": "BERTHU"
+    },
+    "041273a6-cf0e-4329-8859-e567a5beba45": {
+      "name": "William ABITBOL",
+      "candidacy_ids": [
+        "fr:candidacy:da8e2400-9354-450d-872d-60e2927c9950"
+      ],
+      "given_name": "William",
+      "family_name": "ABITBOL"
+    },
+    "ea04ecaa-8198-4049-abe7-bc73de2390a1": {
+      "name": "Elizabeth MONTFORT",
+      "candidacy_ids": [
+        "fr:candidacy:056aa282-6bcf-4e03-a2e5-0b3d7ef28a8e"
+      ],
+      "given_name": "Elizabeth",
+      "family_name": "MONTFORT"
+    },
+    "294d01a9-d4d2-410a-9ef8-923df25e5759": {
+      "name": "Isabelle CAULLERY",
+      "candidacy_ids": [
+        "fr:candidacy:2abb009e-291f-49ae-a472-26913ce1c887"
+      ],
+      "given_name": "Isabelle",
+      "family_name": "CAULLERY"
+    },
+    "ec216d1e-4c6d-4247-b10b-cf98afcdaa93": {
+      "name": "Dominique SOUCHET",
+      "candidacy_ids": [
+        "fr:candidacy:f690eae4-66e1-4284-a9ef-598f6e44a9b1"
+      ],
+      "given_name": "Dominique",
+      "family_name": "SOUCHET"
+    },
+    "1f6c1aae-0b3d-4d6d-84ac-43371e0e9f47": {
+      "name": "Jean-Charles MARCHIANI",
+      "candidacy_ids": [
+        "fr:candidacy:0d855737-9104-4078-ba16-7a538af2e30e"
+      ],
+      "given_name": "Jean-Charles",
+      "family_name": "MARCHIANI"
+    },
+    "2e908395-b87c-4b73-9e14-768ef12d1146": {
+      "name": "Thierry de la PERRIERE",
+      "candidacy_ids": [
+        "fr:candidacy:4cb74a0d-b2ef-45cd-af0e-2da45b501fdc"
+      ],
+      "given_name": "Thierry",
+      "family_name": "de la PERRIERE"
+    },
+    "4382d46f-372d-4699-a03a-70c716f01d03": {
+      "name": "Florence KUNTZ",
+      "candidacy_ids": [
+        "fr:candidacy:5ca43515-d565-4e0d-a8fc-750d25d2ad41"
+      ],
+      "given_name": "Florence",
+      "family_name": "KUNTZ"
+    },
+    "c78b0cd4-2ab2-4ac1-bbca-e097c1c281c7": {
+      "name": "Nicole THOMAS-MAURO",
+      "candidacy_ids": [
+        "fr:candidacy:09c7f3b0-e3b2-4759-9a24-ff1606a2a5b3"
+      ],
+      "given_name": "Nicole",
+      "family_name": "THOMAS-MAURO"
     }
   },
   "name_pattern": "{given_name} {family_name}"
