@@ -20,7 +20,10 @@
     "https://www.europarl.europa.eu/meps/en/directory/6",
     "https://www.gazzettaufficiale.it/eli/gu/1999/07/16/165/sg/pdf",
     "https://www.europarl.europa.eu/meps/en/directory/5",
-    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1"
+    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
+    "https://www.gazzettaufficiale.it/eli/id/1994/07/18/094A4660/sg",
+    "https://www.gazzettaufficiale.it/eli/id/1994/07/21/094A4688/sg",
+    "https://www.europarl.europa.eu/meps/en/directory/4"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -987,8 +990,16 @@
       "family_name": "ORLANDO",
       "source": "https://www.gazzettaufficiale.it/eli/gu/2024/07/06/157/sg/pdf",
       "candidacy_ids": [
-        "it:candidacy:07414114-bf6f-4cba-9b02-783f0f47d38a"
-      ]
+        "it:candidacy:07414114-bf6f-4cba-9b02-783f0f47d38a",
+        "it:candidacy:e960f1c8-3b4b-48fc-ab54-72e98ab2fae3"
+      ],
+      "link_sources": {
+        "it:candidacy:07414114-bf6f-4cba-9b02-783f0f47d38a": "https://www.europarl.europa.eu/meps/en/directory/10",
+        "it:candidacy:e960f1c8-3b4b-48fc-ab54-72e98ab2fae3": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "it:candidacy:e960f1c8-3b4b-48fc-ab54-72e98ab2fae3": "Orlando Leoluca"
+      }
     },
     "cf76e3a5-58bc-4c8e-8494-05069f74a511": {
       "name": "CIOCCA Angelo detto “COCCIA”",
@@ -1461,18 +1472,21 @@
         "it:candidacy:030566e6-c238-41b2-a602-86fc96c2432c",
         "it:candidacy:7173dfcc-2da2-4eb8-8a2b-1b151f1f4c87",
         "it:candidacy:a5f464af-fefa-469f-bd1d-c125aab6b3f5",
-        "it:candidacy:fe037177-0e7d-4b33-ac0e-9901d39d3ce2"
+        "it:candidacy:fe037177-0e7d-4b33-ac0e-9901d39d3ce2",
+        "it:candidacy:5617b626-5901-4540-868e-b6b2125fa727"
       ],
       "link_sources": {
         "it:candidacy:030566e6-c238-41b2-a602-86fc96c2432c": "https://www.europarl.europa.eu/meps/en/directory/9",
         "it:candidacy:7173dfcc-2da2-4eb8-8a2b-1b151f1f4c87": "https://www.europarl.europa.eu/meps/en/directory/8",
         "it:candidacy:a5f464af-fefa-469f-bd1d-c125aab6b3f5": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:fe037177-0e7d-4b33-ac0e-9901d39d3ce2": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:fe037177-0e7d-4b33-ac0e-9901d39d3ce2": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:5617b626-5901-4540-868e-b6b2125fa727": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
         "it:candidacy:7173dfcc-2da2-4eb8-8a2b-1b151f1f4c87": "TAJANI ANTONIO",
         "it:candidacy:a5f464af-fefa-469f-bd1d-c125aab6b3f5": "Tajani Antonio",
-        "it:candidacy:fe037177-0e7d-4b33-ac0e-9901d39d3ce2": "Tajani Antonio"
+        "it:candidacy:fe037177-0e7d-4b33-ac0e-9901d39d3ce2": "Tajani Antonio",
+        "it:candidacy:5617b626-5901-4540-868e-b6b2125fa727": "Tajani Antonio"
       }
     },
     "36d4b18f-22c7-4fd6-b133-bb514e4df57d": {
@@ -1912,16 +1926,19 @@
       "candidacy_ids": [
         "it:candidacy:2b5c1d6e-94dd-4eb3-93a2-7d191cd72758",
         "it:candidacy:c165711c-5784-4fe0-8504-a0ecc7829ce6",
-        "it:candidacy:c08744cb-1469-49fd-8a15-9641cec4e356"
+        "it:candidacy:c08744cb-1469-49fd-8a15-9641cec4e356",
+        "it:candidacy:1c11cd78-6196-4e8c-80ef-794fe9758306"
       ],
       "link_sources": {
         "it:candidacy:2b5c1d6e-94dd-4eb3-93a2-7d191cd72758": "https://www.europarl.europa.eu/meps/en/directory/7",
         "it:candidacy:c165711c-5784-4fe0-8504-a0ecc7829ce6": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:c08744cb-1469-49fd-8a15-9641cec4e356": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:c08744cb-1469-49fd-8a15-9641cec4e356": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:1c11cd78-6196-4e8c-80ef-794fe9758306": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
         "it:candidacy:c165711c-5784-4fe0-8504-a0ecc7829ce6": "Muscardini Cristiana",
-        "it:candidacy:c08744cb-1469-49fd-8a15-9641cec4e356": "Muscardini Cristiana"
+        "it:candidacy:c08744cb-1469-49fd-8a15-9641cec4e356": "Muscardini Cristiana",
+        "it:candidacy:1c11cd78-6196-4e8c-80ef-794fe9758306": "Muscardini Cristiana"
       }
     },
     "ac9f09d3-c0e2-4a2d-a8c9-d16453daeef3": {
@@ -1964,16 +1981,19 @@
       "candidacy_ids": [
         "it:candidacy:a97ecc65-9fb9-42dd-9f55-6715b124dee2",
         "it:candidacy:8da08a89-c38f-4f1f-9cf8-1850b4d85543",
-        "it:candidacy:cfff6b32-e1ef-4ae8-a13f-9b975fc79d83"
+        "it:candidacy:cfff6b32-e1ef-4ae8-a13f-9b975fc79d83",
+        "it:candidacy:8295f81d-fad1-4440-b290-24265ce3f7be"
       ],
       "link_sources": {
         "it:candidacy:a97ecc65-9fb9-42dd-9f55-6715b124dee2": "https://www.europarl.europa.eu/meps/en/directory/7",
         "it:candidacy:8da08a89-c38f-4f1f-9cf8-1850b4d85543": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:cfff6b32-e1ef-4ae8-a13f-9b975fc79d83": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:cfff6b32-e1ef-4ae8-a13f-9b975fc79d83": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:8295f81d-fad1-4440-b290-24265ce3f7be": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
         "it:candidacy:8da08a89-c38f-4f1f-9cf8-1850b4d85543": "Angelilli Roberta",
-        "it:candidacy:cfff6b32-e1ef-4ae8-a13f-9b975fc79d83": "Angelilli Roberta"
+        "it:candidacy:cfff6b32-e1ef-4ae8-a13f-9b975fc79d83": "Angelilli Roberta",
+        "it:candidacy:8295f81d-fad1-4440-b290-24265ce3f7be": "Angelilli Roberta"
       }
     },
     "a88d106c-ecb4-4ced-aca1-8e2639c64c4e": {
@@ -2056,14 +2076,17 @@
       "name": "TATARELLA SALVATORE",
       "candidacy_ids": [
         "it:candidacy:a095f18e-809f-426b-b001-7b07d81dec28",
-        "it:candidacy:03762196-2c9c-414c-86c6-ffe141f4ff4e"
+        "it:candidacy:03762196-2c9c-414c-86c6-ffe141f4ff4e",
+        "it:candidacy:163371e7-77a9-4b7a-ba7c-dba55fa535e6"
       ],
       "link_sources": {
         "it:candidacy:a095f18e-809f-426b-b001-7b07d81dec28": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "it:candidacy:03762196-2c9c-414c-86c6-ffe141f4ff4e": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "it:candidacy:03762196-2c9c-414c-86c6-ffe141f4ff4e": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "it:candidacy:163371e7-77a9-4b7a-ba7c-dba55fa535e6": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "it:candidacy:03762196-2c9c-414c-86c6-ffe141f4ff4e": "Tatarella Salvatore"
+        "it:candidacy:03762196-2c9c-414c-86c6-ffe141f4ff4e": "Tatarella Salvatore",
+        "it:candidacy:163371e7-77a9-4b7a-ba7c-dba55fa535e6": "Tatarella Salvatore"
       }
     },
     "e1f9e3d7-c609-43be-9cfb-c2688c3d7a66": {
@@ -2264,8 +2287,16 @@
     "24ee88c4-8180-4a1a-9d93-ff3e9b0f28d0": {
       "name": "CASINI CARLO",
       "candidacy_ids": [
-        "it:candidacy:ecd04dc0-a13c-4fda-8c5d-33b48b10950b"
-      ]
+        "it:candidacy:ecd04dc0-a13c-4fda-8c5d-33b48b10950b",
+        "it:candidacy:7860d6f8-21e9-4bc8-9e0c-3d2f055a5d00"
+      ],
+      "link_sources": {
+        "it:candidacy:ecd04dc0-a13c-4fda-8c5d-33b48b10950b": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "it:candidacy:7860d6f8-21e9-4bc8-9e0c-3d2f055a5d00": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "it:candidacy:7860d6f8-21e9-4bc8-9e0c-3d2f055a5d00": "Casini Carlo"
+      }
     },
     "4a4ecc62-9f75-4b13-b0c9-2f7658716cb5": {
       "name": "DE MITA LUIGI CIRIACO",
@@ -2310,11 +2341,13 @@
       "name": "Podesta' Guido",
       "candidacy_ids": [
         "it:candidacy:9044c0da-4716-4037-a1c8-f057a4c76a92",
-        "it:candidacy:7feebae2-42fa-437f-8d6a-967c9fdd1569"
+        "it:candidacy:7feebae2-42fa-437f-8d6a-967c9fdd1569",
+        "it:candidacy:564a812c-a352-4f08-8be8-56e9c7690477"
       ],
       "link_sources": {
         "it:candidacy:9044c0da-4716-4037-a1c8-f057a4c76a92": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:7feebae2-42fa-437f-8d6a-967c9fdd1569": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:7feebae2-42fa-437f-8d6a-967c9fdd1569": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:564a812c-a352-4f08-8be8-56e9c7690477": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "4e8d6c16-c335-4874-acf6-501eee62f285": {
@@ -2382,11 +2415,13 @@
       "name": "Pannella Giacinto detto Marco",
       "candidacy_ids": [
         "it:candidacy:df7e4783-5197-408d-9357-b9333cfb4ea0",
-        "it:candidacy:d184bf65-69f8-4af1-b3b7-08efa4ba4552"
+        "it:candidacy:d184bf65-69f8-4af1-b3b7-08efa4ba4552",
+        "it:candidacy:9ebde160-4eff-4ad8-a384-c4d28ddc3d45"
       ],
       "link_sources": {
         "it:candidacy:df7e4783-5197-408d-9357-b9333cfb4ea0": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:d184bf65-69f8-4af1-b3b7-08efa4ba4552": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:d184bf65-69f8-4af1-b3b7-08efa4ba4552": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:9ebde160-4eff-4ad8-a384-c4d28ddc3d45": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
         "it:candidacy:d184bf65-69f8-4af1-b3b7-08efa4ba4552": "Pannella Giacinto (detto Marco)"
@@ -2402,11 +2437,13 @@
       "name": "Bossi Umberto",
       "candidacy_ids": [
         "it:candidacy:6a77393d-923d-4e4e-8608-769b1e742535",
-        "it:candidacy:ed6020f0-8365-4ecf-94da-52209b66a60a"
+        "it:candidacy:ed6020f0-8365-4ecf-94da-52209b66a60a",
+        "it:candidacy:3bb3e9ab-d144-4d43-9aa9-da71d3a6617f"
       ],
       "link_sources": {
         "it:candidacy:6a77393d-923d-4e4e-8608-769b1e742535": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:ed6020f0-8365-4ecf-94da-52209b66a60a": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:ed6020f0-8365-4ecf-94da-52209b66a60a": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:3bb3e9ab-d144-4d43-9aa9-da71d3a6617f": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "4c1e0cb8-fcb0-40a1-9dd4-b9f114d75e91": {
@@ -2471,11 +2508,13 @@
       "name": "Ebner Michael (Michl)",
       "candidacy_ids": [
         "it:candidacy:b520072f-32b1-4b5a-8baa-b00cd440a31e",
-        "it:candidacy:630f9a53-2343-47b3-ab71-bdbd63049fa8"
+        "it:candidacy:630f9a53-2343-47b3-ab71-bdbd63049fa8",
+        "it:candidacy:4ddb45f0-dd51-4f9d-bf75-be4b6bf3931f"
       ],
       "link_sources": {
         "it:candidacy:b520072f-32b1-4b5a-8baa-b00cd440a31e": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:630f9a53-2343-47b3-ab71-bdbd63049fa8": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:630f9a53-2343-47b3-ab71-bdbd63049fa8": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:4ddb45f0-dd51-4f9d-bf75-be4b6bf3931f": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
         "it:candidacy:630f9a53-2343-47b3-ab71-bdbd63049fa8": "Ebner Michael (detto Michl)"
@@ -2633,11 +2672,13 @@
       "name": "Bertinotti Fausto",
       "candidacy_ids": [
         "it:candidacy:9a812406-05ff-4259-a1ca-92eb2b59f2c1",
-        "it:candidacy:ad96394e-3e1e-410f-b14e-5f1d018bddc9"
+        "it:candidacy:ad96394e-3e1e-410f-b14e-5f1d018bddc9",
+        "it:candidacy:9786ae42-bb86-4e3a-b0f8-b895d794db3a"
       ],
       "link_sources": {
         "it:candidacy:9a812406-05ff-4259-a1ca-92eb2b59f2c1": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:ad96394e-3e1e-410f-b14e-5f1d018bddc9": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:ad96394e-3e1e-410f-b14e-5f1d018bddc9": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:9786ae42-bb86-4e3a-b0f8-b895d794db3a": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "c5abd10e-c4ee-40f9-aa32-1057ebd8e07d": {
@@ -2736,14 +2777,17 @@
       "name": "Musumeci Sebastiano detto Nello",
       "candidacy_ids": [
         "it:candidacy:137b8b43-9a65-4859-8878-1fbae6caa787",
-        "it:candidacy:07fe19b2-f72f-4ca6-8905-42a8eecda6b7"
+        "it:candidacy:07fe19b2-f72f-4ca6-8905-42a8eecda6b7",
+        "it:candidacy:e1165d60-da97-4e48-a28f-241064bc9a3b"
       ],
       "link_sources": {
         "it:candidacy:137b8b43-9a65-4859-8878-1fbae6caa787": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "it:candidacy:07fe19b2-f72f-4ca6-8905-42a8eecda6b7": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "it:candidacy:07fe19b2-f72f-4ca6-8905-42a8eecda6b7": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:e1165d60-da97-4e48-a28f-241064bc9a3b": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "it:candidacy:07fe19b2-f72f-4ca6-8905-42a8eecda6b7": "Musumeci Sebastiano"
+        "it:candidacy:07fe19b2-f72f-4ca6-8905-42a8eecda6b7": "Musumeci Sebastiano",
+        "it:candidacy:e1165d60-da97-4e48-a28f-241064bc9a3b": "Musumeci Sebastiano"
       }
     },
     "ca20ef42-b461-46e3-afe3-d0a51fcaf983": {
@@ -2779,14 +2823,27 @@
     "c419c159-d346-4fcf-af0e-c7e4038b665f": {
       "name": "Ghilardotti Florinda (detta Fiorella)",
       "candidacy_ids": [
-        "it:candidacy:891ec4e1-d20f-4461-a2f9-c76a6c4153b0"
-      ]
+        "it:candidacy:891ec4e1-d20f-4461-a2f9-c76a6c4153b0",
+        "it:candidacy:f07d7a47-b790-443a-a952-9a31dd71bd9b"
+      ],
+      "link_sources": {
+        "it:candidacy:891ec4e1-d20f-4461-a2f9-c76a6c4153b0": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:f07d7a47-b790-443a-a952-9a31dd71bd9b": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "it:candidacy:f07d7a47-b790-443a-a952-9a31dd71bd9b": "Ghilardotti Fiorinda detta Fiorella"
+      }
     },
     "3fc693c7-dd27-44fb-8195-353ddc69219b": {
       "name": "Fini Gianfranco",
       "candidacy_ids": [
-        "it:candidacy:22b198b8-f94d-4661-b27f-f85d8791a37e"
-      ]
+        "it:candidacy:22b198b8-f94d-4661-b27f-f85d8791a37e",
+        "it:candidacy:6e758fc4-5a24-43b8-889e-b8b23b5d5fcc"
+      ],
+      "link_sources": {
+        "it:candidacy:22b198b8-f94d-4661-b27f-f85d8791a37e": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:6e758fc4-5a24-43b8-889e-b8b23b5d5fcc": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "61402575-25b1-434f-ad28-142199089f80": {
       "name": "Dupuis Olivier",
@@ -2809,14 +2866,24 @@
     "8a7b6c32-f5d9-47c0-bdd6-8d5fbd6832d2": {
       "name": "Formentini Marco",
       "candidacy_ids": [
-        "it:candidacy:3ef932cd-795a-4ff1-9b01-8cd38421e023"
-      ]
+        "it:candidacy:3ef932cd-795a-4ff1-9b01-8cd38421e023",
+        "it:candidacy:58ce4291-2e0f-4bed-8dde-c24dd5c4eebc"
+      ],
+      "link_sources": {
+        "it:candidacy:3ef932cd-795a-4ff1-9b01-8cd38421e023": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:58ce4291-2e0f-4bed-8dde-c24dd5c4eebc": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "eaa7b161-edf8-413b-a05b-f1831a407194": {
       "name": "Vinci Luigi",
       "candidacy_ids": [
-        "it:candidacy:4fdb71a1-8543-4230-b35c-d4ee9356bc08"
-      ]
+        "it:candidacy:4fdb71a1-8543-4230-b35c-d4ee9356bc08",
+        "it:candidacy:3549b552-a6a2-4269-a6a6-319ac8e4501d"
+      ],
+      "link_sources": {
+        "it:candidacy:4fdb71a1-8543-4230-b35c-d4ee9356bc08": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:3549b552-a6a2-4269-a6a6-319ac8e4501d": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "37d6f178-98e9-44b6-81c6-c2fc9c16fba2": {
       "name": "Bodrato Guido",
@@ -2863,8 +2930,13 @@
     "d5fea0a1-1abe-4526-bdb5-f91314e75d10": {
       "name": "Imbeni Renzo",
       "candidacy_ids": [
-        "it:candidacy:b5995b55-bcd4-4417-b946-4d350ea895e1"
-      ]
+        "it:candidacy:b5995b55-bcd4-4417-b946-4d350ea895e1",
+        "it:candidacy:9777324d-8138-42fe-bffc-0936829fd8c1"
+      ],
+      "link_sources": {
+        "it:candidacy:b5995b55-bcd4-4417-b946-4d350ea895e1": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:9777324d-8138-42fe-bffc-0936829fd8c1": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "daa6194d-3998-4223-8fb3-e7edd6ed6d5a": {
       "name": "Carraro Massimo",
@@ -2881,8 +2953,13 @@
     "4865b32d-2130-4fbe-88c6-58680ed88d3d": {
       "name": "Dell'Alba Gianfranco",
       "candidacy_ids": [
-        "it:candidacy:3ce2d987-01bc-466a-851a-bad98a449ee7"
-      ]
+        "it:candidacy:3ce2d987-01bc-466a-851a-bad98a449ee7",
+        "it:candidacy:6b8c4903-e80d-4f92-bcf7-05221fa38a81"
+      ],
+      "link_sources": {
+        "it:candidacy:3ce2d987-01bc-466a-851a-bad98a449ee7": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:6b8c4903-e80d-4f92-bcf7-05221fa38a81": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "52a1fff5-8ec4-475b-80fa-852f82bac42a": {
       "name": "Cappato Marco",
@@ -2905,8 +2982,13 @@
     "5e8bab0d-aae8-4cce-8daf-67a034147eb1": {
       "name": "Ferri Enrico",
       "candidacy_ids": [
-        "it:candidacy:cdb88f2c-afa7-4685-bba0-f71a6b8f2bf5"
-      ]
+        "it:candidacy:cdb88f2c-afa7-4685-bba0-f71a6b8f2bf5",
+        "it:candidacy:f38f5196-3c8b-4644-9c3c-64d4c053c055"
+      ],
+      "link_sources": {
+        "it:candidacy:cdb88f2c-afa7-4685-bba0-f71a6b8f2bf5": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:f38f5196-3c8b-4644-9c3c-64d4c053c055": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "e5406845-12ef-42aa-b85d-b359fadf4fb3": {
       "name": "Veltroni Valter",
@@ -2917,14 +2999,27 @@
     "dc924bf8-d994-4861-bbf7-78b888933438": {
       "name": "Ruffolo Giorgio",
       "candidacy_ids": [
-        "it:candidacy:4fe645d6-47ec-4daf-8ead-bf1e70813ecf"
-      ]
+        "it:candidacy:4fe645d6-47ec-4daf-8ead-bf1e70813ecf",
+        "it:candidacy:291ac0d5-2550-411c-abb9-cef0dcab6464"
+      ],
+      "link_sources": {
+        "it:candidacy:4fe645d6-47ec-4daf-8ead-bf1e70813ecf": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:291ac0d5-2550-411c-abb9-cef0dcab6464": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "5404f1e9-a360-40c5-acb2-59d0c7ee7674": {
       "name": "Segni Mariotto Giovanni Battista Luigi (detto Mario)",
       "candidacy_ids": [
-        "it:candidacy:376a69a0-5386-4ca4-8f23-5760616d825a"
-      ]
+        "it:candidacy:376a69a0-5386-4ca4-8f23-5760616d825a",
+        "it:candidacy:300a7392-f055-47da-b5a2-1608b78e3d03"
+      ],
+      "link_sources": {
+        "it:candidacy:376a69a0-5386-4ca4-8f23-5760616d825a": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:300a7392-f055-47da-b5a2-1608b78e3d03": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "it:candidacy:300a7392-f055-47da-b5a2-1608b78e3d03": "Segni Mariotto"
+      }
     },
     "52a1c05d-ef5d-4aa5-b74c-12f809bf1565": {
       "name": "Turchi Francesco",
@@ -2953,8 +3048,13 @@
     "0bf21df8-a2bd-469f-9f25-52ab20b84372": {
       "name": "Manisco Lucio",
       "candidacy_ids": [
-        "it:candidacy:ebb82b95-98e3-4f88-a939-7638a1f71447"
-      ]
+        "it:candidacy:ebb82b95-98e3-4f88-a939-7638a1f71447",
+        "it:candidacy:b7f7050c-d303-4297-b965-fdcdb933e1e8"
+      ],
+      "link_sources": {
+        "it:candidacy:ebb82b95-98e3-4f88-a939-7638a1f71447": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:b7f7050c-d303-4297-b965-fdcdb933e1e8": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "107a56d2-b933-49fa-aa02-72dec597b00e": {
       "name": "Giuseppe Nistico'",
@@ -2965,8 +3065,16 @@
     "204b45b6-7071-4aec-9715-ab0f663b0bb5": {
       "name": "Viceconte Guido Walter Cesare",
       "candidacy_ids": [
-        "it:candidacy:27733e41-0203-4830-b43f-85dfa616b5f2"
-      ]
+        "it:candidacy:27733e41-0203-4830-b43f-85dfa616b5f2",
+        "it:candidacy:1d34c580-05d7-43c9-a624-bd7f3e764871"
+      ],
+      "link_sources": {
+        "it:candidacy:27733e41-0203-4830-b43f-85dfa616b5f2": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:1d34c580-05d7-43c9-a624-bd7f3e764871": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "it:candidacy:1d34c580-05d7-43c9-a624-bd7f3e764871": "Viceconte Guido"
+      }
     },
     "ae9d2888-37cb-4d3c-81c8-d4c1438e95eb": {
       "name": "Cesaro Luigi",
@@ -3027,8 +3135,16 @@
     "27fdb35d-f187-420a-a5f1-068bd16d9795": {
       "name": "Casini Pier Ferdinando",
       "candidacy_ids": [
-        "it:candidacy:a2cd7885-b8da-4d1c-8e62-0bba82a8661e"
-      ]
+        "it:candidacy:a2cd7885-b8da-4d1c-8e62-0bba82a8661e",
+        "it:candidacy:60d96b48-51ca-4663-91de-fb31434eb445"
+      ],
+      "link_sources": {
+        "it:candidacy:a2cd7885-b8da-4d1c-8e62-0bba82a8661e": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:60d96b48-51ca-4663-91de-fb31434eb445": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "it:candidacy:60d96b48-51ca-4663-91de-fb31434eb445": "Casini Pierferdinando"
+      }
     },
     "8eebaec7-35b8-4432-bd5d-5d2777061a0f": {
       "name": "Boselli Enrico",
@@ -3057,13 +3173,393 @@
     "77a339c1-a282-4308-a208-d6694c72f4bb": {
       "name": "Umberto Scapagnini",
       "candidacy_ids": [
-        "it:candidacy:c600dee4-1843-4fa6-844b-cd06aac620a9"
-      ]
+        "it:candidacy:c600dee4-1843-4fa6-844b-cd06aac620a9",
+        "it:candidacy:beffd260-3506-4db6-90d1-01b166cfbcd6"
+      ],
+      "link_sources": {
+        "it:candidacy:c600dee4-1843-4fa6-844b-cd06aac620a9": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "it:candidacy:beffd260-3506-4db6-90d1-01b166cfbcd6": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "it:candidacy:beffd260-3506-4db6-90d1-01b166cfbcd6": "Scapagnini Umberto"
+      }
     },
     "ade27f3a-8c80-49d4-a432-15484a174a76": {
       "name": "Lombardo Raffaele",
       "candidacy_ids": [
         "it:candidacy:6fbb2492-2ec9-4279-b94d-76ddd7993dc9"
+      ]
+    },
+    "9f04dacd-00b7-4498-a072-0514b49a1b60": {
+      "name": "Boniperti Gian Piero",
+      "candidacy_ids": [
+        "it:candidacy:ace222ad-f8e5-4221-80ca-2bf3da50342a"
+      ]
+    },
+    "cebedb80-5649-4498-a0f5-104e8a6e6d32": {
+      "name": "Fontana Alessandro",
+      "candidacy_ids": [
+        "it:candidacy:bfb2c57b-4a98-47f2-bd33-2d1eb834d751"
+      ]
+    },
+    "14881dc1-80d5-4130-952a-aec9ae2c273c": {
+      "name": "Parodi Eolo Giovanni",
+      "candidacy_ids": [
+        "it:candidacy:8a278f94-6f6d-4efe-a515-994128681e35"
+      ]
+    },
+    "698e65a7-98ec-495c-8f63-540d1966be78": {
+      "name": "Florio Luigi",
+      "candidacy_ids": [
+        "it:candidacy:a0604cee-085e-4ffc-abe2-4a503b1f8bd7"
+      ]
+    },
+    "f614d8c5-1d57-4864-9668-c0aba506a5c8": {
+      "name": "Comelli Ombretta detta Colli Ombretta",
+      "candidacy_ids": [
+        "it:candidacy:289e3d28-ec97-4ef5-9c2c-b90861ea5661"
+      ]
+    },
+    "4170d722-fb1e-4e08-835f-4f3aab3903af": {
+      "name": "Arroni Aldo",
+      "candidacy_ids": [
+        "it:candidacy:64905611-1808-4d85-b5ea-d660a2310028"
+      ]
+    },
+    "d217362d-5464-424b-856a-b829423f43e6": {
+      "name": "Malerba Franco",
+      "candidacy_ids": [
+        "it:candidacy:17e70012-1a4f-48c4-bf73-19540f4cf380"
+      ]
+    },
+    "12a1ff97-e749-46ab-8f3e-17d76fcd6065": {
+      "name": "Garosci Riccardo",
+      "candidacy_ids": [
+        "it:candidacy:80891346-bbde-4ace-a984-6e1088868b5d"
+      ]
+    },
+    "3ebbdbfa-09e7-470f-a6ff-e0dd25e0aa26": {
+      "name": "Rinaldo Bontempi",
+      "candidacy_ids": [
+        "it:candidacy:c57a2ca3-66e8-42db-8050-72b1709ad7c9"
+      ]
+    },
+    "a500e1a3-2deb-40cb-9a24-64a18ef938dc": {
+      "name": "Speciale Roberto Luigi",
+      "candidacy_ids": [
+        "it:candidacy:81a06d18-cad1-4336-8ea2-b189867da755"
+      ]
+    },
+    "9055a2e0-0dc7-4c81-b3ac-9a461a0e613f": {
+      "name": "Amadeo Amedeo",
+      "candidacy_ids": [
+        "it:candidacy:708328b7-ade1-4f22-8e22-26779f7e54f1"
+      ]
+    },
+    "94e99420-0ae4-4c13-a6af-0d90e33ce96f": {
+      "name": "Colombo Svevo Maria Paola",
+      "candidacy_ids": [
+        "it:candidacy:322c21c1-36e8-4509-84b2-c409cb972a8b"
+      ]
+    },
+    "6d9e00b1-351f-42e9-98d6-6baf96105696": {
+      "name": "Secchi Carlo",
+      "candidacy_ids": [
+        "it:candidacy:16aa14e0-59a2-408b-a4b7-1d655500327a"
+      ]
+    },
+    "ab57da09-4c29-479d-baf5-44e244372e33": {
+      "name": "Farassino Giuseppe detto Gipo",
+      "candidacy_ids": [
+        "it:candidacy:97139f28-ed50-4d62-8892-d7ff837a6326"
+      ]
+    },
+    "70604c47-319d-4bc8-8088-2583c177a3e5": {
+      "name": "Fassa Raimondo",
+      "candidacy_ids": [
+        "it:candidacy:c4d71a36-48eb-44ff-a580-6461f4ecc2c7"
+      ]
+    },
+    "2af311c0-b0ab-4cdd-881f-cc59381c26cd": {
+      "name": "Moretti Luigi",
+      "candidacy_ids": [
+        "it:candidacy:03e9ff50-269a-47cd-8899-235c8c486512"
+      ]
+    },
+    "331c13e7-bdda-4a3a-ae27-1b748e19a21b": {
+      "name": "Poggiolini Danilo",
+      "candidacy_ids": [
+        "it:candidacy:0b5997c2-9c97-425d-a56f-bd5c77494d7b"
+      ]
+    },
+    "c52b129d-1799-4751-b5be-00976569cf75": {
+      "name": "Aglietta Maria Adelaide in Rocca",
+      "candidacy_ids": [
+        "it:candidacy:0a4f8afc-617a-45d0-8f35-a97cb5378722"
+      ]
+    },
+    "4bd0eb81-df32-4ea7-ad23-45fa6700299d": {
+      "name": "Caligaris Luigi",
+      "candidacy_ids": [
+        "it:candidacy:e5bc23bb-3e7e-456f-90ac-351e1cb8465b"
+      ]
+    },
+    "a8d9458e-97f8-4f84-9aa4-e2bfdb623ccb": {
+      "name": "Ligabue Giancarlo",
+      "candidacy_ids": [
+        "it:candidacy:3b10bb69-0460-48ff-81d7-2558a84149bc"
+      ]
+    },
+    "6c18e5a0-73cf-4312-b37e-bee829b8eb96": {
+      "name": "Santini Giacomo",
+      "candidacy_ids": [
+        "it:candidacy:9cfff461-f316-495e-989e-f2648e28f17b"
+      ]
+    },
+    "68730361-8cd4-46a8-88f0-33eed7079ad3": {
+      "name": "Danesin Alessandro",
+      "candidacy_ids": [
+        "it:candidacy:15b53be3-3a10-4647-81e0-c5be005152d0"
+      ]
+    },
+    "5fbb4913-7522-4d9b-9333-15cb96334895": {
+      "name": "Baldini Valerio",
+      "candidacy_ids": [
+        "it:candidacy:6412cb12-92e5-43d5-9c21-20fec951bf16"
+      ]
+    },
+    "bbdb1b94-1983-4ccc-9ec3-294ecead4811": {
+      "name": "Fantuzzi Giulio",
+      "candidacy_ids": [
+        "it:candidacy:91824afa-46bf-4116-ae65-3cc20478ac05"
+      ]
+    },
+    "04320903-7393-4995-9fe4-4db70d3f838c": {
+      "name": "Vecchi Luciano",
+      "candidacy_ids": [
+        "it:candidacy:80c5a8cc-e41d-4b86-8aeb-a46ce1d5394b"
+      ]
+    },
+    "da4dea5d-cbb8-44ff-94cd-af14eb6b8299": {
+      "name": "Parigi Gastone",
+      "candidacy_ids": [
+        "it:candidacy:fc758028-ab77-4b46-8922-4612d45a6d51"
+      ]
+    },
+    "5cb6ea18-9546-4ea4-9ffd-b5c22b269886": {
+      "name": "Castagnetti Pierluigi",
+      "candidacy_ids": [
+        "it:candidacy:53fa8a27-f9fc-4ac7-9a02-443c7c27c68f"
+      ]
+    },
+    "915cb125-bbee-4a9c-a1fa-a8f3a9cf59e0": {
+      "name": "Marin Marilena",
+      "candidacy_ids": [
+        "it:candidacy:050a93f5-225a-460f-973f-696b510b9db2"
+      ]
+    },
+    "ec1f00e1-1f4b-4835-82f7-fdd276d03243": {
+      "name": "Filippi Livio",
+      "candidacy_ids": [
+        "it:candidacy:dd184deb-9a37-4204-ad2c-a9cff11be391"
+      ]
+    },
+    "b6544daa-f5aa-4f7c-8876-8a2b99c0a808": {
+      "name": "Langer Alexander",
+      "candidacy_ids": [
+        "it:candidacy:62092cbb-7186-44ab-af01-7ff663bab9bd"
+      ]
+    },
+    "47c13b86-baf8-401d-80ae-d4dc08e70bfc": {
+      "name": "Todini Luisa",
+      "candidacy_ids": [
+        "it:candidacy:37634d5f-701f-4637-892b-077840bfe831"
+      ]
+    },
+    "da30f572-42ca-414d-8920-2ea0330d6564": {
+      "name": "Mezzaroma Roberto",
+      "candidacy_ids": [
+        "it:candidacy:cb35dd55-84fe-4824-bac1-ffc90613d0cb"
+      ]
+    },
+    "62065703-fe3b-431d-aaa6-41648982eaf2": {
+      "name": "Leopardi Giacomo",
+      "candidacy_ids": [
+        "it:candidacy:f338dfa7-e4e4-4122-a8bb-b49470a1d037"
+      ]
+    },
+    "f7d6b0d6-1913-4d76-bbba-df79fd5106d7": {
+      "name": "Baldi Monica S.",
+      "candidacy_ids": [
+        "it:candidacy:c85dcda4-25b0-4f8d-83a8-217e283fe1b4"
+      ]
+    },
+    "332b1b72-b512-4ca9-8a56-03c1a1cf6f93": {
+      "name": "Roberto Barzanti",
+      "candidacy_ids": [
+        "it:candidacy:09f48f50-798d-4cee-81f0-f86817191149"
+      ]
+    },
+    "63068a8e-d78c-4275-a888-2bcf77eea2b1": {
+      "name": "Montesano Enrico",
+      "candidacy_ids": [
+        "it:candidacy:6f8ae628-343c-43e0-af8b-80c30939f296"
+      ]
+    },
+    "6829b4de-207d-4cbf-bb3b-77be79aa98a7": {
+      "name": "Carniti Pietro",
+      "candidacy_ids": [
+        "it:candidacy:d17c3dba-c3e1-4766-a862-514a460a9c74"
+      ]
+    },
+    "0e26d406-8b89-4b5e-8934-1532d5ef969f": {
+      "name": "Baldarelli Francesco",
+      "candidacy_ids": [
+        "it:candidacy:f8201901-e57e-4ddd-bae4-1439371d173f"
+      ]
+    },
+    "ac3c3e2f-bbb3-488a-8b5e-573b29a8d8de": {
+      "name": "Manzella Andrea",
+      "candidacy_ids": [
+        "it:candidacy:bf59bec2-55d5-4116-8df6-19e4ec1927e5"
+      ]
+    },
+    "15e6c963-9c8b-4482-9945-cec03374f3af": {
+      "name": "Rauti Giuseppe",
+      "candidacy_ids": [
+        "it:candidacy:7694dc87-a94d-47b9-9085-bd007e9ed58a"
+      ]
+    },
+    "e0151a83-31ba-486a-9a51-93f7ff2715ff": {
+      "name": "Cellai Marco",
+      "candidacy_ids": [
+        "it:candidacy:c82f83ef-986d-4937-a4fc-f62dce8c5cbf"
+      ]
+    },
+    "ee4e5cfc-3ae5-4fdd-820e-f9180c8435ed": {
+      "name": "Graziani Antonio",
+      "candidacy_ids": [
+        "it:candidacy:c9370182-55c8-4d23-a828-a9915b3af307"
+      ]
+    },
+    "a2bff810-0f35-4e37-a689-8ee4f441dccb": {
+      "name": "Castellina Luciana",
+      "candidacy_ids": [
+        "it:candidacy:56af1ff6-efde-4517-bd04-c334e895fcab"
+      ]
+    },
+    "4cf6de03-cd19-49b4-bc95-fc84f0f5a153": {
+      "name": "Ripa di Meana Carlo",
+      "candidacy_ids": [
+        "it:candidacy:2022c687-8aa8-4c1b-8dec-76b5060f3619"
+      ]
+    },
+    "fdb5dca8-3586-451a-805c-1ba7272613a5": {
+      "name": "Nencini Riccardo",
+      "candidacy_ids": [
+        "it:candidacy:0142c4ab-7fa5-47a4-af6b-c4620bc8cab8"
+      ]
+    },
+    "65d0029d-5acb-415d-a0e3-93468df7a355": {
+      "name": "La Malfa Giorgio",
+      "candidacy_ids": [
+        "it:candidacy:c8961160-bc5a-42d7-bda6-1e87ddc68c64"
+      ]
+    },
+    "fc552d08-2329-4c06-9975-d424fe8d16d5": {
+      "name": "Marra Alfonso Luigi",
+      "candidacy_ids": [
+        "it:candidacy:a63b8327-cb05-4ea7-b5f0-23389bfd919c"
+      ]
+    },
+    "c07a08af-b6ff-4c4f-ac8f-6c61564411d2": {
+      "name": "Caccavale Ernesto",
+      "candidacy_ids": [
+        "it:candidacy:df9cadc8-2e75-495f-9c62-501613b845eb"
+      ]
+    },
+    "d853e49d-6287-439e-aeca-42f9680d3b28": {
+      "name": "Azzolini Claudio",
+      "candidacy_ids": [
+        "it:candidacy:30bf49e0-bc95-4bdf-8e5e-9a95b71b78b9"
+      ]
+    },
+    "a3d3cd92-ce91-4842-b7d9-baff3b1504ca": {
+      "name": "Occhetto Achille",
+      "candidacy_ids": [
+        "it:candidacy:d08dccac-1697-4094-a64d-1cb720c0bad5"
+      ]
+    },
+    "5b972c89-f325-4a2a-a6c6-2644f1e8ab3a": {
+      "name": "Augias Corrado",
+      "candidacy_ids": [
+        "it:candidacy:f4222088-d6db-4127-89d5-882d9a415a50"
+      ]
+    },
+    "ef3f087d-661e-4e40-af0d-93e1a886b44f": {
+      "name": "De Giovanni Biagio",
+      "candidacy_ids": [
+        "it:candidacy:8f68849e-2579-47dd-9fd0-05a3d25389ff"
+      ]
+    },
+    "f8504abc-8f17-4ebc-95fe-397fc9527755": {
+      "name": "Trizza Antonio",
+      "candidacy_ids": [
+        "it:candidacy:a0623d3a-085d-44b2-8631-eb84e09aecd1"
+      ]
+    },
+    "c0a57378-2b40-44bc-92a9-20f30c05c651": {
+      "name": "Bellere' Spalato",
+      "candidacy_ids": [
+        "it:candidacy:c9bb1f82-ca64-455b-863a-bc2d7986be29"
+      ]
+    },
+    "6ea615d5-88e5-48ab-b4f5-27b205d296de": {
+      "name": "Bianco Gerardo",
+      "candidacy_ids": [
+        "it:candidacy:2c3dc65b-6817-4dbb-aad9-bfb7e58dd66a"
+      ]
+    },
+    "28b99331-8849-43e2-8096-9bd855f1fcd0": {
+      "name": "D'Andrea Giampaolo",
+      "candidacy_ids": [
+        "it:candidacy:01c950d2-0f76-4b09-90ae-924eada2ad38"
+      ]
+    },
+    "6458ace7-04fc-46f9-8827-2e04ddfa5ebe": {
+      "name": "Pettinari Luciano",
+      "candidacy_ids": [
+        "it:candidacy:a53371f1-e1c5-48ca-8337-80a8956e1469"
+      ]
+    },
+    "7c2da982-0217-4c4b-85a5-f6070a341b64": {
+      "name": "Marinucci Elena",
+      "candidacy_ids": [
+        "it:candidacy:a921f8e5-77c0-438f-bd9a-35da26d5f769"
+      ]
+    },
+    "d16db927-1229-41d4-9149-a810290b1e03": {
+      "name": "Di Prima Pietro Antonio",
+      "candidacy_ids": [
+        "it:candidacy:f5c510de-39a6-4b5c-a5e0-e8ff18779054"
+      ]
+    },
+    "5615ce2d-5654-4486-a487-033cc32d8de0": {
+      "name": "De Luca Stefano, Vitt. G.",
+      "candidacy_ids": [
+        "it:candidacy:554af996-3aba-482f-a0ce-235efc55ee7f"
+      ]
+    },
+    "569e970d-e653-4961-a0fd-b5836af8e851": {
+      "name": "Colajanni Luigi Alberto",
+      "candidacy_ids": [
+        "it:candidacy:2489a96d-8e0a-4ce2-9e60-36ce1e1dc0e2"
+      ]
+    },
+    "39a36f96-bed5-487b-8f76-0da16cf817e2": {
+      "name": "Burtone Giovanni Mario",
+      "candidacy_ids": [
+        "it:candidacy:fba493e6-3f69-40c9-a04c-d7ffc6b77be2"
       ]
     }
   },

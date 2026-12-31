@@ -26,7 +26,10 @@
     "https://ikarianews.gr/archives/47561",
     "https://www.europarl.europa.eu/meps/el/directory/5",
     "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1",
-    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1"
+    "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
+    "https://ikarianews.gr/archives/47573",
+    "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1",
+    "https://www.europarl.europa.eu/meps/el/directory/4"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -662,39 +665,46 @@
       "name": "ΑΝΤΩΝΗΣ ΤΡΑΚΑΤΕΛΛΗΣ",
       "candidacy_ids": [
         "gr:candidacy:87294353-e762-4129-8d37-1071f10ffed8",
-        "gr:candidacy:e662a58c-cc5a-4919-903e-1ba216dd5fbb"
+        "gr:candidacy:e662a58c-cc5a-4919-903e-1ba216dd5fbb",
+        "gr:candidacy:b6f22bd4-aee2-4dec-bff7-9bee773b47b8"
       ],
       "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2",
       "link_sources": {
         "gr:candidacy:87294353-e762-4129-8d37-1071f10ffed8": "https://www.europarl.europa.eu/meps/el/directory/6",
-        "gr:candidacy:e662a58c-cc5a-4919-903e-1ba216dd5fbb": "https://www.europarl.europa.eu/meps/el/directory/5"
+        "gr:candidacy:e662a58c-cc5a-4919-903e-1ba216dd5fbb": "https://www.europarl.europa.eu/meps/el/directory/5",
+        "gr:candidacy:b6f22bd4-aee2-4dec-bff7-9bee773b47b8": "https://www.europarl.europa.eu/meps/el/directory/4"
       }
     },
     "5f3af6bd-1b5e-4ead-b2ad-5f26a567a3df": {
       "name": "ΓΙΩΡΓΟΣ ΔΗΜΗΤΡΑΚΟΠΟΥΛΟΣ",
       "candidacy_ids": [
         "gr:candidacy:dbb4261a-f757-4b6f-a7f0-46ae7ecd9502",
-        "gr:candidacy:23275254-238f-40f1-96a4-ae639fdf7205"
+        "gr:candidacy:23275254-238f-40f1-96a4-ae639fdf7205",
+        "gr:candidacy:8e2a805d-3a63-413f-bfc4-51958ef2118b"
       ],
       "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0005.02/DOC_2",
       "link_sources": {
         "gr:candidacy:dbb4261a-f757-4b6f-a7f0-46ae7ecd9502": "https://www.europarl.europa.eu/meps/el/directory/6",
-        "gr:candidacy:23275254-238f-40f1-96a4-ae639fdf7205": "https://www.europarl.europa.eu/meps/el/directory/5"
+        "gr:candidacy:23275254-238f-40f1-96a4-ae639fdf7205": "https://www.europarl.europa.eu/meps/el/directory/5",
+        "gr:candidacy:8e2a805d-3a63-413f-bfc4-51958ef2118b": "https://www.europarl.europa.eu/meps/el/directory/4"
       }
     },
     "dddeb592-3f12-46f4-9383-c641a9c65779": {
       "name": "ΚΩΣΤΑΣ ΧΑΤΖΗΔΑΚΗΣ",
       "candidacy_ids": [
         "gr:candidacy:2203760f-6b11-4281-8656-5ffe7f5b230c",
-        "gr:candidacy:2fe0c1ed-29ba-4c73-8f05-0db49a1c5ee2"
+        "gr:candidacy:2fe0c1ed-29ba-4c73-8f05-0db49a1c5ee2",
+        "gr:candidacy:f3e20181-a6b3-4b5c-b9b7-24ebec2884f3"
       ],
       "source": "https://publications.europa.eu/resource/cellar/56a2ebe8-c96c-4877-89ed-955336b75c45.0006.02/DOC_2",
       "link_sources": {
         "gr:candidacy:2203760f-6b11-4281-8656-5ffe7f5b230c": "https://www.europarl.europa.eu/meps/el/directory/6",
-        "gr:candidacy:2fe0c1ed-29ba-4c73-8f05-0db49a1c5ee2": "https://www.europarl.europa.eu/meps/el/directory/5"
+        "gr:candidacy:2fe0c1ed-29ba-4c73-8f05-0db49a1c5ee2": "https://www.europarl.europa.eu/meps/el/directory/5",
+        "gr:candidacy:f3e20181-a6b3-4b5c-b9b7-24ebec2884f3": "https://www.europarl.europa.eu/meps/el/directory/4"
       },
       "name_history": {
-        "gr:candidacy:2fe0c1ed-29ba-4c73-8f05-0db49a1c5ee2": "ΚΩΣΤΗΣ ΧΑΤΖΗΔΑΚΗΣ"
+        "gr:candidacy:2fe0c1ed-29ba-4c73-8f05-0db49a1c5ee2": "ΚΩΣΤΗΣ ΧΑΤΖΗΔΑΚΗΣ",
+        "gr:candidacy:f3e20181-a6b3-4b5c-b9b7-24ebec2884f3": "ΚΩΣΤΗΣ ΧΑΤΖΗΔΑΚΗΣ"
       }
     },
     "c0339c21-b45c-49ad-bb3a-ef4685ba7f60": {
@@ -819,9 +829,14 @@
     "161a674c-a2ff-4f7c-8baa-5ef35c0b3d37": {
       "name": "ΔΗΜΗΤΡΗΣ ΤΣΑΤΣΟΣ",
       "candidacy_ids": [
-        "gr:candidacy:8482762f-0b95-4ddc-bb16-7eedbeca15d7"
+        "gr:candidacy:8482762f-0b95-4ddc-bb16-7eedbeca15d7",
+        "gr:candidacy:95c4ec9b-f466-47e5-80df-3928fe8f04c2"
       ],
-      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1"
+      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0006.01/DOC_1",
+      "link_sources": {
+        "gr:candidacy:8482762f-0b95-4ddc-bb16-7eedbeca15d7": "https://www.europarl.europa.eu/meps/el/directory/5",
+        "gr:candidacy:95c4ec9b-f466-47e5-80df-3928fe8f04c2": "https://www.europarl.europa.eu/meps/el/directory/4"
+      }
     },
     "46cc6ebb-d6bb-410a-9bc0-f45634975539": {
       "name": "ΓΙΑΝΝΗΣ ΣΟΥΛΑΔΑΚΗΣ",
@@ -833,9 +848,14 @@
     "1d4c318f-464e-4267-8ba8-0c8b021614a0": {
       "name": "ΓΙΩΡΓΟΣ ΚΑΤΗΦΟΡΗΣ",
       "candidacy_ids": [
-        "gr:candidacy:68b205d0-3ab5-406f-b190-e0844d24eaa6"
+        "gr:candidacy:68b205d0-3ab5-406f-b190-e0844d24eaa6",
+        "gr:candidacy:573976a4-3536-47e1-8040-eba01ee3e7fe"
       ],
-      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1"
+      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1",
+      "link_sources": {
+        "gr:candidacy:68b205d0-3ab5-406f-b190-e0844d24eaa6": "https://www.europarl.europa.eu/meps/el/directory/5",
+        "gr:candidacy:573976a4-3536-47e1-8040-eba01ee3e7fe": "https://www.europarl.europa.eu/meps/el/directory/4"
+      }
     },
     "f4d96007-78e5-42d6-a346-b4feaae5e14c": {
       "name": "ΓΙΑΝΝΗΣ ΚΟΥΚΙΑΔΗΣ",
@@ -889,9 +909,14 @@
     "6e68e0fb-4372-43bc-a212-9bab72031c68": {
       "name": "ΓΙΑΝΝΗΣ ΘΕΩΝΑΣ",
       "candidacy_ids": [
-        "gr:candidacy:05b384ed-229a-49b9-9ef1-5fa0b9372172"
+        "gr:candidacy:05b384ed-229a-49b9-9ef1-5fa0b9372172",
+        "gr:candidacy:a88b7613-9738-4f97-bdc0-f37f2081d0fc"
       ],
-      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1"
+      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1",
+      "link_sources": {
+        "gr:candidacy:05b384ed-229a-49b9-9ef1-5fa0b9372172": "https://www.europarl.europa.eu/meps/el/directory/5",
+        "gr:candidacy:a88b7613-9738-4f97-bdc0-f37f2081d0fc": "https://www.europarl.europa.eu/meps/el/directory/4"
+      }
     },
     "b21d9af0-7d34-4917-861b-ecc2ddfcea44": {
       "name": "ΚΩΣΤΑΣ ΑΛΥΣΑΝΔΡΑΚΗΣ",
@@ -917,16 +942,153 @@
     "07222868-e9f9-47ce-8a79-cd510df9f175": {
       "name": "ΑΛΕΚΟΣ ΑΛΑΒΑΝΟΣ",
       "candidacy_ids": [
-        "gr:candidacy:849d39b9-bba3-4ad2-b10c-30976921d1cf"
+        "gr:candidacy:849d39b9-bba3-4ad2-b10c-30976921d1cf",
+        "gr:candidacy:27d5bbf9-ce01-49fa-b2da-08cccdf6c521"
       ],
-      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1"
+      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1",
+      "link_sources": {
+        "gr:candidacy:849d39b9-bba3-4ad2-b10c-30976921d1cf": "https://www.europarl.europa.eu/meps/el/directory/5",
+        "gr:candidacy:27d5bbf9-ce01-49fa-b2da-08cccdf6c521": "https://www.europarl.europa.eu/meps/el/directory/4"
+      }
     },
     "a795643f-764b-4338-936c-61d0f4b58789": {
       "name": "ΜΙΧΑΛΗΣ ΠΑΠΑΓΙΑΝΝΑΚΗΣ",
       "candidacy_ids": [
-        "gr:candidacy:3fd4f6bd-968d-443e-9326-370ca4625f92"
+        "gr:candidacy:3fd4f6bd-968d-443e-9326-370ca4625f92",
+        "gr:candidacy:1363c090-dd67-49c1-af12-9f5a82f17c6c"
       ],
-      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1"
+      "source": "https://publications.europa.eu/resource/cellar/164a4184-9685-435f-9413-b59309c55ba7.0005.01/DOC_1",
+      "link_sources": {
+        "gr:candidacy:3fd4f6bd-968d-443e-9326-370ca4625f92": "https://www.europarl.europa.eu/meps/el/directory/5",
+        "gr:candidacy:1363c090-dd67-49c1-af12-9f5a82f17c6c": "https://www.europarl.europa.eu/meps/el/directory/4"
+      }
+    },
+    "70a08030-41ce-4fdb-b5db-6798e416acdb": {
+      "name": "ΧΡΗΣΤΟΣ ΠΑΠΟΥΤΣΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:297fa6e5-ad3d-42a3-b7bd-1e3249c5d18b"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "23b182e9-05d7-43a3-8aa3-bbf22e2d3219": {
+      "name": "ΠΑΡΑΣΚΕΥΑΣ ΑΥΓΕΡΙΝΟΣ",
+      "candidacy_ids": [
+        "gr:candidacy:bc4aa36e-ae58-43f7-9e3b-9a826f20cfdd"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "df690828-ee38-4231-95ca-a0879131bf90": {
+      "name": "ΚΩΣΤΑΣ ΚΛΗΡΟΝΟΜΟΣ",
+      "candidacy_ids": [
+        "gr:candidacy:0674f0cb-0040-4f49-affe-ba329166348d"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "fa665d54-062e-4484-8256-41b2a599ef05": {
+      "name": "ΓΙΑΝΝΗΣ ΡΟΥΜΠΑΤΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:41a5b5b8-f581-47c4-9e88-9fbdbe1ae4a4"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "9e174643-c17d-430e-a887-ddd605797556": {
+      "name": "ΑΓΓΕΛΑ ΚΟΚΚΟΛΑ",
+      "candidacy_ids": [
+        "gr:candidacy:8e0a1c47-847f-4740-bc49-dacfd6f94c99"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "0411f301-ba5c-4e46-8b0d-38730e68e684": {
+      "name": "ΣΤΕΛΙΟΣ ΠΑΝΑΓΟΠΟΥΛΟΣ",
+      "candidacy_ids": [
+        "gr:candidacy:4fa0a10e-8e60-4483-b3e2-c8ef753bbd86"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "75e52b2c-5155-44c5-8bf3-cb1a30e4420a": {
+      "name": "ΝΙΚΟΣ ΠΑΠΑΚΥΡΙΑΖΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:09ebfe04-ec0d-4feb-a93f-da3d13d02f2b"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "51f6b5df-6051-499e-849d-b6ee2674d49e": {
+      "name": "ΕΙΡΗΝΗ ΛΑΜΠΡΑΚΗ",
+      "candidacy_ids": [
+        "gr:candidacy:1b52785d-e440-4f63-b370-174471df9426"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "f5908305-8400-4a36-a53e-f9aa38418da0": {
+      "name": "ΤΙΜΟΣ ΧΡΙΣΤΟΔΟΥΛΟΥ",
+      "candidacy_ids": [
+        "gr:candidacy:5b687ff8-d3c6-4712-8b4c-7b90d2f49d15"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "26d19cbf-7326-4984-9b61-164cc9e6c651": {
+      "name": "ΝΑΝΑ ΜΟΥΣΧΟΥΡΗ",
+      "candidacy_ids": [
+        "gr:candidacy:f054859f-1c2d-4df8-aa76-d8d978b8c37d"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "65348e9b-b782-4315-a111-e101f4b88404": {
+      "name": "ΣΤΕΛΙΟΣ ΑΡΓΥΡΟΣ",
+      "candidacy_ids": [
+        "gr:candidacy:de11a87f-d17e-4f03-9154-d01a95d86581"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "beab8e85-8900-4298-9d43-ada77bf00c28": {
+      "name": "ΠΑΥΛΟΣ ΣΑΡΛΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:cf5fb73a-64b1-4a8c-9512-2de8910a34d1"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "b32640be-bf01-48a8-9717-73f00a10229b": {
+      "name": "ΠΑΝΑΓΙΩΤΗΣ ΛΑΜΠΡΙΑΣ",
+      "candidacy_ids": [
+        "gr:candidacy:0717d159-f61f-452e-806a-9b0dac5abef9"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "fc5b2a8c-e86e-498c-a0bb-535bc154b710": {
+      "name": "ΓΕΩΡΓΙΟΣ ΑΝΑΣΤΑΣΟΠΟΥΛΟΣ",
+      "candidacy_ids": [
+        "gr:candidacy:948be2e4-9e99-4775-b1cb-43c0850a5397"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "cb4497f7-35bf-4787-8d8b-de881808ce6b": {
+      "name": "ΚΑΤΕΡΙΝΑ ΔΑΣΚΑΛΑΚΗ",
+      "candidacy_ids": [
+        "gr:candidacy:f0ce4a90-5bf3-47af-8c2d-56a2b890ff48"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "7bd87edb-2a56-4e0b-8c79-444f1d9c7cf1": {
+      "name": "ΝΙΚΗΤΑΣ ΚΑΚΛΑΜΑΝΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:60b58478-a159-4627-828e-b2ab6ed2b719"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+    },
+    "75d68cea-d891-4946-bcbb-70314959a8cd": {
+      "name": "ΒΑΣΙΛΗΣ ΕΥΦΡΑΙΜΙΔΗΣ",
+      "candidacy_ids": [
+        "gr:candidacy:c73c16f3-2346-48dc-af18-96abdbc8c8ed"
+      ],
+      "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1",
+      "flags": [
+        {
+          "field": "name",
+          "checked_on": "2026-12-31",
+          "comment": "The reported surname has one additional letter compared with the Greek annex and the fourth-term directory. We retained the spelling in the election report.",
+          "source": "https://publications.europa.eu/resource/cellar/6718f7c1-a055-4180-9c27-14a016690baf.0003.01/DOC_1"
+        }
+      ]
     }
   }
 }
