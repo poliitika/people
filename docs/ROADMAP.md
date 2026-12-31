@@ -4,7 +4,7 @@ Cover people who voluntarily stood for political office in an election decided d
 
 ## Next steps
 
-1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 173 elections in 27 countries. The [person index](../README.md#country-files) covers parts of 147 elections. The [candidacy dataset](https://github.com/poliitika/candidacies) also covers Estonia’s 2017 council elections.
+1. **Map the election.** Verify the office, direct vote, rules for standing, dates, districts, ballot structure and published seat totals. The [election inventory](https://github.com/poliitika/elections) covers 176 elections in 27 countries. The [person index](../README.md#country-files) covers parts of 150 elections. The [candidacy dataset](https://github.com/poliitika/candidacies) also covers Estonia’s 2017 council elections.
 2. **Verify who won.** Match the official initial allocation to individual results. Reconcile seats by district, electoral group and mandate type where applicable. Verify each winner's identity separately. Keep substitutes and later changes in office out of the initial result.
 3. **Cover the remaining candidates.** Work through official ballots by election and district, including independents. Count each verified appearance once. Record missing results and unlinked appearances separately. An absent person link says nothing about the outcome.
 
@@ -21,13 +21,13 @@ Cover people who voluntarily stood for political office in an election decided d
 | [Latvian Saeima, 1993](LATVIA.md#the-1993-election) | 100 | Verified all 23 lists across five constituencies and the 100 elected entries by list. Resolve individual winning districts and multiple wins. |
 | [Latvian Saeima, 1995–2026](LATVIA.md) | 1,000 | Verified 100 initial winners per election. Preserve multiple constituency entries within one candidacy through 2006. Review the 1995 score discrepancies. Keep the 2010 registration counts separate from the published results. |
 | [Lithuanian Seimas, 1996–2024](LITHUANIA.md) | 1,122 | Verified 70 list wins per election. Four districts missed the turnout threshold in 1996 and two results were annulled in 2012. Count the two winners in 1997 and two in 2013 separately. Count a candidate on both ballots once. |
-| [European Parliament outside Estonia in 2004](PUBLICATION.md#european-parliament-in-2004) | 113 | 111 linked. Check Finnish winners 34 and 61 against the later parliamentary results. |
+| [European Parliament outside Estonia in 2004](PUBLICATION.md#european-parliament-in-2004) | 192 | 188 linked. Check Finnish winners 34 and 61 and Spanish list 3 positions 1 and 4 against independent electoral evidence. |
 | [European Parliament outside Estonia in 2009](PUBLICATION.md#european-parliament-in-2009) | 631 | 619 linked. Check nine Lithuanian winners, one Finnish winner, one Latvian winner and one Dutch winner against other electoral results. |
 | [European Parliament outside Estonia in 2014](PUBLICATION.md#european-parliament-in-2014) | 649 | 634 linked wins. Check the remaining results in Croatia (2), Latvia (2), Lithuania (10) and the Netherlands (1) against independent electoral evidence. |
 | [European Parliament outside Estonia in 2019](PUBLICATION.md#european-parliament-in-2019) | 649 | 637 linked wins. Check the 12 remaining results against independent electoral evidence. Eight are in Lithuania, two in Finland and one each in Croatia and Spain. |
 | [European Parliament outside Estonia in 2024](PUBLICATION.md#european-parliament-in-2024) | 617 | 607 linked wins. Check two Finnish, seven Lithuanian and one Latvian winner against earlier elections. Check Danish preference totals separately. |
 
-The [2004 European Parliament inventory](https://github.com/poliitika/elections/blob/main/docs/EP-2004.md) reconciles all 732 seats across 25 countries. We verified 119 initial winners in seven countries and linked 117. Check the national rules and returns in the other 18 countries, leaving Germany until last.
+The [2004 European Parliament inventory](https://github.com/poliitika/elections/blob/main/docs/EP-2004.md) reconciles all 732 seats across 25 countries. We verified 198 initial winners in 10 countries and linked 194. Check the national rules and returns in the other 15 countries, leaving Germany until last.
 
 The [2009 European Parliament inventory](https://github.com/poliitika/elections/blob/main/docs/EP-2009.md) covers all 27 countries and 736 seats. Including Estonia, we verified 637 initial winners in 26 countries and linked 625. Germany accounts for the remaining 99 seats. Keep later additions under the Lisbon Treaty separate.
 

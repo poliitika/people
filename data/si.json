@@ -16,7 +16,10 @@
     "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
     "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf",
     "https://www.europarl.europa.eu/meps/en/directory/7",
-    "https://www.europarl.europa.eu/meps/en/directory/8"
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html",
+    "https://www.europarl.europa.eu/meps/en/directory/6",
+    "https://www.europarl.europa.eu/meps/en/directory/9"
   ],
   "people": {
     "4e587ced-c716-472e-acea-ba0f774597f9": {
@@ -148,12 +151,20 @@
     "dd64b56e-78e7-4dae-9cc4-353566e08c0e": {
       "name": "Ljudmila Novak",
       "candidacy_ids": [
-        "si:candidacy:3500c084-32a0-48a5-9e82-c0e0a31d27cd"
+        "si:candidacy:3500c084-32a0-48a5-9e82-c0e0a31d27cd",
+        "si:candidacy:6b833949-0388-44c4-a263-5ef6d8e3d40f"
       ],
       "given_name": "Ljudmila",
       "family_name": "Novak",
       "ballot_name": "LJUDMILA NOVAK",
-      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json"
+      "source": "https://dvk-rs.si/arhivi/ep2019/data/kandidati.json",
+      "link_sources": {
+        "si:candidacy:3500c084-32a0-48a5-9e82-c0e0a31d27cd": "https://www.europarl.europa.eu/meps/en/directory/9",
+        "si:candidacy:6b833949-0388-44c4-a263-5ef6d8e3d40f": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "si:candidacy:6b833949-0388-44c4-a263-5ef6d8e3d40f": "Ljudmila NOVAK"
+      }
     },
     "20614dac-8cf1-4764-b7d7-12e23d1f5899": {
       "name": "Franc Bogovič",
@@ -199,13 +210,15 @@
       "name": "Lojze Peterle",
       "candidacy_ids": [
         "si:candidacy:3b3d8ec0-4150-42f3-b21b-6d0a634834fe",
-        "si:candidacy:b587e042-768f-4ef4-a30e-6e16dfd8acf7"
+        "si:candidacy:b587e042-768f-4ef4-a30e-6e16dfd8acf7",
+        "si:candidacy:a3165c55-a6ec-40dc-8e82-f1c7794ed2c3"
       ],
       "ballot_name": "LOJZE PETERLE",
       "source": "https://dvk-rs.si/arhivi/ep2014/rez_kan.html",
       "link_sources": {
         "si:candidacy:3b3d8ec0-4150-42f3-b21b-6d0a634834fe": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "si:candidacy:b587e042-768f-4ef4-a30e-6e16dfd8acf7": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "si:candidacy:b587e042-768f-4ef4-a30e-6e16dfd8acf7": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "si:candidacy:a3165c55-a6ec-40dc-8e82-f1c7794ed2c3": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "flags": [
         {
@@ -214,7 +227,10 @@
           "comment": "The 2009 candidate table and 2014 register agree. Both formal declarations use the same alternate spelling, also found in the European Parliament directories.",
           "source": "https://www.dvk-rs.si/fileadmin/user_upload/dokumenti/volitve/evropski_parlament_2009/Porocilo-o-izidu-EP-2009----koncno.pdf"
         }
-      ]
+      ],
+      "name_history": {
+        "si:candidacy:a3165c55-a6ec-40dc-8e82-f1c7794ed2c3": "Lojze PETERLE"
+      }
     },
     "7e2f0fc3-8e07-4a1e-8a00-db1e52319783": {
       "name": "Patricija Šulin",
@@ -258,18 +274,58 @@
     "2d2fb4fb-eee5-475b-bd16-7aa10b27dd1a": {
       "name": "Romana Jordan Cizelj",
       "candidacy_ids": [
-        "si:candidacy:7a61ca08-36ce-48f0-84a9-c2023b321659"
+        "si:candidacy:7a61ca08-36ce-48f0-84a9-c2023b321659",
+        "si:candidacy:7ed8f888-100a-480a-812e-bd4a1a05a8d6"
       ],
       "ballot_name": "ROMANA JORDAN CIZELJ",
-      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html"
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "link_sources": {
+        "si:candidacy:7a61ca08-36ce-48f0-84a9-c2023b321659": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "si:candidacy:7ed8f888-100a-480a-812e-bd4a1a05a8d6": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "si:candidacy:7ed8f888-100a-480a-812e-bd4a1a05a8d6": "Romana JORDAN CIZELJ"
+      }
     },
     "5edec982-4536-410f-aee8-b025b9994237": {
       "name": "Jelko Kacin",
       "candidacy_ids": [
-        "si:candidacy:d1c2d76a-24e7-4a10-9493-f23f4860d6ce"
+        "si:candidacy:d1c2d76a-24e7-4a10-9493-f23f4860d6ce",
+        "si:candidacy:3330b0c2-3f93-4e8f-a652-ec1853a79673"
       ],
       "ballot_name": "JELKO KACIN",
-      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html"
+      "source": "https://dvk-rs.si/arhivi/ep2009/rez_kan.html",
+      "link_sources": {
+        "si:candidacy:d1c2d76a-24e7-4a10-9493-f23f4860d6ce": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "si:candidacy:3330b0c2-3f93-4e8f-a652-ec1853a79673": "https://www.europarl.europa.eu/meps/en/directory/6"
+      },
+      "name_history": {
+        "si:candidacy:3330b0c2-3f93-4e8f-a652-ec1853a79673": "Jelko KACIN"
+      }
+    },
+    "bceb4d11-9841-4e4c-8e26-f62832ee8c44": {
+      "name": "Mihael Brejc",
+      "candidacy_ids": [
+        "si:candidacy:2c743a23-3129-41b7-bde4-100fcb8235b5"
+      ],
+      "ballot_name": "Mihael BREJC",
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
+    },
+    "ce30fe98-2e9d-4ee3-b8a8-39b14d1cb4fd": {
+      "name": "Borut Pahor",
+      "candidacy_ids": [
+        "si:candidacy:a45b7c99-7f6d-473c-88c9-b29a297f122a"
+      ],
+      "ballot_name": "Borut PAHOR",
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
+    },
+    "c0a09507-f8c4-4b83-a614-35de0de50b12": {
+      "name": "Mojca Drčar-Murko",
+      "candidacy_ids": [
+        "si:candidacy:381392aa-4819-4383-8867-3244e474b798"
+      ],
+      "ballot_name": "Mojca DRČAR-MURKO",
+      "source": "https://www.dvk-rs.si/arhivi/ep2004/rez_kan.html"
     }
   },
   "name_pattern": "{given_name} {family_name}"
