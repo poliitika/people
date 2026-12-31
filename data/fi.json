@@ -5086,11 +5086,18 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:8aad1506-1a48-4541-9c29-d2ae05c43938",
-        "fi:candidacy:4e2c30c5-639b-4a4f-a8d5-a3b8f359d345"
+        "fi:candidacy:4e2c30c5-639b-4a4f-a8d5-a3b8f359d345",
+        "fi:candidacy:898d7f5a-2cf8-4dad-be08-beef6bcdb17d",
+        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525"
       ],
       "link_sources": {
         "fi:candidacy:8aad1506-1a48-4541-9c29-d2ae05c43938": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
-        "fi:candidacy:4e2c30c5-639b-4a4f-a8d5-a3b8f359d345": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+        "fi:candidacy:4e2c30c5-639b-4a4f-a8d5-a3b8f359d345": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:898d7f5a-2cf8-4dad-be08-beef6bcdb17d": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html",
+        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html"
+      },
+      "name_history": {
+        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525": "Thors Astrid"
       }
     },
     "0e0fc76c-b547-424a-98d8-6a6340433e70": {
@@ -5100,11 +5107,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:f032ae9e-b7da-40cf-8b1c-13e68df85ecf",
-        "fi:candidacy:aa0b6f14-cf70-42b6-befd-a41821bd3de3"
+        "fi:candidacy:aa0b6f14-cf70-42b6-befd-a41821bd3de3",
+        "fi:candidacy:67f93769-e7d8-4707-b3c5-806e59b76322"
       ],
       "link_sources": {
         "fi:candidacy:f032ae9e-b7da-40cf-8b1c-13e68df85ecf": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
-        "fi:candidacy:aa0b6f14-cf70-42b6-befd-a41821bd3de3": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15"
+        "fi:candidacy:aa0b6f14-cf70-42b6-befd-a41821bd3de3": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
+        "fi:candidacy:67f93769-e7d8-4707-b3c5-806e59b76322": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html"
       }
     },
     "c63d266b-f61c-44b4-b861-fd48f243e13e": {
@@ -5137,11 +5146,13 @@
       "source": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
       "candidacy_ids": [
         "fi:candidacy:884e4aff-8e5d-4ff6-9310-61c02f57d8ca",
-        "fi:candidacy:24700f68-5c83-4d1b-896b-6bd744cf8dfc"
+        "fi:candidacy:24700f68-5c83-4d1b-896b-6bd744cf8dfc",
+        "fi:candidacy:85d9c4a8-1a4e-4d6a-b7d7-4170fa79f2f9"
       ],
       "link_sources": {
         "fi:candidacy:884e4aff-8e5d-4ff6-9310-61c02f57d8ca": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
-        "fi:candidacy:24700f68-5c83-4d1b-896b-6bd744cf8dfc": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip"
+        "fi:candidacy:24700f68-5c83-4d1b-896b-6bd744cf8dfc": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
+        "fi:candidacy:85d9c4a8-1a4e-4d6a-b7d7-4170fa79f2f9": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html"
       }
     },
     "0167ff81-d21c-4d95-bbb8-8e68cc4a2241": {
@@ -7110,6 +7121,17 @@
       "candidacy_ids": [
         "fi:candidacy:9106fdc3-ed79-421c-b558-af2d6fc8315c"
       ]
+    },
+    "2f575519-d523-4a37-92de-94404dfe53f7": {
+      "name": "Pertti Salovaara",
+      "candidacy_ids": [
+        "fi:candidacy:1ab6c5cb-6968-40fa-8dcd-4378b6b03d7d",
+        "fi:candidacy:6381d254-d799-48c2-a210-55ca521bd5cd"
+      ],
+      "link_sources": {
+        "fi:candidacy:1ab6c5cb-6968-40fa-8dcd-4378b6b03d7d": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/helsinginvaalipiiri.html",
+        "fi:candidacy:6381d254-d799-48c2-a210-55ca521bd5cd": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
+      }
     }
   }
 }
