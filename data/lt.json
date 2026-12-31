@@ -129,7 +129,9 @@
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34436.csv",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-34430.html",
     "https://www.vrk.lt/statiniai/puslapiai/rinkimai/904/2/1548/rezultatai/lt/rezultataiEpDaugmPartPirmVrt_rorgId-28068.html",
-    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34430.csv"
+    "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34430.csv",
+    "https://www.vrk.lt/statiniai/puslapiai/2014_ep_rinkimai/output_lt/rezultatai_daugiamand_apygardose/partijos_pirmumo_balsai4953.html",
+    "https://www.europarl.europa.eu/meps/en/directory/8"
   ],
   "retrieved_on": "2026-12-30",
   "people": {
@@ -2275,14 +2277,16 @@
       "name": "Petras AUŠTREVIČIUS",
       "candidacy_ids": [
         "lt:candidacy:250abab5-53b8-482d-b01e-d1b58c315199",
-        "lt:candidacy:0f871fd8-e26e-4f43-b8b1-3ad8c0dd0499"
+        "lt:candidacy:0f871fd8-e26e-4f43-b8b1-3ad8c0dd0499",
+        "lt:candidacy:665789f8-39fe-4f40-9874-3c5b7c53e45c"
       ],
       "given_name": "Petras",
       "family_name": "AUŠTREVIČIUS",
       "source": "https://www.vrk.lt/statiniai/puslapiai/rinkimai/1546/1/2146/rezultatai/PB_1546_1_2146_34430.csv",
       "link_sources": {
         "lt:candidacy:250abab5-53b8-482d-b01e-d1b58c315199": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=10",
-        "lt:candidacy:0f871fd8-e26e-4f43-b8b1-3ad8c0dd0499": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9"
+        "lt:candidacy:0f871fd8-e26e-4f43-b8b1-3ad8c0dd0499": "https://www.europarl.europa.eu/meps/en/directory/xml?letter=&leg=9",
+        "lt:candidacy:665789f8-39fe-4f40-9874-3c5b7c53e45c": "https://www.europarl.europa.eu/meps/en/directory/8"
       }
     }
   }
