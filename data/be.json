@@ -40,7 +40,11 @@
     "https://api.electionresults.belgium.be/candidate?ListId=1218886&PageSize=50",
     "https://api.electionresults.belgium.be/candidate?ListId=1218877&PageSize=50",
     "https://www.dekamer.be/FLWB/PDF/50/0013/50K0013001.pdf",
-    "https://www.europarl.europa.eu/meps/en/directory/5"
+    "https://www.europarl.europa.eu/meps/en/directory/5",
+    "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=4021",
+    "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=4042",
+    "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=3892",
+    "https://www.europarl.europa.eu/meps/en/directory/4"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -398,15 +402,21 @@
       "candidacy_ids": [
         "be:candidacy:a3562821-34d1-4041-8158-ddcca9504a41",
         "be:candidacy:98ca755a-7bed-4e53-b547-1f0047c4d01a",
-        "be:candidacy:47659b06-6fdc-4119-b7d1-556344ed7d21"
+        "be:candidacy:47659b06-6fdc-4119-b7d1-556344ed7d21",
+        "be:candidacy:f51a401b-5b78-4be4-ba3d-826b10be60ee",
+        "be:candidacy:bbd873c4-459e-48f7-8584-59d3744705d4"
       ],
       "link_sources": {
         "be:candidacy:a3562821-34d1-4041-8158-ddcca9504a41": "https://www.europarl.europa.eu/meps/en/directory/8",
         "be:candidacy:98ca755a-7bed-4e53-b547-1f0047c4d01a": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "be:candidacy:47659b06-6fdc-4119-b7d1-556344ed7d21": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "be:candidacy:47659b06-6fdc-4119-b7d1-556344ed7d21": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "be:candidacy:f51a401b-5b78-4be4-ba3d-826b10be60ee": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=4021",
+        "be:candidacy:bbd873c4-459e-48f7-8584-59d3744705d4": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "be:candidacy:98ca755a-7bed-4e53-b547-1f0047c4d01a": "NEYTS-UYTTEBROECK  Annemie"
+        "be:candidacy:98ca755a-7bed-4e53-b547-1f0047c4d01a": "NEYTS-UYTTEBROECK  Annemie",
+        "be:candidacy:f51a401b-5b78-4be4-ba3d-826b10be60ee": "Neyts-Uyttebroeck Anne-Marie",
+        "be:candidacy:bbd873c4-459e-48f7-8584-59d3744705d4": "Annemie Neyts"
       },
       "flags": [
         {
@@ -414,6 +424,12 @@
           "checked_on": "2026-12-31",
           "source": "https://resultatselection.belgium.be/xml/2014_ParlementEurope.xml",
           "comment": "Dutch list 7 position 2 in 2014 has a shorter surname than list 11 position 2 in 2009. The shared name components are unique in both registers. Both parliamentary directories give the longer spelling under one reference."
+        },
+        {
+          "field": "name_history",
+          "checked_on": "2026-12-31",
+          "source": "https://www.crisp.be/fr/index.php?controller=attachment&id_attachment=4042",
+          "comment": "The 1999 proclamation uses a longer given name and a compound surname. The 1999 nominations table identifies the first VLD candidate under the 1994 short name as an outgoing member. The election analysis confirms the win and subsequent replacement."
         }
       ]
     },
@@ -447,16 +463,19 @@
         "be:candidacy:2a01fdfb-5e17-424c-9716-92cd1c0c50d0",
         "be:candidacy:9391f030-d0d8-4a51-be14-f97d2673c83c",
         "be:candidacy:558e9fa3-2e0e-4c61-aa51-9b7bdb8e9b0c",
-        "be:candidacy:b00d58d8-89c4-4c76-9d63-4f461929fa28"
+        "be:candidacy:b00d58d8-89c4-4c76-9d63-4f461929fa28",
+        "be:candidacy:cc52b025-83d9-4ecb-b805-6ebebcb34d05"
       ],
       "link_sources": {
         "be:candidacy:2a01fdfb-5e17-424c-9716-92cd1c0c50d0": "https://www.europarl.europa.eu/meps/en/directory/8",
         "be:candidacy:9391f030-d0d8-4a51-be14-f97d2673c83c": "https://www.europarl.europa.eu/meps/en/directory/7",
         "be:candidacy:558e9fa3-2e0e-4c61-aa51-9b7bdb8e9b0c": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "be:candidacy:b00d58d8-89c4-4c76-9d63-4f461929fa28": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "be:candidacy:b00d58d8-89c4-4c76-9d63-4f461929fa28": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:cc52b025-83d9-4ecb-b805-6ebebcb34d05": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "be:candidacy:b00d58d8-89c4-4c76-9d63-4f461929fa28": "Thyssen Marianne, L., P."
+        "be:candidacy:b00d58d8-89c4-4c76-9d63-4f461929fa28": "Thyssen Marianne, L., P.",
+        "be:candidacy:cc52b025-83d9-4ecb-b805-6ebebcb34d05": "Marianne Thyssen"
       }
     },
     "69805d2b-e912-45b4-b641-8f4aab511b74": {
@@ -488,16 +507,19 @@
       "candidacy_ids": [
         "be:candidacy:188ed21a-8fa3-4b55-ac51-280b4cd0cf49",
         "be:candidacy:3bd1249e-ac0c-492c-ad31-be493b7556c1",
-        "be:candidacy:4c3726af-784b-4bd8-a67b-2c62ad62e309"
+        "be:candidacy:4c3726af-784b-4bd8-a67b-2c62ad62e309",
+        "be:candidacy:0a554299-32fa-4dc8-a7ac-c3da474ac049"
       ],
       "link_sources": {
         "be:candidacy:188ed21a-8fa3-4b55-ac51-280b4cd0cf49": "https://www.europarl.europa.eu/meps/en/directory/8",
         "be:candidacy:3bd1249e-ac0c-492c-ad31-be493b7556c1": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "be:candidacy:4c3726af-784b-4bd8-a67b-2c62ad62e309": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "be:candidacy:4c3726af-784b-4bd8-a67b-2c62ad62e309": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:0a554299-32fa-4dc8-a7ac-c3da474ac049": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
         "be:candidacy:3bd1249e-ac0c-492c-ad31-be493b7556c1": "M. DEPREZ Gérard",
-        "be:candidacy:4c3726af-784b-4bd8-a67b-2c62ad62e309": "Deprez Gérard, M."
+        "be:candidacy:4c3726af-784b-4bd8-a67b-2c62ad62e309": "Deprez Gérard, M.",
+        "be:candidacy:0a554299-32fa-4dc8-a7ac-c3da474ac049": "Gérard Deprez"
       }
     },
     "18c3193e-4d4e-4f65-b9fb-0b1f1c090a9d": {
@@ -540,15 +562,18 @@
       "candidacy_ids": [
         "be:candidacy:cb4cd61b-3280-40c9-ae5a-49cb665b38e3",
         "be:candidacy:91041e07-5dd5-49dd-9fc1-40f45c1b4653",
-        "be:candidacy:2be9c089-89b6-4752-839e-d2e21917ed95"
+        "be:candidacy:2be9c089-89b6-4752-839e-d2e21917ed95",
+        "be:candidacy:48589410-cd26-4b65-97e8-73dddd2ebd9a"
       ],
       "link_sources": {
         "be:candidacy:cb4cd61b-3280-40c9-ae5a-49cb665b38e3": "https://www.europarl.europa.eu/meps/en/directory/7",
         "be:candidacy:91041e07-5dd5-49dd-9fc1-40f45c1b4653": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "be:candidacy:2be9c089-89b6-4752-839e-d2e21917ed95": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "be:candidacy:2be9c089-89b6-4752-839e-d2e21917ed95": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:48589410-cd26-4b65-97e8-73dddd2ebd9a": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "be:candidacy:2be9c089-89b6-4752-839e-d2e21917ed95": "Vanhecke Frank, A., H."
+        "be:candidacy:2be9c089-89b6-4752-839e-d2e21917ed95": "Vanhecke Frank, A., H.",
+        "be:candidacy:48589410-cd26-4b65-97e8-73dddd2ebd9a": "Franck Vanhecke"
       }
     },
     "60392e73-803a-4629-a3bd-0d6f449e4f13": {
@@ -631,15 +656,18 @@
       "candidacy_ids": [
         "be:candidacy:fc9a8bd9-83f6-4fe6-ba37-77bd35f277c6",
         "be:candidacy:fa877421-970b-4444-b610-93ea2b5596c3",
-        "be:candidacy:fe24a947-cfe3-4bad-91a6-3b740b3c052f"
+        "be:candidacy:fe24a947-cfe3-4bad-91a6-3b740b3c052f",
+        "be:candidacy:87d3e989-a18d-418f-9664-020ca35b4a29"
       ],
       "link_sources": {
         "be:candidacy:fc9a8bd9-83f6-4fe6-ba37-77bd35f277c6": "https://www.europarl.europa.eu/meps/en/directory/7",
         "be:candidacy:fa877421-970b-4444-b610-93ea2b5596c3": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "be:candidacy:fe24a947-cfe3-4bad-91a6-3b740b3c052f": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "be:candidacy:fe24a947-cfe3-4bad-91a6-3b740b3c052f": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:87d3e989-a18d-418f-9664-020ca35b4a29": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "be:candidacy:fe24a947-cfe3-4bad-91a6-3b740b3c052f": "Grosch Mathieu, J., H."
+        "be:candidacy:fe24a947-cfe3-4bad-91a6-3b740b3c052f": "Grosch Mathieu, J., H.",
+        "be:candidacy:87d3e989-a18d-418f-9664-020ca35b4a29": "Mathieu Grosch"
       }
     },
     "cf2452bc-d4c7-4ec9-a85b-d4e51be6d2ff": {
@@ -652,14 +680,17 @@
       "name": "VAN LANCKER Anne",
       "candidacy_ids": [
         "be:candidacy:f8a2ef78-0c7d-44c3-acc8-877594d31029",
-        "be:candidacy:6f9769e6-1bcb-44c1-9d9d-2d6abb5f90eb"
+        "be:candidacy:6f9769e6-1bcb-44c1-9d9d-2d6abb5f90eb",
+        "be:candidacy:99c31d5d-c05a-4723-a5a1-bf8d3f9f582c"
       ],
       "link_sources": {
         "be:candidacy:f8a2ef78-0c7d-44c3-acc8-877594d31029": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "be:candidacy:6f9769e6-1bcb-44c1-9d9d-2d6abb5f90eb": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "be:candidacy:6f9769e6-1bcb-44c1-9d9d-2d6abb5f90eb": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:99c31d5d-c05a-4723-a5a1-bf8d3f9f582c": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "be:candidacy:6f9769e6-1bcb-44c1-9d9d-2d6abb5f90eb": "Van Lancker Anne, E., M."
+        "be:candidacy:6f9769e6-1bcb-44c1-9d9d-2d6abb5f90eb": "Van Lancker Anne, E., M.",
+        "be:candidacy:99c31d5d-c05a-4723-a5a1-bf8d3f9f582c": "Anne Van Lancker"
       }
     },
     "b6aa2da6-2037-45d8-9480-d7a10f1091d3": {
@@ -707,9 +738,17 @@
     "97a241db-af84-4c25-a4ed-c0cf524b9125": {
       "name": "De Clercq Willy",
       "candidacy_ids": [
-        "be:candidacy:d81f2bca-a39b-41ce-9779-795cedd5e977"
+        "be:candidacy:d81f2bca-a39b-41ce-9779-795cedd5e977",
+        "be:candidacy:c202480e-12bc-489c-b881-43186529670c"
       ],
-      "ballot_name": "De Clercq Willy, C., E., H."
+      "ballot_name": "De Clercq Willy, C., E., H.",
+      "link_sources": {
+        "be:candidacy:d81f2bca-a39b-41ce-9779-795cedd5e977": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:c202480e-12bc-489c-b881-43186529670c": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "be:candidacy:c202480e-12bc-489c-b881-43186529670c": "Willy De Clercq"
+      }
     },
     "abe7d475-343a-4fdb-803c-33cfc8a56b71": {
       "name": "Smet Maria",
@@ -728,9 +767,17 @@
     "19f56356-0a37-49dc-9d85-c7872ccfe2a9": {
       "name": "Dillen Karel",
       "candidacy_ids": [
-        "be:candidacy:959e32bc-7a09-4747-9528-db0da481aad0"
+        "be:candidacy:959e32bc-7a09-4747-9528-db0da481aad0",
+        "be:candidacy:cb01eaa7-6b45-4823-bbc1-4f26c46d32c3"
       ],
-      "ballot_name": "Dillen Karel, C., C."
+      "ballot_name": "Dillen Karel, C., C.",
+      "link_sources": {
+        "be:candidacy:959e32bc-7a09-4747-9528-db0da481aad0": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:cb01eaa7-6b45-4823-bbc1-4f26c46d32c3": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "be:candidacy:cb01eaa7-6b45-4823-bbc1-4f26c46d32c3": "Karel Dillen"
+      }
     },
     "37684775-a0eb-43c4-8697-1ced1e8a1ef2": {
       "name": "Vandenbroucke Frank",
@@ -783,9 +830,17 @@
     "2052461c-a0ce-48ac-bc62-f9c61e492b1e": {
       "name": "Desama Claude",
       "candidacy_ids": [
-        "be:candidacy:33b3d6c9-bc06-4701-a925-f260dd8a2f96"
+        "be:candidacy:33b3d6c9-bc06-4701-a925-f260dd8a2f96",
+        "be:candidacy:d210da7f-59d7-4b3d-a52c-108ad8a463b3"
       ],
-      "ballot_name": "Desama Claude, J., M., J."
+      "ballot_name": "Desama Claude, J., M., J.",
+      "link_sources": {
+        "be:candidacy:33b3d6c9-bc06-4701-a925-f260dd8a2f96": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:d210da7f-59d7-4b3d-a52c-108ad8a463b3": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "be:candidacy:d210da7f-59d7-4b3d-a52c-108ad8a463b3": "Claude Desama"
+      }
     },
     "739ec79e-b485-487b-92ef-94039f087ad2": {
       "name": "Thielemans Freddy",
@@ -797,8 +852,16 @@
     "d833bb89-86c9-44fe-b9f5-36ba8543b73d": {
       "name": "Lannoye Paul",
       "candidacy_ids": [
-        "be:candidacy:90171243-71db-4fff-b7c3-71abf1b06fa0"
-      ]
+        "be:candidacy:90171243-71db-4fff-b7c3-71abf1b06fa0",
+        "be:candidacy:8e03476f-f052-4bbd-83ea-93e80e32b68e"
+      ],
+      "link_sources": {
+        "be:candidacy:90171243-71db-4fff-b7c3-71abf1b06fa0": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "be:candidacy:8e03476f-f052-4bbd-83ea-93e80e32b68e": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "be:candidacy:8e03476f-f052-4bbd-83ea-93e80e32b68e": "Paul Lannoye"
+      }
     },
     "d2bb08a1-a384-4f62-ab41-dd9a79ea5b19": {
       "name": "Frassoni Monica",
@@ -813,6 +876,96 @@
         "be:candidacy:27a2d331-f41d-437c-9e8c-f198957aafd9"
       ],
       "ballot_name": "Hansenne Michel, A., J."
+    },
+    "eead67f8-11b1-4f09-8c03-2ab33d49f5ec": {
+      "name": "Léo Tindemans",
+      "candidacy_ids": [
+        "be:candidacy:25b11f69-a0d3-48a8-9f58-b82a7866550d"
+      ]
+    },
+    "3021d3fb-8962-4369-b7fc-43ba9af1138a": {
+      "name": "Wilfried Martens",
+      "candidacy_ids": [
+        "be:candidacy:53105ef6-8b79-45ee-8f6f-b0c698113812"
+      ]
+    },
+    "af7a2ee9-fb02-42ba-a6f8-3a37b07a6635": {
+      "name": "Raf Chanterie",
+      "candidacy_ids": [
+        "be:candidacy:004e97d5-d4b5-49e2-b8f1-eac45a03a4f1"
+      ]
+    },
+    "fb4530b1-8615-4093-9d74-6778588dbb37": {
+      "name": "Mimi Kestelijn-Sierens",
+      "candidacy_ids": [
+        "be:candidacy:da4559f6-c731-48b8-ace8-45e349e72c99"
+      ]
+    },
+    "da2daec8-0de0-4b40-8cd1-c97732289ffa": {
+      "name": "Freddy Willockx",
+      "candidacy_ids": [
+        "be:candidacy:0a363409-42f3-4e8e-abe8-11c3bbfb17d6"
+      ]
+    },
+    "c42778da-b2a7-4f25-a214-7feff6b84268": {
+      "name": "Philippe De Coene",
+      "candidacy_ids": [
+        "be:candidacy:c3d63975-1f57-42f1-902a-d882d6880556"
+      ]
+    },
+    "9b0ac947-53dd-4f2a-8aeb-da7023af2983": {
+      "name": "Magda Aelvoet",
+      "candidacy_ids": [
+        "be:candidacy:1995839b-7a0a-4b08-b8d3-39a5191236b3"
+      ]
+    },
+    "381a0410-1876-4c80-a17b-29f9de7d2d2d": {
+      "name": "Jaak Vandemeulebroucke",
+      "candidacy_ids": [
+        "be:candidacy:c74b6f0b-3832-441c-a32d-4aeb18b0a8ee"
+      ]
+    },
+    "9ded76a8-6dfe-4c74-aaa9-5e3cd6b3ae03": {
+      "name": "José Happart",
+      "candidacy_ids": [
+        "be:candidacy:0eaebce1-b60b-40e3-9364-354927fea521"
+      ]
+    },
+    "599df924-a844-4baa-9b5c-129d67827ff1": {
+      "name": "Raymonde Dury",
+      "candidacy_ids": [
+        "be:candidacy:8cff608f-65f6-4237-871b-0a5d3397b3e6"
+      ]
+    },
+    "004b4c80-936e-41dc-8f6f-c2fb1e73aa08": {
+      "name": "Jean Gol",
+      "candidacy_ids": [
+        "be:candidacy:43bc2aa0-18cd-4e6d-96f7-176569725728"
+      ]
+    },
+    "2b3f48e2-986a-4b1e-8700-4e9274685394": {
+      "name": "Antoinette Spaak",
+      "candidacy_ids": [
+        "be:candidacy:7621f9a2-bf3f-48b1-99dc-5f31dccd1572"
+      ]
+    },
+    "e7db517d-3cfa-48c8-aad0-e9ecf533d2e3": {
+      "name": "Anne André",
+      "candidacy_ids": [
+        "be:candidacy:9f8471be-c7c3-4523-81d8-8b1ee208d154"
+      ]
+    },
+    "5e04bf1b-3b5f-4840-897d-9ce1d0f74838": {
+      "name": "Fernand Herman",
+      "candidacy_ids": [
+        "be:candidacy:53bdef6b-df12-4635-8737-ab8c62525ba7"
+      ]
+    },
+    "4c7073a1-3ae3-457c-8a0c-9aed5066bd54": {
+      "name": "Daniel Feret",
+      "candidacy_ids": [
+        "be:candidacy:002849a0-41be-47f6-a3e1-227487e7ddb9"
+      ]
     }
   }
 }

@@ -17,7 +17,12 @@
     "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
     "https://www.europarl.europa.eu/meps/en/directory/5",
     "https://elections.public.lu/fr/elections-legislatives/1999/candidats/circonscription-sud.html",
-    "https://elections.public.lu/fr/elections-legislatives/2004/candidats/circonscription-sud.html"
+    "https://elections.public.lu/fr/elections-legislatives/2004/candidats/circonscription-sud.html",
+    "https://elections.public.lu/fr/elections-europeennes/1994/candidats.html",
+    "https://elections.public.lu/fr/elections-legislatives/2009/candidats/circonscription-centre.html",
+    "https://elections.public.lu/fr/elections-legislatives/1994/candidats/circonscription-centre.html",
+    "https://elections.public.lu/fr/elections-legislatives/1994/candidats/circonscription-sud.html",
+    "https://www.europarl.europa.eu/meps/en/directory/4"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -101,8 +106,16 @@
     "d0f3c090-7404-4ac3-b25c-0a34f92593ce": {
       "name": "DELVAUX-STEHRES Mady",
       "candidacy_ids": [
-        "lu:candidacy:9fe08a64-1575-43a6-81c8-48e0a751ada3"
-      ]
+        "lu:candidacy:9fe08a64-1575-43a6-81c8-48e0a751ada3",
+        "lu:candidacy:8cd45ecb-0419-401f-97a7-8ba7316199ff"
+      ],
+      "link_sources": {
+        "lu:candidacy:9fe08a64-1575-43a6-81c8-48e0a751ada3": "https://elections.public.lu/fr/elections-legislatives/2009/candidats/circonscription-centre.html",
+        "lu:candidacy:8cd45ecb-0419-401f-97a7-8ba7316199ff": "https://elections.public.lu/fr/elections-legislatives/1994/candidats/circonscription-centre.html"
+      },
+      "name_history": {
+        "lu:candidacy:8cd45ecb-0419-401f-97a7-8ba7316199ff": "Delvaux-Stehres Mady"
+      }
     },
     "7cf5eae0-ef68-4a9d-b325-468f32326c97": {
       "name": "REDING Viviane",
@@ -165,8 +178,16 @@
     "7bb72e97-fcee-419e-8969-2d2a48a8e1f9": {
       "name": "POLFER Lydie",
       "candidacy_ids": [
-        "lu:candidacy:7f4045d2-9c7e-42c4-bae9-76658caba7ea"
-      ]
+        "lu:candidacy:7f4045d2-9c7e-42c4-bae9-76658caba7ea",
+        "lu:candidacy:dea886e3-979b-4aab-9a57-470d0511601a"
+      ],
+      "link_sources": {
+        "lu:candidacy:7f4045d2-9c7e-42c4-bae9-76658caba7ea": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "lu:candidacy:dea886e3-979b-4aab-9a57-470d0511601a": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "lu:candidacy:dea886e3-979b-4aab-9a57-470d0511601a": "Polfer Lydie"
+      }
     },
     "f032445f-ba5c-4cf5-aae7-d3134e0a522b": {
       "name": "ASSELBORN Jean",
@@ -178,11 +199,16 @@
       "name": "JUNCKER Jean-Claude",
       "candidacy_ids": [
         "lu:candidacy:c938a9ae-f026-4a6b-a12b-816c16b2cfd8",
-        "lu:candidacy:39706621-e481-42ed-86d4-62a2828445e3"
+        "lu:candidacy:39706621-e481-42ed-86d4-62a2828445e3",
+        "lu:candidacy:86eaefb1-c2a2-46e4-b50f-4b20055f77ec"
       ],
       "link_sources": {
         "lu:candidacy:c938a9ae-f026-4a6b-a12b-816c16b2cfd8": "https://elections.public.lu/fr/elections-legislatives/2004/candidats/circonscription-sud.html",
-        "lu:candidacy:39706621-e481-42ed-86d4-62a2828445e3": "https://elections.public.lu/fr/elections-legislatives/1999/candidats/circonscription-sud.html"
+        "lu:candidacy:39706621-e481-42ed-86d4-62a2828445e3": "https://elections.public.lu/fr/elections-legislatives/1999/candidats/circonscription-sud.html",
+        "lu:candidacy:86eaefb1-c2a2-46e4-b50f-4b20055f77ec": "https://elections.public.lu/fr/elections-legislatives/1994/candidats/circonscription-sud.html"
+      },
+      "name_history": {
+        "lu:candidacy:86eaefb1-c2a2-46e4-b50f-4b20055f77ec": "Juncker Jean-Claude"
       }
     },
     "a47567d1-5796-47c9-a7fc-4b7cc124ac8b": {
@@ -213,6 +239,18 @@
       "name": "GIRA Camille",
       "candidacy_ids": [
         "lu:candidacy:8381ab07-2de2-45e8-b0fd-5cfafb08e20f"
+      ]
+    },
+    "138d2b57-955b-4cf9-8db4-0f3424cddfa8": {
+      "name": "Poos Jacques",
+      "candidacy_ids": [
+        "lu:candidacy:a260dfac-8d6a-458f-894a-c4fc9b51c25d"
+      ]
+    },
+    "2689a3de-ddb5-4398-8d06-6c9364f1f91a": {
+      "name": "Weber Jup",
+      "candidacy_ids": [
+        "lu:candidacy:e15d690a-6c1e-48ad-9f33-e7b4aba4a354"
       ]
     }
   }
