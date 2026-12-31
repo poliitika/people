@@ -15,7 +15,9 @@
     "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
     "https://www.europarl.europa.eu/meps/en/directory/6",
     "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
-    "https://www.europarl.europa.eu/meps/en/directory/5"
+    "https://www.europarl.europa.eu/meps/en/directory/5",
+    "https://www.valg.im.dk/media/18833/europa-parlamentetsvalget-den-9-juni-1994.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/4"
   ],
   "people": {
     "5bec3086-f8a7-49ea-82a7-283a9afd880f": {
@@ -366,22 +368,26 @@
       "name": "Jens-Peter Bonde",
       "candidacy_ids": [
         "dk:candidacy:1bef1392-5b53-452f-87a2-40bce6979162",
-        "dk:candidacy:9424940e-9d49-4f68-a923-a829205ff83d"
+        "dk:candidacy:9424940e-9d49-4f68-a923-a829205ff83d",
+        "dk:candidacy:1d2ad6c8-5df7-4f82-8129-f1d4412c5c34"
       ],
       "link_sources": {
         "dk:candidacy:1bef1392-5b53-452f-87a2-40bce6979162": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "dk:candidacy:9424940e-9d49-4f68-a923-a829205ff83d": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "dk:candidacy:9424940e-9d49-4f68-a923-a829205ff83d": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "dk:candidacy:1d2ad6c8-5df7-4f82-8129-f1d4412c5c34": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "c56bc1aa-5996-4981-b408-d11609c2ae6a": {
       "name": "Ole Krarup",
       "candidacy_ids": [
         "dk:candidacy:94c202ab-6de8-41a6-bea0-a5c67ba76b78",
-        "dk:candidacy:790fc340-9faa-42a7-9c86-2a0affec1891"
+        "dk:candidacy:790fc340-9faa-42a7-9c86-2a0affec1891",
+        "dk:candidacy:355001c2-2731-457a-99c4-6a644e0f035a"
       ],
       "link_sources": {
         "dk:candidacy:94c202ab-6de8-41a6-bea0-a5c67ba76b78": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "dk:candidacy:790fc340-9faa-42a7-9c86-2a0affec1891": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "dk:candidacy:790fc340-9faa-42a7-9c86-2a0affec1891": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "dk:candidacy:355001c2-2731-457a-99c4-6a644e0f035a": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "4e0e2720-588d-4ba7-8380-eb01abd815e7": {
@@ -399,11 +405,13 @@
       "name": "Karin Riis-Jørgensen",
       "candidacy_ids": [
         "dk:candidacy:3285da02-135e-467d-bdff-c8e8999d489e",
-        "dk:candidacy:17922f56-737a-4130-9774-8411b160afa3"
+        "dk:candidacy:17922f56-737a-4130-9774-8411b160afa3",
+        "dk:candidacy:08305ce2-8af9-4caf-9fb8-24c2ca0a0210"
       ],
       "link_sources": {
         "dk:candidacy:3285da02-135e-467d-bdff-c8e8999d489e": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "dk:candidacy:17922f56-737a-4130-9774-8411b160afa3": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "dk:candidacy:17922f56-737a-4130-9774-8411b160afa3": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "dk:candidacy:08305ce2-8af9-4caf-9fb8-24c2ca0a0210": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "e2280447-d0ed-4aae-a3a6-4169a465d08d": {
@@ -426,8 +434,13 @@
     "4fa3247a-54ee-4495-891d-038379264dd5": {
       "name": "Freddy Blak",
       "candidacy_ids": [
-        "dk:candidacy:7939eff8-b42e-4a66-b3a0-499c166804b1"
-      ]
+        "dk:candidacy:7939eff8-b42e-4a66-b3a0-499c166804b1",
+        "dk:candidacy:3b5533e1-5e61-46e1-aa4d-a0ba3a8af3b4"
+      ],
+      "link_sources": {
+        "dk:candidacy:7939eff8-b42e-4a66-b3a0-499c166804b1": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "dk:candidacy:3b5533e1-5e61-46e1-aa4d-a0ba3a8af3b4": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "71165c1e-7776-4746-a13f-27db8cff0354": {
       "name": "Helle Thorning-Schmidt",
@@ -438,14 +451,24 @@
     "c7be5c94-9870-4809-ace6-0d6b66cbcb75": {
       "name": "Lone Dybkjær",
       "candidacy_ids": [
-        "dk:candidacy:a69ec5d4-8ac6-42ee-8c70-b8f73a45e51e"
-      ]
+        "dk:candidacy:a69ec5d4-8ac6-42ee-8c70-b8f73a45e51e",
+        "dk:candidacy:2d1468b9-625c-4e68-8c93-e0c71ccf8353"
+      ],
+      "link_sources": {
+        "dk:candidacy:a69ec5d4-8ac6-42ee-8c70-b8f73a45e51e": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "dk:candidacy:2d1468b9-625c-4e68-8c93-e0c71ccf8353": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "66263301-5d6d-4605-8982-eccf16ddac85": {
       "name": "Christian Rovsing",
       "candidacy_ids": [
-        "dk:candidacy:73569864-2c91-435d-9b28-4985651bf5a5"
-      ]
+        "dk:candidacy:73569864-2c91-435d-9b28-4985651bf5a5",
+        "dk:candidacy:fb26943c-7389-455c-9e86-4c2455565e61"
+      ],
+      "link_sources": {
+        "dk:candidacy:73569864-2c91-435d-9b28-4985651bf5a5": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "dk:candidacy:fb26943c-7389-455c-9e86-4c2455565e61": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "b3affdf4-0ec4-464f-9e06-40552a76d7a2": {
       "name": "Pernille Frahm",
@@ -456,8 +479,16 @@
     "0122ba6f-230c-4282-9a39-0fae62e0124b": {
       "name": "Ulla M. Sandbæk",
       "candidacy_ids": [
-        "dk:candidacy:088095d3-de57-429a-9e81-0419a0d7ed33"
-      ]
+        "dk:candidacy:088095d3-de57-429a-9e81-0419a0d7ed33",
+        "dk:candidacy:3e1c1aab-143c-482b-b967-9cf078bded61"
+      ],
+      "link_sources": {
+        "dk:candidacy:088095d3-de57-429a-9e81-0419a0d7ed33": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "dk:candidacy:3e1c1aab-143c-482b-b967-9cf078bded61": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "dk:candidacy:3e1c1aab-143c-482b-b967-9cf078bded61": "Ulla Sandbæk"
+      }
     },
     "c79b7fe0-a3dc-4e80-90c8-ccaf34072414": {
       "name": "Jens Okking",
@@ -468,13 +499,66 @@
     "cfbf2c0c-09d7-4e8f-a47a-576b2afd3a3d": {
       "name": "Bertel Haarder",
       "candidacy_ids": [
-        "dk:candidacy:8119ad77-7e0a-42ba-b3b8-9c3992eea08e"
-      ]
+        "dk:candidacy:8119ad77-7e0a-42ba-b3b8-9c3992eea08e",
+        "dk:candidacy:408f1a11-94ec-480d-ac0a-abfde2867018"
+      ],
+      "link_sources": {
+        "dk:candidacy:8119ad77-7e0a-42ba-b3b8-9c3992eea08e": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "dk:candidacy:408f1a11-94ec-480d-ac0a-abfde2867018": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "35caed4c-8079-4b4c-8acf-2914cb7acc70": {
       "name": "Ole Andreasen",
       "candidacy_ids": [
         "dk:candidacy:bb03c5bb-2e30-44ef-94a1-dcb393393871"
+      ]
+    },
+    "c38216c0-89f5-4f7b-a740-1237f1ba0002": {
+      "name": "Kirsten Jensen",
+      "candidacy_ids": [
+        "dk:candidacy:250113d5-b79e-4c47-819e-8d87ae7bf06f"
+      ]
+    },
+    "b48a75a3-7bb1-408d-95e8-b3e084fde707": {
+      "name": "Niels Sindal",
+      "candidacy_ids": [
+        "dk:candidacy:412f7320-cdec-46fa-a872-d2c65b4c891f"
+      ]
+    },
+    "18a7b819-636e-483d-ad21-484b828c04f1": {
+      "name": "Poul Schlüter",
+      "candidacy_ids": [
+        "dk:candidacy:096b431f-2b71-4383-8c3f-a5bdc441584a"
+      ]
+    },
+    "2e52d2b6-9182-437b-b111-8cf5fb7359cb": {
+      "name": "Frode Kristoffersen",
+      "candidacy_ids": [
+        "dk:candidacy:83f465e4-ea2f-44c7-b4af-f751ad0ad75e"
+      ]
+    },
+    "c90cd990-2eeb-4ca0-ad37-d38461b45e05": {
+      "name": "Lilli Gyldenkilde",
+      "candidacy_ids": [
+        "dk:candidacy:9e372e43-41c7-44de-9b07-0a45a36fad69"
+      ]
+    },
+    "46e7740e-54af-43e3-a8e1-bbd90a6253e1": {
+      "name": "Lis Jensen",
+      "candidacy_ids": [
+        "dk:candidacy:517e35a3-4863-4f76-9717-0f5491c1167f"
+      ]
+    },
+    "6f47d310-d669-4def-a66f-658ef871926e": {
+      "name": "Eva Kjer Hansen",
+      "candidacy_ids": [
+        "dk:candidacy:712d2c34-ce1e-4422-bef7-15b967b42937"
+      ]
+    },
+    "b9b1fb46-834c-4b82-be34-7bceb1290520": {
+      "name": "Niels Anker Kofoed",
+      "candidacy_ids": [
+        "dk:candidacy:d3051146-d858-4fc9-b360-8e2e558310b9"
       ]
     }
   }
