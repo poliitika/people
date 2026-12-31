@@ -13,7 +13,11 @@
     "https://land.lu/de/politik/institutionen-und-demokratie/die-paternalistische-option/",
     "https://elections.public.lu/fr/elections-europeennes/2009/candidats.html",
     "https://elections.public.lu/fr/elections-europeennes/2004/candidats.html",
-    "https://www.europarl.europa.eu/meps/en/directory/6"
+    "https://www.europarl.europa.eu/meps/en/directory/6",
+    "https://elections.public.lu/fr/elections-europeennes/1999/candidats.html",
+    "https://www.europarl.europa.eu/meps/en/directory/5",
+    "https://elections.public.lu/fr/elections-legislatives/1999/candidats/circonscription-sud.html",
+    "https://elections.public.lu/fr/elections-legislatives/2004/candidats/circonscription-sud.html"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -29,13 +33,15 @@
         "lu:candidacy:6109cc97-d3e0-4f12-8af8-a03ed36f0ac3",
         "lu:candidacy:03290dcd-a7f3-435a-a414-d85bbff36730",
         "lu:candidacy:ac7ec356-be8e-46f6-a2ad-dac0b9409545",
-        "lu:candidacy:c418df8b-0e42-4365-b536-cd7cf049226b"
+        "lu:candidacy:c418df8b-0e42-4365-b536-cd7cf049226b",
+        "lu:candidacy:dc2f3608-a707-42df-80a2-c9ab77db7bea"
       ],
       "link_sources": {
         "lu:candidacy:6109cc97-d3e0-4f12-8af8-a03ed36f0ac3": "https://infos.rtl.lu/news/luxembourg/les-six-nouveaux-eurodeputes-luxembourgeois-sont-2203263",
         "lu:candidacy:03290dcd-a7f3-435a-a414-d85bbff36730": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2019/Proces-verbal-de-recensement-general-26-mai-2019.pdf",
         "lu:candidacy:ac7ec356-be8e-46f6-a2ad-dac0b9409545": "https://elections.public.lu/dam-assets/fr/elections-europeennes/2014/resultats-officiels/RECENSEMENT_GENERAL_2014.pdf",
-        "lu:candidacy:c418df8b-0e42-4365-b536-cd7cf049226b": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "lu:candidacy:c418df8b-0e42-4365-b536-cd7cf049226b": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "lu:candidacy:dc2f3608-a707-42df-80a2-c9ab77db7bea": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "8742e1f2-478a-4aaf-b134-a946ef2042a4": {
@@ -142,8 +148,13 @@
     "f9eb6a1a-6886-4060-b9fe-be31393cb426": {
       "name": "GOEBBELS Robert",
       "candidacy_ids": [
-        "lu:candidacy:005377ab-db87-4126-9273-2004fdd10caa"
-      ]
+        "lu:candidacy:005377ab-db87-4126-9273-2004fdd10caa",
+        "lu:candidacy:a2b220d9-041b-4056-a600-e9b04a4cd993"
+      ],
+      "link_sources": {
+        "lu:candidacy:005377ab-db87-4126-9273-2004fdd10caa": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "lu:candidacy:a2b220d9-041b-4056-a600-e9b04a4cd993": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "5d803c83-c6b5-4e38-bc66-bc96dde5a8dd": {
       "name": "LULLING Astrid",
@@ -166,8 +177,13 @@
     "e2436007-9300-4489-b174-af22b360b9af": {
       "name": "JUNCKER Jean-Claude",
       "candidacy_ids": [
-        "lu:candidacy:c938a9ae-f026-4a6b-a12b-816c16b2cfd8"
-      ]
+        "lu:candidacy:c938a9ae-f026-4a6b-a12b-816c16b2cfd8",
+        "lu:candidacy:39706621-e481-42ed-86d4-62a2828445e3"
+      ],
+      "link_sources": {
+        "lu:candidacy:c938a9ae-f026-4a6b-a12b-816c16b2cfd8": "https://elections.public.lu/fr/elections-legislatives/2004/candidats/circonscription-sud.html",
+        "lu:candidacy:39706621-e481-42ed-86d4-62a2828445e3": "https://elections.public.lu/fr/elections-legislatives/1999/candidats/circonscription-sud.html"
+      }
     },
     "a47567d1-5796-47c9-a7fc-4b7cc124ac8b": {
       "name": "FRIEDEN Luc",
@@ -179,6 +195,24 @@
       "name": "BILTGEN François",
       "candidacy_ids": [
         "lu:candidacy:c2bd54d7-8270-403b-9e96-35b65ee67531"
+      ]
+    },
+    "05c9f5a6-8af6-4914-8be4-ab388fc4e87d": {
+      "name": "BODRY Alex",
+      "candidacy_ids": [
+        "lu:candidacy:8f6f6cda-6c05-4c2a-a55b-2e1f82e09611"
+      ]
+    },
+    "87eb6c4b-af24-43a1-a54a-ce1030830dec": {
+      "name": "SANTER Jacques",
+      "candidacy_ids": [
+        "lu:candidacy:1b5763bf-d1cd-461f-8884-940e3a565671"
+      ]
+    },
+    "fc446431-1b44-4c38-82d4-7c5406cb71fb": {
+      "name": "GIRA Camille",
+      "candidacy_ids": [
+        "lu:candidacy:8381ab07-2de2-45e8-b0fd-5cfafb08e20f"
       ]
     }
   }

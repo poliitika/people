@@ -14,7 +14,9 @@
     "https://www.europarl.europa.eu/meps/en/directory/8",
     "https://www.europarl.europa.eu/meps/en/directory/9",
     "https://www.expressen.se/nyheter/sverige/rosterna-fardigraknade-har-ar-dina-21-eu-parlamentariker/",
-    "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf"
+    "https://www.val.se/download/18.162047b519a91d053311500c/1718379028498/val-till-europaparlamentet-2024-beslut-och-protokollsbilagor.pdf",
+    "https://share.scb.se/ov9993/data/historisk%20statistik/Statistiska%20meddelanden%20%28SM%29%201963-2001/Me_1999/Me15SM9901.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/5"
   ],
   "people": {
     "8ef2c04f-42d2-41e4-854a-acd9112e34df": {
@@ -168,11 +170,13 @@
       "name": "Jonas Sjöstedt",
       "candidacy_ids": [
         "se:candidacy:8204ddb6-6b44-44c2-920c-b3d877caad50",
-        "se:candidacy:2fc12b69-f3eb-429d-8eb1-f7e09b57c1d0"
+        "se:candidacy:2fc12b69-f3eb-429d-8eb1-f7e09b57c1d0",
+        "se:candidacy:ad9da296-61ad-4bf3-9590-797d19af70f0"
       ],
       "link_sources": {
         "se:candidacy:8204ddb6-6b44-44c2-920c-b3d877caad50": "https://www.europarl.europa.eu/meps/en/directory/10",
-        "se:candidacy:2fc12b69-f3eb-429d-8eb1-f7e09b57c1d0": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "se:candidacy:2fc12b69-f3eb-429d-8eb1-f7e09b57c1d0": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "se:candidacy:ad9da296-61ad-4bf3-9590-797d19af70f0": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "4c4c50cd-dda1-43b6-aee7-c90967c66c30": {
@@ -324,11 +328,13 @@
       "name": "Marit Paulsen",
       "candidacy_ids": [
         "se:candidacy:1214de5e-345e-4943-8aaa-255eeb549d9a",
-        "se:candidacy:0c529873-adda-4065-aad2-d33ce352af8e"
+        "se:candidacy:0c529873-adda-4065-aad2-d33ce352af8e",
+        "se:candidacy:b70e4e13-5b80-476c-bb86-4248ca717781"
       ],
       "link_sources": {
         "se:candidacy:1214de5e-345e-4943-8aaa-255eeb549d9a": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "se:candidacy:0c529873-adda-4065-aad2-d33ce352af8e": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "se:candidacy:0c529873-adda-4065-aad2-d33ce352af8e": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "se:candidacy:b70e4e13-5b80-476c-bb86-4248ca717781": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "995e448e-0ed1-484b-8a5b-d66a93defdb7": {
@@ -444,8 +450,13 @@
     "5bfa3625-1651-4fa0-a0c8-af764d7e5ba7": {
       "name": "Olle Schmidt",
       "candidacy_ids": [
-        "se:candidacy:665e506a-f9de-46e9-b3fc-f630711e90b0"
-      ]
+        "se:candidacy:665e506a-f9de-46e9-b3fc-f630711e90b0",
+        "se:candidacy:1747c28e-3577-4f03-b917-3c0d66254f83"
+      ],
+      "link_sources": {
+        "se:candidacy:665e506a-f9de-46e9-b3fc-f630711e90b0": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "se:candidacy:1747c28e-3577-4f03-b917-3c0d66254f83": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "cabe2e5d-bac3-414c-9cc8-b78a8aa133e2": {
       "name": "Alf Svensson",
@@ -467,8 +478,13 @@
     "0b623936-6397-4e10-bcc1-ce1b1a191534": {
       "name": "Göran Färm",
       "candidacy_ids": [
-        "se:candidacy:cd5b3792-ac93-48bc-aa0d-b242324d0d38"
-      ]
+        "se:candidacy:cd5b3792-ac93-48bc-aa0d-b242324d0d38",
+        "se:candidacy:de97605b-1f24-4c27-8af2-ce9d28003305"
+      ],
+      "link_sources": {
+        "se:candidacy:cd5b3792-ac93-48bc-aa0d-b242324d0d38": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "se:candidacy:de97605b-1f24-4c27-8af2-ce9d28003305": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "3790dae7-f99f-45df-b145-f90746a7c51d": {
       "name": "Eva-Britt Svensson",
@@ -501,14 +517,24 @@
     "b906611f-a4f1-439e-a85c-3284504697ce": {
       "name": "Charlotte Cederschiöld",
       "candidacy_ids": [
-        "se:candidacy:3c863ac5-27f8-4266-a5de-8c607e535a05"
-      ]
+        "se:candidacy:3c863ac5-27f8-4266-a5de-8c607e535a05",
+        "se:candidacy:0aeee54b-d642-4354-924a-c9bba5cd7ca3"
+      ],
+      "link_sources": {
+        "se:candidacy:3c863ac5-27f8-4266-a5de-8c607e535a05": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "se:candidacy:0aeee54b-d642-4354-924a-c9bba5cd7ca3": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "1664eb59-d782-413c-9680-a39619aad5e4": {
       "name": "Cecilia Malmström",
       "candidacy_ids": [
-        "se:candidacy:996420c3-8a9f-4fc4-8c14-ee4cb4c66763"
-      ]
+        "se:candidacy:996420c3-8a9f-4fc4-8c14-ee4cb4c66763",
+        "se:candidacy:cd98e21c-f0b3-4235-9c6c-093e40db1d23"
+      ],
+      "link_sources": {
+        "se:candidacy:996420c3-8a9f-4fc4-8c14-ee4cb4c66763": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "se:candidacy:cd98e21c-f0b3-4235-9c6c-093e40db1d23": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "26781202-6939-426c-b2fe-c5ddda17f296": {
       "name": "Maria Carlshamre",
@@ -519,8 +545,13 @@
     "6d9245bb-a388-4191-a2e6-ffdcb658be69": {
       "name": "Anders Wijkman",
       "candidacy_ids": [
-        "se:candidacy:6f960bdb-4d7b-476f-8ac9-08bc6ac311aa"
-      ]
+        "se:candidacy:6f960bdb-4d7b-476f-8ac9-08bc6ac311aa",
+        "se:candidacy:2477eb28-528c-420e-8b4c-07c3e5cc6a4f"
+      ],
+      "link_sources": {
+        "se:candidacy:6f960bdb-4d7b-476f-8ac9-08bc6ac311aa": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "se:candidacy:2477eb28-528c-420e-8b4c-07c3e5cc6a4f": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "63bcb83c-abe3-471e-b0fe-26e41bed040b": {
       "name": "Inger Segelström",
@@ -531,14 +562,24 @@
     "6b204fea-9fcb-46e9-afa5-3b3b4e1c997e": {
       "name": "Jan Andersson",
       "candidacy_ids": [
-        "se:candidacy:84aef4f6-84bb-456c-85bc-ff6ca5f5e58f"
-      ]
+        "se:candidacy:84aef4f6-84bb-456c-85bc-ff6ca5f5e58f",
+        "se:candidacy:694ce05f-df7c-49ff-bda7-662a01b62128"
+      ],
+      "link_sources": {
+        "se:candidacy:84aef4f6-84bb-456c-85bc-ff6ca5f5e58f": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "se:candidacy:694ce05f-df7c-49ff-bda7-662a01b62128": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "9de0b29c-e3e3-463b-997e-fa50ee2a2292": {
       "name": "Ewa Hedkvist Petersen",
       "candidacy_ids": [
-        "se:candidacy:9dbdeb9c-7810-46a0-a619-623b6be97f90"
-      ]
+        "se:candidacy:9dbdeb9c-7810-46a0-a619-623b6be97f90",
+        "se:candidacy:677fc103-cc7f-4247-befe-b3bb78102624"
+      ],
+      "link_sources": {
+        "se:candidacy:9dbdeb9c-7810-46a0-a619-623b6be97f90": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "se:candidacy:677fc103-cc7f-4247-befe-b3bb78102624": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "7f215a40-4e89-4f72-a161-bdec5b4339f3": {
       "name": "Nils Lundgren",
@@ -556,6 +597,84 @@
       "name": "Hélène Goudin",
       "candidacy_ids": [
         "se:candidacy:301b1f26-9138-4d9e-bbc4-ae3e8e928b16"
+      ]
+    },
+    "92f41b32-9b1f-4e1a-b7da-9e655f63038e": {
+      "name": "Staffan Burenstam Linder",
+      "candidacy_ids": [
+        "se:candidacy:60c917fb-af1a-4f7b-a2d3-ea23711d7c34"
+      ]
+    },
+    "f680c266-9b34-4a21-9ddc-def4a479a44e": {
+      "name": "Gunilla Carlsson",
+      "candidacy_ids": [
+        "se:candidacy:44e30a62-e50c-439c-897d-7345ce299d36"
+      ]
+    },
+    "da4d5669-5e8a-4e73-b084-d90a5e95a78c": {
+      "name": "Per Stenmarck",
+      "candidacy_ids": [
+        "se:candidacy:2b90482e-ee5a-4e2c-8a17-dc9ed017cda5"
+      ]
+    },
+    "acbe8b9f-b1cb-49d2-aaaf-2cb4fbbc284e": {
+      "name": "Per-Arne Arvidsson",
+      "candidacy_ids": [
+        "se:candidacy:842b6f92-92c5-4552-8565-7a7ec5db2159"
+      ]
+    },
+    "441ced34-5550-40b6-8ea5-d79c55cf6f97": {
+      "name": "Karl-Erik Olsson",
+      "candidacy_ids": [
+        "se:candidacy:a99b4968-07eb-4e8f-af8c-24646360bb7e"
+      ]
+    },
+    "a2cd3298-2489-4e5f-8ba5-ac8cbbae30d4": {
+      "name": "Lennart Sacrédeus",
+      "candidacy_ids": [
+        "se:candidacy:632da4ee-e5bf-41ad-90db-3b6e6b2b96c4"
+      ]
+    },
+    "1c6aaf80-2bcd-48fc-8f22-6d0cfb125272": {
+      "name": "Per Gahrton",
+      "candidacy_ids": [
+        "se:candidacy:989e5765-015a-4ed3-903f-2a6344071bd5"
+      ]
+    },
+    "b8074498-80b6-4a90-8994-ecb20e6e3daa": {
+      "name": "Inger Schörling",
+      "candidacy_ids": [
+        "se:candidacy:5f158b63-4aee-41a6-9bad-9c2859a82564"
+      ]
+    },
+    "ae004581-0eac-4bc2-b325-ee95397270a0": {
+      "name": "Pierre Schori",
+      "candidacy_ids": [
+        "se:candidacy:16924465-6311-4407-a7cf-ff5b91307162"
+      ]
+    },
+    "49815b1a-a3fa-4449-8c4a-fca5b2bb62c0": {
+      "name": "Anneli Hulthén",
+      "candidacy_ids": [
+        "se:candidacy:1ab3a08f-833d-440d-a96b-250b0cd0774b"
+      ]
+    },
+    "a4294ce4-8231-4ab8-bace-c8193ec277a8": {
+      "name": "Maj-Britt Theorin",
+      "candidacy_ids": [
+        "se:candidacy:02003780-958b-4740-ac05-67ca7b99e3d5"
+      ]
+    },
+    "e6d150e4-7e90-4de8-86cf-db7007d1d722": {
+      "name": "Marianne Eriksson",
+      "candidacy_ids": [
+        "se:candidacy:da4cc6f6-184c-4baf-b2fe-d07c592dc74d"
+      ]
+    },
+    "5fa8d188-86fe-4828-bfb7-9e39e6e0b49b": {
+      "name": "Herman Schmid",
+      "candidacy_ids": [
+        "se:candidacy:f0973e0b-e122-4f2a-a2fa-16bb898adc18"
       ]
     }
   }

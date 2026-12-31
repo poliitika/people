@@ -13,7 +13,9 @@
     "https://www.valg.im.dk/media/18826/saernummer-af-statistiske-efterretninger-om-valg-til-europa-parlamentet-den-7-juni-2009.pdf",
     "https://www.europarl.europa.eu/meps/en/directory/7",
     "https://www.valg.im.dk/media/7885/europa-parlamentsvalget-den-13-juni-2004.pdf",
-    "https://www.europarl.europa.eu/meps/en/directory/6"
+    "https://www.europarl.europa.eu/meps/en/directory/6",
+    "https://www.valg.im.dk/media/6908/europa-parlamentsvalget-den-10-juni-1999.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/5"
   ],
   "people": {
     "5bec3086-f8a7-49ea-82a7-283a9afd880f": {
@@ -327,11 +329,13 @@
       "name": "Anne E. Jensen",
       "candidacy_ids": [
         "dk:candidacy:586a85b5-a0ea-478c-9382-912f0fddbed3",
-        "dk:candidacy:bb6356c7-5c83-4601-82a1-40675860b0d3"
+        "dk:candidacy:bb6356c7-5c83-4601-82a1-40675860b0d3",
+        "dk:candidacy:3a7f22ff-3ae4-48d7-a088-a7954b73c4d0"
       ],
       "link_sources": {
         "dk:candidacy:586a85b5-a0ea-478c-9382-912f0fddbed3": "https://www.europarl.europa.eu/meps/en/directory/7",
-        "dk:candidacy:bb6356c7-5c83-4601-82a1-40675860b0d3": "https://www.europarl.europa.eu/meps/en/directory/6"
+        "dk:candidacy:bb6356c7-5c83-4601-82a1-40675860b0d3": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "dk:candidacy:3a7f22ff-3ae4-48d7-a088-a7954b73c4d0": "https://www.europarl.europa.eu/meps/en/directory/5"
       }
     },
     "05865fa1-3600-4a0b-a5dd-d5e2a8f0a1e8": {
@@ -361,31 +365,116 @@
     "54439ff3-81c4-4377-a13e-3c1d5b08eb5d": {
       "name": "Jens-Peter Bonde",
       "candidacy_ids": [
-        "dk:candidacy:1bef1392-5b53-452f-87a2-40bce6979162"
-      ]
+        "dk:candidacy:1bef1392-5b53-452f-87a2-40bce6979162",
+        "dk:candidacy:9424940e-9d49-4f68-a923-a829205ff83d"
+      ],
+      "link_sources": {
+        "dk:candidacy:1bef1392-5b53-452f-87a2-40bce6979162": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "dk:candidacy:9424940e-9d49-4f68-a923-a829205ff83d": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "c56bc1aa-5996-4981-b408-d11609c2ae6a": {
       "name": "Ole Krarup",
       "candidacy_ids": [
-        "dk:candidacy:94c202ab-6de8-41a6-bea0-a5c67ba76b78"
-      ]
+        "dk:candidacy:94c202ab-6de8-41a6-bea0-a5c67ba76b78",
+        "dk:candidacy:790fc340-9faa-42a7-9c86-2a0affec1891"
+      ],
+      "link_sources": {
+        "dk:candidacy:94c202ab-6de8-41a6-bea0-a5c67ba76b78": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "dk:candidacy:790fc340-9faa-42a7-9c86-2a0affec1891": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "4e0e2720-588d-4ba7-8380-eb01abd815e7": {
       "name": "Mogens Camre",
       "candidacy_ids": [
-        "dk:candidacy:8b05a38d-cfae-4ee2-971c-e89bf584ce49"
-      ]
+        "dk:candidacy:8b05a38d-cfae-4ee2-971c-e89bf584ce49",
+        "dk:candidacy:ac64fc60-bd0c-4754-b293-00803533ea56"
+      ],
+      "link_sources": {
+        "dk:candidacy:8b05a38d-cfae-4ee2-971c-e89bf584ce49": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "dk:candidacy:ac64fc60-bd0c-4754-b293-00803533ea56": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "cd69745c-2ca4-42f5-bf0b-c0d738c90f6f": {
       "name": "Karin Riis-Jørgensen",
       "candidacy_ids": [
-        "dk:candidacy:3285da02-135e-467d-bdff-c8e8999d489e"
-      ]
+        "dk:candidacy:3285da02-135e-467d-bdff-c8e8999d489e",
+        "dk:candidacy:17922f56-737a-4130-9774-8411b160afa3"
+      ],
+      "link_sources": {
+        "dk:candidacy:3285da02-135e-467d-bdff-c8e8999d489e": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "dk:candidacy:17922f56-737a-4130-9774-8411b160afa3": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
     },
     "e2280447-d0ed-4aae-a3a6-4169a465d08d": {
       "name": "Niels Busk",
       "candidacy_ids": [
-        "dk:candidacy:98a2b39b-14a2-40f0-ac28-35184b65e6a5"
+        "dk:candidacy:98a2b39b-14a2-40f0-ac28-35184b65e6a5",
+        "dk:candidacy:0e6ccf96-9919-41cd-914c-c72247872d0b"
+      ],
+      "link_sources": {
+        "dk:candidacy:98a2b39b-14a2-40f0-ac28-35184b65e6a5": "https://www.europarl.europa.eu/meps/en/directory/6",
+        "dk:candidacy:0e6ccf96-9919-41cd-914c-c72247872d0b": "https://www.europarl.europa.eu/meps/en/directory/5"
+      }
+    },
+    "456b06fa-6805-4f80-8994-b6e4c621f15b": {
+      "name": "Torben Lund",
+      "candidacy_ids": [
+        "dk:candidacy:652de6b2-9f6d-4866-8cb5-805730015223"
+      ]
+    },
+    "4fa3247a-54ee-4495-891d-038379264dd5": {
+      "name": "Freddy Blak",
+      "candidacy_ids": [
+        "dk:candidacy:7939eff8-b42e-4a66-b3a0-499c166804b1"
+      ]
+    },
+    "71165c1e-7776-4746-a13f-27db8cff0354": {
+      "name": "Helle Thorning-Schmidt",
+      "candidacy_ids": [
+        "dk:candidacy:a5bd229b-a35c-4133-9a10-0daae612f1f9"
+      ]
+    },
+    "c7be5c94-9870-4809-ace6-0d6b66cbcb75": {
+      "name": "Lone Dybkjær",
+      "candidacy_ids": [
+        "dk:candidacy:a69ec5d4-8ac6-42ee-8c70-b8f73a45e51e"
+      ]
+    },
+    "66263301-5d6d-4605-8982-eccf16ddac85": {
+      "name": "Christian Rovsing",
+      "candidacy_ids": [
+        "dk:candidacy:73569864-2c91-435d-9b28-4985651bf5a5"
+      ]
+    },
+    "b3affdf4-0ec4-464f-9e06-40552a76d7a2": {
+      "name": "Pernille Frahm",
+      "candidacy_ids": [
+        "dk:candidacy:dbe78f0d-65b5-4255-a4a9-8c5184cd03ba"
+      ]
+    },
+    "0122ba6f-230c-4282-9a39-0fae62e0124b": {
+      "name": "Ulla M. Sandbæk",
+      "candidacy_ids": [
+        "dk:candidacy:088095d3-de57-429a-9e81-0419a0d7ed33"
+      ]
+    },
+    "c79b7fe0-a3dc-4e80-90c8-ccaf34072414": {
+      "name": "Jens Okking",
+      "candidacy_ids": [
+        "dk:candidacy:aca638eb-ad85-4ca8-bdc9-bc82deef5876"
+      ]
+    },
+    "cfbf2c0c-09d7-4e8f-a47a-576b2afd3a3d": {
+      "name": "Bertel Haarder",
+      "candidacy_ids": [
+        "dk:candidacy:8119ad77-7e0a-42ba-b3b8-9c3992eea08e"
+      ]
+    },
+    "35caed4c-8079-4b4c-8acf-2914cb7acc70": {
+      "name": "Ole Andreasen",
+      "candidacy_ids": [
+        "dk:candidacy:bb03c5bb-2e30-44ef-94a1-dcb393393871"
       ]
     }
   }
