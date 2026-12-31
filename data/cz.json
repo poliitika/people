@@ -10,7 +10,9 @@
     "https://www.volby.cz/pls/ep2014/vysledky",
     "https://www.volby.cz/opendata/ep2009/EP2009_reg_20230223_xml.zip",
     "https://www.europarl.europa.eu/meps/en/directory/7",
-    "https://www.europarl.europa.eu/meps/en/directory/8"
+    "https://www.europarl.europa.eu/meps/en/directory/8",
+    "https://volby.gov.cz/opendata/ep2004/EP2004_reg_20230223_xml.zip",
+    "https://www.europarl.europa.eu/meps/en/directory/6"
   ],
   "people": {
     "ab1eeae1-fb11-4921-81c3-b42bd9df3b3a": {
@@ -303,22 +305,26 @@
       "name": "Jiří Maštálka",
       "candidacy_ids": [
         "cz:candidacy:068cf8d3-14df-41f1-ab9f-ccbdb378e1e2",
-        "cz:candidacy:e0ddb833-6202-45c2-b5e8-18c57b5b7e2e"
+        "cz:candidacy:e0ddb833-6202-45c2-b5e8-18c57b5b7e2e",
+        "cz:candidacy:376f2d25-caf8-45dc-8a6e-957af1f15979"
       ],
       "link_sources": {
         "cz:candidacy:068cf8d3-14df-41f1-ab9f-ccbdb378e1e2": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "cz:candidacy:e0ddb833-6202-45c2-b5e8-18c57b5b7e2e": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "cz:candidacy:e0ddb833-6202-45c2-b5e8-18c57b5b7e2e": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:376f2d25-caf8-45dc-8a6e-957af1f15979": "https://www.europarl.europa.eu/meps/en/directory/6"
       }
     },
     "9df14930-537e-425f-8f68-8e8d284db937": {
       "name": "Miloslav Ransdorf",
       "candidacy_ids": [
         "cz:candidacy:69065b61-44d3-4fc5-bd32-3097e7a95d0b",
-        "cz:candidacy:a7f57ce1-9d74-49a7-b213-93dd4d792b8e"
+        "cz:candidacy:a7f57ce1-9d74-49a7-b213-93dd4d792b8e",
+        "cz:candidacy:8c1c9909-4179-4b81-8a84-addd7d5b3d28"
       ],
       "link_sources": {
         "cz:candidacy:69065b61-44d3-4fc5-bd32-3097e7a95d0b": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "cz:candidacy:a7f57ce1-9d74-49a7-b213-93dd4d792b8e": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "cz:candidacy:a7f57ce1-9d74-49a7-b213-93dd4d792b8e": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:8c1c9909-4179-4b81-8a84-addd7d5b3d28": "https://www.europarl.europa.eu/meps/en/directory/6"
       }
     },
     "d88e1027-06aa-4dc1-a170-39002298ad78": {
@@ -372,12 +378,14 @@
       "candidacy_ids": [
         "cz:candidacy:95e52bb7-de8a-4a93-9c70-15f220e2d025",
         "cz:candidacy:00970e12-1857-448c-bcde-c936138b1500",
-        "cz:candidacy:a2295910-b76d-47d0-aba6-6938d8492da0"
+        "cz:candidacy:a2295910-b76d-47d0-aba6-6938d8492da0",
+        "cz:candidacy:1b3fb6e8-2609-498e-9efe-8f91f9356f67"
       ],
       "link_sources": {
         "cz:candidacy:95e52bb7-de8a-4a93-9c70-15f220e2d025": "https://www.volby.cz/opendata/ep2019/EP2019reg20190526.zip",
         "cz:candidacy:00970e12-1857-448c-bcde-c936138b1500": "https://www.volby.cz/opendata/ep2014/EP2014_reg_20230223_xml.zip",
-        "cz:candidacy:a2295910-b76d-47d0-aba6-6938d8492da0": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "cz:candidacy:a2295910-b76d-47d0-aba6-6938d8492da0": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:1b3fb6e8-2609-498e-9efe-8f91f9356f67": "https://www.europarl.europa.eu/meps/en/directory/6"
       }
     },
     "8725a9e8-e8cd-4339-96ce-3ed389c3e885": {
@@ -389,38 +397,68 @@
     "07fd653d-76af-4fa1-bdf3-a5c876d2fdbb": {
       "name": "Zuzana Roithová",
       "candidacy_ids": [
-        "cz:candidacy:0180fb46-ee65-4fef-844d-4b92eb553f76"
-      ]
+        "cz:candidacy:0180fb46-ee65-4fef-844d-4b92eb553f76",
+        "cz:candidacy:2ce67a73-3475-4638-bf44-d3d718dbafa5"
+      ],
+      "link_sources": {
+        "cz:candidacy:0180fb46-ee65-4fef-844d-4b92eb553f76": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:2ce67a73-3475-4638-bf44-d3d718dbafa5": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "89e3fe83-db9a-408e-9223-8d82a2d83043": {
       "name": "Jan Březina",
       "candidacy_ids": [
-        "cz:candidacy:d62c489b-4db0-4b2a-8b76-24426cc79c71"
-      ]
+        "cz:candidacy:d62c489b-4db0-4b2a-8b76-24426cc79c71",
+        "cz:candidacy:719f9335-5886-482e-bbba-2d994a8ff0d0"
+      ],
+      "link_sources": {
+        "cz:candidacy:d62c489b-4db0-4b2a-8b76-24426cc79c71": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:719f9335-5886-482e-bbba-2d994a8ff0d0": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "0c917eb4-7efd-457a-a6fa-1ee59bc3ffb6": {
       "name": "Oldřich Vlasák",
       "candidacy_ids": [
-        "cz:candidacy:3629d83d-a66a-4562-99fe-9ef35f10bd31"
-      ]
+        "cz:candidacy:3629d83d-a66a-4562-99fe-9ef35f10bd31",
+        "cz:candidacy:f728f0a4-0b5b-4196-8aab-3495abadda44"
+      ],
+      "link_sources": {
+        "cz:candidacy:3629d83d-a66a-4562-99fe-9ef35f10bd31": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:f728f0a4-0b5b-4196-8aab-3495abadda44": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "36ad982a-9aa6-4b91-9ac9-4127205574fe": {
       "name": "Milan Cabrnoch",
       "candidacy_ids": [
-        "cz:candidacy:3195180e-e200-4bac-b7b1-09e070f12d6d"
-      ]
+        "cz:candidacy:3195180e-e200-4bac-b7b1-09e070f12d6d",
+        "cz:candidacy:e4499a58-7393-48dd-9166-6bec00ec1234"
+      ],
+      "link_sources": {
+        "cz:candidacy:3195180e-e200-4bac-b7b1-09e070f12d6d": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:e4499a58-7393-48dd-9166-6bec00ec1234": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "549e711f-5490-4d62-b015-a78e034ac222": {
       "name": "Ivo Strejček",
       "candidacy_ids": [
-        "cz:candidacy:2ee4805d-b090-4406-8120-8a8e9b522917"
-      ]
+        "cz:candidacy:2ee4805d-b090-4406-8120-8a8e9b522917",
+        "cz:candidacy:5a7952fd-372d-49e7-b1dc-e6595304a5bb"
+      ],
+      "link_sources": {
+        "cz:candidacy:2ee4805d-b090-4406-8120-8a8e9b522917": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:5a7952fd-372d-49e7-b1dc-e6595304a5bb": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "fb9b17f0-3553-4104-88ad-448424f4ef64": {
       "name": "Miroslav Ouzký",
       "candidacy_ids": [
-        "cz:candidacy:e5cd28a4-bf33-48c8-b440-d6ee03f55f18"
-      ]
+        "cz:candidacy:e5cd28a4-bf33-48c8-b440-d6ee03f55f18",
+        "cz:candidacy:f73f9f93-e3d8-450e-945f-9d5847d62ff1"
+      ],
+      "link_sources": {
+        "cz:candidacy:e5cd28a4-bf33-48c8-b440-d6ee03f55f18": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:f73f9f93-e3d8-450e-945f-9d5847d62ff1": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "b361af50-0ba8-4100-8f4b-418aa6bdb8ce": {
       "name": "Edvard Kožušník",
@@ -431,8 +469,13 @@
     "399b236c-974e-47f7-b0d1-682476a48995": {
       "name": "Hynek Fajmon",
       "candidacy_ids": [
-        "cz:candidacy:b473d050-38a1-4340-af77-725a7845197b"
-      ]
+        "cz:candidacy:b473d050-38a1-4340-af77-725a7845197b",
+        "cz:candidacy:cc2c9a62-c7ce-4c5b-9d49-423cf2a2a496"
+      ],
+      "link_sources": {
+        "cz:candidacy:b473d050-38a1-4340-af77-725a7845197b": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:cc2c9a62-c7ce-4c5b-9d49-423cf2a2a496": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "dc884626-24eb-4164-a07e-4b22f72078c6": {
       "name": "Andrea Češková",
@@ -443,14 +486,24 @@
     "024e3c55-e211-45f3-886a-66785d1efce3": {
       "name": "Vladimír Remek",
       "candidacy_ids": [
-        "cz:candidacy:faa561c1-d56d-459e-b4b2-e31c21427ca7"
-      ]
+        "cz:candidacy:faa561c1-d56d-459e-b4b2-e31c21427ca7",
+        "cz:candidacy:ee012d2a-321d-4f37-98d8-f71ed947697e"
+      ],
+      "link_sources": {
+        "cz:candidacy:faa561c1-d56d-459e-b4b2-e31c21427ca7": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:ee012d2a-321d-4f37-98d8-f71ed947697e": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "4559b10b-ee65-44d0-81c0-3065c2a17cfa": {
       "name": "Jaromír Kohlíček",
       "candidacy_ids": [
-        "cz:candidacy:db878880-ee74-4a78-bd6f-43bc081f7e8c"
-      ]
+        "cz:candidacy:db878880-ee74-4a78-bd6f-43bc081f7e8c",
+        "cz:candidacy:1b46c667-61e0-4983-9ea0-74ba9993e792"
+      ],
+      "link_sources": {
+        "cz:candidacy:db878880-ee74-4a78-bd6f-43bc081f7e8c": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:1b46c667-61e0-4983-9ea0-74ba9993e792": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "dbed865f-6059-4ca1-9e87-e446f0eabb83": {
       "name": "Jiří Havel",
@@ -461,14 +514,24 @@
     "e2abd810-7ddf-456e-925e-d4e753006720": {
       "name": "Richard Falbr",
       "candidacy_ids": [
-        "cz:candidacy:d28460a2-8686-4cf1-8f2b-df571bee908c"
-      ]
+        "cz:candidacy:d28460a2-8686-4cf1-8f2b-df571bee908c",
+        "cz:candidacy:aec0e6d8-14e2-457a-9179-4bee19fbc856"
+      ],
+      "link_sources": {
+        "cz:candidacy:d28460a2-8686-4cf1-8f2b-df571bee908c": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:aec0e6d8-14e2-457a-9179-4bee19fbc856": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "d06b0099-ccff-40f7-a1b2-ae723b7b8c74": {
       "name": "Libor Rouček",
       "candidacy_ids": [
-        "cz:candidacy:600c6f8e-d736-4e1b-9a94-983f1e5c5aa3"
-      ]
+        "cz:candidacy:600c6f8e-d736-4e1b-9a94-983f1e5c5aa3",
+        "cz:candidacy:65b2cb35-f89d-4aec-9885-fd00e9181db5"
+      ],
+      "link_sources": {
+        "cz:candidacy:600c6f8e-d736-4e1b-9a94-983f1e5c5aa3": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "cz:candidacy:65b2cb35-f89d-4aec-9885-fd00e9181db5": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "ebbaa050-62a0-41e5-a6b9-b56a2e4e948d": {
       "name": "Zuzana Brzobohatá",
@@ -480,6 +543,66 @@
       "name": "Robert Dušek",
       "candidacy_ids": [
         "cz:candidacy:2346c447-bcdc-4b1e-b563-902524de2e5d"
+      ]
+    },
+    "8f1a7855-97cd-4768-a111-ba713ded964a": {
+      "name": "Josef Zieleniec",
+      "candidacy_ids": [
+        "cz:candidacy:7b1912b5-d6d2-45a7-a279-4a1f8a7dc7a7"
+      ]
+    },
+    "20a708ca-f3ac-4cbe-9af2-e6a3ce0ad5ce": {
+      "name": "Jana Hybášková",
+      "candidacy_ids": [
+        "cz:candidacy:eef80809-ad2c-48f3-a1ed-e60e4a8433bb"
+      ]
+    },
+    "a4437568-b6be-4773-9c9d-ac529856a2a4": {
+      "name": "Tomáš Zatloukal",
+      "candidacy_ids": [
+        "cz:candidacy:b8ff693d-ad39-4fc1-869f-f4328e7106e6"
+      ]
+    },
+    "a81373c0-9d3c-4032-9afe-6fa090f881ae": {
+      "name": "Petr Duchoň",
+      "candidacy_ids": [
+        "cz:candidacy:6d8c29b6-c7ce-4ccd-a9cc-4ff637de466c"
+      ]
+    },
+    "93d67508-6e35-4e6e-b3f5-686beef5e5b7": {
+      "name": "Nina Škottová",
+      "candidacy_ids": [
+        "cz:candidacy:49f943ed-ce76-4795-97c7-4da30b43d678"
+      ]
+    },
+    "4fbeca5a-632f-437a-b9bf-7ae0ae4fbfdd": {
+      "name": "Jaroslav Zvěřina",
+      "candidacy_ids": [
+        "cz:candidacy:679383b8-ad22-43fc-a7d6-b5d7bd3d14b1"
+      ]
+    },
+    "7dd32bd6-5146-4fb4-82b5-e4a0072038b9": {
+      "name": "Věra Flasarová",
+      "candidacy_ids": [
+        "cz:candidacy:ab84508c-6540-4e37-9489-ceb6538c222a"
+      ]
+    },
+    "1b433425-f7e2-4772-9789-3bab2641aafd": {
+      "name": "Franz Stros",
+      "candidacy_ids": [
+        "cz:candidacy:190f5942-3fba-477d-94c6-40cc5a4acec9"
+      ]
+    },
+    "27dab75b-f124-4f5b-b07c-a5916dcd8a90": {
+      "name": "Vladimír Železný",
+      "candidacy_ids": [
+        "cz:candidacy:cef713bd-772e-4af3-8636-047235cf7f27"
+      ]
+    },
+    "38d91074-17f1-4e0c-8403-16c18c7ce517": {
+      "name": "Jana Bobošíková",
+      "candidacy_ids": [
+        "cz:candidacy:b3e899cc-ecae-462d-b87d-5d41e2aebf96"
       ]
     }
   }

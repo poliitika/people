@@ -13,7 +13,9 @@
     "https://www.europarl.europa.eu/meps/en/directory/8",
     "https://www.europarl.europa.eu/meps/en/directory/9",
     "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
-    "https://www.europarl.europa.eu/meps/en/directory/7"
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
+    "https://www.europarl.europa.eu/meps/en/directory/6"
   ],
   "retrieved_on": "2026-12-31",
   "people": {
@@ -199,15 +201,18 @@
       "candidacy_ids": [
         "ie:candidacy:04b546c7-f3e6-43e4-ab9a-6187f3fc4dad",
         "ie:candidacy:ab7b3056-b1c7-4707-9cfa-fa8ca0cdfe0c",
-        "ie:candidacy:521917e2-44e9-400e-a3bf-b4eaf13f2770"
+        "ie:candidacy:521917e2-44e9-400e-a3bf-b4eaf13f2770",
+        "ie:candidacy:9b78f756-8ae9-4113-8ee2-94c74446eb94"
       ],
       "link_sources": {
         "ie:candidacy:04b546c7-f3e6-43e4-ab9a-6187f3fc4dad": "https://www.europarl.europa.eu/meps/en/directory/9",
         "ie:candidacy:ab7b3056-b1c7-4707-9cfa-fa8ca0cdfe0c": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "ie:candidacy:521917e2-44e9-400e-a3bf-b4eaf13f2770": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "ie:candidacy:521917e2-44e9-400e-a3bf-b4eaf13f2770": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "ie:candidacy:9b78f756-8ae9-4113-8ee2-94c74446eb94": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "name_history": {
-        "ie:candidacy:521917e2-44e9-400e-a3bf-b4eaf13f2770": "Mairead MCGUINNESS"
+        "ie:candidacy:521917e2-44e9-400e-a3bf-b4eaf13f2770": "Mairead MCGUINNESS",
+        "ie:candidacy:9b78f756-8ae9-4113-8ee2-94c74446eb94": "Mairead McGUINNESS"
       }
     },
     "957b7aba-9035-42f2-b67c-6e6cbf399a1b": {
@@ -261,14 +266,17 @@
       "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
       "candidacy_ids": [
         "ie:candidacy:cb789610-a0b4-49a3-b4b6-0c160802c3fd",
-        "ie:candidacy:f24a0232-d3de-44a4-853f-98d3a4dd3eeb"
+        "ie:candidacy:f24a0232-d3de-44a4-853f-98d3a4dd3eeb",
+        "ie:candidacy:d2c50e13-dd31-4f42-8e70-55f574e2a1f9"
       ],
       "link_sources": {
         "ie:candidacy:cb789610-a0b4-49a3-b4b6-0c160802c3fd": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "ie:candidacy:f24a0232-d3de-44a4-853f-98d3a4dd3eeb": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "ie:candidacy:f24a0232-d3de-44a4-853f-98d3a4dd3eeb": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "ie:candidacy:d2c50e13-dd31-4f42-8e70-55f574e2a1f9": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "name_history": {
-        "ie:candidacy:f24a0232-d3de-44a4-853f-98d3a4dd3eeb": "Marian HARKIN"
+        "ie:candidacy:f24a0232-d3de-44a4-853f-98d3a4dd3eeb": "Marian HARKIN",
+        "ie:candidacy:d2c50e13-dd31-4f42-8e70-55f574e2a1f9": "Marian HARKIN"
       }
     },
     "2155b5d3-406b-4acc-949d-e8b2ca26d395": {
@@ -287,14 +295,17 @@
       "source": "https://opendata.housing.gov.ie/dataset/7c9deef1-3ba6-40e2-a205-42eb7c28c166/resource/3456a6b2-760d-43c1-8f09-b4570914b3da/download/euros-2014-results.xlsx",
       "candidacy_ids": [
         "ie:candidacy:676f3ec1-9946-40c3-af89-caa468c97fbb",
-        "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6"
+        "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6",
+        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99"
       ],
       "link_sources": {
         "ie:candidacy:676f3ec1-9946-40c3-af89-caa468c97fbb": "https://www.europarl.europa.eu/meps/en/directory/8",
-        "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6": "https://www.europarl.europa.eu/meps/en/directory/7"
+        "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99": "https://www.europarl.europa.eu/meps/en/directory/6"
       },
       "name_history": {
-        "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6": "Brian CROWLEY"
+        "ie:candidacy:78a2bc40-29fb-4d02-ab03-f666ba7071e6": "Brian CROWLEY",
+        "ie:candidacy:3538a3c0-bd74-4615-9e19-47b086e56d99": "Brian CROWLEY"
       }
     },
     "33f09170-711c-44d6-8417-0b70b8e9bdbd": {
@@ -312,8 +323,13 @@
       "family_name": "DE ROSSA",
       "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
       "candidacy_ids": [
-        "ie:candidacy:6a617066-b73c-44cb-bad8-96b72f649bc6"
-      ]
+        "ie:candidacy:6a617066-b73c-44cb-bad8-96b72f649bc6",
+        "ie:candidacy:de8a8fb3-03bc-40b7-86d4-3d260a0262cb"
+      ],
+      "link_sources": {
+        "ie:candidacy:6a617066-b73c-44cb-bad8-96b72f649bc6": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "ie:candidacy:de8a8fb3-03bc-40b7-86d4-3d260a0262cb": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "9b02017d-a9cb-401b-a127-f10545d602d5": {
       "name": "Joe HIGGINS",
@@ -330,8 +346,13 @@
       "family_name": "MITCHELL",
       "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
       "candidacy_ids": [
-        "ie:candidacy:f909621d-3966-452b-8c01-71150290307a"
-      ]
+        "ie:candidacy:f909621d-3966-452b-8c01-71150290307a",
+        "ie:candidacy:b78e95c4-f080-4c0a-8a19-c982b0896ffc"
+      ],
+      "link_sources": {
+        "ie:candidacy:f909621d-3966-452b-8c01-71150290307a": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "ie:candidacy:b78e95c4-f080-4c0a-8a19-c982b0896ffc": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "dc6f3ed2-6a30-45d8-b4d7-395a886c5061": {
       "name": "Liam AYLWARD",
@@ -339,8 +360,13 @@
       "family_name": "AYLWARD",
       "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
       "candidacy_ids": [
-        "ie:candidacy:ce2e08ab-b2fa-426e-b821-13ceafad17fc"
-      ]
+        "ie:candidacy:ce2e08ab-b2fa-426e-b821-13ceafad17fc",
+        "ie:candidacy:9d1ce9e4-940d-4950-b937-e5b56a192bd0"
+      ],
+      "link_sources": {
+        "ie:candidacy:ce2e08ab-b2fa-426e-b821-13ceafad17fc": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "ie:candidacy:9d1ce9e4-940d-4950-b937-e5b56a192bd0": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "359a9e10-8805-4fb5-810b-12628245fce1": {
       "name": "Pat The Cope GALLAGER",
@@ -357,8 +383,13 @@
       "family_name": "HIGGINS",
       "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
       "candidacy_ids": [
-        "ie:candidacy:3f1a54f9-aeed-47ec-abb1-186ca8643de2"
-      ]
+        "ie:candidacy:3f1a54f9-aeed-47ec-abb1-186ca8643de2",
+        "ie:candidacy:c221c768-a8f6-4304-bc2d-378fff519282"
+      ],
+      "link_sources": {
+        "ie:candidacy:3f1a54f9-aeed-47ec-abb1-186ca8643de2": "https://www.europarl.europa.eu/meps/en/directory/7",
+        "ie:candidacy:c221c768-a8f6-4304-bc2d-378fff519282": "https://www.europarl.europa.eu/meps/en/directory/6"
+      }
     },
     "fde3b381-2c8c-4146-8c62-063efc1b2d27": {
       "name": "Alan KELLY",
@@ -367,6 +398,60 @@
       "source": "https://opendata.housing.gov.ie/dataset/3d0d64c7-bf99-4386-8d18-bd34e41ad455/resource/cc7d63a4-6357-4c0c-901d-579fa7ec8ec4/download/euros-2009-results.xlsx",
       "candidacy_ids": [
         "ie:candidacy:00f41b49-5526-47df-bb96-94b06b607007"
+      ]
+    },
+    "80660123-f1f9-4729-a59e-eabaf08a2367": {
+      "name": "Mary Lou McDonald",
+      "given_name": "Mary Lou",
+      "family_name": "McDonald",
+      "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
+      "candidacy_ids": [
+        "ie:candidacy:56457ae0-3816-4503-b7a0-0b47065b7d8e"
+      ]
+    },
+    "4a4f99a1-3431-4c1b-a9a0-e49b4f08e5cf": {
+      "name": "Eoin RYAN",
+      "given_name": "Eoin",
+      "family_name": "RYAN",
+      "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
+      "candidacy_ids": [
+        "ie:candidacy:0047e92f-35d0-4e3e-95d6-ac83910aaa23"
+      ]
+    },
+    "2c3b1072-9540-4a5d-8a91-70044bf9c3de": {
+      "name": "Avril DOYLE",
+      "given_name": "Avril",
+      "family_name": "DOYLE",
+      "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
+      "candidacy_ids": [
+        "ie:candidacy:58f2cdaf-bcf3-4185-8855-453a03b75a91"
+      ]
+    },
+    "7d5ecd0d-bd73-4550-b6a6-3c5d0998b5d5": {
+      "name": "Seán Ó NEACHTAIN",
+      "given_name": "Seán",
+      "family_name": "Ó NEACHTAIN",
+      "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
+      "candidacy_ids": [
+        "ie:candidacy:c239f1bc-e1e0-48cc-bf44-5df6dd97da0d"
+      ]
+    },
+    "c3708ae8-97e7-43c3-a35f-fdfb032a775c": {
+      "name": "Simon COVENEY",
+      "given_name": "Simon",
+      "family_name": "COVENEY",
+      "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
+      "candidacy_ids": [
+        "ie:candidacy:92fa0b0b-21fb-48ea-b088-d2efb865a08b"
+      ]
+    },
+    "fc371168-185d-4545-87c2-f506081c4161": {
+      "name": "Kathy SINNOTT",
+      "given_name": "Kathy",
+      "family_name": "SINNOTT",
+      "source": "https://opendata.housing.gov.ie/dataset/f07aa87c-5c2d-40fa-8d49-a42e94fda7b1/resource/274dcaa6-5ad5-43ad-9206-10f27d558bc5/download/euros-2004-results.xlsx",
+      "candidacy_ids": [
+        "ie:candidacy:4b587401-f820-46a6-ab2a-5eaf525a94cf"
       ]
     }
   }
