@@ -98,7 +98,10 @@
     "https://pxdata.stat.fi/PxWeb/api/v1/fi/StatFin_Passiivi/euvaa/410_euvaa_2004_2009-06-01_tau_123_fi.px",
     "https://stat.fi/tk/he/vaalit/vaalit99euro/vaalit1999eur_aanisuuruusj.xls",
     "https://stat.fi/tk/he/vaalit/vaalit99euro/ehdonimet_eu99.html",
-    "https://www.europarl.europa.eu/meps/en/directory/5"
+    "https://www.europarl.europa.eu/meps/en/directory/5",
+    "https://stat.fi/tk/he/vaalit/vaalit96euro/eued96.html",
+    "https://www.europarl.europa.eu/meps/en/directory/4",
+    "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
   ],
   "retrieved_on": "2026-12-31",
   "name_pattern": "{given_name} {family_name}",
@@ -4978,16 +4981,19 @@
         "fi:candidacy:f4f81f1e-7012-4443-b84a-4c7f5f879155",
         "fi:candidacy:8782faba-08b5-4b38-8284-49b9aeb4fee8",
         "fi:candidacy:6cf2220e-8729-492a-af10-85a09a843d66",
-        "fi:candidacy:910aa20d-7a1b-4e61-83c2-8597d0471b2b"
+        "fi:candidacy:910aa20d-7a1b-4e61-83c2-8597d0471b2b",
+        "fi:candidacy:052e3fac-449a-4a22-8649-200b2d8c5938"
       ],
       "link_sources": {
         "fi:candidacy:f4f81f1e-7012-4443-b84a-4c7f5f879155": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
         "fi:candidacy:8782faba-08b5-4b38-8284-49b9aeb4fee8": "https://tulospalvelu.vaalit.fi/E-2015/e-2015_ehd_maa.csv.zip",
         "fi:candidacy:6cf2220e-8729-492a-af10-85a09a843d66": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "fi:candidacy:910aa20d-7a1b-4e61-83c2-8597d0471b2b": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "fi:candidacy:910aa20d-7a1b-4e61-83c2-8597d0471b2b": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "fi:candidacy:052e3fac-449a-4a22-8649-200b2d8c5938": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "fi:candidacy:910aa20d-7a1b-4e61-83c2-8597d0471b2b": "Väyrynen Paavo"
+        "fi:candidacy:910aa20d-7a1b-4e61-83c2-8597d0471b2b": "Väyrynen Paavo",
+        "fi:candidacy:052e3fac-449a-4a22-8649-200b2d8c5938": "Väyrynen Paavo"
       }
     },
     "eb049369-9ff9-420c-824e-5bd9205a9b77": {
@@ -5088,16 +5094,19 @@
         "fi:candidacy:8aad1506-1a48-4541-9c29-d2ae05c43938",
         "fi:candidacy:4e2c30c5-639b-4a4f-a8d5-a3b8f359d345",
         "fi:candidacy:898d7f5a-2cf8-4dad-be08-beef6bcdb17d",
-        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525"
+        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525",
+        "fi:candidacy:70faf0dc-7381-4b71-96fe-c2e09d7bad72"
       ],
       "link_sources": {
         "fi:candidacy:8aad1506-1a48-4541-9c29-d2ae05c43938": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
         "fi:candidacy:4e2c30c5-639b-4a4f-a8d5-a3b8f359d345": "https://www.hel.fi/hel2/tietokeskus/julkaisut/pdf/11_05_10_Tutkimuskatsaus_3_Hakkarainen.pdf#page=15",
         "fi:candidacy:898d7f5a-2cf8-4dad-be08-beef6bcdb17d": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/helsinginvaalipiiri.html",
-        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html"
+        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html",
+        "fi:candidacy:70faf0dc-7381-4b71-96fe-c2e09d7bad72": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525": "Thors Astrid"
+        "fi:candidacy:ab590d50-fd73-4773-9ce9-05b285cb8525": "Thors Astrid",
+        "fi:candidacy:70faf0dc-7381-4b71-96fe-c2e09d7bad72": "Thors Astrid"
       }
     },
     "0e0fc76c-b547-424a-98d8-6a6340433e70": {
@@ -5173,16 +5182,19 @@
         "fi:candidacy:91fba9fb-062a-4e11-bbb5-275e47d50f66",
         "fi:candidacy:0b2a8928-e71b-432c-8508-00516c2f6d2a",
         "fi:candidacy:bfdccbcd-4404-4c0f-b170-e579571ad6ca",
-        "fi:candidacy:d42a5263-4d03-4283-b922-3316a206db58"
+        "fi:candidacy:d42a5263-4d03-4283-b922-3316a206db58",
+        "fi:candidacy:65b79bb7-1f9d-49a8-9db3-434e53e61c7c"
       ],
       "link_sources": {
         "fi:candidacy:91fba9fb-062a-4e11-bbb5-275e47d50f66": "https://tulospalvelu.vaalit.fi/EKV-2011/en/ehd_maa.csv",
         "fi:candidacy:0b2a8928-e71b-432c-8508-00516c2f6d2a": "https://tulospalvelu.vaalit.fi/EKV-2011/e-2011_ehd_maa.csv.zip",
         "fi:candidacy:bfdccbcd-4404-4c0f-b170-e579571ad6ca": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html",
-        "fi:candidacy:d42a5263-4d03-4283-b922-3316a206db58": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html"
+        "fi:candidacy:d42a5263-4d03-4283-b922-3316a206db58": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html",
+        "fi:candidacy:65b79bb7-1f9d-49a8-9db3-434e53e61c7c": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "fi:candidacy:d42a5263-4d03-4283-b922-3316a206db58": "Matikainen-Kallström Marjo"
+        "fi:candidacy:d42a5263-4d03-4283-b922-3316a206db58": "Matikainen-Kallström Marjo",
+        "fi:candidacy:65b79bb7-1f9d-49a8-9db3-434e53e61c7c": "Matikainen-Kallström Marjo"
       }
     },
     "e22c504b-003b-406c-888e-6672ad523abc": {
@@ -6494,7 +6506,8 @@
         "fi:candidacy:17c9e582-4fb7-45c2-a77c-f8b072efb29d",
         "fi:candidacy:53f23acc-2805-4ab5-9256-cf2272e59f70",
         "fi:candidacy:6571047d-9533-4a12-afae-88a372dd7d81",
-        "fi:candidacy:5be9ef6e-9822-4da5-95df-86e49a0b5079"
+        "fi:candidacy:5be9ef6e-9822-4da5-95df-86e49a0b5079",
+        "fi:candidacy:8a699bdb-8456-4b47-aaa6-4c4c7c2c60cc"
       ],
       "link_sources": {
         "fi:candidacy:54c2d1e5-2ab2-48df-9c6a-b6f2763dadab": "https://tulospalvelu.vaalit.fi/EPV-2019/epv-2019_ehd_maa.csv.zip",
@@ -6502,10 +6515,12 @@
         "fi:candidacy:17c9e582-4fb7-45c2-a77c-f8b072efb29d": "https://tulospalvelu.vaalit.fi/EPV-2014/epv-2014_ehd_maa.csv.zip",
         "fi:candidacy:53f23acc-2805-4ab5-9256-cf2272e59f70": "https://tulospalvelu.vaalit.fi/EP2009/e/ehd_listat/kokomaa.html",
         "fi:candidacy:6571047d-9533-4a12-afae-88a372dd7d81": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/uudenmaanvaalipiiri.html",
-        "fi:candidacy:5be9ef6e-9822-4da5-95df-86e49a0b5079": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html"
+        "fi:candidacy:5be9ef6e-9822-4da5-95df-86e49a0b5079": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/uudenmaanvaalipiiri.html",
+        "fi:candidacy:8a699bdb-8456-4b47-aaa6-4c4c7c2c60cc": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "fi:candidacy:5be9ef6e-9822-4da5-95df-86e49a0b5079": "Hautala Heidi"
+        "fi:candidacy:5be9ef6e-9822-4da5-95df-86e49a0b5079": "Hautala Heidi",
+        "fi:candidacy:8a699bdb-8456-4b47-aaa6-4c4c7c2c60cc": "Hautala Heidi"
       }
     },
     "30876cf3-1af0-49ff-9656-c5a62753a946": {
@@ -6988,14 +7003,20 @@
       "source": "https://tulospalvelu.vaalit.fi/EP2004/e/ehd_listat/kokomaa.html",
       "candidacy_ids": [
         "fi:candidacy:0ee0f3fc-d029-4f7a-8d98-b034b4c85cc3",
-        "fi:candidacy:9d566bec-0aff-4316-b237-a6b881db9aca"
+        "fi:candidacy:9d566bec-0aff-4316-b237-a6b881db9aca",
+        "fi:candidacy:b8b8750f-0acc-4203-8e33-263630c5ffae",
+        "fi:candidacy:ef2ba478-9052-4a70-8645-5918da637839"
       ],
       "link_sources": {
         "fi:candidacy:0ee0f3fc-d029-4f7a-8d98-b034b4c85cc3": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "fi:candidacy:9d566bec-0aff-4316-b237-a6b881db9aca": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "fi:candidacy:9d566bec-0aff-4316-b237-a6b881db9aca": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "fi:candidacy:b8b8750f-0acc-4203-8e33-263630c5ffae": "https://www.europarl.europa.eu/meps/en/directory/4",
+        "fi:candidacy:ef2ba478-9052-4a70-8645-5918da637839": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
       },
       "name_history": {
-        "fi:candidacy:9d566bec-0aff-4316-b237-a6b881db9aca": "Seppänen Esko"
+        "fi:candidacy:9d566bec-0aff-4316-b237-a6b881db9aca": "Seppänen Esko",
+        "fi:candidacy:b8b8750f-0acc-4203-8e33-263630c5ffae": "Seppänen Esko",
+        "fi:candidacy:ef2ba478-9052-4a70-8645-5918da637839": "Seppänen Esko"
       }
     },
     "cbfbae1d-35fc-4067-be81-e84732d76943": {
@@ -7014,14 +7035,20 @@
       "source": "https://tulospalvelu.vaalit.fi/EP2004/e/ehd_listat/kokomaa.html",
       "candidacy_ids": [
         "fi:candidacy:422f3677-c94a-4c89-a102-97adb6540384",
-        "fi:candidacy:9a1f8f8c-814e-45a1-9afe-20e335c72a2f"
+        "fi:candidacy:9a1f8f8c-814e-45a1-9afe-20e335c72a2f",
+        "fi:candidacy:3e022166-4345-44c4-abb2-5bf4e56aa7aa",
+        "fi:candidacy:c39ff856-00fe-49b4-bcb9-186897f45f84"
       ],
       "link_sources": {
         "fi:candidacy:422f3677-c94a-4c89-a102-97adb6540384": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "fi:candidacy:9a1f8f8c-814e-45a1-9afe-20e335c72a2f": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "fi:candidacy:9a1f8f8c-814e-45a1-9afe-20e335c72a2f": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "fi:candidacy:3e022166-4345-44c4-abb2-5bf4e56aa7aa": "https://www.europarl.europa.eu/meps/en/directory/4",
+        "fi:candidacy:c39ff856-00fe-49b4-bcb9-186897f45f84": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
       },
       "name_history": {
-        "fi:candidacy:9a1f8f8c-814e-45a1-9afe-20e335c72a2f": "Paasilinna Reino"
+        "fi:candidacy:9a1f8f8c-814e-45a1-9afe-20e335c72a2f": "Paasilinna Reino",
+        "fi:candidacy:3e022166-4345-44c4-abb2-5bf4e56aa7aa": "Paasilinna Reino",
+        "fi:candidacy:c39ff856-00fe-49b4-bcb9-186897f45f84": "Paasilinna Reino"
       }
     },
     "2766b163-eca3-4bde-854a-3b8bf19bd471": {
@@ -7048,14 +7075,17 @@
       "source": "https://tulospalvelu.vaalit.fi/EP2004/e/ehd_listat/kokomaa.html",
       "candidacy_ids": [
         "fi:candidacy:4905d62c-9da9-4a1c-8847-84ae7cc971aa",
-        "fi:candidacy:98186ce0-5ac5-48d7-9925-c8d7af7dfdaf"
+        "fi:candidacy:98186ce0-5ac5-48d7-9925-c8d7af7dfdaf",
+        "fi:candidacy:fe3d4dd6-d76d-4744-90fe-2bfd90824b3a"
       ],
       "link_sources": {
         "fi:candidacy:4905d62c-9da9-4a1c-8847-84ae7cc971aa": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "fi:candidacy:98186ce0-5ac5-48d7-9925-c8d7af7dfdaf": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "fi:candidacy:98186ce0-5ac5-48d7-9925-c8d7af7dfdaf": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "fi:candidacy:fe3d4dd6-d76d-4744-90fe-2bfd90824b3a": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "fi:candidacy:98186ce0-5ac5-48d7-9925-c8d7af7dfdaf": "Virrankoski Kyösti"
+        "fi:candidacy:98186ce0-5ac5-48d7-9925-c8d7af7dfdaf": "Virrankoski Kyösti",
+        "fi:candidacy:fe3d4dd6-d76d-4744-90fe-2bfd90824b3a": "Virrankoski Kyösti"
       }
     },
     "86e51d27-8fcb-4b04-89ef-b9d548a15890": {
@@ -7132,6 +7162,51 @@
         "fi:candidacy:1ab6c5cb-6968-40fa-8dcd-4378b6b03d7d": "https://tulospalvelu.vaalit.fi/E2003/s/ehd_listat/helsinginvaalipiiri.html",
         "fi:candidacy:6381d254-d799-48c2-a210-55ca521bd5cd": "https://tulospalvelu.vaalit.fi/E2007/s/ehd_listat/pirkanmaanvaalipiiri.html"
       }
+    },
+    "7b389c8d-f3bb-4f40-ad9e-cbc2ca08a4e8": {
+      "name": "Pertti Paasio",
+      "given_name": "Pertti",
+      "family_name": "Paasio",
+      "ballot_name": "Paasio Pertti",
+      "source": "https://stat.fi/tk/he/vaalit/vaalit96euro/eued96.html",
+      "candidacy_ids": [
+        "fi:candidacy:0e65e55b-6656-483e-9505-b29ff67f5ce5",
+        "fi:candidacy:65c6da4d-26c2-4df9-afae-fb2b6e8b2ac1"
+      ],
+      "link_sources": {
+        "fi:candidacy:0e65e55b-6656-483e-9505-b29ff67f5ce5": "https://www.europarl.europa.eu/meps/en/directory/4",
+        "fi:candidacy:65c6da4d-26c2-4df9-afae-fb2b6e8b2ac1": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1996/767"
+      }
+    },
+    "c85eed13-6bac-45b1-acde-c6c522099e07": {
+      "name": "Jörn Donner",
+      "given_name": "Jörn",
+      "family_name": "Donner",
+      "ballot_name": "Donner Jörn",
+      "source": "https://stat.fi/tk/he/vaalit/vaalit96euro/eued96.html",
+      "candidacy_ids": [
+        "fi:candidacy:ffd8b3a7-0dbf-447f-b8c8-36bb390d9cb7"
+      ]
+    },
+    "520068fe-a692-48b3-b8ef-87618b9e96fe": {
+      "name": "Raimo Ilaskivi",
+      "given_name": "Raimo",
+      "family_name": "Ilaskivi",
+      "ballot_name": "Ilaskivi Raimo",
+      "source": "https://stat.fi/tk/he/vaalit/vaalit96euro/eued96.html",
+      "candidacy_ids": [
+        "fi:candidacy:9ec96b82-f4f3-459f-b65e-bfb4a921831b"
+      ]
+    },
+    "52338ab0-e8c5-47e1-a712-dbc852985a49": {
+      "name": "Jyrki Otila",
+      "given_name": "Jyrki",
+      "family_name": "Otila",
+      "ballot_name": "Otila Jyrki",
+      "source": "https://stat.fi/tk/he/vaalit/vaalit96euro/eued96.html",
+      "candidacy_ids": [
+        "fi:candidacy:3d09aaa6-d411-4efd-8445-015a51bd65a9"
+      ]
     }
   }
 }

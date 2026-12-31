@@ -19,7 +19,9 @@
     "https://www.bmi.gv.at/412/europawahlen/europawahl_2004/files/euwahl04_erge_verlaut.pdf",
     "https://www.europarl.europa.eu/meps/en/directory/6",
     "https://www.bmi.gv.at/412/europawahlen/europawahl_1999/files/eu99wahlvorschlaege.pdf",
-    "https://www.europarl.europa.eu/meps/en/directory/5"
+    "https://www.europarl.europa.eu/meps/en/directory/5",
+    "https://www.bmi.gv.at/412/europawahlen/europawahl_1996/files/broschuere_euw_1996_nd.pdf",
+    "https://www.europarl.europa.eu/meps/en/directory/4"
   ],
   "people": {
     "a72e21fe-b56c-4606-b29a-8f720daccdcb": {
@@ -337,7 +339,8 @@
         "at:candidacy:8866182b-0933-4464-bc34-828fb8cc1876",
         "at:candidacy:a28244f0-397a-41b4-a207-d955cfd40752",
         "at:candidacy:2ba608ac-ee89-4616-b9c0-c6ffbd60196d",
-        "at:candidacy:5ff9c12d-c60e-4441-b1dd-f91c6700015f"
+        "at:candidacy:5ff9c12d-c60e-4441-b1dd-f91c6700015f",
+        "at:candidacy:c4ecc265-6cf6-4da7-99f7-e215e72ec25b"
       ],
       "given_name": "Paul",
       "family_name": "Rübig",
@@ -345,7 +348,8 @@
         "at:candidacy:8866182b-0933-4464-bc34-828fb8cc1876": "https://www.europarl.europa.eu/meps/en/directory/8",
         "at:candidacy:a28244f0-397a-41b4-a207-d955cfd40752": "https://www.europarl.europa.eu/meps/en/directory/7",
         "at:candidacy:2ba608ac-ee89-4616-b9c0-c6ffbd60196d": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:5ff9c12d-c60e-4441-b1dd-f91c6700015f": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:5ff9c12d-c60e-4441-b1dd-f91c6700015f": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:c4ecc265-6cf6-4da7-99f7-e215e72ec25b": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "d731d4de-b397-4b72-a6d9-37c73584d72a": {
@@ -474,14 +478,16 @@
       "candidacy_ids": [
         "at:candidacy:c0033807-7522-4ff8-a181-ef38860a5a53",
         "at:candidacy:4a6a7f40-55ea-4c49-8c01-d5f634add06d",
-        "at:candidacy:d21d7749-76c5-44bb-afff-bc13e5ff4d81"
+        "at:candidacy:d21d7749-76c5-44bb-afff-bc13e5ff4d81",
+        "at:candidacy:6483db3e-6726-46f8-af23-0b8e7f705930"
       ],
       "given_name": "Johannes",
       "family_name": "Swoboda",
       "link_sources": {
         "at:candidacy:c0033807-7522-4ff8-a181-ef38860a5a53": "https://www.europarl.europa.eu/meps/en/directory/7",
         "at:candidacy:4a6a7f40-55ea-4c49-8c01-d5f634add06d": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:d21d7749-76c5-44bb-afff-bc13e5ff4d81": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:d21d7749-76c5-44bb-afff-bc13e5ff4d81": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:6483db3e-6726-46f8-af23-0b8e7f705930": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "259db91e-4674-474a-8b11-462e26c4fd48": {
@@ -574,29 +580,34 @@
       "name": "Maria-Margarethe Berger",
       "candidacy_ids": [
         "at:candidacy:07fd6f5e-b568-4ff2-9438-2231e47ed671",
-        "at:candidacy:c00413af-9a24-42c0-b35c-548412c739a6"
+        "at:candidacy:c00413af-9a24-42c0-b35c-548412c739a6",
+        "at:candidacy:14c4c331-8eec-4f99-925d-544e14f5d98d"
       ],
       "given_name": "Maria-Margarethe",
       "family_name": "Berger",
       "link_sources": {
         "at:candidacy:07fd6f5e-b568-4ff2-9438-2231e47ed671": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:c00413af-9a24-42c0-b35c-548412c739a6": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:c00413af-9a24-42c0-b35c-548412c739a6": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:14c4c331-8eec-4f99-925d-544e14f5d98d": "https://www.europarl.europa.eu/meps/en/directory/4"
       },
       "name_history": {
-        "at:candidacy:c00413af-9a24-42c0-b35c-548412c739a6": "Maria Berger"
+        "at:candidacy:c00413af-9a24-42c0-b35c-548412c739a6": "Maria Berger",
+        "at:candidacy:14c4c331-8eec-4f99-925d-544e14f5d98d": "Maria Berger"
       }
     },
     "1bd74355-6f77-4969-b550-ac96895bea02": {
       "name": "Herbert Bösch",
       "candidacy_ids": [
         "at:candidacy:9c2da818-5f4e-484e-a9d7-0b1082c0d443",
-        "at:candidacy:ba8095a9-abf1-4524-9ba5-6510f890c797"
+        "at:candidacy:ba8095a9-abf1-4524-9ba5-6510f890c797",
+        "at:candidacy:224c61e9-1567-40d7-b548-8521391046ea"
       ],
       "given_name": "Herbert",
       "family_name": "Bösch",
       "link_sources": {
         "at:candidacy:9c2da818-5f4e-484e-a9d7-0b1082c0d443": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:ba8095a9-abf1-4524-9ba5-6510f890c797": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:ba8095a9-abf1-4524-9ba5-6510f890c797": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:224c61e9-1567-40d7-b548-8521391046ea": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "19d622c7-81c5-43e2-b5d3-5c35592943c7": {
@@ -616,13 +627,15 @@
       "name": "Harald Ettl",
       "candidacy_ids": [
         "at:candidacy:e1763076-8d12-4adc-92bc-07d2848d1611",
-        "at:candidacy:c309addc-900d-4680-8259-5b8133beb40d"
+        "at:candidacy:c309addc-900d-4680-8259-5b8133beb40d",
+        "at:candidacy:682be4a2-6aa0-4626-ab37-92dba94bc96b"
       ],
       "given_name": "Harald",
       "family_name": "Ettl",
       "link_sources": {
         "at:candidacy:e1763076-8d12-4adc-92bc-07d2848d1611": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:c309addc-900d-4680-8259-5b8133beb40d": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:c309addc-900d-4680-8259-5b8133beb40d": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:682be4a2-6aa0-4626-ab37-92dba94bc96b": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "681fc902-61b0-482a-93a0-4d1eefff1353": {
@@ -642,52 +655,63 @@
       "name": "Ursula Schweiger-Stenzel",
       "candidacy_ids": [
         "at:candidacy:ca4e891c-5955-4304-91c8-5115a7926d59",
-        "at:candidacy:7ddcf708-7d1d-49fc-b85a-94a843e1e239"
+        "at:candidacy:7ddcf708-7d1d-49fc-b85a-94a843e1e239",
+        "at:candidacy:d6642268-1029-4930-8887-1d904ca8bd4d"
       ],
       "given_name": "Ursula",
       "family_name": "Schweiger-Stenzel",
       "link_sources": {
         "at:candidacy:ca4e891c-5955-4304-91c8-5115a7926d59": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:7ddcf708-7d1d-49fc-b85a-94a843e1e239": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:7ddcf708-7d1d-49fc-b85a-94a843e1e239": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:d6642268-1029-4930-8887-1d904ca8bd4d": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "at:candidacy:d6642268-1029-4930-8887-1d904ca8bd4d": "Ursula Stenzel"
       }
     },
     "911bc55f-3d97-428a-a308-25c7b1f9d69e": {
       "name": "Reinhard Rack",
       "candidacy_ids": [
         "at:candidacy:3f9a54fc-361f-4382-be2c-d176b2b36886",
-        "at:candidacy:3b61f445-869c-48e5-a715-502d0fffa104"
+        "at:candidacy:3b61f445-869c-48e5-a715-502d0fffa104",
+        "at:candidacy:39327be2-45dc-4d58-a544-d61f02f2b8bf"
       ],
       "given_name": "Reinhard",
       "family_name": "Rack",
       "link_sources": {
         "at:candidacy:3f9a54fc-361f-4382-be2c-d176b2b36886": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:3b61f445-869c-48e5-a715-502d0fffa104": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:3b61f445-869c-48e5-a715-502d0fffa104": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:39327be2-45dc-4d58-a544-d61f02f2b8bf": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "030495a1-9753-4864-9fca-41ff955ac125": {
       "name": "Agnes Schierhuber",
       "candidacy_ids": [
         "at:candidacy:3690f157-4e70-446e-92d6-2355eb540367",
-        "at:candidacy:3cd850ef-4593-4627-9e3e-790f06e1a393"
+        "at:candidacy:3cd850ef-4593-4627-9e3e-790f06e1a393",
+        "at:candidacy:0107dba9-e233-44f4-b0d2-64ea21a2f38f"
       ],
       "given_name": "Agnes",
       "family_name": "Schierhuber",
       "link_sources": {
         "at:candidacy:3690f157-4e70-446e-92d6-2355eb540367": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:3cd850ef-4593-4627-9e3e-790f06e1a393": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:3cd850ef-4593-4627-9e3e-790f06e1a393": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:0107dba9-e233-44f4-b0d2-64ea21a2f38f": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "98106444-b64b-4cce-a873-090cca8f6522": {
       "name": "Johannes Voggenhuber",
       "candidacy_ids": [
         "at:candidacy:c85c18fe-e810-4822-8351-259e2327c088",
-        "at:candidacy:31b7f54a-75bd-4b7b-b707-835379db9105"
+        "at:candidacy:31b7f54a-75bd-4b7b-b707-835379db9105",
+        "at:candidacy:f1a91d00-ae94-4400-8477-af77fd204341"
       ],
       "given_name": "Johannes",
       "family_name": "Voggenhuber",
       "link_sources": {
         "at:candidacy:c85c18fe-e810-4822-8351-259e2327c088": "https://www.europarl.europa.eu/meps/en/directory/6",
-        "at:candidacy:31b7f54a-75bd-4b7b-b707-835379db9105": "https://www.europarl.europa.eu/meps/en/directory/5"
+        "at:candidacy:31b7f54a-75bd-4b7b-b707-835379db9105": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:f1a91d00-ae94-4400-8477-af77fd204341": "https://www.europarl.europa.eu/meps/en/directory/4"
       }
     },
     "b2ec0f77-fbc4-452b-96b4-44fd8aad5765": {
@@ -701,50 +725,83 @@
     "cd853c8c-23d5-4d11-b035-4c55a3e1a7ee": {
       "name": "Hubert Pirker",
       "candidacy_ids": [
-        "at:candidacy:d8b29182-cfb0-4abc-9520-dba987de1acf"
+        "at:candidacy:d8b29182-cfb0-4abc-9520-dba987de1acf",
+        "at:candidacy:f2c989be-0444-4a6a-ae3f-cad8bd733ce8"
       ],
       "given_name": "Hubert",
-      "family_name": "Pirker"
+      "family_name": "Pirker",
+      "link_sources": {
+        "at:candidacy:d8b29182-cfb0-4abc-9520-dba987de1acf": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:f2c989be-0444-4a6a-ae3f-cad8bd733ce8": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "c080909a-270e-47bb-ac18-105d00586563": {
       "name": "Marilies Flemming",
       "candidacy_ids": [
-        "at:candidacy:cb0a130e-37fe-4c7e-83ac-499b917be12a"
+        "at:candidacy:cb0a130e-37fe-4c7e-83ac-499b917be12a",
+        "at:candidacy:a9f1c1ed-281b-43a6-9340-bc6fbd9de7f5"
       ],
       "given_name": "Marilies",
-      "family_name": "Flemming"
+      "family_name": "Flemming",
+      "link_sources": {
+        "at:candidacy:cb0a130e-37fe-4c7e-83ac-499b917be12a": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:a9f1c1ed-281b-43a6-9340-bc6fbd9de7f5": "https://www.europarl.europa.eu/meps/en/directory/4"
+      },
+      "name_history": {
+        "at:candidacy:a9f1c1ed-281b-43a6-9340-bc6fbd9de7f5": "Maria Flemming"
+      }
     },
     "590d6f04-41a7-4a74-8920-7ced62705ac5": {
       "name": "Daniela Raschhofer",
       "candidacy_ids": [
-        "at:candidacy:f6dcabea-6cfb-4de0-9ece-3d768927186f"
+        "at:candidacy:f6dcabea-6cfb-4de0-9ece-3d768927186f",
+        "at:candidacy:3018e007-e169-499f-9c31-d02b46c2cc82"
       ],
       "given_name": "Daniela",
-      "family_name": "Raschhofer"
+      "family_name": "Raschhofer",
+      "link_sources": {
+        "at:candidacy:f6dcabea-6cfb-4de0-9ece-3d768927186f": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:3018e007-e169-499f-9c31-d02b46c2cc82": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "56c97a39-cd6c-4863-88ba-f5d95042ed52": {
       "name": "Peter Sichrovsky",
       "candidacy_ids": [
-        "at:candidacy:2a971a3b-0e8e-4631-bb96-57af63cd5348"
+        "at:candidacy:2a971a3b-0e8e-4631-bb96-57af63cd5348",
+        "at:candidacy:f01f10be-78a2-42c3-aad2-e10ee991b777"
       ],
       "given_name": "Peter",
-      "family_name": "Sichrovsky"
+      "family_name": "Sichrovsky",
+      "link_sources": {
+        "at:candidacy:2a971a3b-0e8e-4631-bb96-57af63cd5348": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:f01f10be-78a2-42c3-aad2-e10ee991b777": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "283cbb65-70ee-4279-88ed-01776fb5ad4f": {
       "name": "Johann Kronberger",
       "candidacy_ids": [
-        "at:candidacy:76626f08-8e70-41dd-824c-1b285f3f7076"
+        "at:candidacy:76626f08-8e70-41dd-824c-1b285f3f7076",
+        "at:candidacy:d83340be-fa70-446b-9c45-02db839572f0"
       ],
       "given_name": "Johann",
-      "family_name": "Kronberger"
+      "family_name": "Kronberger",
+      "link_sources": {
+        "at:candidacy:76626f08-8e70-41dd-824c-1b285f3f7076": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:d83340be-fa70-446b-9c45-02db839572f0": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "4787e6b9-0d5c-4ce4-acf7-7240157e3f32": {
       "name": "Gerhard Hager",
       "candidacy_ids": [
-        "at:candidacy:36c77360-92fb-4822-9ade-25a09ea0a8f1"
+        "at:candidacy:36c77360-92fb-4822-9ade-25a09ea0a8f1",
+        "at:candidacy:8573e834-94da-4903-899e-be3281fdff9a"
       ],
       "given_name": "Gerhard",
-      "family_name": "Hager"
+      "family_name": "Hager",
+      "link_sources": {
+        "at:candidacy:36c77360-92fb-4822-9ade-25a09ea0a8f1": "https://www.europarl.europa.eu/meps/en/directory/5",
+        "at:candidacy:8573e834-94da-4903-899e-be3281fdff9a": "https://www.europarl.europa.eu/meps/en/directory/4"
+      }
     },
     "43ee2037-9079-40f4-9d03-e31237539857": {
       "name": "Wolfgang Ilgenfritz",
@@ -761,6 +818,54 @@
       ],
       "given_name": "Raina Mercedes",
       "family_name": "Echerer"
+    },
+    "89e12bd2-16f9-4a65-a970-65b41aa628f2": {
+      "name": "Hilde Hawlicek",
+      "candidacy_ids": [
+        "at:candidacy:ca9a9b4b-41a2-4706-a914-14c114d9da11"
+      ],
+      "given_name": "Hilde",
+      "family_name": "Hawlicek"
+    },
+    "4365cc22-2d82-4a9c-83b1-0c8242fcf287": {
+      "name": "Ilona Graenitz",
+      "candidacy_ids": [
+        "at:candidacy:623a25d6-52d5-4601-aaaa-b1125433772e"
+      ],
+      "given_name": "Ilona",
+      "family_name": "Graenitz"
+    },
+    "ffa70610-2ec9-4b4e-b6eb-7192b587090a": {
+      "name": "Karl Habsburg-Lothringen",
+      "candidacy_ids": [
+        "at:candidacy:122ab77e-d52d-427e-a263-bc5acdc26a7f"
+      ],
+      "given_name": "Karl",
+      "family_name": "Habsburg-Lothringen"
+    },
+    "34b3d004-f95b-413e-87ea-7bf7ac8a6764": {
+      "name": "Franz Linser",
+      "candidacy_ids": [
+        "at:candidacy:7ef66e26-9836-46c8-877c-ed341ff8269e"
+      ],
+      "given_name": "Franz",
+      "family_name": "Linser"
+    },
+    "dc945814-36cd-4f5a-b49c-283acaf1f4a8": {
+      "name": "Klaus Lukas",
+      "candidacy_ids": [
+        "at:candidacy:745ae6bb-4fa3-4ec4-94bb-79fda7430d76"
+      ],
+      "given_name": "Klaus",
+      "family_name": "Lukas"
+    },
+    "9a5cd8bc-1a92-4ba7-8670-9bf39aee4a33": {
+      "name": "Friedhelm Frischenschlager",
+      "candidacy_ids": [
+        "at:candidacy:fd54c872-9d82-4c4d-aa2f-8ebe44119503"
+      ],
+      "given_name": "Friedhelm",
+      "family_name": "Frischenschlager"
     }
   },
   "name_pattern": "{given_name} {family_name}"
