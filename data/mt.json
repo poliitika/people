@@ -7,9 +7,11 @@
     "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
     "https://www.um.edu.mt/__data/assets/excel_doc/0017/216323/mep2014.xls",
     "https://www.europarl.europa.eu/meps/en/directory/8",
-    "https://www.europarl.europa.eu/meps/en/directory/9"
+    "https://www.europarl.europa.eu/meps/en/directory/9",
+    "https://www.um.edu.mt/__data/assets/excel_doc/0004/180553/mep2009.xls",
+    "https://www.europarl.europa.eu/meps/en/directory/7"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "people": {
     "9f2d267e-5541-4f02-844a-b65660b6bfcc": {
       "name": "Alex Agius Saliba",
@@ -45,12 +47,14 @@
       "candidacy_ids": [
         "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a",
         "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636",
-        "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883"
+        "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883",
+        "mt:candidacy:f5495dcb-141f-4f89-adb9-9c21493b5802"
       ],
       "link_sources": {
         "mt:candidacy:0ee8cd00-e385-41e5-9449-89cc1822870a": "https://newsbook.com.mt/en/maltas-6-meps-confirmed/",
         "mt:candidacy:0fd8230e-db87-4feb-b825-8402c8acb636": "https://www.um.edu.mt/r/projects/maltaelections/elections/mep/mepelections2019",
-        "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "mt:candidacy:faca22a5-9437-463b-8a5a-17e28515d883": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "mt:candidacy:f5495dcb-141f-4f89-adb9-9c21493b5802": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "067f17b7-e317-4646-a14e-2540df99805a": {
@@ -104,6 +108,30 @@
       "name": "Therese Comodini Cachia",
       "candidacy_ids": [
         "mt:candidacy:db706301-517f-45de-bc17-8dba7fba7211"
+      ]
+    },
+    "4d7ed451-8968-4bb1-a668-ea2beb345014": {
+      "name": "John Attard Montalto",
+      "candidacy_ids": [
+        "mt:candidacy:daa6f595-d663-4adc-8393-0e6306a8f192"
+      ]
+    },
+    "e681f3d9-a624-491f-a5b0-b0c12d7f208e": {
+      "name": "Louis Grech",
+      "candidacy_ids": [
+        "mt:candidacy:74ea337a-6760-4f88-9538-11aa3f1cb3f0"
+      ]
+    },
+    "fddb0e27-dcda-4af4-97ce-527d15aac8c2": {
+      "name": "Edward Scicluna",
+      "candidacy_ids": [
+        "mt:candidacy:7b17038f-080a-4c77-9144-1b2e8c606e59"
+      ]
+    },
+    "7824b93c-c201-4f25-89be-e982fb9cedf2": {
+      "name": "Simon Busuttil",
+      "candidacy_ids": [
+        "mt:candidacy:d1320e11-e93f-4d9b-9c6a-9a3abb424cfc"
       ]
     }
   }

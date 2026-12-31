@@ -11,9 +11,47 @@
     "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
     "https://www.europarl.europa.eu/meps/en/directory/8",
     "https://www.europarl.europa.eu/meps/en/directory/9",
-    "https://www.europarl.europa.eu/meps/en/directory/10"
+    "https://www.europarl.europa.eu/meps/en/directory/10",
+    "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+    "https://www.europarl.europa.eu/meps/en/directory/7",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_1.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_1.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k104_2.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_2.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_2.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_3.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_3.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k104_4.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_4.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_4.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k105_5.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_5.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_5.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_6.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_6.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k105_7.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k104_7.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_7.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_7.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_8.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_8.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_9.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_9.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k105_10.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k104_10.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_10.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_10.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k104_11.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_11.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_11.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k104_12.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_12.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_12.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k104_13.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k90_13.htm",
+    "https://pe2009.pkw.gov.pl/PUE/PL/KOMITETY/k93_13.htm"
   ],
-  "retrieved_on": "2026-12-30",
+  "retrieved_on": "2026-12-31",
   "name_pattern": "{given_name} {family_name}",
   "people": {
     "53ad8b4d-17f4-49c3-9100-af668aaca380": {
@@ -21,7 +59,8 @@
       "candidacy_ids": [
         "pl:candidacy:d5affd6c-a6b6-431e-a4be-9720a26570e3",
         "pl:candidacy:6293f4f5-0e1c-45c9-8e7d-3dd9a1f2b5b4",
-        "pl:candidacy:78ffa05c-bb5e-4b80-8770-121427b17dcb"
+        "pl:candidacy:78ffa05c-bb5e-4b80-8770-121427b17dcb",
+        "pl:candidacy:17508ff2-b140-494d-9bfa-9d21caba2018"
       ],
       "given_name": "Janusz Antoni",
       "family_name": "Lewandowski",
@@ -30,7 +69,8 @@
       "link_sources": {
         "pl:candidacy:d5affd6c-a6b6-431e-a4be-9720a26570e3": "https://oko.press/na-zywo/na-zywo-relacja/wybory-pe-lista-europoslow-polska",
         "pl:candidacy:6293f4f5-0e1c-45c9-8e7d-3dd9a1f2b5b4": "https://eli.gov.pl/api/acts/DU/2019/989/text/O/D20190989.pdf",
-        "pl:candidacy:78ffa05c-bb5e-4b80-8770-121427b17dcb": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:78ffa05c-bb5e-4b80-8770-121427b17dcb": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:17508ff2-b140-494d-9bfa-9d21caba2018": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "9ab212f0-550d-4e33-9aa3-98677a788a6c": {
@@ -209,7 +249,8 @@
       "name": "Adam Jerzy Bielan",
       "candidacy_ids": [
         "pl:candidacy:51de6cd2-0275-4400-8976-33826d2efbc7",
-        "pl:candidacy:31bf1072-fd4c-4b76-a5e4-82e2a44c0cd7"
+        "pl:candidacy:31bf1072-fd4c-4b76-a5e4-82e2a44c0cd7",
+        "pl:candidacy:a9485db3-d5aa-4409-af3b-4d59dcc38141"
       ],
       "given_name": "Adam Jerzy",
       "family_name": "Bielan",
@@ -217,7 +258,8 @@
       "ballot_name": "Adam Jerzy BIELAN",
       "link_sources": {
         "pl:candidacy:51de6cd2-0275-4400-8976-33826d2efbc7": "https://oko.press/na-zywo/na-zywo-relacja/wybory-pe-lista-europoslow-polska",
-        "pl:candidacy:31bf1072-fd4c-4b76-a5e4-82e2a44c0cd7": "https://eli.gov.pl/api/acts/DU/2019/989/text/O/D20190989.pdf"
+        "pl:candidacy:31bf1072-fd4c-4b76-a5e4-82e2a44c0cd7": "https://eli.gov.pl/api/acts/DU/2019/989/text/O/D20190989.pdf",
+        "pl:candidacy:a9485db3-d5aa-4409-af3b-4d59dcc38141": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "0be28a40-1855-4d74-99c1-360cffe1db98": {
@@ -357,7 +399,8 @@
       "candidacy_ids": [
         "pl:candidacy:0909c186-bffa-45e3-ba56-ec898631ca54",
         "pl:candidacy:7e51dcaf-6bf6-4f66-9517-943ed301e56c",
-        "pl:candidacy:c337d14b-afaa-4f72-9b05-cd16d9e6e7bc"
+        "pl:candidacy:c337d14b-afaa-4f72-9b05-cd16d9e6e7bc",
+        "pl:candidacy:e9c37229-3e0e-4fb7-b179-7871eb72b305"
       ],
       "given_name": "Elżbieta Katarzyna",
       "family_name": "Łukacijewska",
@@ -366,7 +409,8 @@
       "link_sources": {
         "pl:candidacy:0909c186-bffa-45e3-ba56-ec898631ca54": "https://oko.press/na-zywo/na-zywo-relacja/wybory-pe-lista-europoslow-polska",
         "pl:candidacy:7e51dcaf-6bf6-4f66-9517-943ed301e56c": "https://eli.gov.pl/api/acts/DU/2019/989/text/O/D20190989.pdf",
-        "pl:candidacy:c337d14b-afaa-4f72-9b05-cd16d9e6e7bc": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:c337d14b-afaa-4f72-9b05-cd16d9e6e7bc": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:e9c37229-3e0e-4fb7-b179-7871eb72b305": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "e4b3f36a-5599-4a49-a87f-480286327538": {
@@ -729,11 +773,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:e2d34c98-e2c4-43a4-9c7a-76021b64792e",
-        "pl:candidacy:8273076a-7a5d-46d3-88a1-c44ee3981a54"
+        "pl:candidacy:8273076a-7a5d-46d3-88a1-c44ee3981a54",
+        "pl:candidacy:a3e94160-5fde-48d2-8710-16fa68f001d4"
       ],
       "link_sources": {
         "pl:candidacy:e2d34c98-e2c4-43a4-9c7a-76021b64792e": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:8273076a-7a5d-46d3-88a1-c44ee3981a54": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:8273076a-7a5d-46d3-88a1-c44ee3981a54": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:a3e94160-5fde-48d2-8710-16fa68f001d4": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "9e9d9468-daf5-43b3-a71c-9e2102d609e5": {
@@ -744,11 +790,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:b6fd5587-bd71-4281-a75b-3906eb4e8023",
-        "pl:candidacy:81524bc6-3979-495b-95a2-4fdbe20d9ba0"
+        "pl:candidacy:81524bc6-3979-495b-95a2-4fdbe20d9ba0",
+        "pl:candidacy:466b741d-c8ed-4e02-a176-2675683fe428"
       ],
       "link_sources": {
         "pl:candidacy:b6fd5587-bd71-4281-a75b-3906eb4e8023": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:81524bc6-3979-495b-95a2-4fdbe20d9ba0": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:81524bc6-3979-495b-95a2-4fdbe20d9ba0": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:466b741d-c8ed-4e02-a176-2675683fe428": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "24e3c2b0-7822-4510-9f04-b3e767e57d89": {
@@ -774,11 +822,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:85311d2d-35d4-43d0-ac05-f63c7f2369c0",
-        "pl:candidacy:fc953349-8a78-4395-a8f8-20e042cf19f9"
+        "pl:candidacy:fc953349-8a78-4395-a8f8-20e042cf19f9",
+        "pl:candidacy:8d89ccd3-5b9a-433c-ba79-80b2de0eeb6a"
       ],
       "link_sources": {
         "pl:candidacy:85311d2d-35d4-43d0-ac05-f63c7f2369c0": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:fc953349-8a78-4395-a8f8-20e042cf19f9": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:fc953349-8a78-4395-a8f8-20e042cf19f9": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:8d89ccd3-5b9a-433c-ba79-80b2de0eeb6a": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "4b696153-a4a1-41e3-893f-3c29d99586df": {
@@ -899,11 +949,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:dd682bc3-000a-4c97-8a6b-4ba4016e5d58",
-        "pl:candidacy:ced90b52-cfde-40bd-a2cd-115e834c0814"
+        "pl:candidacy:ced90b52-cfde-40bd-a2cd-115e834c0814",
+        "pl:candidacy:3e128daf-6264-496f-92e1-a701da098b08"
       ],
       "link_sources": {
         "pl:candidacy:dd682bc3-000a-4c97-8a6b-4ba4016e5d58": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:ced90b52-cfde-40bd-a2cd-115e834c0814": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:ced90b52-cfde-40bd-a2cd-115e834c0814": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:3e128daf-6264-496f-92e1-a701da098b08": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "0fd43820-b38a-4c5e-baa9-c2368201d2b1": {
@@ -914,11 +966,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:4b5065ed-df38-4a71-ad33-e8cb9bb630d8",
-        "pl:candidacy:59e8f9ec-00ed-40fb-915a-be76e01356a1"
+        "pl:candidacy:59e8f9ec-00ed-40fb-915a-be76e01356a1",
+        "pl:candidacy:0001a090-2b74-4e37-9439-db2d82976a7b"
       ],
       "link_sources": {
         "pl:candidacy:4b5065ed-df38-4a71-ad33-e8cb9bb630d8": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:59e8f9ec-00ed-40fb-915a-be76e01356a1": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:59e8f9ec-00ed-40fb-915a-be76e01356a1": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:0001a090-2b74-4e37-9439-db2d82976a7b": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "6b0dd4a2-f18a-4ac8-ab5e-cef4bdeb903a": {
@@ -929,11 +983,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:472da512-5906-45b6-9af7-39850d46f1c5",
-        "pl:candidacy:a87643a8-7705-4d2f-8683-0be57b3e8294"
+        "pl:candidacy:a87643a8-7705-4d2f-8683-0be57b3e8294",
+        "pl:candidacy:5767ca43-f6ca-4202-87e6-543423681d99"
       ],
       "link_sources": {
         "pl:candidacy:472da512-5906-45b6-9af7-39850d46f1c5": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:a87643a8-7705-4d2f-8683-0be57b3e8294": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:a87643a8-7705-4d2f-8683-0be57b3e8294": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:5767ca43-f6ca-4202-87e6-543423681d99": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "a7241527-20f2-4043-a74a-16cd5cca5488": {
@@ -944,11 +1000,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:9adbcaef-21c6-4ae6-9d63-2e1c3c0b9fbe",
-        "pl:candidacy:4c4d5c33-a614-410c-a958-dbfc4fdaebcb"
+        "pl:candidacy:4c4d5c33-a614-410c-a958-dbfc4fdaebcb",
+        "pl:candidacy:f01f1b4c-32fb-4d41-baf9-6c0fc3bc6aec"
       ],
       "link_sources": {
         "pl:candidacy:9adbcaef-21c6-4ae6-9d63-2e1c3c0b9fbe": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:4c4d5c33-a614-410c-a958-dbfc4fdaebcb": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:4c4d5c33-a614-410c-a958-dbfc4fdaebcb": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:f01f1b4c-32fb-4d41-baf9-6c0fc3bc6aec": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "3e68c77c-670a-4a45-b5d0-d63846b2a4b0": {
@@ -969,11 +1027,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:ae560690-d291-4a89-a854-b811fe665e5a",
-        "pl:candidacy:3cc2963b-aeed-48cc-b448-d6583d0d83d1"
+        "pl:candidacy:3cc2963b-aeed-48cc-b448-d6583d0d83d1",
+        "pl:candidacy:b1cc4265-0dfc-4702-9f8d-af3b22ddc6f4"
       ],
       "link_sources": {
         "pl:candidacy:ae560690-d291-4a89-a854-b811fe665e5a": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:3cc2963b-aeed-48cc-b448-d6583d0d83d1": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:3cc2963b-aeed-48cc-b448-d6583d0d83d1": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:b1cc4265-0dfc-4702-9f8d-af3b22ddc6f4": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "da0f6f88-2ba8-4029-8b3c-3b720170bff8": {
@@ -1034,11 +1094,13 @@
       "source": "https://pe2019.pkw.gov.pl/pe2019/data/csv/kandydaci_csv.zip",
       "candidacy_ids": [
         "pl:candidacy:89a7bcb3-b896-434b-8644-46ddcc32a38a",
-        "pl:candidacy:e365a0b7-b36a-4272-a746-9a2c217fd535"
+        "pl:candidacy:e365a0b7-b36a-4272-a746-9a2c217fd535",
+        "pl:candidacy:2e79be6c-3dd8-4f44-a68c-675061d34727"
       ],
       "link_sources": {
         "pl:candidacy:89a7bcb3-b896-434b-8644-46ddcc32a38a": "https://www.europarl.europa.eu/meps/en/directory/9",
-        "pl:candidacy:e365a0b7-b36a-4272-a746-9a2c217fd535": "https://www.europarl.europa.eu/meps/en/directory/8"
+        "pl:candidacy:e365a0b7-b36a-4272-a746-9a2c217fd535": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:2e79be6c-3dd8-4f44-a68c-675061d34727": "https://www.europarl.europa.eu/meps/en/directory/7"
       }
     },
     "f7d4c459-fe69-462a-9a77-00a7374e6861": {
@@ -1058,8 +1120,13 @@
       "family_name": "Wałęsa",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:8b54f6cd-5011-4a3f-83b1-a11ad7c0cc28"
-      ]
+        "pl:candidacy:8b54f6cd-5011-4a3f-83b1-a11ad7c0cc28",
+        "pl:candidacy:1ae19c8c-656d-4c64-a374-c73b0695e3f9"
+      ],
+      "link_sources": {
+        "pl:candidacy:8b54f6cd-5011-4a3f-83b1-a11ad7c0cc28": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:1ae19c8c-656d-4c64-a374-c73b0695e3f9": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "2e8df95f-a1ac-4cb7-af94-748837f96838": {
       "name": "Janusz Władysław Zemke",
@@ -1068,8 +1135,13 @@
       "family_name": "Zemke",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:fb7fe65b-184e-4872-b741-9727e1b70f0a"
-      ]
+        "pl:candidacy:fb7fe65b-184e-4872-b741-9727e1b70f0a",
+        "pl:candidacy:281369fb-7a87-47e0-9c59-52a8b2c7c5ae"
+      ],
+      "link_sources": {
+        "pl:candidacy:fb7fe65b-184e-4872-b741-9727e1b70f0a": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:281369fb-7a87-47e0-9c59-52a8b2c7c5ae": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "5a541e52-b61a-4045-8f1c-1fbd6549a89d": {
       "name": "Tadeusz Antoni Zwiefka",
@@ -1078,8 +1150,13 @@
       "family_name": "Zwiefka",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:05a54ce7-6787-4cb1-b56b-2a53d4460b85"
-      ]
+        "pl:candidacy:05a54ce7-6787-4cb1-b56b-2a53d4460b85",
+        "pl:candidacy:8ee66603-954f-41ed-a1cf-5ce5eb88b47c"
+      ],
+      "link_sources": {
+        "pl:candidacy:05a54ce7-6787-4cb1-b56b-2a53d4460b85": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:8ee66603-954f-41ed-a1cf-5ce5eb88b47c": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "ca4433ed-498c-477c-b471-4013800e7d6b": {
       "name": "Barbara Kudrycka",
@@ -1138,8 +1215,16 @@
       "family_name": "Wojciechowski",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:62b1bc56-829a-4a8b-a025-53b13fe307ac"
-      ]
+        "pl:candidacy:62b1bc56-829a-4a8b-a025-53b13fe307ac",
+        "pl:candidacy:f877303c-b933-48a4-b2d4-55ec4cd9ed52"
+      ],
+      "link_sources": {
+        "pl:candidacy:62b1bc56-829a-4a8b-a025-53b13fe307ac": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:f877303c-b933-48a4-b2d4-55ec4cd9ed52": "https://www.europarl.europa.eu/meps/en/directory/7"
+      },
+      "name_history": {
+        "pl:candidacy:f877303c-b933-48a4-b2d4-55ec4cd9ed52": "Janusz WOJCIECHOWSKI"
+      }
     },
     "585a300e-9537-4ae7-996f-da6b9e84e13f": {
       "name": "Krystyna Maria Łybacka",
@@ -1178,8 +1263,13 @@
       "family_name": "Grzyb",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:c47f5262-2c6f-4f40-8a8a-a4afa736c850"
-      ]
+        "pl:candidacy:c47f5262-2c6f-4f40-8a8a-a4afa736c850",
+        "pl:candidacy:b11048bc-68ba-4571-8275-50ba9bf194a1"
+      ],
+      "link_sources": {
+        "pl:candidacy:c47f5262-2c6f-4f40-8a8a-a4afa736c850": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:b11048bc-68ba-4571-8275-50ba9bf194a1": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "0c22f0ad-b60a-415a-9ea8-f82eba967ed6": {
       "name": "Mirosław Mariusz Piotrowski",
@@ -1188,8 +1278,13 @@
       "family_name": "Piotrowski",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:e4202788-6dca-4c9f-b617-8c62787ac8fa"
-      ]
+        "pl:candidacy:e4202788-6dca-4c9f-b617-8c62787ac8fa",
+        "pl:candidacy:03b9dc04-30cd-449f-bad2-bed3a43ea97e"
+      ],
+      "link_sources": {
+        "pl:candidacy:e4202788-6dca-4c9f-b617-8c62787ac8fa": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:03b9dc04-30cd-449f-bad2-bed3a43ea97e": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "8faf94ff-f5ec-4298-a225-4621d94a1ce9": {
       "name": "Stanisław Ożóg",
@@ -1248,8 +1343,13 @@
       "family_name": "Siekierski",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:666a123b-88f1-4801-a072-29c609bcca08"
-      ]
+        "pl:candidacy:666a123b-88f1-4801-a072-29c609bcca08",
+        "pl:candidacy:75a5871d-43bd-4185-9efa-7505bd9bbc4a"
+      ],
+      "link_sources": {
+        "pl:candidacy:666a123b-88f1-4801-a072-29c609bcca08": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:75a5871d-43bd-4185-9efa-7505bd9bbc4a": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "f154a1c9-5d46-4b0b-8fa0-c92739af7f7d": {
       "name": "Adam Gierek",
@@ -1258,8 +1358,13 @@
       "family_name": "Gierek",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:4e5df1ca-a455-4eac-80ff-647026f3cc44"
-      ]
+        "pl:candidacy:4e5df1ca-a455-4eac-80ff-647026f3cc44",
+        "pl:candidacy:6f7bc740-7df8-4191-8f31-31782d82a060"
+      ],
+      "link_sources": {
+        "pl:candidacy:4e5df1ca-a455-4eac-80ff-647026f3cc44": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:6f7bc740-7df8-4191-8f31-31782d82a060": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "4f224ac5-c913-4301-8921-fa9e2cbaa76a": {
       "name": "Bolesław Grzegorz Piecha",
@@ -1298,8 +1403,13 @@
       "family_name": "Geringer de Oedenberg",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:054cb3c3-1061-4115-97c3-370087f1a889"
-      ]
+        "pl:candidacy:054cb3c3-1061-4115-97c3-370087f1a889",
+        "pl:candidacy:d8c7ec7d-47a6-449f-952d-58a9fc62a137"
+      ],
+      "link_sources": {
+        "pl:candidacy:054cb3c3-1061-4115-97c3-370087f1a889": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:d8c7ec7d-47a6-449f-952d-58a9fc62a137": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "a382bcfc-deb2-483e-b331-6be0c55ee06b": {
       "name": "Dawid Bohdan Jackiewicz",
@@ -1338,8 +1448,13 @@
       "family_name": "Jazłowiecka",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:f1ad168e-aba0-45ae-9cba-f7441dc615f7"
-      ]
+        "pl:candidacy:f1ad168e-aba0-45ae-9cba-f7441dc615f7",
+        "pl:candidacy:1cbdabeb-7299-410d-ae0e-2d90a560bf4c"
+      ],
+      "link_sources": {
+        "pl:candidacy:f1ad168e-aba0-45ae-9cba-f7441dc615f7": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:1cbdabeb-7299-410d-ae0e-2d90a560bf4c": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "a5ee2b48-ac13-4169-8425-514f8986651c": {
       "name": "Marek Józef Gróbarczyk",
@@ -1348,8 +1463,13 @@
       "family_name": "Gróbarczyk",
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
-        "pl:candidacy:e5456609-4a0a-4ce2-98bc-2484c27faa65"
-      ]
+        "pl:candidacy:e5456609-4a0a-4ce2-98bc-2484c27faa65",
+        "pl:candidacy:fba46f16-04c0-48e1-a392-470bf52ed629"
+      ],
+      "link_sources": {
+        "pl:candidacy:e5456609-4a0a-4ce2-98bc-2484c27faa65": "https://www.europarl.europa.eu/meps/en/directory/8",
+        "pl:candidacy:fba46f16-04c0-48e1-a392-470bf52ed629": "https://www.europarl.europa.eu/meps/en/directory/7"
+      }
     },
     "314d021a-5ad9-4f0c-a688-9ea5df883f2e": {
       "name": "Dariusz Kajetan Rosati",
@@ -1359,6 +1479,276 @@
       "source": "https://pe2014.pkw.gov.pl/pl/pliki/kandydaci-2014-05-25-10-00-01.zip",
       "candidacy_ids": [
         "pl:candidacy:c3420776-71f4-48e1-b2a8-4e4cbea65d75"
+      ]
+    },
+    "470077de-3cd2-4987-8fd6-1461a64f5b39": {
+      "name": "Tadeusz Cymański",
+      "ballot_name": "Tadeusz CYMAŃSKI",
+      "given_name": "Tadeusz",
+      "family_name": "Cymański",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:741536a0-9d6f-40d5-98b2-7fa53bfd1cc0"
+      ]
+    },
+    "89a8f67b-fb0d-4d2e-8902-a8479b7f51e4": {
+      "name": "Richard Henry Czarnecki",
+      "ballot_name": "Richard Henry CZARNECKI",
+      "given_name": "Richard Henry",
+      "family_name": "Czarnecki",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:d342e283-4339-43d3-b5e5-fa6253966e8f"
+      ]
+    },
+    "3d5a81e1-9040-4113-a939-673f3403a89e": {
+      "name": "Krzysztof Lisek",
+      "ballot_name": "Krzysztof LISEK",
+      "given_name": "Krzysztof",
+      "family_name": "Lisek",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:6b3213a3-59df-436b-9011-30a2a2119a47"
+      ]
+    },
+    "d32941e6-d4e2-4029-9333-703d9aeaf776": {
+      "name": "Jacek Olgierd Kurski",
+      "ballot_name": "Jacek Olgierd KURSKI",
+      "given_name": "Jacek Olgierd",
+      "family_name": "Kurski",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:96e29c2b-33d7-43ac-af27-c0c83293b871"
+      ]
+    },
+    "b8eaf63d-29ae-4dda-be34-6493b932ebc5": {
+      "name": "Wojciech Michał Olejniczak",
+      "ballot_name": "Wojciech Michał OLEJNICZAK",
+      "given_name": "Wojciech Michał",
+      "family_name": "Olejniczak",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:3adc709f-a9b4-4249-a5e8-863914620b36"
+      ]
+    },
+    "a83ffcdc-dcec-4916-9642-af9d5be8d27a": {
+      "name": "Paweł Ksawery Zalewski",
+      "ballot_name": "Paweł Ksawery ZALEWSKI",
+      "given_name": "Paweł Ksawery",
+      "family_name": "Zalewski",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:b626dc79-e907-4aa0-b50c-4bdead1df6c2"
+      ]
+    },
+    "50a6b5a0-2305-4433-9ded-2a1d4e380f65": {
+      "name": "Rafał Kazimierz Trzaskowski",
+      "ballot_name": "Rafał Kazimierz TRZASKOWSKI",
+      "given_name": "Rafał Kazimierz",
+      "family_name": "Trzaskowski",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:44c1af77-c503-4362-b088-3b9405a1b845"
+      ]
+    },
+    "1871980f-684e-406a-9205-29387aae223f": {
+      "name": "Michał Tomasz Kamiński",
+      "ballot_name": "Michał Tomasz KAMIŃSKI",
+      "given_name": "Michał Tomasz",
+      "family_name": "Kamiński",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:0295edce-6444-4993-b160-05c9f739d898"
+      ]
+    },
+    "c1fe36e0-614e-4b05-90d8-ce8ff988b187": {
+      "name": "Jolanta Emilia Hibner",
+      "ballot_name": "Jolanta Emilia HIBNER",
+      "given_name": "Jolanta Emilia",
+      "family_name": "Hibner",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:a59d979b-43d1-42e6-b9ef-f3c86d4e9677"
+      ]
+    },
+    "e657a087-53bd-44e9-a07e-a276bbe5b6c8": {
+      "name": "Joanna Katarzyna Skrzydlewska",
+      "ballot_name": "Joanna Katarzyna SKRZYDLEWSKA",
+      "given_name": "Joanna Katarzyna",
+      "family_name": "Skrzydlewska",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:75e3681c-c2a4-4dd3-b780-1cbb1537fb4c"
+      ]
+    },
+    "a9474f9a-58e7-4df5-a24a-f58e68f940e5": {
+      "name": "Marek Maciej Siwiec",
+      "ballot_name": "Marek Maciej SIWIEC",
+      "given_name": "Marek Maciej",
+      "family_name": "Siwiec",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:93aa5c26-c929-435f-a931-bb5fd884dd28"
+      ]
+    },
+    "3706d4b1-2950-4c52-8031-5fca81ed48dd": {
+      "name": "Filip Andrzej Kaczmarek",
+      "ballot_name": "Filip Andrzej KACZMAREK",
+      "given_name": "Filip Andrzej",
+      "family_name": "Kaczmarek",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:8e4a0ab5-246c-49f1-b88b-181bb78cac97"
+      ]
+    },
+    "a618cec4-d49d-4b25-9845-dfb6c54363e6": {
+      "name": "Sidonia Elżbieta Jędrzejewska",
+      "ballot_name": "Sidonia Elżbieta JĘDRZEJEWSKA",
+      "given_name": "Sidonia Elżbieta",
+      "family_name": "Jędrzejewska",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:71ea6721-9f9f-481f-ad69-3560b71206bb"
+      ]
+    },
+    "a4ed4757-179e-479d-948e-c35a638ff05b": {
+      "name": "Konrad Krzysztof Szymański",
+      "ballot_name": "Konrad Krzysztof SZYMAŃSKI",
+      "given_name": "Konrad Krzysztof",
+      "family_name": "Szymański",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:01941f29-3080-4eb1-a5bc-16c0abbfeb25"
+      ]
+    },
+    "d4fad081-e7a1-413a-ab2a-a268f9740cb4": {
+      "name": "Lena Barbara Kolarska-Bobińska",
+      "ballot_name": "Lena Barbara KOLARSKA - BOBIŃSKA",
+      "given_name": "Lena Barbara",
+      "family_name": "Kolarska-Bobińska",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:9ea03a18-718c-4b3c-bd10-9e304363ed4f"
+      ]
+    },
+    "ec0c289b-c6fe-4975-9f1a-eb4e0fc6092f": {
+      "name": "Joanna Senyszyn",
+      "ballot_name": "Joanna SENYSZYN",
+      "given_name": "Joanna",
+      "family_name": "Senyszyn",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:b556988c-8979-452f-ac57-b81b5fefd8f2"
+      ]
+    },
+    "59717874-7634-4160-ba27-e35560ff7b27": {
+      "name": "Bogusław Andrzej Sonik",
+      "ballot_name": "Bogusław Andrzej SONIK",
+      "given_name": "Bogusław Andrzej",
+      "family_name": "Sonik",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:2825aba8-91c7-46a0-b0a6-a18b975de9dd"
+      ]
+    },
+    "d44ae20b-6826-43aa-a43c-ac53a4135971": {
+      "name": "Zbigniew Ziobro",
+      "ballot_name": "Zbigniew ZIOBRO",
+      "given_name": "Zbigniew",
+      "family_name": "Ziobro",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:eb43df17-c51e-4468-ab29-d2b57afd9752"
+      ]
+    },
+    "b9f6837e-86a4-4cb6-a448-b5c1d0bc46de": {
+      "name": "Paweł Robert Kowal",
+      "ballot_name": "Paweł Robert KOWAL",
+      "given_name": "Paweł Robert",
+      "family_name": "Kowal",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:2320e87c-f00b-4ec0-b762-2061b5687b1e"
+      ]
+    },
+    "e0331cb7-2eae-4f1a-9efb-fc33ea440c03": {
+      "name": "Jacek Władysław Włosowicz",
+      "ballot_name": "Jacek Władysław WŁOSOWICZ",
+      "given_name": "Jacek Władysław",
+      "family_name": "Włosowicz",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:acd7a5b1-b61c-44f0-ab0e-9036b26f38ba"
+      ]
+    },
+    "fcf5be5b-4dbe-4e88-a04f-9ffcb6993a3f": {
+      "name": "Małgorzata Maria Handzlik",
+      "ballot_name": "Małgorzata Maria HANDZLIK",
+      "given_name": "Małgorzata Maria",
+      "family_name": "Handzlik",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:fdea07f2-8c5d-4033-a8f9-6d7b173702e9"
+      ]
+    },
+    "bf41a5fe-aa2a-4930-9e52-e2dc66d8bd25": {
+      "name": "Bogdan Kazimierz Marcinkiewicz",
+      "ballot_name": "Bogdan Kazimierz MARCINKIEWICZ",
+      "given_name": "Bogdan Kazimierz",
+      "family_name": "Marcinkiewicz",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:8504560e-97cd-494a-a856-da2abe4792ac"
+      ]
+    },
+    "f1df6467-cce3-4601-927d-8e4f7d4a03cb": {
+      "name": "Marek Henryk Migalski",
+      "ballot_name": "Marek Henryk MIGALSKI",
+      "given_name": "Marek Henryk",
+      "family_name": "Migalski",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:61846f4f-767d-4a39-b04d-a82b708a1596"
+      ]
+    },
+    "be7ec28f-bdc3-4b0d-ba0c-382caedb88f9": {
+      "name": "Jacek Protasiewicz",
+      "ballot_name": "Jacek PROTASIEWICZ",
+      "given_name": "Jacek",
+      "family_name": "Protasiewicz",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:7c7fadee-5337-43f8-8f92-aa93057e9c93"
+      ]
+    },
+    "ebdff7bf-c1e0-42a0-9015-3d21b06debb2": {
+      "name": "Piotr Borys",
+      "ballot_name": "Piotr BORYS",
+      "given_name": "Piotr",
+      "family_name": "Borys",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:adfe142b-2544-4a93-a513-0a1e8d89c00b"
+      ]
+    },
+    "1ddf8c70-37dc-4bf1-ae30-193da618ab95": {
+      "name": "Sławomir Witold Nitras",
+      "ballot_name": "Sławomir Witold NITRAS",
+      "given_name": "Sławomir Witold",
+      "family_name": "Nitras",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:f640bbce-7920-43e4-8fa5-5e93b12bd4bd"
+      ]
+    },
+    "5e3888aa-07ab-4caa-bd42-0294bb81724a": {
+      "name": "Artur Jarosław Zasada",
+      "ballot_name": "Artur Jarosław ZASADA",
+      "given_name": "Artur Jarosław",
+      "family_name": "Zasada",
+      "source": "https://pe2009.pkw.gov.pl/PUE/PL/WYN/M/index_pos.htm",
+      "candidacy_ids": [
+        "pl:candidacy:9639c021-0c21-4928-8904-20004c925f42"
       ]
     }
   }
